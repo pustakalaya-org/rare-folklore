@@ -1,0 +1,516 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-cu31924024114344-text/lecture-iv-social-structure.html">
+<link rel="prev" href="lecture-iii-the-linguistics-of-the-lower-culture-variabiuty.html">
+<link rel="next" href="lecture-v-the-cycle-of-life-birth-and-name-giving-rites.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. LECTURE IV. Social Structure. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-lecture-iv-social-structure" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. LECTURE IV. Social Structure.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The primitive culture of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i-complexity-of-indian-culture.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I. COMPLEXITY OF INDIAN CULTURE.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-the-economic-life-of-the-lower-culture-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II. The Economic Life of the Lower Culture — Analysis of Motives,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-the-linguistics-of-the-lower-culture-variabiuty.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III. The Linguistics of the Lower Culture — VariabiUty and Imitation
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. LECTURE IV. Social Structure.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-iv-social-structure.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. LECTURE IV. Social Structure.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-iv-social-structure" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE IV. Social Structure.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-the-cycle-of-life-birth-and-name-giving-rites.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V. The Cycle of Life — Birth and Name-giving Rites — Initiation an
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-d.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX / D.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-lecture-iv-social-structure" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 LECTURE IV. Social Structure.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-lecture-iv-social-structure">Chapter 4: LECTURE IV. Social Structure.<a class="headerlink" href="#chapter-4-lecture-iv-social-structure" title="Permanent link">&para;</a></h1>
+<h2 id="41-lecture-iv-social-structure">4.1 LECTURE IV. Social Structure.<a class="headerlink" href="#41-lecture-iv-social-structure" title="Permanent link">&para;</a></h2>
+<p>LECTURE IV.</p>
+<p>Social Structure. Social Structure — Sex Divisions— Teknonymy— Kinship and Social Grouping— Exogamy and True Dual Organisation— Cross-Cousin Marriages— Break Up of Dual Organisation— Cases of Specific Exogamy —Free Exogamy.</p>
+<p>All human societies are composed of individual men and women. All need food. Children are unable to procure food for themselves for a period of some duration without the help of adults who win their food and that of the children dependent on them from the material provided by their physical environment. In time the child becomes adult, physically mature, able to take an active part in the food-quest, able, if a female, to bear children. In course of time that adult dies. Some of these stages in the life of the individual are quite clearly marked by visible physical changes. The fundamental elements of the groupings of human beings, called human societies, rest on the necessity of food and the biological conditions (if the group is to continue) of producing and rearing children. Man is a zoon politikon by reason of the relatively long immaturity of the human young. The fashionable and elaborate comparisons with the other orders of Primates are only remotely relevant since the main characteristic of human society as I see it, is the manner in which the mind of man, as moulded by his Ufe with his fellows, interprets, explains, adapts and modifies the data of the physical environment. Man, the rebel, acts on the ideas which he forms of his relations both with his physical environment and with his human environment, which consists primarily of the members of the group to which he belongs, and then secondarily of the members of other human groups. He is never completely free of the restraint which the elementary facts of his physical nature impose on him. His freedom consists in the slow, laborious discipline of submission which teaches that the conquest of nature is by obedience to partnership, by observation to knowledge and intimacy.</p>
+<p>Main Divisions.</p>
+<p>There are social divisions directly based on natural or biological distinctions. As a result of the " ideas " which men form of their relations to natural phenomena, there are social divisions based on the concepts formed in and by society of human maturity, concepts which are but distantly influenced by physical data. Thus social and physical maturity, as evidenced by marriageability, may, and sometimes do, coincide, but in many cases are separated by social convention. M. Van Gennep puts the case thus : II convient done de distinguer de la puberte physique la puberte sociale, de meme qu'on distingue entre une parente physique (consanguinite) et une parente sociale, entre une maturite physique et une maturite sociale (majorite) etc. (1) . In some groups, again, the mature are for some purposes divided into those that are married and fertile, and those that are married but infertile. There are also groups whose bond of union is physical relationship and groups where the principle of union is based on social views consequent on mere propinquity, as there are also groups formed by recognition of common interests, common difficulties, common knowledge, common habitation. And the dead form groups in relation to the living.</p>
+<p>The main lines, therefore, in our classification are those of {a) sex ; (b) maturity, and (c) relationship. Each of these, again, is subdivided by reason of the difference between social and natural demarcations. Add thereto the fertility division as a sub-grouping of social maturity and we have at least seven distinct — or distinguishable— divisions. Some are, of course, permanently distinguished from the others. There are distinctions of dress, coiffure and ornaments. In some cases it is possible to identify the division only by reason of its emergence, as specially qualified for some social purpose, on some occasion of social action. Every one of those divisions is composed of individuals and is therefore constantly changing its component units. The moments when an individual enters into, or departs from, any one of these divisions are moments when the constitution of the division is modified, when the poise of the division is disturbed, when the individuality of the individual stands out in contrast to the solidarity of the division which he disturbs by his entering or departure. Adjustments have to be made both in and by the division which loses a unit and in and by the division which gains a unit. Those adjustments are effected by action on the part of the divisions affected by the movement. The nature, as society sees it, of the necessity for these periodical adjustments and the ideas current in the groups as to the means to be employed to effect these adjustments can be deduced from a study of the rites performed on on these occasions. The degrees of " individuality " are observable, and therefore recognised, utiUsed in social adjustments (la).</p>
+<p>It is said that only ParHament can turn a woman into a man, but in Lushai society there are " men known as Tuai who dressed as women and did women's work " (2). There are occupations specially reserved for women. Thus weaving is women's work all through the Assam Hills where, however, some tribes do not allow their womenfolk to make cloths (3). Again "Up to this point (the shaping of the pot) the whole process is performed by women, men not being allowed to touch the pots or even to approach too closely during their preparation as this would cause them to break during the firing. The women of the household are genna on the day of pot-making, speaking to no one outside their household, and their own men folk even may not be spoken to by them or come close to them, after once having left the house in the morning, until the raw pots have been placed on the shelf over the fire " (4).</p>
+<p>While in many parts of India there are special rites for the prosperity of the crops which can only be performed by women as described by Dr. Crooke (5), among the Oraons " Should a woman happen to drive the plough, even for a minute, the whole village would be thrown into consternation, as drought and famine would be apprehended as the consequence ... in any case a " Rogkhedna " expedition has to be undertaken by the village. . . . The touch of a woman, it is believed, impairs the strength and effectiveness of a plough and of certain other implements and weapons. If an Oraon cultivator, while driving the plough feels thirsty and asks his wife or daughter to hand over a cup of water to him, he must for the nonce leave hold of his plough to take the cup of water in order that a female may not come in contact with the plough. Similarly a sword or shield is believed to lose its sharpness or effectiveness through the touch of a woman. The rule prohibiting a woman to thatch a house appears to be based on a similar consideration. Should a woman be found getting up on the thatch of a house, disease and death to some inmate or inmates of the house and misfortune to the village in general are apprehended and a rogkhedna expedition has to be undertaken." (6) The agricultural implement of the woman is che digging stick. The plough is the novelty. May be, too, a woman would lose her " effectiveness " if she handled dangerous novelties like the plough or the men's peculiar weapon. From the Kols is found that " eigentumliche Sitte der Frauenkrieg " when " die jungen Frauen and Madchen sich hoch aufschiirzen das Oberkleid und fast neckt, mit Stocken und Axten bewaffnet, wie Furien durchs Dorf stiirmen und die alle Hiihner and Schweine tot-schlagen, die sie finden. Die Manner und Junglings durfen sich auf der Strasse nicht sehen lassen, sonst werden auch sie von der aufgeregten kreischenden und tobenden Frauenbande angegriffen." (7) This orgiastic rite is performed when there is a drought or epidemic sickness. The association of woman with agricultural rites, part of the scheme for procuring the necessities of life, is well shown in the genu as of the Tangkhuls who have two rope-pulling festivals when the women and girls pull against the men and boys by the first of which the omens for the year's harvest are determined (8). In the Naga area we find the temporary separation of the sexes at moments of grave social import as the Sekrengi genua (9) among the Angamis when male children leave the " women's side, eminently a stage in their social career, and when the health of the community for the coming year is assured or the Thevvuukukwu genua (10) which marks the cutting of the ahu dhan. At the Thekrangi genua there is " dancing and singing on the part of the young men, boys and girls who are unmarried, or married, but who have no children "(11).</p>
+<p>Among the Chirus, Koms and Purum and Old Kukis " The young women also have houses in which they gather at time of festivals " (12).</p>
+<p>The custom of teknonymy is undoubtedly in some cases a token of the distinction drawn in social order between the fertile and the sterile. It is found among the Lushais, who have given ingenious but unsatisfying explanations of its origin and purpose among them, (13), among the Khasis (14), the Garos (15), the Kachins (16), where in decent society the word " wife " is considered " too coarse in speaking of one's own wife, and a man should speak of her as " my child's mother.' "</p>
+<p>It must clearly be viewed as part of the general mass of social institutions and customs. " Le changement de nom est I'un des rites du bapteme, de I'initiatiou, du mariage, de rintronisation c'est done aussi comme un rite de passage, de categorisation dans un nouveau groupe special, qu'il convient d'interpreter la tecnonymie " (17). The full significance and meaning of the name and the changes made in the name of the individual as he progresses through the stages of social life are clearly and directly related to the phases of the " cycle of life."</p>
+<p>Tabus on Women.</p>
+<p>Nature and society lay a burden upon women, as the unwed woman, as the mate, as the vessel of hope, as parent when passing from hope to certainty, as the mother and nurse of the young. Thus, by Sema custom women must abstain " from the flesh of kites and hawks. Sometimes the reason given is that it causes unthrift, sometimes that it makes the woman who eats it too free with her nails, making her unpleasantly addicted to biting and scratching . . . women may not eat of the goat for fear of becoming libidinous, nor of chickens that lay here and there in different places lest they should become unfaithful and light of love. They may not eat either of any animal that dies in giving birth (no doubt for fear that they should do likewise) or of the flesh of any animal killed by a wild beast " (18). The list of foods genna for Angamis is long and interesting, and similar to the Sema rules (19). Among the Tangkhul Nagas " In some villages, such as those in which the cloth-weaving industry is carried on, unmarried girls are not permitted to eat dog or the flesh of any male animal " (20). Women in hope are still further beset by Hmitations on their diet, as well as on their domestic activities, since, as among the Khasis, she may not " finish any sewing she may have commenced before she became enceinte " (21), or as among the Anal she may not eat " chillies or honey " (22), while the Nagas forbid her the flesh of " bear or of any animal that has died a natural death " (23). A Kuki tribe, the Kolhen, "prohibit her from killing a snake, attending a funeral ceremony, and eating a crab and a certain vegetable called chak in its young state " (24). Perhaps they are forbidden to kill snakes for the reason given by the Semas and Tangkhuls (25) that the child might be " born with a tongue quivering in and out like a snake."</p>
+<p>During her time of hope a woman among the Tangkhul Nagas can only wash her feet and hands ; she may not take wild plantain fruit lest she die in child-birth, the result of the twisted bunches of the fruit ; she may not gather burnt wood from the jungle lest the child be born coal black, nor carry any sharpening stone to the fields lest the child be born without hands or legs ; she may not kill frogs for the frog is like a human being with hands and legs and fingers and toes, and must not be harmed (26).</p>
+<p>Tabus on Men.</p>
+<p>So, too, for men, as male, as unmarried, as married, as aged, as warrior, as hunter, parent, there are special rites, special duties, special disabilities. Among the Semas the food prohibitions fall " into two distinct classes, that of the animals, the flesh of which is not eaten because of some habit of the animal which inspires disgust for its flesh, and those the flesh of which is not eaten for fear of the consequences entailed by eating it. . . . In regard to the latter class of food gennas among the Semas it is to be noticed that the ill consequences which are held to follow the use of certain animals and birds as food more often attend the offspring of the eaters than the eaters themselves, and these foods, therefore, can be eaten by old or childless men who have no prospect of bringing more children into the world." The flying squirrels are " idiot," and " the eaters would therefore be liable to beget idiot children." Men who eat the crow pheasant " are liable toget cut up by their enemies, and young men will not eat it." Again, " if the spoon breaks with which the cooked rice is being taken from the pot, males may not eat of that rice (except the very old and practically bed-ridden). If this prohibition were not observed and the eater were at any time to run, he would get a stitch of violent and appalling severity, as though a piece of broken bamboo spoon were piercing his vitals, while if he were so naughty as to lick a chilli pestle, he would be haunted on the march by a noise just behind him, as of a pestle thumping on the mortar. Again he may not eat of a chicken that impales iteslf on a spear when flying from its roost in the house, for this would render him liable to slip and fall on his own spear " (27).</p>
+<p>Much liberty is allowed to the unmarried in the matter of food, but with the Naga (28) as with the Kol, marriage marks a definite stage in social progress with the imposition of the full disabilities of tribal life. " So darf ein Kind, selbst bis zum Alter seiner Verheiratung, essen was Fremde ihm reichen, ohne seine Zugehorigkeit zu seinem Volke zu verlieren " (29).</p>
+<p>Of the rites which the social sense demands of men as males, illustration may be given from the Angamis who for the due and adequate performance of the Derochu sickness genna kill a pig and " two chaste unmarried boys, one a Pezoma and the other a Pepfuma (Pezoma and Pepfuma are the names of the two moieties of Angami social structure), are sent into the jungle to bring a bit of tree to make a wood hearth, some firewood and some wormwood." They make fire, kill the pig, etc., and then " eat with the household and observe the same kenna. ... In the evening the two boys are allowed to go " (30). The unmarried Oraons perform a rite each year in order to secure an increase of male children and good luck hunting (31). In the case of Khonoma and of most Eastern Angami villages the unmarried man wears a different cloth " (31a).</p>
+<p>Among the Old Kuki clans in Manipur, there are rites when the dual structure of some of the villages is specially marked by a rope-pulling ceremony as " marriages are only allowed between the young people who pull on the same side with the exception of the Chongthu who, being of the chief's family, may marry a girl of any family except their own " (32). There are rites, too, when " the unmarried girls take a prominent part " (33) rites at which " all the men attend but no women " (34), rites when the " young men and girl dance and drink together " (35).</p>
+<p>In Mandla, in the Central Provinces " the Gonds still perform, or did till recently, various magical or religious rites to obtain success in fishing and hunting. The men of the village were accustomed to go out fishing as a communal act. They arrived at the river before sunrise and at midday their women brought them pej or gruel. On returning the women made a mound or platform before the house of the principal man of the party. All the fish caught were afterwards laid on this platform, and the leader then divided them, leaving one piece on the platform. Next morning this piece was taken away and placed on the grave of the leader's ancestor. If no fish were caught on the first day the women took the men no food. And if they caught no fish for two or three days running, they went and dug up the platform erected in front of the leaders' house and levelled it with the ground. Then the next morning early all the people of the village went to another village and danced the Sela dance before the tombs of the ancestors of that village.</p>
+<p>The Sela dance is danced by men alone. When a single Gond intends to go out hunting in the forest, he first lights a lamp before his household god in the house or if he has no oil he will kindle a fire, and the lamp or fire must be kept burning all the time he is out. ... A Gond never takes food in the morning before going out hunting, but goes out in a fasting condition, perhaps in order that the god, seeing his hunger, may send him some game to eat. Nor will a Gond visit his wife the night before he goes out hunting " (36).</p>
+<p>Thus, for the hunter and warrior, phases of male activity closely akin, there are special rules separating him from his wife when preparing for or returning from an expedition. Should a Naga bee hunter neglect the rule, for " any mistake leads to fearful stinging " (37), he is also " liable to be killed by enemies, and before the bee hunters leave their houses early in the morning to secure the best, nothing whatever must be taken out of the house. Should a domestic animal give birth to young, or a fowl hatch chickens within three days of going to take bees, the owner cannot go " (38). When a Tangkhul is about to make salt, he is separated from his wife (39), and no Sema woman may weave while her man is away hunting, fighting or trading. " If this prohibition were not observed, the husband will get his legs caught in a tangle of creepers when going through the jungle and thus meet with an accident " (40). Again, " should a man light his pipe at a fire on which a woman is dyeing thread, he becomes a weakling and turns black in complexion " (41). From the Angami area comes the account how, " In the matter of dress, we may compare the genua which forbids a man who has not taken a head to wear the hornbill's feather, the insignia of the successful warrior, with the genna which prohibits a man from not merely putting on, but even laying across or against, his body a petticoat which has once been worn by a woman " (42).</p>
+<p>Ere a child is born, his father is, among the Khasis, not allowed to thatch the ridge of the house or to put handle to dao or axe (43) . A Lushai will not cut open any animal that has been killed or cut off its limbs for fear lest his child be born without those limbs ; he believes, too, that if he takes the flesh of any wild beast found dead, his child will be still-born ; if he gives away any article of clothing to a man of a distant village, the child's health ill be permanently impaired ; he also avoids hard work, because his performance of hard work is considered to be injurious to the child's health " (44). All through the Naga area are similar customs on the birth of a child, indeed on the birth of any domesticated animal within the house (45). For the first ten days after a child is born to him a Maram Naga " must not go out in a high wind or cloudy weather for fear that the Wind God might injure the child " (46). For the first seven days " after a child's birth its spirit is supposed not to be quite at home in the little body and to spend some of its time perched like a bird on the parent's bodies and clothes, and therefore, for fear of injuring it, the parents keep as quiet as possible for these seven days " (47). Five to ten days after the child is born its body is said to be covered with small pimples, its lips become black and its strength decreases. The family then obtain a particular kind of creeping plant called Vawm, which they make into a coil. In the evening ever5rthing in the house that has a lid or covering is uncovered, and the child is passed thrice through this coil, which act is supposed to clear the child's skin and restore its strength. After this is finished, the parents go to bed and the pots or other receptacles are covered again by any of the other members of the family. The parents themselves must not replace any of these lids for fear that they might shut up the spirit of the child in them" (48). A Lamgang father may not eat of chicken for five days, but his wife is not restricted as to her diet (49). Of the curious custom known as the " couvade " there are notable instances in India.</p>
+<p>Many come from a level of society above that with which we are concerned, evidence of the strength and persistency of the sentiments and beliefs of earlier days</p>
+<p>Age brings some release from the restrictions laid on vigorous manhood, but has its appointed tasks and responsibilities. Angamis consider it " improper for any but old men to make " the wooden dolls, some of which are elaborate and well dressed (51). There is here, too, an interesting genna at which the old men, when participating at a genna for the acquisition of social rank, may drink from leaves only (52). At Khonoma there is " a genna for stopping rain which has results out of all proportion to its simplicity, if, indeed the full rite has been revealed, which is perhaps unlikely. All that is said to be necessary is for a man who has had no children to take a dish of water and evaporate it out of doors by boiling it. When dry, he must say " Let the days be fine like this," and no rain will fall for seven years " (53).</p>
+<p>Among the Anal " the first stones and earth are placed in the grave by aged men " (54) and the grave is dug " in case of unnatural death only by old grey-headed " men " (55) So too among the Tarau " Women dying in childbirth are buried by old men who have no further hope of becoming fathers, far from the village " (56).</p>
+<p>There are yet other social groupings within these main bodies. Success in the chase or war, success in love, the due performance of a series of sacrifices, entitles the warrior or lover or social aspirant to display on his person or about his house the insignia of his achievements in these varied fields of human activity. The social order depends on the encouragement of marital ardour. Much might be said by way of criticism about a social order which kept the lads unwed till they could prove to the ladies of their choice their fitness for the estate of matrimony by securing somehow a human head. Moralists, too, are not ostentatiously ready to approve the religious sanction which opens the gate of a delectable heaven to gay Lotharios. Among the Lushais, to become a Thangchhuah, to be entitled to wear a special kind of striped cloth, with turban and feather plume, to have a verandah at the back of his house, to have a window in his house and an additional shelf near his bed, glories terrestrial. and to attain to Pielral, a desirable place from which there is no return to the worries of this life ; in short, to reach a glory celestial, it is necessary to kill certain animals or provide expensive sacrifices or achieve conspicuous success in the Courts of Venus (57). Nor are these ideas confined to the Lushais for among the Nagas of Chakrima and Kezama, custom has crystallised into a convention and the man who has to his credit a successful intrigue with a married woman living with her husband, may wear a fourth line of cowries on his kilt, an emblem which, in the bad old days, signified a head. The same badge of honour is worn by the man who has to his score success with two unmarried girls. The comparative scale is instructive (58). Nor is this all, for at the feet of statues of the dead erected by the grave are placed stones with faces carved on them for the enemies he had killed, and plain stones for the women he had loved (59).</p>
+<p>Sex Groups.</p>
+<p>Thus sex plays an important part in the economy of the lower culture. It affects social structure in the case of the Hill Kacharis who have " forty families or sects to which males may belong and 42 for females. The two extra in the latter case remain unaccounted for To give an example, one male sect is called Hasungsa and one female sect Sagaodi. A Hasungsa marrying a Sagaodi, the male issue are Hasungsas and the female Sagaodis " (60). It may be possible that some such idea underlies the Aimol custom by which at a ceremony, when the " thempu " invokes the spirit of the new-born child to take up its residence within the new-born infant " The name is given at the same time, the father's family choosing the name of a son and the mother's of a daughter " (61).</p>
+<p>Much importance attaches in the lower culture to the " name." The significance and purpose from a social aspect of the rites by which the name is given to a " Uttle stranger," shows clearly that in some cases it is definitely part of the Cycle of Life (61).</p>
+<p>Marriage Groups.</p>
+<p>The sex grouping of the clans among the Hill Kacharis is most unusual, possibly unique. In other cases the children follow and belong to the clan of one or other of their parents and there are groups where, while the main line of descent is reckoned through one parent, there are social regulations affecting the individual, created by and resting on recognition of relationship through both parents.</p>
+<p>With the Garos the system of matrilineal descent is clearly marked. Of the Santals we read that " He may marry into any other sept, including that to which his mother belonged ... he may not marry into the subsept to which his mother belonged " (63), yet even here there is some, albeit slight, recognition of kinship through the mother in the bar against marriage into the mother's subsept. As typical of the order where matrilineal descent is primary and only secondary or minor effect is produced by the relationship through the father, I cite the Khasis, since they have a rule forbidding marriage with the daughter of the father's sister during the lifetime of the father as well as a rule forbidding marriage with the daughter of his father's brother (63). Moreover, they have definite relationship terms, {Dei Kha and Para Kha) for male relations who may and may not marry and the term Kha means relation by male descent, while Kur is used for relatives on the mother's side. Then among such tribes as the Kukis and Lushai in recognition of kinship through the mother a fine is payable by the heir to her " pu " or protector on and by reason of her death (64).</p>
+<p>Thus, always, everywhere, it would seem that the family (the adult woman with her dependent children. and the adult men who by social custom have marital access to her and the duty of protecting her), is primary and fundamental. It is a bilateral unit.</p>
+<p>There has been of recent years important work on the Andamanese, which indicates that among them " A tribe is a loose aggregate, held together by a common dialect and vague feeling of kinship. It consists of local groups in no sense septs or clans, and these in turn of households, each of husband and wife with dependent immature children (65). Apparently there are cases of intermarriage between the local groups, especially where they come into contact and the practice of adoption which is common within the local group brings the groups closer together than would otherwise be the case (66).</p>
+<p>A typical " tribe " in the lower culture is defined as a society speaking a common language, occupying in common a definite area, divided up into clans, which, again, are subdivided into families or households. As with Naga society the actual unit may be a village — ^not a tribe — since the language test fails and customs differ from village to village. The " tribe " may, and often does, regard itself as descended from a common ancestor. Community of descent is also often postulated for the clans, which, as a matter of fact, may be local groups of heterogeneous descent and not constituted by kinship real or fictive. As a rule, the reality of the kinship of the several members of the families or household is a matter capable of direct proof. Genealogical methods afford singular but convincing evidence of the nature of the bonds uniting these various divisions of society. There are exceptions, often most instructive, to generalisations, but, speaking generally, tribal feeling in the lower culture in India does not allow its women to go to other " tribes " for their husbands, nor does it exactly encourage, though it cannot always prevent, its men if they bring in women from other tribes to produce children are to be reckoned as members of the tribe. Within the tribe itself marriage is universal, compulsory on all those who reach or desire to reach social maturity. A superior social status attaches to the married and fertile over the unmarried as well as over the married but infertile, and benefits of a spiritual order accrue to those who have married and produced children. These are the methods of social coercion.</p>
+<p>Exogamy : The Clan : Dual Organisation.</p>
+<p>The marriage regulations rest almost universally on the law of exogamy which " is a common rule among savage and barbarous peoples never to marry a woman of their own tribal subdivision or group, but always to marry a woman of a subdivision or group different from their own" (67). That rule means that there must be at least two subdivisions within the tribe, a form of social organisation which subsists in full vigour in two distinct tribes in India and was more widely spread because it is fundamentally and causally related to the classificatory system of relationship, of which there is abundant evidence in groups no longer constituted on the dual basis (68) . It is a positive rule, it is prospective for it settles the status of the issue.</p>
+<p>A word as to the clan. " The sib (the clan of British anthropologists) is most briefly defined as a unilateral kinship group. The family is bilateral ; to say that an individual belongs to a certain family implies that he recognises relationship with a certain man as his father and a certain woman as his mother. The sib traces kinship through either parent to the total neglect of the other " (68a). The discussion of social origins from which this quotation is taken is an admirable exposition of the views of an American expert who has handled field material and knows the rhythm of living structure.<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">1</a></sup> culture in India is concerned the clans are exogamous, obliged, therefore, by their fundamental constitution to maintain relations with other, at least one other, similarly constituted exogamous clan. Thus membership of a clan, be it patrilineal or matrilineal, involves duties and responsibilities towards and relations with persons who are not members of the individual's own clan. True vision of the clan, what it is, what it does, in and for the social economy, can be secured only by viewing it as part of a whole, not as a self-contained, self-sufficient unit, in the air as it were. The classificatory systems of relationship include terms for members of the alien, as well as for the members of their own, clan. Thus in a matrilineal exogamous group with two clans, A and B, there are A men and A women, B men and B women. Any A man uses the term for " father " of an individual who is a member of the B clan, and the term for " father-in-law " of a member of A clan. In a patrilineal exogamous group with two clans any A man uses the term for " mother " of a woman of group B and the term for " mother-in-law " of a woman of group A. If analysis be succeeded by a synthesis which shall have regard to the whole society, the true nature and mode of function of the clan are evident ; it is one half of what in its simplest form is a bilateral or dual organisation. The symmetry of the dual structure ceases to be evident when the dual structure disappears or is replaced by a multiple order. Nevertheless each clan in a multiple group, one composed of any number of exogamous clans of similar constitution, has the characteristic of being incomplete as a true unit unless count be taken of its relations, its complementary relations, with the other clans. Symmetrical arrangements are found in societies which are organised on a multiple clan system. The vivid interest which social arrangements have for society is manifest in the order and method with which these relations are organised.</p>
+<p>Cases of Dual Ojiganisation.</p>
+<p>In the lucid account of the Tribes and Castes of the Central Provinces by the late Mr. R. V. Russell, it is stated that " The remains of a two-class system appear to be traceable among the Gonds of the Central Provinces. In one part of Bastar all the Gonds are divided into two classes without names, and a man cannot marry a woman belonging to a clan of his own class, but must take one from a clan of the other class. Elsewhere the Gonds are divided into two groups of six-god and seven-god worshippers among whom the same rule applies "(69), and of their marriage rules and practices we are told that " The marriage of first cousins is considered especially suitable. Formerly, perhaps, the match between a brother's daughter and sister's son was most common . . . and the union of a brother's son to a sister's daughter has also become customary. The children of two sisters cannot, it is said, be married, and a man cannot marry his wife's elder sister, any aunt or niece, nor his mother-in-law or her sister. But marriage is not prohibited between grandparents and grandchildren. If an old man marries a young wife and dies, his grandson will marry her if she is of the proper age. In this there would be no blood relationship. ... It is said that even among Hindu castes the grandfather will flirt with his grand-daughter and call her his wife in jest and the grandmother with her grandson. In Bastar a man can marry his daughter's daughter or maternal grandfather's or grandmother's sister. He could not marry his son's daughter or paternal grandfather's sister because they belong to the same sept as himself " (70).</p>
+<p>Again, " the smaller septs seem to serve no purpose for regulating marriage and to be no more than family names. The tribe might just as well be divided into two great exogamous clans only (71)." Apparently in " another part of Bastar there were found to be five classes and each class had a small number of septs in it. .... This class, A, had six septs, Class B five, Classes C and D one each. Class E four and Class F two. A man could not marry a woman of any sept belonging to his own class " (72).</p>
+<p>From the Garos, a matrilineal people speaking a Tibeto-Burman language, inhabiting the hills immediately to the west of the Khasia Hills, comes evidence of a dual structure. They " are divided into two Katchis, or phratries, called Marak and Sangma (one of them has a third called Momin). A Marak may not marry a Marak, nor a Sangma a Sangma " (73). The Garo scheme is complete. If there be a cousin available, he is required to marry the youngest daughter, to live in his father-inlaw's house and ultimately to marry his wife's mother who is also his father's sister. His father-in-law is also his mother's brother. If there be no cousin available, a man is selected called the nokrom or pillar of the house, who marries the daughter, lives in the house, and has to marry the widow. If there be neither cousin nor nokrom, the law of Akim obliges the clan to which the deceased man belonged to select a man of that clan to be the consort of the widow, for the sake of the interest of the clan, which had thus an interest in and exercised a dual control over the property (74). It is through the widow that succession to the property is effected, for, as Colonel Dalton states, " Inherent in males there is no right to succeed to any property of any description, and this is all to secure a transmission of pure blood ; but though a son cannot inherit his father's property, his mother cannot be ejected from the position .he enjoyed conjointly with her husband. The successor must recognise in her the mistress of the house, not only as his motherin-law, should she stand in that relation to him, but also as his wife, though the marital rights be shared with her own daughter" (75). If a woman refuses to marry her nephew and marries another man, the nephew is entitled to compensation from both of them. Tlius in so far as the succession to property is concerned, it is clear that the only way to enjoyment of the property is by marriage with the widow, who is often both the mother of the man's wife and the sister of the man's father.</p>
+<p>As the law of Akini shows, the clans are complementary, each to the other, and together form a definite whole.</p>
+<p>The Lonte have two, only two, exogamous divisions — Lanu and Changom (75a), and we are told that a Lonte girl's proper husband is her maternal first cousin. This is an obvious necessity in the circumstances of the case. The dual structure of the Kolhen tribe, one of the Old Kuki groups, described by Colonel Shakespear, is revealed incidentally at the " Keidun " festival, when the village is separated into two parties for the tug-of-war. " On one side are all the young men of the khul-lakpa's family — viz., the Chongthu — and on the other those of the Jete, to which the luplakpa belongs. With the Chongthu pull the young men of the following families — viz., Tulthung, Maite, Tiante, Laishel, Songchungnung, while with the Jete are associated the young men of the Lunglai, Rembual, Mirem, Tumtin and Vanbie. The girls of each family pull on the opposite side to the young men of their family. . . . Marriages are only allowed between the young people who pull on the same side, with the exception of the Chongthu, who, being of the chief's family, may marry a girl of any family except their own " (76). Clearly, then, we have two divisions, and a chief's family above, taking its wives from the other two groups. Here, as with the Garos, membership of the two main groups regulates marriage.</p>
+<p>Other Dual Groupings.</p>
+<p>The Angami have two main divisions, Kepezoma and Kepepfunia, so distinct that at the Derochu genua, " two chaste unmarried boys, one a Pezoma and the other a Pepfuma," are brought into the ceremony for an active share (77). Elsewhere in this area, I found that " In nearly every Tangkhul village we find two village officers, the khullakpa and the luplakpa. In the village of Liyai in the Mao group, we have two pairs of exogamous divisions, with a prohibition against the intermarriage of the members of the paired clans. The Mao group is internally divided into two groups, the cause of their separation being, according to tradition, religious rather than social. The groups intermarry, it is true, but not to any great extent. At Maram there are two khullakpas, who are both under the same extended range of prohibitions. The Kabui tribe, according to Colonel McCulloch consists of two divisions, Songboo and Pooeron. . .. The Marrings again possess two divisions, Saibu, the elder, and Marring, the younger, which do not intermarry " (78). Further examination of this particular area brings out the facts that " Shongashon has four khel grouped in two exogamous pairs. Kalanamei has six khels ; 1 and 2 form an exogamous group, and 4, 5 and 6 another ; number 3 intermarries with both groups. The other three villages are divided into khels, which are exogamous, but are not grouped. Maram has three khels, which are exogamous, and two of them form an exogamous group " (79). The whole of this area is occupied by tribes whose traditions point to the existence of a dual organisation. Still some at least of these curious combinations may be the result of accretion of migratory groups, which joined with existing groups, so that— as local legends assert — the village has a multiple origin.</p>
+<p>There are among the Khasias States which have two chiefs, a White and a Black Siem, and examination of the terms of relationship and the present conditions and prohibitions affecting marriage among the Khasias has led me to the opinion that the Khasis were at one time organised on a dual basis. When this social scheme was broken up either by internal growth and development or by external forces bringing in strangers as rulers, certain modifications of social structure were then effected which find preservation in the terms of relationship and in the new regulations prohibiting or restraining marriages on which the old order rested. It became necessary to make arrangements for giving wives to and taking wives from the new groups and the steps then taken separated them from an order still preserved among their neighbours the Garos (80).</p>
+<p>Fuller and more penetrating inquiries may reveal features of social structure elsewhere which belong to and are survivals from an order based on simple duality of grouping.</p>
+<p>The classificatory system of relationship holds among the Dravidian-speaking peoples among the Munda groups of Chota Nagpur, and modes of it, with variations due to local conditions, are certainly found in Assam. Whatever may be its significance its principles are derived, can be derived only from duality of social structure.</p>
+<p>Cousin-Marriage s.</p>
+<p>Much importance attaches to the custom of marriage with a first cousin, the daughter either of a mother's brother or of a father's sister, but especially with the daughter of a mother's brother, which, as Sir James Frazer remarks, " has been, as a rule, permitted, and even favoured among all races except the Aryan " (81) in India. A man has, or may have, four female first cousins, the issue of his father's brother, of his facher's sister, of his mother's brother and of his mother's sister. In a society constituted on the basis of exogamy with matrilineal descent, the issue of his mother's sister will be forbidden to him, In a society constituted on the basis of exogamy with patrilineal descent, the issue of his father's brother will be forbidden to him. In a society composed of only two exogamous divisions, not only will the issue of his father's brother be forbidden, but the issue of his mother's sister will also be forbidden, so that the only marriageable cousins will be the issue of his father's sister or of his mother's brother. These marriageable cousins are cahed cross-cousins and distinguished from the unmarriageable cousins whom Sir James Frazer calls ortho-cousins. It is not fair, though necessary from considerations of economy of space, to select passages from the long, thorough and scientific account of cross-cousin marriage in India and elsewhere given by Sir James Frazer (82) since the account should be studied as a whole, but I venture to call special attention to his finding that " the dual organization . . . was the source both of the systematic preference for the marriage of cross-cousins and of the systematic prohibition of the marriage of ortho-cousins " (83), and that " so far as the imperfect evidence at our disposal permits us to judge, the two areas (of cousin marriage and the dual organisation) appear to coincide exactly." To compare the tribes discussed in regard to the dual organisation, we find that " When a Gond wants to marry his daughter, he first looks for a husband among his sister's children, as it is considered the proper thing for first cousins to marry whenever such an arrangement is possible, though, strange to say, the rule is only thought absolutely binding where the brother's child happens to be a girl and the sister's a boy ' ' (84) . The matrilineal Garos practise cross-cousin marriage in a most notable form (85), (86), (87). Intermediate Cases of Symmetrical or Systematic</p>
+<p>OR Specific Exogamy.</p>
+<p>I turn now to an interesting class of cases which seem to be intermediate between the dual order (with its subdivisions) and the multiple or free order. As recorded by Colonel Shakespear (88) among the Tarau clan there are four families, and they marry thus : Pachana man marries Tlangsha girl ; Tlangsha man marries Thimasha girl ; Thimasha man marries Khulpu-in girl and Khulpuin man marries Pachana girl.</p>
+<p>By this rule a Pachana always marries a Tlangsha woman so that a Pachana son will marry a Tlangsha daughter, the daughter of his mother's brother, or a woman of that status by the classificatory principle.</p>
+<p>A Pachana girl must marry a Khulpuin man. Every Khulpuin man's mother was a Pachana woman. Therefore a Pachana marries a man who is actually or is classed as the son of her father's sister. Therefore a Pachana woman calls her husband's mother by the term used for her father's sister. Hertz records a similar grouping among the Kachins (89) ; Marip gives girls to Maran, who marry with N'Khum, also its girls go to Lepai, who marry Lahtawng, and their daughters are the wives of the Marip. It is thus intelligible that later accounts should display the Kachins as having the " general rule that a man should marry a first cousin on the female side, or, more precisely, the daughter of a mother's brother " (90).</p>
+<p>Of the Chawte (91) Colonel Shakespear notes that —</p>
+<p>A Marem lad may only marry a Makhan girl,</p>
+<p>A Makhan lad may only marry an Irung girl,</p>
+<p>An Irung lad may only marry a Marem, Thao or</p>
+<p>Kiang girl,</p>
+<p>A Kiang lad may only marry a Makhan or Marem girl,</p>
+<p>A Thao lad may only marry a Makhan girl.</p>
+<p>It will be observed that a Marem lad may only marry a Makhan girl, but the Marem girls get spouses from Irung and Kiang, clans from which their brothers do not get wives. Thao gets wives from Makhan and gives girls to Irung but has no relations with the others. Irung gets wives from Marem, Thao and Kiang and gives girls only to Makhan, while Makhan gets wives only from Irung, but gives to Marem, and Kiang. Thus all clans give girls to clans from which they do not get wives. Thao is irregular.</p>
+<p>Information has been sent to me from the Manipur Durbar which, compared with that published in the Burma Census Report, 1911 (92) and Mr. Button's account of the Semas (93) indicates the linguistic expression of the relationship between the modes of social structure.</p>
+<p>Tarau}</p>
+<p>Chawle^</p>
+<p>Kachin^</p>
+<p>Sema^</p>
+<p>Mother's brother</p>
+<p>Tsa</p>
+<p>Ngu</p>
+<p>Moigyi</p>
+<p>Pute«</p>
+<p>Father's sister</p>
+<p>V'lte</p>
+<p>Rang</p>
+<p>Zaor</p>
+<p>Mother's brother's wife</p>
+<p>Marang</p>
+<p>Chi</p>
+<p>Father's sister's husband</p>
+<p>Moi</p>
+<p>Husband's mother</p>
+<p>Arang</p>
+<p>Tsa</p>
+<p>Ngu</p>
+<p>Wife's father ...</p>
+<p>Marang Ku</p>
+<p>Ngu</p>
+<p>Husband's father</p>
+<p>Wife's mother</p>
+<p>An early authority quoted by Sir James Frazer (94) describes the " Nagas of Assam " as practising cousin marriage and preferring the daughter of the mother's brother. Precisely to what Naga tribe this applied is not stated, but we know that among the Sema Nagas, " If otherwise suitable, marriage with the mother's brother's daughter or father's sister's son is preferred "(95). Among the Semas, as among other Naga tribes, the greatest respect is enjoined on a man<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">2</a></sup><sup id="fnref:p102-2"><a class="footnote-ref" href="#fn:p102-2">3</a></sup><sup id="fnref:p102-3"><a class="footnote-ref" href="#fn:p102-3">4</a></sup><sup id="fnref:p102-4"><a class="footnote-ref" href="#fn:p102-4">5</a></sup><sup id="fnref:p102-5"><a class="footnote-ref" href="#fn:p102-5">6</a></sup> for his mother's brother (96), and while " There is no social penalty attaching to the breach of this etiquette, the breach is believed to entail its own penalty of serious misfortune or death." There are definite obligations of gifts and returns between a man and the husband of his sister's daughter. A " Sema may marry his father's wife, other, of course, than his owoi mother, after his father's death" (97). One and the same term, Aza, is used for mother, for mother's sister and for the mother's brother's daughter, as if indicating that as a man may marry a woman having the status of mother as well as a woman having the status of mother's brother's daughter, so that the same term is applied to them both, as well as to the mother's sister, since " the vast majority hold that a man may marry his mother's sister by the same father and mother without any suggestion of impropriety" (98). But by preference they marry their mother's brother's daughter (99), so that one and the same term (Angu) is naturally used for mother's brother and wife's father.</p>
+<p>Free Exogamy.</p>
+<p>Many are the tribes which are in the stage of free exogamy with special " local " rules to prevent marriages which may be deemed too close. How close, according to our ideas, marriages can be and yet be permitted, even encouraged, may be seen by some well-known cases. An Emadan used to take his eldest daughter as his second wife (100). A Sema may marry his father's widow (not being his own mother), or his mother's sister (101). A Garo must marry his wife's mother when the latter becomes a widow in order to enjoy the property, and his wife's mother is naturally often his father's sister (108). A Kuruba may marry his elder sister's daughter (103). A Gond may marry his grand-daughter (104). But the principle of exogamy is still observed for the women belong to a group other than that of their husband's. It is not individual kinship, but membership of a definite group which regulates marriage. The groups are as wheels with individuals as cogs and the motion of the wheels is transmitted through the engagement of the cogs. The fact is that status, as Sir Henry Maine (105) pointed out long ago is the mark of societies in the lower culture. Status is a matter of the rights and duties of members of a group as such to one another, and to members of a similar group as such. Marriage rules are essentially matters of group relations. Both individuals as individuals, and groups as groups, are affected by marriage, and the fundamental reason is that group consciousness is stimulated by individual action. The group marriage question I do not propose to discuss.</p>
+<p>As Lowie shows (106) " Sex moieties, divisions on the basis of matrimonial status, social clubs, secret fraternities, all criss-cross the bonds of the family and the sib, creating new units of incalculable significance for the individual's social existence. These ' associations ' exist simultaneously. Their interests may conflict, may be independent, separable and distinct, may be combined and harmonised, and in the vast range and variety of institutions beliefs and customs may be found evidence of the phases of conflict, compromise, interaction and harmonisation by co-ordination with some central dominant social idea."</p>
+<p>I cannot stay to describe the modes of exchange, of purchase, of servitude, nor the strange rites and practices which gather round marriage, that social process by which an individual forms a partnership with an individual of the opposite sex so that a family is started, a new social, economic and biological unit. As we see it, this process is conditioned by rules and regulations which are partly social, partly economic, partly biological. The rites marking this process in its stages are therefore of a similarly varied nature. Some refer distinctly to the biological aspect of the process ; others are significant of the economic importance : the purely social factors — • the modification of status, immediate and prospective, the accretion of a new unit — are evident. To understand the process adequately, the effects of the several factors must be ascertained, simply at first, then in combination and in combined interaction. The future effects of the process, the status of the issue, the economic adjustments are clearly contemplated and provided for by the rules and the rites which are valid and observed only because they rest on the authority of society. What ideas, what imaginings, lie behind the authority of society can often be divined only with difficulty. Marriage is essentially a process envisaging definite problems, prospective of issue, regulating the social status of that issue, regarding that issue as the reincarnation of deceased members of the group. Thus for me the whole mass of marriage rules and rites is dominated by, and intelligible as a whole, only if regarded as organised in relation to the concept of society as composed of ever-changing, ever-recurring, units of a living organism of complex and varied, every-varying, structure, to be viewed as we are asked to view life itself, where " en realite le corps change de forme k tout instant. Ce qui est reel, c'est le changement continuel de forme : la forme n'est qu'un instantane pris sur une transition." (107).<sup id="fnref:p105-1"><a class="footnote-ref" href="#fn:p105-1">7</a></sup> 13. Ibid., p. 19. 14. The Khasis, p. 190. 15. The Garos, p. 147. 10. Practical Handbook of Ka^hin (H. F. Hertz), p. 130. 17. Ritei de Passage, pp. 88 sq, 67 n. See Lowie, Primitive Society, pp. 102, 2.50. 18. The Setnas, p. 95.<sup id="fnref:p106-1"><a class="footnote-ref" href="#fn:p106-1">8</a></sup><sup id="fnref:p106-2"><a class="footnote-ref" href="#fn:p106-2">9</a></sup><sup id="fnref:p106-3"><a class="footnote-ref" href="#fn:p106-3">10</a></sup> 61. Lushei Kuki Clans, p. 161. 62. Tribes and Castes of Bengal, ii., 227-228. 63. The Khasis, p. 78. 64. Lushei Kuki Clans, pp. 51, 82, 86, 199. 65. Hartland, Primitive Society, p. 28. 66. Census Report, 1901, vol. iii., p. 51 ; cf. Brown, Andaman Islanders,</p>
+<p><em>Scan pages 78–107 of the <a href="https://archive.org/details/cu31924024114344">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p93-1">
+<p>He recognises that the clan is only part and by definition a dependent part of a larger unit. So far as the lower&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>From Manipur Durbsu".&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-2">
+<p>Burma Census Report, 1911, Appendix B. xiii.&#160;<a class="footnote-backref" href="#fnref:p102-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-3">
+<p>Hutton's The Semas. pp. 140, 141.&#160;<a class="footnote-backref" href="#fnref:p102-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-4">
+<p>From Manipur Durbar.&#160;<a class="footnote-backref" href="#fnref:p102-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-5">
+<p>T^c is a plural fornj.&#160;<a class="footnote-backref" href="#fnref:p102-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p105-1">
+<p>1. Riks de Passage, p. 97. la. Primitive Societies (Lowie), p. 324 ; Anthropology (Marett), p. 243. 2. Lushei Kuki Clans, p. 56. 3. Sema Nagas, p. 51 n. 4. Ibid., p. 54. 5. Popular Religion and Folklore of Northern India, i. 69. J.R.A.I., xlix., pp. 237 sq. 6. The Oraons, p. 272 et seq. 7. Gebiet das Kols Mission, p. 65. 8. Naga Tribes of Manipur, p, 168. 9. The Angami Nagas, pp. 197, 204. 10. Ibid., p. 199. 11. Ibid., p. 205. 12. Lushei Kuki Clans, p. 152. 19. The Angami Nagas, p. 94.&#160;<a class="footnote-backref" href="#fnref:p105-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-1">
+<p>The Naga Tribes of Manipur, p. 182. 21. The Khasis, p. 160. 22. The Lushei Kuki Clans, p. 160. 23. The Naga Tribes of Manipur, p. 182. 24. The Lushei Kuhi Clans, p. 160. 25. The Sema Nagas, p. 90 «. Census Report, 1911, vol. iii., p. 76. 2H Census Report, 1911, vol. iii., toe. cit. Cf. Folklore of the Santal Parganas p. 415. 27. The Sema Nagas, p. 95. 28. The Naga Tribes of Manipur, p. 78 29. Gebiet das Kols Mission, p. 88 ; see p. 62. 30. The Angami Nagas, p. 234. 31. The Oraons, pp. 225, 239. 31a. The Angami Nagas, p. 26. 32. The Lushei Kuki Clans, p. 167. 33. Ibid., p. 168. 34. Ibid., p. 168. 35. Ibid., p. 169. 36. Tribes and Castes of the Central Provinces, iii. 107. 37. The Angami Nagas, p. 236. 38. The Sema Nagas, p. 72. 39. The Angami Nagas, p. 71. 40. The Sema Nagas, p. 51. 41. Ibid., 42. The Angami Nagas, p. 191. 43. The Khasis, p. 160.&#160;<a class="footnote-backref" href="#fnref:p106-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-2">
+<p>Census Report, 1911, vol. iii., p. 140. 45. The Naga Tribes of Manipur, p 177. 46. Census Report, 1911, vol. iii., p. 77. 47. The Lushei Kuki Clans, p. 81. 48. Census Report, 1911, vol. iii., p. 140. 49. The Lushei Kuki Clans, p. 162 50. Ethnographic Notes in Southern India, pp. 547-551. 51. The Angami Nagas, p. 67. 52. Ibid., p. 231. 53. Ibid., p. 236. 54. The Lushei Kuki Clans, p. 164. 55. Ibid., p. 165. 66. Ibid., p. 174. 57. Census Report, 1911, vol. iii., p. 141, and Lushei Kuki Clans, p. 62. 58. The Angami Nagas, p. 25 59. Ibid., illustrative note, p. 227.&#160;<a class="footnote-backref" href="#fnref:p106-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p106-3">
+<p>Soppitt, Account of the Kachari Tribes, p. 36 67. Frazer, Totemism and Exogamy, vol. iv., p. 72. 68. Frazer, Folklore of the Old Testament, vol. ii., p. 223, 227. sq. 68a. Lowie, Primitive Society, p. 105. 69. Tribes and Castes of the Central Provinces, vol. :., p. 144. 70. Ibid., vol. iii., p. 71. 71. Ibid., vol. iii., p. 65. 72. Ibid., p. 65. 73. Census Report, 1911, vol. i., p. 253. 74. The Garos, pp. 68, 69, 72, 73. 75. Descriptive Ethnology of Bengal, p. 63. 76a. The Kuki Lushei Clans, p. 173. 76. The Kuki Lushei Clans, p. 167. 77. The Angamis, pp. 110, 234. 78. The Naga Tribes of Manipur, p. 74 sq. 79. The Angamis, pp. 117, «., 361. 80. Man in India, vol. i., pp. 106-127. 81. Folklore of the Old Testament, ii., p. 134. 82. Ibid, pp. 96-371. 83. Ibid., p. 240. 84. Gazetteer of the Central Provinces, p. 276, 85. The Garos, p 58. 86. Census Report, 1891, vol. i., 229. 87. Man in India, vol. i., pp. 106-127. 88. The Lushei Kuki Clans, p. 173. 89. Handbook of KacMn Grammar, p. 140. 90. Gazetteer of Upper Burma, vol. i., part 1, p. 404. 91. The Lushei Kuki Clans, p. 154. 92. Census Report, 1911, vol. ix., p. Ixxiii. 93. The Sema Nagas, pp. 140, 141. 94. Folklore of the Old Testament, ii., 133. 95. The Sema Nagas, p. 132. 96. Ibid., p. 137. 97. Ibid., p. 136. 98. Ibid., p. 131. 99. Ibid., p. 132. 100. Castes and Tribes of S. India, vol. ii., p. 217. 101. The Sema Nagas, p. 136. 102. Census Report, 1891, vol. i., p. 229. 103. Ethnographical Survey of Mysore, Bulletin 1, p. 8. 104. Tribes and Castes of the Central Provinces, vol. iii., p. 72. 105. Ancient Law, p. 170. 106. Primitive Society, p. 283. 107. Bergson, Evolution Creatrice, p. 327.&#160;<a class="footnote-backref" href="#fnref:p106-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-iii-the-linguistics-of-the-lower-culture-variabiuty.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. LECTURE III. The Linguistics of the Lower Culture — VariabiUty and Imitation">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. LECTURE III. The Linguistics of the Lower Culture — VariabiUty and Imitation
+</div>
+</div>
+</a>
+<a href="lecture-v-the-cycle-of-life-birth-and-name-giving-rites.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. LECTURE V. The Cycle of Life — Birth and Name-giving Rites — Initiation an">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. LECTURE V. The Cycle of Life — Birth and Name-giving Rites — Initiation an
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
