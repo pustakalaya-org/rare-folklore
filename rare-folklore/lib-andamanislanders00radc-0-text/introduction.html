@@ -1,0 +1,904 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-andamanislanders00radc-0-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-social-organisation.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Andaman islanders (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-andaman-islanders.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ANDAMAN ISLANDERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-social-organisation.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SOCIAL ORGANISATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ceremonial-customs.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CEREMONIAL CUSTOMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religious-and-magical-beliefs.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. RELIGIOUS AND MAGICAL BELIEFS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="myths-and-legends.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. MYTHS AND LEGENDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-interpretation-of-andamanese-customs-and-beliefs.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE INTERPRETATION OF ANDAMANESE CUSTOMS AND BELIEFS: CEREMONIAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="customs-and-beliefs-myths-and-legends.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CUSTOMS AND BELIEFS: MYTHS AND LEGENDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-technical-culture-of-the-andaman-islanders.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE TECHNICAL CULTURE OF THE ANDAMAN ISLANDERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-spelling-of-andamanese-words.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SPELLING OF ANDAMANESE WORDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>of a chain of islands stretching from Cape Negrais in Burma to Achin Head in Sumatra.</p>
+<p>This line of islands forms a single geographical system, as it were a submarine range of mountains, the highest points rising here and there above the surface of the ocean. Some 80 miles or so from Cape Negrais lies the first of the islands in the chain, Preparis Island, between which and the mainland the sea depth does not exceed 100 fathoms.</p>
+<p>Southwards of this the submarine ridge sinks to a depth of about 150 fathoms, rising again to form the small group of islands known as the Cocos, some 50 miles from Preparis.</p>
+<p>Geographically the Cocos may be regarded as part of the Andaman Group.</p>
+<p>Landfall</p>
+<p>Island, the most northerly point of the Andamans proper, is only distant from them some 30 miles, and the sea depth between does not exceed 45 fathoms.</p>
+<p>The Andaman Group itself consists of the Great and Little Andaman with their outlying islets, and occupies a distance approximately north and south of about 210 miles.</p>
+<p>Eighty miles to the south of the Andamans lie the Nicobar Islands, a scattered archipelago occupying a distance of about 160 miles from north to south.</p>
+<p>The sea between the Andamans and the Nicobars is over 700 fathoms deep.</p>
+<p>Deep sea also divides the Nicobars from Sumatra, which is about 110 miles distant from the most southerly point of Great Nicobar.</p>
+<p>This line of islands is part of a long fold extending from the eastern end of the Himalayas, which includes the Arakan Yomah Range of Burma and the Andaman and</p>
+<p>Nicobar Islands and finds its continuation in the islands off the west coast of Sumatra’.</p>
+<p>On the west the Andamans are separated from the coast of Madras, 700 miles distant, by the Sea of Bengal.</p>
+<p>On the east the Andaman Sea, a depression with a depth of over 1000 fathoms, separates the Andamans and Nicobars from the Malay Isthmus and Peninsula.</p>
+<p>Across the Andaman Sea, less than 100 miles distant from the Andamans, there runs a line of volcanic activity, marked by two small islands, Barren Island in Lat. 12° 15’ N. and Long. 93° 50’ E., and Narkondam in Lat. 13° 26’ N. and Long. 6 CUOy WG alg</p>
+<p>The Cocos, the Andamans and the Nicobars are now part of the Indian Empire.</p>
+<p>The Cocos Islands are occupied by a station for wireless telegraphy.</p>
+<p>In the Andaman Islands there is a penal settlement at Port Blair, to which are sent the criminals of India and Burma.</p>
+<p>The Nicobars are treated as one with the Andamans for administrative purposes.</p>
+<p>Until the nineteenth century the Cocos Islands were uninhabited.</p>
+<p>The Andamans and the Nicobars have for many centuries been inhabited by two entirely different races.</p>
+<p>The Andamanese belong to that branch of the human species known to anthropologists as the Negrito race’ They are short of stature with black skins and frizzy hair.</p>
+<p>The Nicobarese, on the other hand, resemble the races of Indo-China and Malaya, and have brown skins and lank hair, and are of medium stature.</p>
+<p>The Andaman Islands consist of the Great Andaman and the Little Andaman, and a number of smaller islands.</p>
+<p>The Great Andaman may be regarded as one island, although it is divided by narrow sea water creeks into four areas, often spoken of as separate islands and called North Andaman,<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">1</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">2</a></sup> long narrow stretch of land with a much indented coast, surrounded by many smaller islands, of which the most important are</p>
+<p>Interview</p>
+<p>Island off the west coast, Ritchie’s Archipelago on the east, Rutland Island at the extreme south, and the outlying North Sentinel Island.</p>
+<p>The length of the Great Andaman with Rutland Island is nearly 160 miles, while the breadth from sea to sea is nowhere more than 20 miles. The Little Andaman lies to the south of the Great Andaman, about 30 miles distant from Rutland Island, from which it is separated by a shallow strait with a maximum depth of only 21 fathoms.</p>
+<p>The island is about 26 miles long from north to south and about 16 miles wide.</p>
+<p>Viewed from the sea the islands appear as a series of hills, nowhere of any great height, covered from sky-line to high-water mark with dense and lofty forest.</p>
+<p>The hill-ranges run approximately north and-south, in the same direction as the islands themselves, and attain a greater elevation on the east than on the west.</p>
+<p>The highest point of the North Andaman is Saddle Peak (2402 feet), that of Middle Andaman is Mt Diavolo (1678 feet), while the South Andaman has the Mt Harriett Range (1505 feet), and in Rutland Island there is Mt Foord (1422 feet). There are no streams of any size.</p>
+<p>The water drains from the hills into tidal creeks running through mangrove swamps, often many miles in length.</p>
+<p>The coast is broken by a number of magnificent harbours.</p>
+<p>The shores are fringed with extensive coral reefs, and on these and in the creeks there is abundance of fish and molluscs.</p>
+<p>The islands, save for the clearings of the Penal Settlement, are covered with dense tropical forest.</p>
+<p>There are few mammals, the only two of any size being a species of pig (Sus andamanensts, Blyth) and a civet-cat (Paradoxurus tytleriz, Tytler). The other mammals are a few species of rats, a tree-shrew and some species of bats.</p>
+<p>Of birds there are many different species, some of them peculiar to the islands.</p>
+<p>The reptiles include a considerable number of species of snakes, and a few species of lizards, of which the most noteworthy is the large Monitor lizard (Varanus salvator).</p>
+<p>The climate is warm and moist, and fairly uniform throughout the year.</p>
+<p>The mean temperature for the year at Port Blair is about 86° F. (80° F. on the wet bulb thermometer),</p>
+<p>The lowest. temperatures are recorded in January and February, and the highest in March, April, or May.</p>
+<p>The average lowest temperature in the South Andaman over a period of seven years is 667° F., the minimum during that period being 63° F.: The average highest temperature in the shade for the same period was 90° F., the maximum being 97°.</p>
+<p>The average diurnal variation is 10°.</p>
+<p>The average rainfall of seven stations in the Penal Settlement of Port Blair, for a period of seven years, was 138 inches per annum, the averages of the different stations varying from 104 to 172 inches.</p>
+<p>For the same period the average number of rainy days in the year was 177, the minimum being 160 and the maximum 1096.</p>
+<p>The islands are sufficiently far from the Equator to have a single well-defined rainy season.</p>
+<p>The greater part of the rain falls during the south-west monsoon, which lasts from the middle of May to the middle of</p>
+<p>November.</p>
+<p>The north-east monsoon extends over the other six months of the year, which include the dry and hot seasons.</p>
+<p>The average weather can be shown most conveniently by means of a calendar.</p>
+<p>January.</p>
+<p>Cool;</p>
+<p>little or no rain; wind N.N.E.;</p>
+<p>nights sometimes foggy.</p>
+<p>February.</p>
+<p>Cool; little or no rain; wind N.N.E.; very clear; light airs.</p>
+<p>March.</p>
+<p>Hot by day, cool nights ; little or no rain; wind N.N.E.; light airs, occasional haze ; the weather gets hotter as the month passes.</p>
+<p>April.</p>
+<p>Very hot; little or no rain; wind variable, off-shore at night and on-shore by day; calm and hazy.</p>
+<p>May.</p>
+<p>The first half of the month like April; the south-west monsoon sets in about the 15th; the remainder of the month cooler and with wind W.S.W.</p>
+<p>June.</p>
+<p>Fairly cool; heavy rains ; wind W.S.W., squally.</p>
+<p>July.</p>
+<p>August.</p>
+<p>anew,</p>
+<p>October.</p>
+<p>Variable wind and weather; generally some calm weather; waterspouts may occur.</p>
+<p>During the first half of the month the wind and weather are very uncertain ; a cyclone may occur ; after the middle of the month the north-east monsoon sets in.</p>
+<p>December.</p>
+<p>Fairly cool ; not much rain; wind N.N.E.</p>
+<p>Many of the violent cyclonic storms that sweep across the Sea of Bengal seem to form themselves a little to the south of the Andamans.</p>
+<p>Cyclones of exceptional violence struck Port Cornwallis in 1844 and Port Blair in 1864 and 1891.</p>
+<p>The aborigines of the Andaman Islands have been in their present home for a great many centuries.</p>
+<p>It is not possible to say with any degree of certainty how or when they first reached the islands.</p>
+<p>Geological and other evidence would seem to show that the Andamans were united to the mainland along the line of the Arakan Fold in later Tertiary times, but even this is perhaps not quite certain’.</p>
+<p>In any case the period of past land connection seems to be so remote that it had probably ceased to exist at the time when the islands were peopled by the ancestors of the present natives.</p>
+<p>If the ancestors of the Andamanese reached the islands at the time of a past land connection, they can only have done so from the Arakan region of Burma.</p>
+<p>On the other hand, if they travelled by sea they must almost certainly have started from the Burmese coast (Pegu or Arakan).</p>
+<p>The north-east monsoon would drift them thence on to the Andamans.</p>
+<p>It is conceivable that they might have travelled from Sumatra by way of the Nicobars, but the north-east monsoon would have opposed their progress in this direction, while the south-west monsoon would have driven them to the east of the Andamans’.</p>
+<p>It is hardly possible to imagine them coming from the Malay Peninsula across the wide<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">3</a></sup><sup id="fnref:p21-2"><a class="footnote-ref" href="#fn:p21-2">4</a></sup> stretch of the Andaman Sea.</p>
+<p>The balance of probability is in favour of the view that the Andamans were peopled, either by sea or by land, from the region of Lower Burma.</p>
+<p>Of the Negrito race, to which the Andamanese belong, there are two other branches still in existence.</p>
+<p>The first of these consists of the people who may be conveniently spoken of as the Semang, inhabiting the interior of the Malay Peninsula between</p>
+<p>5° and 7° N. Latitude.</p>
+<p>The other branch of this primitive race is found in the interior of the Philippine Islands. From their present distribution it is clear that the Negritos must at some long past time have wandered over a wide area in south-eastern Asia.</p>
+<p>The connection between the Andamanese and the Semang can only have been either through Sumatra and the Nicobars, or, more probably, by way of Lower Burma. Communication between the Malay Peninsula and the Philippine Islands must have been either by way of Borneo or Celebes, or else by way of Annam and Cochin China.</p>
+<p>It is certainly many centuries, and probably many thousands of years, since the three surviving branches of the race were cut off from all communication with each other?.</p>
+<p>In the Malay Peninsula and in the Philippines the Negritos have for a long time been living in contact with other races. They have been driven back from the coasts and fertile valleys into the less accessible districts.</p>
+<p>There is ample evidence that they have adopted many of the customs of the races around them, and have even adopted to a great extent the language of their alien neighbours.</p>
+<p>The original Negrito culture and language and even perhaps the original physical type have been modified in these two branches of the race.</p>
+<p>In the case of the Andaman Islanders it is possible that they have been entirely isolated in their island home, and have not been affected by contact with other races, but have been free to develop their own culture in adaptation to their own environment.</p>
+<p>If a hypothesis to this effect were accepted we should see in the Andamanese the direct descendants, in physical character, in language, and in culture, of the original Negrito<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">5</a></sup> ddByY OFISIN UOINII3SIp Jussaid SUIMOYS Yeqeiuey VWYON heg U1a}sea-YyyNOS ‘eISY</p>
+<p>In historical times it is known that the islands have been avoided by mariners navigating the adjacent seas, owing to the fact that the natives attacked all strangers who landed or were wrecked upon their shores.</p>
+<p>Moreover, the islands offered little inducement to visitors or settlers.</p>
+<p>The coconut, which is one of the mainstays of life in tropical islands, was not found in the Andamans prior to the first European settlement.</p>
+<p>The earliest authentic reference to the Andaman Islands seems to be that of two Arab travellers dating from A.D. 871. In the eighteenth century the Abbé Renaudot translated the account of these travels.</p>
+<p>Of the Andamans we read, “ Au dela de ces deux Isles on trouve la mer appellée d’Andeman.</p>
+<p>Les peuples qui habitent sur la coste, mangent de la chair humaine, toute crué.</p>
+<p>Ils sent noirs, ils ont les cheveux crespus, le visage et les yeux affreux, les pieds fort grands et presque longs d’une coudée, et ils vont tout nuds.</p>
+<p>Ils n’ont point de barques, et s’ils en avoient ils ne mangeroient pas tous les passants qu’ils peuvent attraper.</p>
+<p>Les vaissaux se trouvant retardez dans leur route par les vents contraires, sent souvent obligez dans ces mers de mouiller a la coste ot sent ces Barbares pour y faire de lean, lors quils ont consommé celle quils avoient a bord. Ils en attrapent souvent quelques-uns, mais la pluspart se sauvent}.”</p>
+<p>It would seem that the Chinese and Japanese knew the islands in the first millenium A.D., and referred to them by the names Yeng-t’o-mang and Andaban respectively.</p>
+<p>Marco Polo gives a brief notice of the islands.</p>
+<p>“ Angaman is a very large island, not governed by a king.</p>
+<p>The inhabitants are idolaters, and are a most brutish and savage race, having heads, eyes, and teéth resembling those of the canine species.</p>
+<p>Their dispositions are cruel, and every person, not being of their own nation, whom they can lay their hands upon, they kill and eat®”</p>
+<p>Some of Marco Polo’s statements about the Andamans, as that the natives<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">6</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">7</a></sup><sup id="fnref:p25-3"><a class="footnote-ref" href="#fn:p25-3">8</a></sup> live on rice and milk, and that they have coconuts, and plantains, are incorrect.</p>
+<p>It is evident that all he knew of the islands was derived from hearsay.</p>
+<p>The passage quoted is only of importance as showing that the reputation of the Andamanese was such as to cause them to be feared and avoided.</p>
+<p>A more trustworthy account is that of Master Caesar Frederike, who passed near the Nicobars in 1566.</p>
+<p>‘“ From Nicubar to Pegu is, as it were, a row or chain of an infinite number of islands, of which many are inhabited with wild people; and they call those islands the Islands of Andemaon, and they call their people savage or wild, because they eat one another: also, these islands have war one with another, for they have small barques, and with them they take one another, and so eat one another:</p>
+<p>and if by evil chance any ship be lost on those islands, as many have been, there is not one man of those ships lost there that escapeth uneaten or unslain.</p>
+<p>These people have not any acquaintance with any other people, neither have they trade with any, but live only of such fruits as those islands yield'.”</p>
+<p>There are numerous references to the Andamans in the seventeenth and eighteenth century, and all of them show that the islands were feared and avoided.</p>
+<p>During these and the previous centuries wrecks must have occurred in considerable numbers, and it is probable, from what is now known of the natives, that the mariners would be immediately slain.</p>
+<p>Visits were also paid by ships whose water supply had run out, and by Malay pirates.</p>
+<p>There is evidence that boats, either Malay or Chinese, sometimes visited the islands in search of edible birds’ nests and trepang.</p>
+<p>In some cases Andamanese were captured and carried off as slaves.</p>
+<p>It is extremely improbable<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">9</a></sup> that such visitors ever succeeded in establishing friendly relations with the islanders.</p>
+<p>There is one way in which the life of the Andamanese was affected by the vessels that visited or were wrecked upon their shores, since it was by this means that they learnt the use of iron.</p>
+<p>It is impossible now to determine the date at which they became acquainted with the metal.</p>
+<p>The earliest reference to the subject is in an account of a visit to the Andamans in 1771, where it is shown that the natives were at that time aware of the value of iron’.</p>
+<p>Until the middle of the nineteenth century the only supply of the metal was from wrecks, of which there have always been a fair number.</p>
+<p>Until the end of the eighteenth century there was attempt made to open up communication with the Andaman Islands, although the Nicobar Islands were the scene of several attempts to establish a colony.</p>
+<p>In 1788, owing to the menace to shipping constituted by the islands and their inhabitants, the East India Company, under Lord Cornwallis, commissioned Archibald Blair to start a settlement, convicts being sent as labourers.</p>
+<p>The settlement was founded in September, 1789, in the harbour now known as Port Blair, but then called Port Cornwallis.</p>
+<p>In spite of the hostility of the natives the colony seems to have been successful.</p>
+<p>In 1792 it was transferred from the first site to the harbour in the North Andaman now known as Port Cornwallis.</p>
+<p>The transfer was made with the idea of creating a naval base, for which the spot chosen was well adapted.</p>
+<p>Unfortunately the new site proved to be very unhealthy, and in 1796 the scheme was abandoned, the convicts were transferred to Penang, and the settlers returned India.<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">10</a></sup></p>
+<p>During the next sixty years the islands remained unoccupied save by the aborigines.</p>
+<p>There were a number of wrecks in different parts of the islands, and in some cases the crews were slain.</p>
+<p>In 1839 a geologist, Dr Helfer, visited the islands in the hope of finding minerals, and was killed by the natives. In 1844 two transports, the Briton and the Runnymede, were wrecked in a cyclone on</p>
+<p>Ritchie’s Archipelago, one of the ships being thrown high up over a reef into a mangrove swamp. The crew and soldiers were safely landed, and were eventually rescued with hardly any loss of life.</p>
+<p>As they were a large party they were safe from the possible attacks of the natives, and they lived on stores rescued from the wrecks,</p>
+<p>In view of the number of wrecks that occurred on the islands and the desirability of establishing there some harbour where vessels might safely call for water or shelter from storms, the East India Company again considered the question of colonizing the Andamans.</p>
+<p>When the Company, at the end of the Indian Mutiny, found themselves with a large number of prisoners on their hands, it was decided to create a new Penal Settlement, and the site of the settlement of 1788 was chosen for this purpose, and renamed Port Blair.</p>
+<p>The Penal Settlement was established in March 1858, and has been in existence ever since.</p>
+<p>The aborigines were hostile from the outset, and gave much trouble by their raids.</p>
+<p>They made a determined effort to oust the invaders from their country. To establish friendly relations with them an institution known as the Andamanese Homes was founded, to provide free rations and lodging, and medical attendance, to such of them as could be induced to visit the Settlement.</p>
+<p>Through the efforts of successive officers in charge of these Homes friendly relations were established, first of all with the Aka-Bea tribe in the neighbourhood of Port Blair, then with other tribes of the South Andaman, and at a later date with the inhabitants of the North Andaman and the Little Andaman.</p>
+<p>At the present day there is only one body of Andamanese still persistently hostile, and these are the so-called Jarawa of the interior of the South Andaman.</p>
+<p>These /arawa, since about 1870, have made repeated attacks on isolated parties of convicts and forest Little Cocol. 0 Coco</p>
+<p>Channe/<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">11</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">12</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">13</a></sup> have been sent against them on several occasions, and attempts to set up friendly relations with them have been made by leaving presents in their huts, and by capturing some of them and keeping them for a time at Port Blair.</p>
+<p>At the present time the Jarawa are as hostile as ever.</p>
+<p>Although of one race throughout, the Andaman Islanders are divided into several groups, with differences of language and culture.</p>
+<p>There are two main divisions, which will be spoken of as the Great Andaman</p>
+<p>Group and the</p>
+<p>Little Andaman Group respectively.</p>
+<p>The Great Andaman Group includes all the natives of the</p>
+<p>Great Andaman with the exception of those of the interior of the South Andaman who are known as Jarawa.</p>
+<p>The</p>
+<p>Little Andaman Group includes all the inhabitants of the Little</p>
+<p>Andaman, those of the North Sentinel Island and the /arawa of the South Andaman.</p>
+<p>These two different divisions exhibit many differences of language and culture.</p>
+<p>All the languages of the Great Andaman Group are closely related to one another.</p>
+<p>They have the same grammatical structure, and a large number of roots are the same in all or in several of them.</p>
+<p>In the same way the language of the Jarawa, so far as it is known, is very similar to that of the natives of the Littlke Andaman.</p>
+<p>On the other hand when the language of the Little Andaman is compared with the Great Andaman languages there is a very striking difference.</p>
+<p>Of a vocabulary of several hundred words collected in the Little Andaman there were less than a dozen in which the root or stem was clearly the same as that of words in the Great Andaman.</p>
+<p>While the grammatical structure of the languages of the two groups is fundamentally the same, this can only be shown in a somewhat detailed analysis, and there are many important differences.</p>
+<p>With regard to technical culture the same grouping appears, There is a general similarity between all the tribes of the Great Andaman Group, while the Jarawa and the inhabitants of the Little Andaman have a technical culture of their own that is markedly different from that of the other division.</p>
+<p>The natives of the Great Andaman Group are divided into tribes, of which there are ten, each with its own distinctive language or dialect, and with a name.</p>
+<p>The following is a list of these tribes, passing from north south :—Aka-Cari, Aka-Kora, Aka-Bo, Aka-Jeru, Aka-Kede, Aka-Kol, Oko-f' uwot, A-Puttkwar, Akar-Bale,and Aka-Bea.</p>
+<p>In each case the name is given in the form in which it is used by the tribe itself. Thus the Aka-Bea speak of the A-Pucikwar as Aka-Bojsig-yab, and refer to the Akar-Bale as Aka-Bala-wa, and there are similar variants of other tribal names.</p>
+<p>The natives of the Little Andaman refer to themselves as Onge (men).</p>
+<p>It is probable that the so-called Jarawa of the South Andaman have the same word.</p>
+<p>In a vocabulary obtained by Colebrooke in 1790 from a Jarawa near Port Blair, the word Mincopie is given as meaning a native of the Andaman Islands. This would seem to be simply the same phrase as the Little Andaman MW’ énge-bi = 1 am Onge, or</p>
+<p>1am a “man.”</p>
+<p>The word Jarawa is apparently derived from the Aka-Bea language, but is now used by all the friendly natives (i.e. the natives of the Great Andaman Group) to denote those of the Little Andaman Group.</p>
+<p>In the official publications dealing with the Andamans, however, the term Jarawa has come to be applied solely to the hostile natives of the Great Andaman.</p>
+<p>It is in this sense that the word is used in the present work, the name Onge being reserved for the natives of the Little Andaman.</p>
+<p>It must be remembered, however, that the so-called Jarawa probably call themselves Onge, while the Onge of the Little Andaman are called Jarawa by the natives of the friendly tribes of the Great Andaman.</p>
+<p>The name Mzncopie was at one time common in ethnological literature as a term for the Andaman Islanders.</p>
+<p>It is convenient to divide the tribes of the Great Andaman Group into two subdivisions, to be spoken of as the Northern Group (including the first four tribes mentioned above) and the Southern Group (including the other six tribes).</p>
+<p>Between these two divisions there are a number of differences of culture. They have, for example, different forms of bow, and different kinds of baskets.</p>
+<p>The differences between them are much slighter than those between the Great Andaman tribes and the natives of the Little Andaman, but they are of sufficient importance to make it necessary to distinguish them from one another.</p>
+<p>The different divisions of the Andamanese may for convenience be set out in the form of a table.</p>
+<p>I. GREAT ANDAMAN GROUP.</p>
+<p>Northern Group, including the tribes :—</p>
+<p>Aka-Cari,</p>
+<p>Aka-K ora,</p>
+<p>A ka-Bo,</p>
+<p>Aka-Jeriu.</p>
+<p>Southern Group, including the tribes :—</p>
+<p>Aka-Kede,</p>
+<p>Aka- Kol,</p>
+<p>Oko-Juwot</p>
+<p>A-Pucikwar,</p>
+<p>Akar-Bale,</p>
+<p>A ka-Bea.</p>
+<p>LITTLE ANDAMAN GROUP.</p>
+<p>The inhabitants of the Little Andaman (Onxge).</p>
+<p>The /arawa of the South Andaman.</p>
+<p>C. The inhabitants of the North Sentinel Island.</p>
+<p>The distribution of these different groups as it was in 1858 is shown on the map.</p>
+<p>There is one important feature of ‘this distribution that requires a few words of explanation, and that is the presence in the South Andaman of the /arawa who are allied by language and technical culture to the natives of the Little Andaman.</p>
+<p>There can be no doubt that the /avawa are the descendants of emigrants who at some time in the past made their way across from the Little Andaman and thrust themselves in upon the inhabitants of Rutland Island and the South Andaman, maintaining their footing in the new country by force of arms.</p>
+<p>The identity of the flora and fauna of the Little Andaman with those of the Great Andaman and the shallowness of the strait between the islands, suggests that at no very remote period they have been united by a continuous land connection. Whether or not this connection existed at the time when the islands were first peopled, it is at any rate reasonable to suppose that the original ancestors of the present Andamanese had one language and one culture.</p>
+<p>Once the Little Andaman was peopled, the strait between it and the Great Andaman seems to have acted as an effective barrier, to keep the two divisions of the race apart for many centuries.</p>
+<p>During the period of this separation each division followed its own line of development, with the result that there arose the considerable differences of language and culture that now exist.</p>
+<p>At a much later date than this separation of the Andamanese into two isolated groups, and after the typical differences of language and culture had been developed, a party of natives must have made their: way by canoe from the north of the Little Andaman to Rutland Island.</p>
+<p>They would have found that country occupied by natives of the Great Andaman Group. In spite of this they succeeded in establishing themselves in the South Andaman, and became the progenitors of the present Jarawa.</p>
+<p>Owing to the difference of language all communication between the Little Andaman invaders and those already occupying the invaded country would be impossible.</p>
+<p>(At the present day a native of the Little Andaman cannot make himself understood to a native of one of the Great Andaman tribes.)</p>
+<p>The result has been that the Jarawa have lived in a state of constant warfare with their neighbours, and this hostility has lasted down to the present day.</p>
+<p>It is only on the above hypothesis that it is possible to explain how it comes about that we find in the South Andaman people with language and technical culture very similar to that of the Little Andaman, and differing from that of the remaining inhabitants of the Great Andaman.</p>
+<p>It is impossible to say how long it is since this invasion from the Little Andaman took place.</p>
+<p>At the end of the eighteenth century the Jarawa were to be found in the neighbourhood of Port Blair.</p>
+<p>Lieutenant. and obtained from him a vocabulary.</p>
+<p>A comparison of this vocabulary with the language of the Little Andaman shows it to be essentially the same language}.</p>
+<p>A few words must be said on the position of the natives of the North Sentinel Island.</p>
+<p>Almost nothing is known of these people.</p>
+<p>What little information is available concerning their weapons and implements seems to point to their belonging to the Little Andaman</p>
+<p>Division.</p>
+<p>.There is no communication between them and either the Great Andaman or the Little Andaman.</p>
+<p>It is possible that they have been separated from the other Andamanese as long as those of the Little Andaman have been separated from those of the Great Andaman, and would therefore constitute a third separate division.</p>
+<p>The South Sentinel Island is uninhabited.</p>
+<p>The total area of the Andamans is estimated to be about 2500 square miles.</p>
+<p>This area is divided as follows :—</p>
+<p>Sq. miles.</p>
+<p>North Andaman, being the territory of the four tribes Aka-</p>
+<p>Cari, Aka-Kora, Aka-Bo, and Aka-Jeru.</p>
+<p>540</p>
+<p>Middle Andaman and Baratang, occupied by four eHibeds</p>
+<p>Aka-Kede, Aka-Kol, Oko-Juwoi and A-Pucikwar</p>
+<p>790</p>
+<p>The Archipelago, occupied by the Akar-Bale tribe.</p>
+<p>140</p>
+<p>The South Andaman, occupied by the Aka-Bea and the</p>
+<p>Jarawa</p>
+<p>630</p>
+<p>North Sentinel Youne dHNi:30</p>
+<p>Little Andaman</p>
+<p>370</p>
+<p>2500</p>
+<p>It is not possible to give accurately the area occupied by each tribe, as the boundaries are difficult to discover.</p>
+<p>The Aka-Bea is in an exceptional position, as there was no definite boundary between them and the /avawa.</p>
+<p>The two parties of natives lived in the same territory at enmity with each other. It would seem that the A#a-Bea kept on the whole more to the<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">14</a></sup><sup id="fnref:p35-2"><a class="footnote-ref" href="#fn:p35-2">15</a></sup></p>
+<p>Leaving aside the Aza-Bea, the largest of the Great Andaman tribes, as regards area of territory, was the Aka-Kede, which possessed over 300 square miles.</p>
+<p>After this tribe in order of size come the</p>
+<p>A-Puczkwar, Aka-Jeru and Aka-Kora tribes, while the smaller ones are the Oko-Juwot, Aka-Kol, Aka-Bo, Akar- Bale and Aka-Cari, the last being perhaps the smallest of all.</p>
+<p>1901 an enumeration of the natives of the Great Andaman was attempted in connection with the census India.</p>
+<p>Such an enumeration was of course very difficult, and liable to considerable error.</p>
+<p>The results are given in the following table :—</p>
+<p>Adults</p>
+<p>Children</p>
+<p>Gish Ga Gash</p>
+<p>NeaiedO eneaias</p>
+<p>Males</p>
+<p>Females sie</p>
+<p>Aka-Cari</p>
+<p>Aka-Kora</p>
+<p>Aka-Bo</p>
+<p>Aka-Jeru</p>
+<p>218</p>
+<p>Aka-Kede -~Aka-Kol</p>
+<p>Oko-Juwoi</p>
+<p>A-Pucikwar</p>
+<p>Akar-Bale</p>
+<p>Aka-Bea</p>
+<p>Total</p>
+<p>261</p>
+<p>234</p>
+<p>625</p>
+<p>These figures are likely to be more accurate for the southern tribes (the last five on the list) than for the northern tribes. It is probable that, in the North Andaman, some of the persons enumerated were entered under the wrong tribe. For many years the officers of the Andamans did not know of the existence of the Aka-Kora and Aka-Bo tribes, and members of these tribes have fallen into the habit of describing themselves to Europeans as either Aka ~Jeru or Aka- Cari. My own opinion is that the numbers given for the Aka -Jeru tribe are too large, while those of the Aka-Kvora and Aka-Bo, and perhaps also the Aka-Kede, are too small.</p>
+<p>For the census of 1901 an attempt was made to estimate the numbers of the Jarawa and the natives of the Little Andaman, any attempt at enumeration being impossible.</p>
+<p>The estimate given was as follows :—</p>
+<p>South Andaman Jarawa</p>
+<p>Ney</p>
+<p>Rutland Island Jarawa</p>
+<p>North Sentinel Island.</p>
+<p>AAU</p>
+<p>Total</p>
+<p>1257</p>
+<p>This estimate is not of any great value.</p>
+<p>As regards the Little Andaman, my own information would lead me _ to estimate their numbers at between 600 and 700, thus agreeing with the estimate above.</p>
+<p>Concerning the North Sentinel Island nothing is known on which a satisfactory estimate could be based.</p>
+<p>The figures for the Rutland Island Jarawa are certainly very much too high.</p>
+<p>In 1907 I spent some weeks on Rutland Island trying to get into touch with the We arawa there.</p>
+<p>At that time there were certainly not more than 50 all told on the island.</p>
+<p>I was only able to discover one camp, and that had been deserted just before it was discovered, but had not contained a dozen persons.</p>
+<p>The Rutland Island Jarawa have been cut off from the other Jarawa by the spread of the convict Settlement since about 1885.</p>
+<p>The majority of the Jarawa now inhabit the interior and western coast of the South Andaman north of Port Blair.</p>
+<p>During the last fifty years the numbers of the Andamanese have been greatly diminished.</p>
+<p>This has been the result of the European occupation of the islands, and is chiefly due to new diseases that have been introduced amongst them.</p>
+<p>Syphilis was introduced among the tribes of the South Andaman about 1870, and this has now spread among all the Great Andaman tribes (that is, excluding the hostile Javawa).</p>
+<p>A large number of natives are infected, and the disease is responsible directly and indirectly for a considerable increase in the death-rate. March, 1877, an epidemic of measles broke out among the Andamanese, introduced with a batch of convicts from Madras, and spread rapidly from one end of the Great Andaman to the other.</p>
+<p>In six weeks 51 out of 184 cases treated in hospital proved fatal.</p>
+<p>It is almost certain that the proportion of deaths was much greater in the case of those, the vast majority, to whom no medical aid could be given. A writer on the Andamans? has<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">16</a></sup> estimated that the mortality from measles and its sequelae was one-half if not two-thirds of the whole population of the Great Andaman.</p>
+<p>Other diseases which were formerly unknown to the islands seem also to have been introduced, including influenza.</p>
+<p>While the death-rate amongst the friendly Andamanese has been enormously increased, the birth-rate has at the same time fallen to almost nothing.</p>
+<p>This is evident from the proportion of adults to children in the population table given above.</p>
+<p>In 1907, out of a total of about 500 natives whom I saw at different times, there were not more than a dozen children of less than five years old.</p>
+<p>A birth is a rare occurrence, and of the children born very few survive infancy.</p>
+<p>This decrease of population has not as yet affected the Little Andaman.</p>
+<p>The natives of this island have had very little contact with the Penal Settlement or with the tribes of the Great Andaman, and have thus escaped the diseases which are mainly responsible for the depopulation of the larger island.</p>
+<p>Several attempts have been made to estimate the former population of the Andamans.</p>
+<p>In the “ Census Report” for 1901 the estimate given is 4800 for the whole group.</p>
+<p>Mr M. V. Portman has given an estimate of 8000.</p>
+<p>It seemed to me that one of these is too small and the other too large, Judging from what it is possible to learn about the habits of the natives, and the food supply available, I should estimate that the former population of the islands (in 1858) was about 55001.</p>
+<p>An estimate for the proportion of the different groups is as follows :—</p>
+<p>Estimated</p>
+<p>—— Density former per square population.</p>
+<p>mile.</p>
+<p>North Andaman (four tribes)</p>
+<p>1500</p>
+<p>2°75</p>
+<p>Middle Andaman with Baratang and Ritchie’s</p>
+<p>Archipelago</p>
+<p>2250</p>
+<p>South Andaman (Aka- pi: and FNS end</p>
+<p>Fe 8</p>
+<p>Little Andaman and North Sentinel</p>
+<p>700</p>
+<p>175</p>
+<p>Total»).</p>
+<p>BOLO</p>
+<p>2°25<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">17</a></sup></p>
+<p>With regard to the comparative density per square mile of the different groups it may be pointed out that the reason for the smaller density of the South Andaman is the fact that the Aka-Bea and Jarawa were living there at war with one another, and the territory was therefore probably not so fully occupied as in other parts of the islands where boundaries between neighbouring tribes were well defined.</p>
+<p>The food supply of the Little Andaman does not seem to be so abundant as that of the Great Andaman in proportion to its area.</p>
+<p>It must be remembered that length of coast-line is of more importance to the Andamanese than the actual area of their country.</p>
+<p>The natives of the Little Andaman are not able to harpoon turtle and large fish, which constitute an important element of the food supply of the tribes of the Great Andaman.</p>
+<p>If the figures of the above estimate be correct, it will be seen that the population of the North Andaman has been reduced in less than fifty years (1858-1901) to about 27 per cent. of its former volume, while in the same period the population of the Middle Andaman and South Andaman has been reduced to about 18 per cent.</p>
+<p>As the tribes in the south were the first to come into contact with the Settlement, their numbers have diminished more rapidly than those of the northern tribes.</p>
+<p>It is probable that in another fifty years the natives of the Great Andaman tribes will be extinct.</p>
+<p>The diminution of population has combined with other causes to alter considerably the mode of life of the islanders. What were formerly distinct and often hostile communities are now merged together.</p>
+<p>The different languages have become corrupt, and some tribes have adopted customs of other tribes and have abandoned their own.</p>
+<p>Most of the younger men and women of the friendly tribes of the Great Andaman now speak a little Hindustani (Urdu) in a somewhat corrupt form.</p>
+<p>The friendly natives are under the charge of an officer of the Settlement, known as the Officer in Charge of the Andamanese. A Home and Hospital are provided for them in Port Blair, and natives from all parts, even from the extreme north, go there either to be treated in the Hospital or to stay at the Home.</p>
+<p>During certain parts of the year some of the natives</p>
+<p>Pace are employed in collecting trepang (béche de mer) under the direction of petty officers, who are natives of India or Burma. The trepang, together with wild honey and shells collected by the Andamanese, is sold, and the money is devoted to the service of the Andamanese Department.</p>
+<p>There is also a grant of money from the Government of India, in return for which the Officer in Charge must, when necessary, provide Andamanese to track and capture any convicts who may run away from the Penal Settlement.</p>
+<p>The funds thus made available serve to provide the natives with blankets, cloth, iron tools and scrap. iron, rice, sugar, tea and tobacco.</p>
+<p>The result of this system is that there is a free circulation of natives in all parts of the Great Andaman.</p>
+<p>Whereas, formerly, the natives kept carefully to their own part of the country, they now make long journeys, either in their own canoes, or in Government launches, and members of the northern tribes are to be found at Port Blair and elsewhere in the south, while men and women of the southern tribes are to be found engaged in collecting trepang in the north.</p>
+<p>The natives of the Little Andaman have as yet scarcely been affected by these changes.</p>
+<p>Within recent years, however, some of the natives of the northern part of the Little Andaman have been in the habit of making periodical visits to Rutland Island in their canoes, and occasionally come as far as Port Blair. Their chief reason for visiting the Settlement is to obtain iron for their arrows and adzes, but they have also begun to appreciate sugar and tobacco.</p>
+<p>The manners and customs of the Andaman Islanders have formed the subject of a number of writings.</p>
+<p>By far the most important of these is a work by Mr E. H. Man, who was for some years an officer of the Penal Settlement of Port Blair, and for four years of that time was in charge of the Andamanese Home.</p>
+<p>Mr Man made a special study of the language of the Aka-Bea tribe and compiled an extensive vocabulary, which, however, has never been published.</p>
+<p>His observations on the manners and customs of this tribe and others of the South Andaman were published in the Journal of the Anthropological Institute of the year 1882 (Volume XII), and were reprinted in the form of a book Ox the Aboriginal Inhabitants of the references to Mr Man’s work in the chapters that follow are all to the pages of the Journal of the Anthropological Institute, Volume XII.</p>
+<p>Another writer on the Andamanese is Mr M. V. Portman, who was for some years an officer of the Andaman Commission, and was for a long time in charge of the Andamanese.</p>
+<p>His Manual of the Andamanese Languages, London, 1887, is full of errors and entirely unreliable.</p>
+<p>A later work, entitled Motes on the Languages of the South Andaman Group of Tribes, Calcutta, 1898, is of much greater value, and though not entirely free from errors, is on the whole useful and accurate.</p>
+<p>Mr Portman has also compiled A History of Our Relations with the Andamanese (2 volumes, Calcutta, 1899), which contains a mass of information on the subject with which it deals, but does not add very much to our knowledge of the Andamanese themselves.</p>
+<p>The British Museum possesses an excellent collection of photographs of the Andamanese taken by Mr Portman.</p>
+<p>A good general description of the islands and of their inhabitants by Colonel</p>
+<p>Sir Richard</p>
+<p>Temple, who was for many years Chief Commissioner of the Andaman and Nicobar Islands, is contained in Volume II of the Census of India, 1901, here referred to as “Census Report” Igor.</p>
+<p>IN the present chapter we are to deal with the customs and institutions by which the natives of the Great Andaman regulate the conduct of persons one to another.</p>
+<p>At the outset it is necessary to get as clear an idea possible of the structure of the Andamanese society.</p>
+<p>That structure, as will be shown, is extremely simple.</p>
+<p>What is really of interest to the ethnologist is the social organisation of these tribes as it existed before the European occupation of the islands.</p>
+<p>The changes that have taken place in recent years have been extensive, the most important being the great diminution in numbers and the merging together of what were formerly-distinct and often hostile communities. is fairly easy, however, to discover from the natives themselves what was the constitution of the society in former times, though there remain a few points about which no ae, information can be obtained.</p>
+<p>When the islands were first occupied by the British, before depopulation had affected their institutions, the natives of the Great Andaman were to be found living in small communities scattered over the islands, mostly on the coast, but some of them in the forest of the interior of the island.</p>
+<p>Each such community, which will be spoken of as a “local group,” was independent and autonomous, leading its own life and regulating its own affairs.</p>
+<p>Each group had occasional relations with other neighbouring groups; visitors might pass from one to another; or the two groups might meet together for a few days and join in feasting and dancing.</p>
+<p>On the other hand</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0023.jpg" alt="Page 23 of the scan: a picture, a plate or a page with little text." loading="lazy" width="498" height="812">
+<figcaption><strong>Scan page 23.</strong> Page 23 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0024.jpg" alt="Page 24 of the scan: a picture, a plate or a page with little text." loading="lazy" width="509" height="818">
+<figcaption><strong>Scan page 24.</strong> Page 24 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0029.jpg" alt="Page 29 of the scan: a picture, a plate or a page with little text." loading="lazy" width="498" height="812">
+<figcaption><strong>Scan page 29.</strong> Page 29 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0030.jpg" alt="Page 30 of the scan: a picture, a plate or a page with little text." loading="lazy" width="509" height="818">
+<figcaption><strong>Scan page 30.</strong> Page 30 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 17–42 of the <a href="https://archive.org/details/andamanislanders00radc_0">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p18-1">
+<p>The formation of the Arakan Fold (including the Andaman and Nicobar Islands), dates from the middle of the Tertiary Period, and was apparently connected with the great movements that produced the Himalaya-Alpine mountain system and the Circum-Pacific Fold.</p>
+<p>The Andaman</p>
+<p>Sea, in the later Tertiary period, was prolonged much further to the north, over the region now,eccupied by the Pegu Yomah.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>This line of volcanic activity is a minor continuation of the Sunda Range of volcanoes of Java and Sumatra.</p>
+<p>It is continued northward, parallel to the Arakan Fold, as far as the extinct voleano of Puppadoung, east of Pagan, not far from Lat. 21°.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>The flora of the Andamans and Cocos contains a number of species, the presence of which can only be explained by the supposition of a past land connection with the Arakan region.</p>
+<p>(See Prain, ‘‘ The Vegetation of the Coco Group,” Journ. Astatic Soc. of Bengal, Vol. LX, Part 11, pp. 283—406.)</p>
+<p>On the other hand, the paucity of mammalian fauna is such as to lead to the conclusion that the islands were isolated at a period when the mammals now typical of the mainland did not exist there.</p>
+<p>(See Miller, ‘‘ Mammals of the Andaman and Nicobar Islands,” Proc. National Museum, U.S.A. Vol. XXIV.)&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-2">
+<p>There is no evidence of the former existence of Negritos in the Nicobars, but on the other hand, there is equally no direct evidence of their former presence in [Skt.] Lower Burma.&#160;<a class="footnote-backref" href="#fnref:p21-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p22-1">
+<p>On the accompanying map of south-eastern Asia the regions now occupied by the Negritos are shown by the shading.&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Anciennes Relations des Indes et de la Chine; De Deux Voyageurs Mahometans, qui y allerent dans le neuvieme siecle ; Traduites d’Arabe (par M. l’Abbé Renaudot). Paris, [Skt.] pp. 5 and 6.&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>Takakasu’s Edition of I-tsing, pp. xxviii seq.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-3">
+<p>The Travels of Marco Polo, Edited by John Masefield, Everyman’s Library, 1908, P. 347+&#160;<a class="footnote-backref" href="#fnref:p25-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>Extracts of Master Caesar Frederike: his Eighteene Yeeres’ Indian Observations, Purchas:</p>
+<p>his Pilgrimes, London, 1625; Vol. 11, p. 1710.</p>
+<p>In spite of the repeated descriptions of the Andamanese by early writers as ferocious cannibals, there is good reason to think that they have not deserved quite so evil a reputation. If they had ever been cannibals they had certainly abandoned the custom by the time the islands were occupied in 1858.</p>
+<p>It is improbable that such inveterate maneaters, as they are supposed to have been, would have entirely altered their ways in the course of a century or two.</p>
+<p>The legend probably had its origin in the fact that the Andamanese attacked all strangers who landed on their coasts, and (in the North Andaman, at any rate) often disposed of the bodies of slain enemies by cutting them in pieces and burning them on a fire.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>The account is that of a visit to the Andamans in 1771 by John Ritchie, published in the /udian Antiquary, Vol. XXX,</p>
+<p>1901, pp. 232 seq.</p>
+<p>Two natives came off to the ship in a canoe, and Ritchie writes: ‘‘I gave them some nails and bits of old iron which pleased them much; and about three in the afternoon, they went into the canoe, and tried hard to pull the chain plates from the vessel’s side.</p>
+<p>They went astern when this would not do, and dragged strongly and long at the rudder chains; but these were too well fixed ; and at last, they went towards the shore at an easy rate, looking at their nails, and singing all the way.”&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Narkondam [Skt.] 9</p>
+<p>cosuarindse</p>
+<p>(Uninhabited) 2330</p>
+<p>Cui Ai</p>
+<p>MIDDLE</p>
+<p>ANDAMAN</p>
+<p>MIDDLE,</p>
+<p>Barren /.</p>
+<p>Oidininhabltedhsies</p>
+<p>Ritchie's</p>
+<p>Archipelago</p>
+<p>aM tec Harriett 1193</p>
+<p>gPort Blair</p>
+<p>“INVISIBLE</p>
+<p>BANK&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>Cinque Islands</p>
+<p>OFlat Rock</p>
+<p>“Nee</p>
+<p>South&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>Passage</p>
+<p>earners</p>
+<p>[Skt.] </p>
+<p>ANDAMAN The Andaman Islands, showing the distribution of tribes&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>coast, while the Javawa lived in the interior.&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-2">
+<p>In 1906 some Little Andaman visitors to Rutland Island captured a Jarawa of that part.</p>
+<p>They told me that though he spoke differently from them, they could understand him fairly well.&#160;<a class="footnote-backref" href="#fnref:p35-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Portman, M. V., A History of Our Relations with the Andamanese, Calcutta, 1899.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>This estimate is based on what the Andamanese were able to tell me of the conditions under which they formerly lived.</p>
+<p>Of course.such an estimate can only be of small value.</p>
+<p>I think it is more probable that I have underestimated the former population than that I have overestimated it.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-social-organisation.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE SOCIAL ORGANISATION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE SOCIAL ORGANISATION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

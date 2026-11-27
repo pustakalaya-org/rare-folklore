@@ -1,0 +1,540 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-amongthegods-text/chapter-vi.html">
+<link rel="prev" href="chapter-v.html">
+<link rel="next" href="chapter-vii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. CHAPTER VI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-chapter-vi" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Among the gods (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMONG THE GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-vi.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-chapter-vi" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 CHAPTER VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-chapter-vi" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 CHAPTER VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-chapter-vi">Chapter 6: CHAPTER VI<a class="headerlink" href="#chapter-6-chapter-vi" title="Permanent link">&para;</a></h1>
+<h2 id="61-chapter-vi">6.1 CHAPTER VI<a class="headerlink" href="#61-chapter-vi" title="Permanent link">&para;</a></h2>
+<p>CHAPTEK VI. Soon the wanderers are again speeding (at the Moderate rate of Indian railway trains) through the vast plains of the quiet Indian landscape, now rich with the vivid green of the padi-fields that in a few months' time will he bare and brown and dry. It is six o'clock on a Saturday night when they arrive at Trichinopoli, and are welcomed at the station by two of the kindest of all imaginable faces, whereof one belongs to the Principal1 of the S.P.G-. Trichinopoli College, and the other to dear Mrs Principal, than whom a sweeter hostess was never known on earth. Sunday is as usual kept by the travellers as a refreshing holiday from sight-seeing and heathendom. The heat is intense, and they are glad to find that the principal Service at the English Church is at 7 A.M., followed immediately by Matins at eight, after which there is, for Europeans, no more church -going till the delicious hour of sunset. The church is blessed with very reverent Services, and is made specially sacred by the memory of the beloved Bishop Heber, who died at Trichinopoli during a visitation of the<sup id="fnref:p103-1"><a class="footnote-ref" href="#fn:p103-1">1</a></sup> South Indian Churches, and was buried here in S. John's Church, on the north side of the Altar. After Evensong the travellers gather round the beautiful brass which marks his resting-place, while their thoughts go back to that 3d of April 1826 which, with its earnest devotions, its hard and most honourable work, and its sudden, quiet call to rest, made so happy an ending to that noble Christian life. Soon after sunrise next morning the travellers set forth to cultivate “impressions” of things in general. As they drive past the native houses of the town, they may watch here* and there the performance of the first ceremony of the day.* Before any member of a Hindu household may go to the temple for worship, the mother of the family sprinkles with water the space of ground immediately in front of the door, and marks thereon with coloured powders a geometrical pattern, executed with the greatest accuracy and neatness. This ceremony is the woman's part of the daily worship. Passing, by the way, the large Eoman Catholic Church, the sight-seers go first to the Fort-rock of military celebrity, — one of those huge, isolated masses of granite which rise abruptly from the green plains of this very flat district like rocky islands in a waveless sea. The Kock, which is 236 feet high, is ascended for the greater part by a covered way which leads the travellers past the entrance to a Siva temple which they are not allowed to enter. Close to the door thereof sits Granesh, the father of prudence and cunning, who rideth on a mouse. King is he over the goblins of mischief, and before every undertaking must he be pro¬ pitiated, that the goblins hinder it not. Though a son of Siva and Parvati, he is a horrible little dwarfish creature, with the head of a two-eyed, one-tusked elephant. Hot always, saith the legend, did he present so portentous an appearance, for originally he was possessed of an ordinary head of his own, which Siva, being enraged, cut off ; where¬ upon poor Parvati, being greatly distracted in mind, began to make havoc of the universe, and threatened to bring all things to speedy destruction. “I will in no wise desist,” said she, “till Ganesh my son be restored to me.” Siva, his wrath being appeased, agreed thereto; but when they sought for the head of Ganesh, it could not anywhere be found. Then said Siva, “My counsel is that we take for Ganesh the head of whatsoever beast shall come hither in the morning from the land of the North.” And in the morning came that way an elephant having one tooth. So the elephant’s head was made fast to the shoulders of Ganesh, and Siva, by mystic mantras of the Yedas, did cause him to revive. And the grief of Parvati was assuaged.</p>
+<p>At length the travellers reach the little mandajpam , or pillared pavilion, which crowns the precipitous rock, and find their climbing well rewarded by the view which they thence obtain. A vast green plain, broken only here and there by granite rocks, stretches away to the great horizoncircle, whereof the radius may, by a simple calculation, be found to be almost twenty miles. Por let h represent the height of the observer’s eye, and r the radius of the earth, and x the* distance from the eye to the horizon; then it is evident that x2 = h?+2rlbi that is -</p>
+<p>“My dear,” says Philippa, sternly approaching with the inevitable guide-book, “you are not observing the features of the landscape.”</p>
+<p>And truly it is not a landscape to be neglected. Dimly seen in the eastward distance rise the Tale Malai hills, that reach, at their loftiest point, a height of 1800 feet. Other low ranges show in faintly pencilled outlines against the far-off northern sky, but the vast sweep of the horizon is scarcely broken again. Southward the beautiful Golden Eock rises from the soft, green carpet, and south-eastward of that are the French Eocks, the sight whereof carries back our travellers’ imagination to those famous fightings of Chanda Sahib’s days, with their glorious display of that military heroism beside which less showy virtues are all so poor and mean. Turning northward again, our friends discover the river Kaveri, that sacred stream, the daughter of Brahma, to whose far-off source Ganges herself doth year by year resort, journeying thither through subterranean ways that she may be purified of her children’s iniquities which they leave in her cleansing waters. And, sleeping in the embrace of Kaveri’s encircling arm, lies Shrirangam’s far-famed island, from whose dense forest-trees gleam forth the giant temple buildings. Westward lies the old town of Wariur, and almost at the travellers’ feet, beyond the line of the now demolished wall wherewith the Eock was fortified, lies the Sacred Tank, at the south-east comer whereof still stands the house of Clive. Stretching along the southern side of the Tank stand the buildings of that great Missionary College which is so striking a feature of the work in Trichinopoli of the Society for the Propagation of the GospeL The College and its affiliated schools contain1 no less than 1403 pupils (the majority of whom are Brahmans) ; but there are many other S.P.G. schools in the surrounding villages, and the total number of pupils who are being educated by the Mission is</p>
+<p>1 1892. 2020. The students of the College are prepared for the degrees of the Madras University, to which it was affiliated in 1883 as a First-Grade College. There is also at Trichinopoli a large Jesuit college; but in a city which, with its suburbs, has 90,000 inhabitants, is room and to spare for them both. Now the great efficiency of the S.P.G. College, and all its successes in secular education, are they not written in the Government reports? But as for its moral and religious influence, it is altogether incalculable. Numbers of heathen students, attracted by the high-class secular teaching, are being brought by it under Christian influences, and the attitude toward Christianity of the educated classes of Hindus is undergoing a fundamental change full of hope for the future. Higher education the Natives of India are bent on having; and, thanks to institutions such as this College, they are gaining it to a great extent through Christian teachers, — a fact the importance whereof to the future welfare of the country it is impossible to over¬ estimate. Hindus of the highest castes are often quite inaccessible to ordinary evangelistic mission-work, but in the colleges and high schools of the Society they are familiarised with the fundamental truths of the Faith, and are brought day by day into intimate contact with the Christian character and modes of thought in the persons of their teachers. Thus prejudice is disarmed, aspirations after higher things are awakened, and the leavening process is begun. It is that hard, quiet work of seed-time, wherewith outsiders commonly show their sympathy by asking where the sheaves are. Descending at length from the Fort-rock, the travellers drive away in the Shrirangam direction, and, crossing the Kaveri bridge, plunge into the cool shade of the island's crowded trees. Soon they reach the outer wall of the great pagoda, which, covering an area of more than 163 acres, is by far the largest in India. The outer courts are filled with trees and native houses, and the great temple buildings, though probably none of them can boast an earlier date than A.D. 1700, look as if they grew there. The pagoda is planned in seven rectangular enclosures, one within another, with the temple proper in the centre of all; the enclosing walls being each adorned with four gopwras , one in the middle of each side, the size diminishing as you approach the central shrine. But the building was inter¬ rupted by the French occupation in the middle of last century, and most of the largest gopwras are left unfinished. A pathetic incident of the seizing of the pagoda is recorded by Orawfurd. One of the temple Brahmans, he says, ad¬ dressed the intruders from the top of the great outer gate¬ way, entreating them not to force an entrance to the sacred precincb, and when they persisted, threw himself down in despair, dashing out his brains on the pavement far below.</p>
+<p>The Shrirangam temple is dedicated to Vishnu, who, like Siva, seems to have been originally a local god,1 but, like him, was adopted by Brahmanism, whereby was formed the Hindu Triad, or triple manifestation of the Deity, under the attributes of Brahma the Creator, Vishnu the Preserver, and Siva the Destroyer. For what saith that holy book of the illustrious Markandeya ? “ The primeval all-prevading Spirit hath obtained the names of Brahma, Vishnu, and Siva. As Brahma he createth the worlds, as Siva he destroyeth them, as Vishnu he holdeth him still. Brahma is the quality of<sup id="fnref:p108-1"><a class="footnote-ref" href="#fn:p108-1">2</a></sup> activity, Siva that of darkness ; Vishnu, the lord of the world, is goodness. These are of the Self-born, the several manifestations.” In Vedic times too there was a similar triad of gods ; for mythological systems, it seems (like Platonic metaphysic, and thought and speech generally), have a way of building themselves up on a triad of underlying principles, — a fact which, since it seems dimly to anticipate a great Truth of Revelation, has sadly puzzled some Christian folk, who con¬ sider not that Truth is one, or that mankind has ultimately not many lights to lighten it. Which subject (involving only the Higher Pantheism and one or two other small matters) it were scarcely fitting to treat in so profound a work as this. Entering the pagoda, the travellers are soon absorbed in the study of Vishnu’s praises as set forth in the sculptures thereof. As Siva at Madura, so Vishnu here is supreme over gods and men. He is “the most choice, the most venerable, and the immortal ; than whom there is nothing more minute, than whom there is nothing more immense, — the unborn one, the root and the beginning of the worlds.” “ The universe exists in Vishnu : he is the cause of its con¬ tinuance and cessation : he is the world.” 1 “ Mounted on a white elephant he rideth forth to victory ; ” in the universal deluge he repose th in the depth of the waters, reclining on Sesha, the hooded snake that hath a thousand heads. The praises of Vishnu “are even as a ship on the ocean of existence; the lotus of his feet is the refuge of the soul.”2 His avatars are such as the hearing of Credulity herself may hardly receive.<sup id="fnref:p109-1"><a class="footnote-ref" href="#fn:p109-1">3</a></sup><sup id="fnref:p109-2"><a class="footnote-ref" href="#fn:p109-2">4</a></sup> Arrived at the gopura in the second wall, the travellers* study, on the ceiling thereof, a painting wherein is set forth the boar-incarnation of Vishnu, which came to pass on this wise: There lived in ancient days one Hiranayakah, the Giant of the Golden Eye, who, having by his austerities gained favour with Brahma, made request for himself that certain noxious beasts should have no power to harm him. The names of these beasts he thereupon rehearsed, but the hog he omitted to name. Then said Brahma, “ Thy desire is granted, 0 Hiranayakah.” And when he had obtained this power from Brahma, the heart of Hiranayakah waxed ex¬ ceeding froward so that he wrought much evil; and in the end he did even seize upon the Earth with his mouth, and carry it into the sea. Now when the Earth was sunk down into the deep waters of the sea, Vishnu came forth from the nostrils of Brahma in the form of a little pig that was but an inch in length; and he grew to be a mighty boar of the stature of an elephant. “ Eire flashed from his eyes like lightning, he was radiant as the sun, and he strode along like a powerful lion.” His feet were the four Vedas, his eyes were day and night, his joints were the different ceremonies, his snout was the ladle of sacrifice, his mane was all the hymns of the Vedas, and the illustrious Sages sought shelter amongst his bristles. Then this great boar, “ whose eyes were like the lotus,” did give battle to that wicked one Hiranayakah, and for a thousand years they fought together, and Hiranayakah was subdued.</p>
+<p>Then said Vishnu, &lt;f Surely the Earth lies hidden within the waters,” and forthwith plunged into the ocean. “ Then the goddess Earth, beholding him thus descending, bowed in hast upraised me in days of old/ Then the mighty boar, whose roar was like the thunder,” “ repelled the water with its snout ; and lifting out the Earth like a lotus with one of his tusks,” “he set it on the top of the ocean, where it floats like a mighty vessel.” 1 On through the temple buildings wander the travellers, guided and followed by a group of intelligent, bright-eyed Brahman boys, each of whom bears on his forehead the mark which shows him to be a follower of Yishnu. This is a conventional representation of Vishnu’s footprint, and con¬ sists of three perpendicular stripes of pigment, the central one red, the two others white and meeting in a white curve between the eyebrows. Followers of Siva (who constitute the other great Hindu sect) wear three horizontal white lines on forehead and breast ; — a less striking badge than this of Vishnu which strangely alters the whole character of the face, and gives to the brightest countenance a look which is almost horrible. Once more the visitors find themselves in a world of strange sculpture, wherewith their eyes grew gradually more familiar, till even those pillars of the Hall of a Thousand Columns, which consist of wildly rearing horses bearing riders on their backs and trampling with their hoofs upon the heads of rampant tigers, seem only natural and con¬ gruous among such weird surroundings. At length a point is reached than which no Christian foot may penetrate further. Here the travellers come to a stand, and gaze wistfully into the depths of dim and lamplit halls, striving if haply they may gain a glimpse of that central shrine where reign in perpetual darkness those two most honoured idols, the golden statues, adorned with splendid gems, of the<sup id="fnref:p111-1"><a class="footnote-ref" href="#fn:p111-1">5</a></sup> Serpent with seven heads. But all they can see is a gulf of dismal twilight, whence ring the wild, unholy strains of joyless native music. Ascending now to the temple roof, they gaze abroad at the mighty gopuras and far-extending walls, and then turn their thoughts to that famous temple of Jumbukeshwar, which, being scarcely more than a mile distant, it assuredly behoves them to visit before leaving the island. But “ Time the de¬ stroyer that bringeth ill to all ” has consumed three hours since sunrise, and the glorious sun, in that mighty chariot of his 9000 leagues in length, that is harnessed by the hours to the seven steeds which are the seven metres of the Yedas, is already high in the eastern heavens, and with his flaming weapons strilceth faintness into the hearts of all. Heat can be easily borne by those who are strong, but tropical suns have a mysterious power which seems to have nothing to do with mere temperature, so that (as our travellers discovered long ago on the Nile) one may be shivering in a cold north wind, and yet not dare to stand in the sunshine for warmth. Wherefore our friends creep out of the temple in a sub¬ dued and humble manner, and betake themselves home to breakfast. Spare days are scarce, so that ere long comes the last evening of our travellers’ stay in Trichinopoli, and their farewell visit to those kind friends who have made that stay so pleasant. The dinner-table is haunted by tropical insects, who fly in at the open door from the verandah to disport themselves in the lamplight. Each lamp has an attendant lizard attached to it, who, when the lamp is lit, crawls feebly forth in a thin and starving condition, and who, at the end of the evening, having feasted on a vast assemblage of insects, slowly returns to his home, so ex¬ tremely fat that he can scarcely drag himself to bed. These apparently harmless creatures were probably human beings once, but in that former life of theirs they did not behave well. For what saith that sacred book of the great Muni, Markandeya ? The man who stealeth pulse, when he next is born on earth, shall become a small house-lizard. Meanwhile our travellers learn many things about the work in Trichinopoli of the S.P.G., and more especially about its educational aspects. Never before have they realised how comprehensive is the Society’s educational method in India. Not only does it establish High Schools, Seminaries, and Colleges for the higher classes, but there are also board¬ ing-schools for native Christians, middle-class schools, and village schools without number, not to speak of industrial schools and orphanages.</p>
+<p>The visitors are eager to hear more of the Trichinopoli College, and their questions elicit, casually and by the way, some sad facts as to the want of proper accommodation for the rapidly expanding work and the lack of funds which cripples and impedes it, bringing on all the workers much wearing anxiety. Such things, however, are kept in the background by the kindly Principal, who, being determined to make his visitors happy, will not allow the introduction of any disheartening subjects.</p>
+<p>“ So you saw some acting at Nazareth ? ” says he. “ Here, too, our native students are accustomed to act in the College hall the play they are preparing for examination, and on these occasions we have large audiences of the English residents and the native gentry. With regard to costume, the students have the most original ideas ; chiefly they are convinced of the necessity (for whatsoever character) of a modern English suit, a walking-stick, and a pair of well-blacked English hoots. Our last play was ‘Julius Caesar,’ and I had the greatest difficulty in persuading C*sar to wear anything hut an English coat and trousers. The boots, too, were relinquished with the utmost reluctance, and nothing in the world would induce him to part with his walking-stick. In the middle of the play a dreadful thing happened; for Caesar, accidentally dropping his walking-stick, quite lost his presence of mind and hastily picked it up (as is the native fashion) with Us toes ! “ Calpurnia, however, was a far stranger figure than her illustrious husband. The young man who took her part wore an unfortunately short dress, reaching only to his knees ; stockings he had none, but he insisted on wearing an enormous pair of English boots. Calpurnia began by sitting on her high seat in the native manner — that is, with her feet tucked away out of sight, and nothing visible in the way of legs — but in the middle of an important speech she suddenly recollected that to sit cross-legged is not fashionable in Europe, and on a sudden there shot forth into public view two dark-brown legs terminating in black boots of the largest size imaginable. “Another year we had ‘King John/ which went off very well indeed, except for a somewhat disconcerting catas¬ trophe at the beginning of the fourth act. Hubert and his attendant villains had never worn boots before, and did not realise that to walk in them requires practice. The consequence was that when they simultaneously rushed on the stage (each flourishing his inevitable walking-stick) they all three suddenly tumbled down together.” It is not till long afterwards that the travellers discover how much of the prosperity and efficiency of the College is owing to the indefatigable energy of the present Principal; but they gather from many accidental indications that he is greatly revered by the students. “I get the most amusing letters from old pupils/9 he says, “ written in very fluent English, but all showing the ineradicable native taste for high-flown language. They frequently address me as e My Lord/ and I have lately received two exceedingly grave and respectful letters, of which one begins ‘Honoured Enormity!9 and the other ‘Spanking Sir I'" The travellers would gladly listen for hours to such reminiscences; but it is growing late, and if the lizards are allowed to eat any more puchis, they will certainly be ill. Besides, our travellers have ta make an early start for Tanjor to-morrow ; and so at length Good night !</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0112.jpg" alt="Page 112 of the scan: a picture, a plate or a page with little text." loading="lazy" width="534" height="731">
+<figcaption><strong>Scan page 112.</strong> Page 112 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0113.jpg" alt="Page 113 of the scan: a picture, a plate or a page with little text." loading="lazy" width="218" height="486">
+<figcaption><strong>Scan page 113.</strong> Page 113 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 103–117 of the <a href="https://archive.org/details/AmongTheGods">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p103-1">
+<p>Rev. T. H. Dodson, M.A. Oxon. , late FeUow and Tutor of S. Augustine’s College, Canterbury.&#160;<a class="footnote-backref" href="#fnref:p103-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p108-1">
+<p>See * Encyclopedia Britannica/ article “Brahmanism.” The elder or Yedic Vishnu is a very different person from the Vishnu of the Puranas.&#160;<a class="footnote-backref" href="#fnref:p108-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-1">
+<p>Vishnu Purana. . . . Translated by H. H. Wilson, M.A., F.B.S.&#160;<a class="footnote-backref" href="#fnref:p109-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p109-2">
+<p>Bh&amp;gavata Purina. Bumouf. devout adoration, and thus addressed the god : ‘ Hail to thee who art all creatures ! Lift me now from this place as thou&#160;<a class="footnote-backref" href="#fnref:p109-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p111-1">
+<p>Vdyu Purana, quoted by H. H. Wilson.&#160;<a class="footnote-backref" href="#fnref:p111-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-v.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. CHAPTER V">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. CHAPTER V
+</div>
+</div>
+</a>
+<a href="chapter-vii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. CHAPTER VII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. CHAPTER VII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

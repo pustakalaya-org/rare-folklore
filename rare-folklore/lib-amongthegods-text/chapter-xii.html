@@ -1,0 +1,541 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-amongthegods-text/chapter-xii.html">
+<link rel="prev" href="chapter-xi.html">
+<link rel="next" href="chapter-xiii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. CHAPTER XII - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-chapter-xii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Among the gods (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMONG THE GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-xii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-chapter-xii" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 CHAPTER XII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-chapter-xii" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 CHAPTER XII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-chapter-xii">Chapter 12: CHAPTER XII<a class="headerlink" href="#chapter-12-chapter-xii" title="Permanent link">&para;</a></h1>
+<h2 id="121-chapter-xii">12.1 CHAPTER XII<a class="headerlink" href="#121-chapter-xii" title="Permanent link">&para;</a></h2>
+<p>CHAPTER XII.</p>
+<p>THE TEMPLE OF THE BODHI THEE. The city of Patna, however interesting, is regarded by our friends the travellers as not much more than a steppingstone whereby to reach that most famous and most inter¬ esting of all the sacred sites of the Buddhists which lies sixty-four miles to the south of it ; and soon they are de¬ voting a long day's work to the visiting of Buddha G-aya, the place where, nearly twenty-five centuries ago, Gautama attained to Buddhahood. Rising long before it is light and driving by starlight to the station, the travellers set forth on the three hours' railway journey which is to bring them as far as Gaya, the nearest point to the Bodhi Tree at which railways have hitherto arrived. Trains are sadly incongruous with the dreamy scenes of the East. Yet it must not be supposed that Indian railway carriages are such odious objects as our own. The broad eves shading the windows from the sun, the longitudinal arrangement of the seats, and many other small differences of construction, combine to, give them an unfamiliar air which might make them susceptible, in competent hands, of even poetical treatment. Above all, the multitudinous passengers are more than capable of putting to flight all dull and gloomy shadows of the sordid commonplace. The Natives are great travellers, and the number of them which can be packed into a single compartment is a never-end¬ ing source of astonishment. So many are they that the railway officials do not individualise, but treat them, so to speak, in the aggregate. To open the door of a carriage for Natives of low degree is too much trouble, and, if the door be locked, they must enter or leave by the window. Very curious is it, when the train is approaching a station, to see hanging out of its windows the shoes (with brown feet within them) of the passengers who intend to alight. Natives of higher position receive, of course, far greater consideration; and when secluded ladies travel, there is much unavoidable ceremony. Most delightful of all are the extraordinary scenes at the stations, where the platforms are crowded with strange fig¬ ures in stranger costumes, and dark faces with lustrous eyes, framed in the resplendent hues of cunningly twisted turbans. One might write a whole book on the beauties of Indian* turbans. Little can they picture them to themselves who draw their notions of oriental costume from Algeria or Egypt or Syria. Here in India the textures are finer, the colours much more delicate and varied, and the twisted coils piled one on the other in a far more imposing fashion, while the inner end of the stuff hangs down behind in a graceful manner, protecting the neck from the sun. The most won¬ derful thing about these Indian turbans is the way the glow of the sunshine falls on their soft and intricate folds, — the brilliant hues where the sunbeams rest, the cool shadows that nestle between, the magic and shifting lustre of tran¬ sient reflected lights. Often the fine Indian muslin is so slightly tinted as to seem white when unrolled ; but when the turban is deftly twisted and coiled about the wearer’s head, then (like the petals of a half-blown rose) its folds ac¬ cumulate colour — creamy yellow or delicate purple, tender coral or soft moss-green, — and many other rich hues there are, but they have no names in the West. Numberless and splendid as are the turbans which our travellers behold on this present railway journey, there appears (at a station) one which outshines all the others, — an exceptional and astonishing turban, which must be more particularly described. It is of soft, rich Indian silk, and the colour thereof is a glowing purple of wonder¬ ful depth and beauty. It is twisted around the head that wears it in piled-up folds of stately and solemn splendour; but the purple silk has a narrow edging of gold, — just one brilliant thread of light that follows all those mazy wreathings in and out, now hidden away, now darting forth again, like a sunbeam run mad. “ Ah,” sighs Sebaste, as the train moves on, “ there was "an artistic principle involved in the folds of that turban !” “A poor sort of principle,” says Philippa. “I have no patience with those who mistake crooked ways for artistic methods, who go twisting and coiling about, and can never express with straightforward simplicity that which they de¬ sire to teach.” “ Nor have I,” exclaims Sebaste, firing up ; “ and I have no patience either with the wind or the trees or the rivers, that waste their time in making such useless, murmur¬ ing noises when they might be preaching us sermons. What a pity the birds don’t sing in articulate language, telling us what it behoves us to do and to think, and insist¬ ing on what they have to teach until they oblige us to listen ! What a pity the flowers don’t turn round upon us and honestly tell us our faults ; and oh, what a good thing it would he if the stars were arranged all over the sky so as to form letters and words, and nice little verses of hymns ! ” “My dear/’ says the Father, “you will have leisure at some other time for rearranging the stars. At present we have more earthly things to look at, — native villages, and rice-crops, and those gleaming patches of white, which are the opium-poppies in flower” So the train speeds on its way until, some three hours after leaving Bankipur, our friends arrive at Gaya, the place where Gautama is said to have practised for sis years the most astonishing austerities, living each day on a single hemp-seed and a single grain of rice. Here they alight, and, disposing themselves in a gharry, set forth on the seven miles’ southward drive to Buddha Gaya and the Bodhi Tree.</p>
+<p>“Philippa,” exclaims Sebaste presently, “I will forgive you all your views on Art if only you will amuse us now with some of the Buddha’s legends. What was that dusty old Buddhist volume that you were studying so diligently last night ? ”</p>
+<p>“It was the travels of Hiuen Tsiang,” says Philippa, — “leastwise a translation of them.”</p>
+<p>“ And who was Hiuen Tsiang ? ”</p>
+<p>“ He was a Chinese Buddhist monk who visited this part of the world a.d. 629 ; and he wrote his travels in a much fuller and more business-like way than your stupid old friend Fa-hien.”</p>
+<p>“ Dear Fa-hien ! ” exclaims Sebaste sentimentally, “ I shall always like him best. He was such a kind, soft-hearted old boy. Do you remember how the tears filled his eyes when he told us how long it was since he had seen the land of Han?” “ All, but you know nothing about Hiuen Tsiang ! ” says Philippa. “ You should read what Chang Yueh has written about him ! ‘ His illustrious ancestors like fishes in the lake, or as birds assembled before the wind, by their choice ser¬ vices in the world served to produce as their result an illustrious descendant. ... At his opening life he was rosy as the evening vapours and round as the rising moon ! ’ 1 The description of his wisdom and learning is truly aston¬ ishing ; and yet, when the time came, he ‘ embarked in the boat of humility and departed alone/ ” “ I am sure he was a terrible prig ! But what has he to say about Buddha Gaya? Why did Buddha come to this particular place, or choose this particular bo-tree to be * enlightened ’ under?” “Hiuen Tsiang says that he first thought of obtaining enlightenment on the top of the mountain Pragbodhi, but was dissuaded by the mountain-deity, who was afraid of the consequences to himself. So the Buddha (he was only a Bodhisattva as yet) descended the south-west slope; and half-way down he came to ‘ a great stone chamber/ and sat him down therein cross-legged. And another deity * cried out in space ’ that this was not the place for him ‘ to perfect supreme wisdom/ and directed him to go south-westward till he came to this pipal-tree. So B6dhisattva rose to de¬ part; but a dear old dragon who dwelt in that cave was greatly distressed, and said, ‘ This cave is pure and excellent. Here you may accomplish the holy aim. Would that of your exceeding love you would not leave me/ So BSdhisattva, to appease the dragon’s grief, c left him his shadow/ and so de¬ parted. And long centuries after the Buddha had passed away from existence, his shadow still remained in the depth<sup id="fnref:p210-1"><a class="footnote-ref" href="#fn:p210-1">1</a></sup> of the mountain-cave. But Bodhisattva went south-westward till he came to the Bodhi Tree ; and beneath it he sat on a diamond throne, and there attained to Buddhahood.” But at this point in Philippa’s edifying discourse the gharry comes to a stand, and the ancient temple of the bo-tree is seen towering against the sky. The dignified and handsome face of a native gentleman looks in upon the travellers with a courteous greeting, and they are told, in excellent English, that they are “ all invited.” Alighting from their gharry, they perceive that some festivity is in progress, and that a far-spreading, gay-coloured canopy has been erected as a protection from the sun for the benefit of European visitors. At the time of our travellers’ visit the temple and the site of the bo-tree are still in the hands of Hindu mediants , a monastic college whose principal function (if report speak true) is the fleecing of Buddhist pilgrims. The chief mahant , it seems, has lately died ; and to-day his successor is being solemnly installed in his stead. Eating their tiffin in the shade of the canopy, the travel¬ lers became acquainted with an affable Bengali barrister who speaks English with more ease and fluency than most Englishmen have at their command. Perceiving that they are strangers to the place, he offers to show them the temple, and under his kindly guidance they valiantly brave the noonday sun and set forth on its exploration. It is a towering pyramidal pile, massive and straight-lined, reaching a height of 160 feet. It used to be considerably higher ; but the crowning Tcalas has been worn away by the weather, and presents but a deplorable vestige of its original graceful proportions. The temple in its present form is, among Indian temples, absolutely unique, being a copy (as the learned aver) of a mhara of nine storeys; and it was completed (as a Burmese inscription sets forth) A.D. 1299 by- Buddhists from Burmah. But this was only a restoration, and the temple still retains many of the features which dis¬ tinguished it in the beginning of the sixth century, when Amara the Brahman had rebuilded that ancient mhara of Asoka’s, which may have replaced a still earlier building dating from the times of the Enlightened himself. Since 1880 the building has been again restored at the cost of 80,000 rupees. Our travellers are not learned in architectural technicalities, but, as they gaze on the results of this last restoration, they find themselves instinctively and involun¬ tarily shuddering. How different now does the building look from that stately and richly decorated mhara that Hiuen Tsiang beheld, — a towering pile of “ blue tiles covered with chunam ” having many “ niches in the different storeys ” filled with “ golden figures.” With a regretful sigh they enter the temple, and are con¬ fronted, in its principal chamber, by a great gilded figure of the Buddha, sitting enthroned in the somewhat painful attitude of conventional meditation. He is adorned with a robe of state, various offerings are placed in his neighbour¬ hood, and over his head is suspended a votive umbrella. Other chambers there are, and other figures of Buddha ; but the whole interior of the building has a sadly modernised air, and the visitors soon wander out again into the sunshine, and begin to examine in detail the more interesting exterior features. Along the temple’s northern side runs a narrow platform of masonry raised to a height of 4 feet above the surface of the ground. It is 50 feet long, and is called, as the affable barrister remarks, Buddha’s Promenade. Here it was that “ the Blessed One,” the “ Storehouse of Virtue,” having obtained enlightenment and “realised the bliss of Nirvana,” spent seven whole days walking up and down in meditation, eastward and westward ; and at the points where he set his foot are sculptured ornaments of stone, commemorating those miraculous blossoms which sprang up under his footsteps. Passing along by the Promenade and coming round to the north side of the temple, the travellers attain at length to the site of the Enlightenment itself, “the steadfast spot chosen by all the Buddhas, the spot for the throwing down of the temple of sin,”1 the place of the Diamond Throne, overshadowed by that “monarch of the forests,” the vener¬ ated Tree of Wisdom. The present tree, alas! is but a puny descendant of the original pipal — an infantile, inadequate thing that is very disappointing to look upon. Erom its branches hangs a long strip of paper with strange characters written thereon. This is somebody's horoscope suspended here that the sacred¬ ness of the place may bring good fortune to him whose life it foreshadows. " I had hoped,” sighs Sebaste, “ that the real bo-tree might still be in existence. At least Ea-hien said that ‘in Central India the cold and heat are so equally tempered that trees will live in it for several thousand and even for ten thou¬ sand years!’” “Fa-hien was a credulous creature,” say Philippa. “If you wish to hear the true story of the Enlightenment, you should go to Hiuen Tsiang!” “ But I thought Hiuen Tsiang spoke of a Diamond Throne<sup id="fnref:p213-1"><a class="footnote-ref" href="#fn:p213-1">2</a></sup><sup id="fnref:p213-2"><a class="footnote-ref" href="#fn:p213-2">3</a></sup><sup id="fnref:p213-3"><a class="footnote-ref" href="#fn:p213-3">4</a></sup> miles, to the very limits of the Golden Wheel. Only, toward the end of the Age, "when the true law dies out and dis¬ appears, the earth and dust begin to cover over this spot/ so that the throne is no longer visible. This place is the centre of the world ; all the Buddhas who preceded Gautama sat on this Diamond Throne to obtain enlightenment, and so will all future Buddhas also. . " When the great earth arose, this throne also appeared/ and "when the great earth is shaken, this place alone is unmoved/ ” "" But, Philippa, have you nothing to tell us about the Tree of Wisdom itself ? It is easier to believe in than diamond thrones, and we have its descendant to look at while you are telling its history .”</p>
+<p>So Philippa tells many things of the ancient bodhi-tree, — how its leaves ""remained glistening and shining all the year round without change/' but used, when the Nirvanaday came round, to wither and fall on a sudden and then in a moment to revive; and how Asoka, in his unbelieving days, raised an army against the Tree, and cut through its roots and divided the trunk and chopped the branches small, and ordered a fire- worshipping Brahman to burn them there and then. Whereupon the Tree sprang up again in a night, and was never a whit the worse.</p>
+<p>Then there is that strange legend to tell of the branch that was sent by the converted and pious Asoka to the far-off land of Lanka, the same is Simhala and Ceylon. Por Asoka, the Euler of the World, collected much gold, and caused to be made thereof a vase "" nine cubits in circum¬ ference, five cubits in depth, . . . and, in the rim of the mouth, of the thickness of the trunk of a full-grown ele¬ phant” j1 and he filled it with scented soil. Then, having<sup id="fnref:p214-1"><a class="footnote-ref" href="#fn:p214-1">5</a></sup> caused the road from Pataliputra to the bo-tree “ to be swept and perfectly decorated/' he came with more than a thousand kings, and set the precious vase on a golden chair beside the Tree. And “ using vermilion in a golden pencil/' he there¬ with made a streak on the branch. And forthwith the bo-branch “ severed itself at the place where the streak was made ” and ec rested on the top of the vase.” And a hundred roots shot forth from its stem “like a network/' and de¬ scended into the fragrant soil till the branch was firmly planted, whereupon the great earth quaked, “ and, from the fruit and leaves of the bo-branch, brilliant rays of the six primitive colours issuing forth, illuminated the whole uni¬ verse.” Then the Euler of the World, the Delighter in Donations, intrusted the great bo-branch to the Princess Sanghamitta, his daughter, renowned and profoundly learned. He bestowed also eight vases of silver and eight vases of gold wherewith to water the same. And he caused it to be embarked in a vessel on the river Ganges together with Sanghamitta his daughter and her eleven attendant nuns. And “ departing out of his capital/' he preceded that vessel on its way, marching with all his army through the far-reaching Vinjha Wilderness. When they came to the shore of the ocean, Asoka-raja disembarked the great bo-branch, and made thereto with devotion an offering of all his empire. Then, having placed it with its attendants in the royal ship prepared for it, he “stood on the shore of the ocean with uplifted hands, and, gazing on the departing bo-branch, shed tears in the bitter¬ ness of his grief. In the agony of parting with the bo-branch, . . . weeping and lamenting in loud sobs/' he “ departed for his own capital/' But Sanghamitta, the pious Princess, came with a happy and prosperous voyage to Simhala, the Island of Gems. So the great bo-branch was planted at Anuradhapura, and to this day it is growing there, the most ancient tree that we wot of.' Such legends do the travellers recall as they linger in the noonday silence around the Bodhi Tree ; and more especially they remember the great scene of the far-famed Enlighten¬ ment itself. But that story hath been told us of late years in so poetic and idealised a form, that I hardly dare to rehearse it as it appears in the original legends. It is one thing to hear of spiritual conflict, of heroic virtue and triumphant holiness, and another to read in the Buddhist scriptures how Gautama “sat himself down in a cross-legged position, firm and immovable, as if welded with a hundred thunderbolts/5 and how Mara came against him mounted on his elephant named “ Girded with Mountains 55 that was 250 leagues in height, and with him a mighty host, and hurled at him great mountains that changed, as they reached his presence, into “bouquets of heavenly flowers/5 so that the mighty elephant “ Girded with Mountains 55 fell down on his knees in worship ; or how, when the “ Great Being/5 the “ asylum of mind and memory/5 had at length obtained enlightenment, “ the ten thousand world-systems 55 shouted for joy, and “ lotus- wreaths hung from the sky/5 while the great ocean became sweet down to its profoundest depths, and the rivers were stayed in their course. And already the business-like Philippa announces that it is time to be moving on. “ As we cannot see the Diamond Throne/5 says she, “ let us try to find that other seat of dignity, the Throne of the Seven Gems. It is not far from the bodhi-tree, and on it the Buddha sat * after he had arrived at complete Enlighten¬ ment/ Hiuen Tsiang speaks of it; but he adds to his account the pathetic remark, 4 From the time of the holy one till the present is so long that the gems have turned to stone/ ” Before leaving the bodhi-tree the travellers admire, placed in a niche of the temple wall just opposite the tree, a venerated image of the Buddha which gleams brightly in the sunlight by reason of the gold-leaf wherewith pious-minded pilgrims have adorned it. Then they wander vaguely about, seeking near the temple for the Throne of the Seven Gems, and reluctantly coming at length to the conclusion that from the time of Hiuen Tsiang to the present is so long that it has altogether disappeared. But they find, for their consolation, many interesting fragments of ancient Buddhist sculpture, including stone Buddhas innumerable, whereof many, as the barrister explains, have received the incongruous names of various Hindu gods. Most attractive of all are the remains of that sculptured rail of stone wherewith Asoka surrounded the vihara which he had builded. Fascinating indeed are the sculptures thereof, for they are the earliest specimens we have of the art in India, and show it as yet untouched by any foreign influence whatever. Very prominent therein is that ancient and mysterious worship of Trees and Serpents, the indigenous religion that Buddhism found and took to itself and assimilated. Having viewed the world from the temple’s roof, and having finally said farewell to the ancient pile and their courteous guide, the travellers betake them to the neigh¬ bouring “ College ” of the Mahants , where, in honour of the solemn occasion, a great feast is at present in progress. As they cross the outer court of the building they perceive that preparations are being made therein for the State -durbar which will here he held to-night by the new-made Chief Mahant. A great canopy has been erected, and beneath it several dark figures are at work, like the attendants at Siva’s wedding, “ spreading abroad the carpet of congratulation and arranging the banquet of bliss.” 1 Making their way to the crowded inner court, the visitors behold a wonderfully animated scene. The roofs of the surrounding buildings are crowded with oriental banqueters, and, as they enter, they are surrounded by a crowd of swarthy Mahants , who all wear the holy salmon-coloured robe of their order, but show faces which look by no means holy. Farther than the entrance of this inner court the travellers may not go ; and, when they ask to see the Chief Mahant, they are told that he has just begun to eat, and will go on eating till evening — an assertion which, it is to be hoped, need not be taken quite literally.</p>
+<p>Retiring from this festive scene, the travellers drive back to Gaya, and seek out that older part of the city where is the famous Temple of Yishnu Pad, the honoured shrine of the footprint of Yishnu, the lotus-eyed lord of the world. Even in a day devoted to Buddhist studies, a little Yaishnava sight-seeing is not very incongruous; for is not the Buddha recognised by Hinduism as the ninth avatar of Yishnu ?</p>
+<p>As they wander through the temple precincts, the visitors meet several sacred cows, who pass them softly by with a sanctimonious air ; and presently they come upon a strange scene which they will long hereafter remember. An old, white-haired man has come to perform, for the benefit of the souls of his ancestors, the solemn rite of sraddha . Specially acceptable to those venerated pitris is this offering when<sup id="fnref:p218-1"><a class="footnote-ref" href="#fn:p218-1">6</a></sup> duly made in the sacred city of Gaya. Long ago it was written in the hook of the illustrious Markandeya, “Flesh of the rhinoceros, . . . turmeric and soma juice, and a smddha performed at Gaya, without doubt yield the pitris endless satisfaction/5 This present hour, moreover, is likewise pro¬ pitious; for in that same book it is written, “Just as the time of the waning moon is dearer to the pitris than that of the waxing moon, so the afternoon pleases the pitris more than the forenoon/5 The old man has chosen in the temple court a place, according to the ordinance, that hath neither been looked at by dogs nor scorched with fire, and that hath not been “made hot with the words of enemies and wicked men.55 He has brought with him a number of little cakes of rice, which he places one by one on the pavement, sprinkling each as he sets it down with a few drops of water. A friend sits near him on the ground, holding a paper whereon are written the names of those ancestors who are to be nourished by these sacred “ morsels of the pitris, ” Over the ceremony presides a handsome, bright -eyed young Brahman, who, as each cake is sprinkled with the water, recites some mystic formula in a monotonous rhythmic chant. Very sacred is that duty which the aged worshipper is performing, and his beneficent pitris will reward his devotion by bestowing upon him “ long life, wisdom, wealth, knowledge,55 and “final eman¬ cipation from existence/5 Slowly, with touching earnestness and reverence, he goes on with the mysterious rite, too deeply absorbed to notice anything else; but the young Brahman turns on the travellers his mocking, merry, black eyes, that say more plainly than words could speak it, “Just look at the silly old fool ! 55 The Brahmans of Gaya, commonly called Gayawals, are notorious for their unbounded rapacity. Strictly do they enforce that ancient Brahmanic maxim, “Men of under¬ standing must give gifts to Brahmans ; whatever is most desired in the world, and whatever is prized at home, . .. must one who hopes for immortality give to a Brahman endowed with good qualities.” Many stories are told of the methods in use among the Gayawals for the fleecing of their hapless victims. Year by year to the sacred places of Gaya and its neighbourhood come pilgrims whose number is said to be between 100,000 and 200,000. The Gayawals meet the trains that bring them, and take the pilgrims in charge; and even if they be rich on their arrival, they are likely to depart in poverty and deeply involved in debt. Terrible is the scene enacted when a wealthy sinner has come, seeking in holy Gaya to rid himself of his guilt. Then do the Gaya¬ wals gather round him, and tie fast his trembling hands with a garland of sacred flowers. Nor will they loose him from that inviolable bond until, after many prayers and unavailing lamentations, he has vowed away his gold. With such things as these in their minds, the travellers are not disposed to give any smiling answer to the lustrous, quick, dark eyes that, from this present Gayawal’s face, so merrily appeal for their sympathy. Leaving the strange little group, they wander on through the temple precincts till they come to the door of that inmost shrine where Christians may not enter. Within is a depth of baffling darkness; but, as they strain their eyes to see, they at length discern, let into the chamber’s pavement, that sacred plate of silver which bears the print of Vishnu’s lotus-foot that has power to save its devotees from “the woes wrought by the fear of existence.” Seated on the pavement around it are the dimly seen figures of silent and motionless worshippers offering garlands of flowers, both fresh and sweet, to the mystic and holy footprint.</p>
+<p>As they return from the shrine on their way to the en¬ trance of the temple, the visitors perceive that the aged worshipper has finished his offering, and is now undergoing the concluding ceremony of having his scanty locks shaved from his head, while around him sit two or three of the temple Brahmans reciting with imperturbable countenances<sup id="fnref:p221-1"><a class="footnote-ref" href="#fn:p221-1">7</a></sup></p>
+<p><em>Scan pages 206–221 of the <a href="https://archive.org/details/AmongTheGods">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p210-1">
+<p>See 4 Buddliist Records of the Western World,’ by Samuel Beal, B.A.&#160;<a class="footnote-backref" href="#fnref:p210-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-1">
+<p>under the bo-tree, and I don’t see one here.”&#160;<a class="footnote-backref" href="#fnref:p213-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-2">
+<p>No, you can’t exactly see it, but it is there all right, and it reaches down for I don’t know how many thousands of&#160;<a class="footnote-backref" href="#fnref:p213-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p213-3">
+<p>From ‘ Buddhist Birth Stories,’ translated by T. W. Bhys Davids.&#160;<a class="footnote-backref" href="#fnref:p213-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p214-1">
+<p>From the * Mahavansa.’&#160;<a class="footnote-backref" href="#fnref:p214-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p218-1">
+<p>Sheeve Pouran, Halted.&#160;<a class="footnote-backref" href="#fnref:p218-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p221-1">
+<p>sacred mantras of the Vedas.”&#160;<a class="footnote-backref" href="#fnref:p221-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. CHAPTER XI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. CHAPTER XI
+</div>
+</div>
+</a>
+<a href="chapter-xiii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. CHAPTER XIII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. CHAPTER XIII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

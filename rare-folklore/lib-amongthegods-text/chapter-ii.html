@@ -1,0 +1,566 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-amongthegods-text/chapter-ii.html">
+<link rel="prev" href="chapter-i.html">
+<link rel="next" href="chapter-iii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. CHAPTER II - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-chapter-ii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Among the gods (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMONG THE GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-ii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-chapter-ii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 CHAPTER II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-chapter-ii" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 CHAPTER II
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-chapter-ii">Chapter 2: CHAPTER II<a class="headerlink" href="#chapter-2-chapter-ii" title="Permanent link">&para;</a></h1>
+<h2 id="21-chapter-ii">2.1 CHAPTER II<a class="headerlink" href="#21-chapter-ii" title="Permanent link">&para;</a></h2>
+<p>CHAPTER II.</p>
+<p>KANDY AND NUWAEA ELIYA. The journey from Colombo to Kandy is seventy-five miles long, and a wonderful journey it is. The railway is an engineering achievement such as is exhilarating for human creatures to contemplate, impressing upon 'their minds what very clever creatures they are. Kandy is about 1700 feet above the sea-level, and the scenes passed through in rising to that altitude form a succession of the most marvellous pictures, for northern eyes to look upon, that northern minds could imagine or desire. The first part of the way, following the course of the Kelani-Ganga, lies through forests of tropical trees broken by verdant expanses of padi (padi, be it observed, stands to rice in the relation of sheep to mutton) — lake-like glades of soft, vivid green, bordered by exquisite groups of palms that stand out from the deep forest beyond in ever-varying combinations of light and shade and majesty of graceful form. The coco -nut palms predominate, but here and there is a group of slender areca palms, their straight white stems contrasting with the background of luxuriant foliage; and then there is the darker green of the bread-fruit trees, and the brilliant colours of flowering trees innumerable. The moist and low-lying plains are left behind at length; the native cottages, thatched with palm-leaves, appear no more; bananas and coco-palms become less frequent; high into the sunlit air tower the rocky peaks of mountains rising from depths of pathless jungle into the shadowy recesses whereof even the glowing southern sunshine can never penetrate, and wherein prowl unseen cheetahs and elephants, and milk-white monkeys have their home, and lizards four feet long. There is a majestic mystery about these jungle-f orests, a wild beauty and exuberance of teeming life, a mazy and unintelligible intricacy, not to be described in words. The giant forest-trees rise in stately grandeur, and spread them¬ selves abroad, glorying in the mighty glow of the tropical sunshine; but beneath their venerable branches lie un¬ fathomable depths of undergrowth, tangled and massed together in formless wealth of verdure, and covered with brightly blossoming creepers. So weirdly beautiful is the scene, that one is tempted to fancy it belongs not at all to the present world, but to some allegoric land wherein all earthly things are ideally reflected. It is almost as though one were to look into some profoundly subtle mind, and to see the mighty thoughts therein, rooted deep in living ground, 'spsegpng themselves abroad and rejoicing in the light, and beneath them wild masses of formless, exuberant feeling, and wayward fancies lightly flinging here and there bright veils of rainbow colours, and to see all these instinct with one strong, unifying stream of life welling up with deathless energy from an unseen source, whither consciousness may not penetrate, and which Only faith can reach. “ My dear,” says Philippa, “ we are higher than we were, but not quite up in the clouds yet ! You had better dismiss your misty imaginings, and help me to capture this firefly, that we may investigate him by daylight.”</p>
+<p>The travellers have arrived, long after sunset, at their destination, and are wandering by moonlight beside the' lake of Kandy. Great clumps of bamboo shoot high above their heads, spreading abroad their gigantic, feathery leaves; before them lies the gleaming lake, and all around them float countless fireflies, filling the shadowy spaces with twinkling stars of light. The air is soft and fragrant, and full of a multitude of sounds, — low chirpings and croakings and whisperings innumerable, telling of a wealth of num¬ berless life unknown in the temperate zones.</p>
+<p>Night in the tropics is a marvel of loveliness ; but morn¬ ing is lovelier still, and our travellers awake on the fol¬ lowing day to gaze on a scene of unsuspected beauty which, every morning of their stay at Kandy, will be a fresh surprise of unimaginable, incredible delight. There used to be a swamp at Kandy, but the last of the Kandyan Rajas, in the beginning of the century, converted it into a lake with a little island therein crowded with tropical trees. Closely shutting in this lovely sheet of water, rise high hills covered to their very summits with the most exquisite foliage in bewildering variety of form and colour. Graceful coco-palms stand out in delicate loveliness against the cloudless sky, broad-leaved trees laden with strange fruits or flowers crowd around them, luxuriant bananas hang out their curving leaves, trailing creepers wrap themselves round the lesser trees and bushes in deep folds of living green, and on all sides bloom gorgeous flowers in wonderful pro¬ fusion. One has but to wander forth and gather wild, wayside flowers to obtain in a few minutes a glowing bouquet of hothouse blooms, and many others such as English hot¬ houses never dreamed of. Just overhead hang the great, snow-white bells of the datura; trailing Ceylon “sun¬ flowers” cover the undergrowth with brilliant masses of gold; the rich orange of the lantana blossoms is scattered thickly over their soft green foliage; the crimson shoeflowers bloom forth from their darker leaves; flowering creepers clothe the banks with purple ; and hundreds of lesser blossoms show like burning gems in the luxuriant wayside grass. Never again in all their journey will our travellers see such flowers. It is the combination of all this softer loveliness with the grandeur of mountain scenery which gives to Kandyan landscapes their magic and inexplicable charm. One after¬ noon’s drive, wherein the travellers make, by the upper road, the circuit of the lake, they will always remember as an expedition made through some enchanted country or perhaps in Elfland itself. The heat of the day is over, and the reddening sunbeams slant softly across the sum¬ mits of the hills, flooding the rich scene with a glow of golden splendour. Far into the clear air rise the stately heights; all around throngs a wealth of flowers, and sun-flecked foliage stirred by the fragrant evening breeze ; and far below lies the lake, shining with that ethereal and rosy brightness which belongs of right to lakes when the hour of sunset is near. .Fair and peaceful seem those radiant waters; yet would any native tell you that beneath their glancing ripples they hide a fearful mystery. Below that sunlit surface, far down in the shadowy depths of the lake, lies a gold-mine. No human hands may reach it, no human eyes may search therein for gold. The dim recesses of that far-off mine are ringing with the tools of demon workmen, — an awful company who haunt the lake and dwell therein at home. And year by year at this present time they seize upon some human victim — some heedless one bathing in the bright waters or launching a boat thereon — and they drag him down to the depths below and gloat upon his drowning struggles. Every year have they done so, and the season is come round again ; soon must one be drowned, but who it shall be none yet can tell. By way of improving their minds, the travellers seize an early opportunity of visiting a neighbouring tea-estate and manufactory; and here should follow an elaborate account of tea-estates in general, an historical review of the circum¬ stances which led in Ceylon to the supplanting of coffee by tea, an economic dissertation setting forth the quantity of tea produced and the amount of labour required, with a minute investigation into the condition and prospects of the coolies employed in tea-growing, and the manner in which they and their families are housed and fed. Also there should be given an exact account of the processes through which the tea must pass, —r of the picking and drying and rolling and fermenting and firing and sifting, and so forth, with many other matters of the utmost interest. But we will omit that part. Let us consider the tea-estate as having been thoroughly investigated, and join our friends in their subsequent wander¬ ings through that more poetic region, the great Gardens of Peradeniya, the “ Place of Guavas.” They extend over nearly 150 acres, and are encircled on three sides by the Mahaweli Ganga, the largest river in Ceylon. Guarding the entrance stands a majestic company of india-rubber trees. planted in 1833, huge forest giants, with great snake-like roots that twist and coil in mazy folds far over the surface of the ground. And beyond lies a scene fairer than ideal dreams of what Eden may have been. Dora’s drawings of the foliage of Paradise are poor and mean compared with this. Wide expanses of undulating, soft green lawns alter¬ nate with groves of palms and spice-trees, where mighty creepers climb and wreathe themselves to the very tops of the tall trees, clothing them with broad green leaves and blooms of gorgeous colour. Down amongst the grass grows an abundance of the little “sensitive plant,” whereof the tiny acacia-like leaves at the lightest touch suddenly shut themselves up and drop close to the stem, so that the whole plant seems to have withered in a moment. The travellers, who have seen in London one precious little specimen thereof nursed and guarded with the utmost care, smile a little when the native superintendent of the Gardens complains that this is a very bad weed and most difficult to get rid of. Having sufficiently tormented the poor little leaves, they turn away to admire the grander things which on all sides claim their attention. There are coco-palms and date-palms and areca-nuts ; jaggeries and katu-kituls ; the royal palm from Cuba, the sago-palm and the durian ; fan-palms and palmyras; cinnamon and allspice and cloves; screwpines and Egyptian doum palms; white -blossomed Indian cork-trees ; fern-trees and climbing ferns ; aroids and groundorchids; and climbing palms that grapple with the tallest trees. There is the upas-tree from Java with its deadly juice wherewith arrows are poisoned ; and cacao-trees from the fruit whereof cocoa and chocolate are made; lignumvitse, and jak-trees, and calabashes ; the fan-shaped traveller’s tree, hoarding its copious supply of water for thirsty wanderers; red cedars, and candle -trees, and vegetable ivory; mangosteens, and mangos, and alligator pears; and nutmegs with their dark -brown fruit embedded in scarlet mace. There is the double coco-nut, which puts forth but one leaf in the year and lives for forty years before its stem begins to appear, and yet will reach at length a height of 100 feet, and produce nuts that take ten years to ripen; and there are beautiful Alexandra palms, and the gigantic talipot that grows upward for forty or fifty years, and then, from the stupendous height of its far-off crown of leaves, sends forth one majestic flower said to measure 40 feet in height, — a pyramidal, snow-white bloom like a gigantic spireablossom of the richest luxuriance ; but as the huge clusters of fruit grow ripe, the vast tree withers and dies.</p>
+<p>The river-bank is crowded with fantastic growth — sandal¬ wood trees, and great tufts of feathery bamboos, including the . “ giant bamboo ” of Burmah, whose culms, shooting upward at the rate of a foot in twenty-four hours, reach a length of nearly 100 feet, spreading forth on all sides thick fronds of dark-green foliage that the mighty sunbeams may not penetrate.</p>
+<p>But no enumeration of details can give the faintest idea of . the loveliness of these magic scenes, and a sorry failure is theirs who try to copy the stately forms of Nature in mean and sordid heaps of heavy, piled-up words ! More¬ over, some there are whose restless minds cannot long remain satisfied with even the refined society of trees the most dis¬ tinguished ; and it is time that we should seek in the native town interests of a more human kind. The crowds that haunt the bazaars of Kandy are as varied as those of Colombo* There are the grave-faced Tamils, and the Singhalese with their tortoise-shell combs ; an increased number of Muhammadan Moormen, the descendants of Arab traders ; and many “ Burgher ” folk who trace their descent from the Dutch and the Portuguese. And everywhere in twos and threes walk the picturesque figures of dignified Buddhist monks. The head is shaven, and the right arm and shoulder are bare, but the rest of the figure is covered, down to the feet, with the flowing folds of the sacred yellow robe. Some of these robes are of silk, the fine soft texture thereof enhancing the beauty of the dull, rich, golden colour. In his right hand the devotee carries his begging-bowl, wherein he collects fragments of food for his daily meal, and in his left hand a palm-leaf fan to guard his mouth from flies, lest he should headlessly cause the death of the least of living things. These monks have their abode in the famous Buddhist temple near the lake. It is known as the Dalada-maligava Temple, and therein is enshrined that venerable tooth which of old the Buddha himself, “ in order to disseminate the true doctrine/’ 1 left to be preserved in this country ; — that relic of miraculous properties which is “ firm as a diamond, inde¬ structible through ages/’ ever “ scattering its light like the stars or the moon in the sky,” shining in the night of dark¬ ness “ brilliant as the sun ” himself. To the temple our travellers repair after sunset on the night of the full-moon feast ; and as they walk thither beside the gleaming waters of the lake, their thoughts elude the grasp of the Present, and wander away backward for nearly fifteen centuries, picturing that ancient worship of the Tooth which Pa-hien the Chinese pilgrim saw, and described so<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">1</a></sup> well. “In the middle of the third month”1 the solemn feast was held ; and, ten days before, there moved through the streets of the capital a great elephant with gorgeous trappings bearing on his back one “dressed in royal robes,” who loudly proclaimed the same, beating a great drum as he went, “ Bodhisattva,” he cried (for such was the title of the future Buddha), — “Bodhisattva during three Asmichyeya- Jcaljoas 2 manifested his activity, and did not spare his own life. He gave up kingdom, city, wife, and son ; he plucked out his eyes and gave them to another ; ... he cut off his head and gave it as an alms; he gave his body to feed a starving tigress ; he grudged not his marrow and brains. .. Behold ! ten days after this Buddha’s tooth will be brought So all the people arose, and made the roads smooth, and adorned them with gorgeous hangings, amassing merit for themselves. Then, “on both sides of the road,” the king placed wondrous effigies of those 500 different forms wherein the Bodhisattva has appeared. And when the Tooth was at length brought forth and carried in high procession along the middle of the way, then all the people went forth with great store of flowers and incense, bringing it on its way with eager devotion and the offerings of zealous worship. Arrived at the temple, the travellers find its entrance guarded by two pompous but not ungracious elephants of stone, carved in relief one on each side of the gateway. Above them stand two great brazen lamps presented by a former governor of Ceylon, who, if he thereby enlightened the Buddhists, must have somewhat bewildered his fellow-<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">2</a></sup><sup id="fnref:p41-2"><a class="footnote-ref" href="#fn:p41-2">3</a></sup> Christians, of whom there are many in Kandy. Passing the carven figures of two “ door-keepers,” the - travellers cross an outer court, and begin the ascent of a flight of steps leading up to the verandah of the temple itself. Overhead they hear a loud voice holding forth with the utmost vehemence, and looking up they behold the extraordinary figure of a Buddhist devotee, who, with wild gesticulations, is haranguing the world in general. He has gone mad, and is addressing, in flowing Singhalese, a large phantom-audience visible only to himself. The visitors now pass some white-robed Buddhist nuns, .and then make their way to the octagonal tower which, with its pillared balcony and pointed roof, is the most picturesque feature of the temple buildings. Herein is an oriental library of Buddhist scriptures, a quaint treasurehouse of ancient lore, like some scholar’s wistful dream. The books are mostly written in PeLU on narrow strips of the talipot palm-leaf. The pen is a little iron stylus, with the sharp point whereof the letters are cut into the surface of the prepared palm-leaf, as demonstrated to the travellers by one of the yellow-robed devotees, who, resting the pen on the thumb of his left hand, slowly inscribes for their benefit a sentence in Singhalese. The leaves, when the manuscript is completed, are fastened together, and pro¬ tected by narrow boards, or plates of metal. Many of these coverings are of silver or silver-gilt, adorned with exquisitely delicate chasings, and with rubies and emeralds set therein While the visitors, surrounded by the stately figures of the devotees, are admiring these beautiful works of art, a strange thing happens. Suddenly and silently, whence they know not, appears in their midst an elderly Buddhist monk whom the others regard with the utmost reverence. His mysterious entrance makes him seem like some long-robed apparition of gracious countenance; but he is in reality the chief and holiest of all the Kandyan Buddhists. In answer to the astonished questions of the visitors, they are shown an unsuspected trap-door by which this illus¬ trious devotee has arisen through the floor of the library. Beneath is a narrow stair leading down to the room wherein he spends the greater part of his life. He greets the Father with courteous kindliness, but, being too holy to touch a lady's hand, gently refuses to take any notice of his daughters. It seems that, having heard that the travellers have come all the way from England to visit the temple, he desires to show them some treasures of the library which visitors are not generally privileged to see. One of these is a dainty little volume containing some part of the Buddhist scriptures. It is of the same long, narrow shape as the other books, but is written, not on palm-leaves, but on thin plates of gold. Another treasured possession is a leaf from the sacred bodhi-tree of Anuradhapura, mounted in silver and presented to the temple by a distinguished Englishman, — a graceful and poetic tribute to the Buddha's memory. Unfortunately there are performances of exquisite grace and poetic merit which do an altogether astonishing amount of harm. The illustrious Poet who made this beautiful offering is openly claimed by the Buddhists as a convert from Christianity, and it would be hard to estimate the injury to the Christian cause arising from this one act of refined and delicate compliment. Leaving the Library, the travellers descend to the interior of the temple itself, and find it crowded with worshippers, and ringing with the deafening minstrelsy of conches and tom-toms. Here and there stand flower-sellers, from whom the worshippers huy baskets of the beautiful “ templeflowers” — white, yellow -centred blossoms with a strong and delicious fragrance. These are reverently poured out before the images of the Buddha, and especially before the famous tooth- relic for the reception whereof this temple was builded. Buddha would doubtless have disapproved, since in his Godless scheme of philosophy is no room for worship of any kind; but the instinct of sacrificial devo¬ tion, it seems, is too fundamental a part of human nature to be got rid of so easily, and apparently Buddhism is, to the generality of unlearned Buddhists, neither more nor less than an atheistic idolatry. There is nothing to worship but relics and images, the Buddha himself having long ago passed away “ with that kind of passing away in which no root remains.” 1 “ If the Buddha,” said King Milinda of old, “ be escaped from all existence, then * , . any act done to him . .. becomes empty and vain. This is a dilemma which has two horns.” Yerily it hath, and not all the Venerable Nagasenas in the world have been able, from that day till now, to “tear asunder that net of heresy,” to “make in that jungle an open space,” or to show how Buddhist worshippers can consistently suppose that “Blessed One” of theirs to heed their offerings or hear their cry from the depths of voiceless, unconscious Nirvana, his heaven of non-existence. “When I have passed away,” said the “Blessed One” as death drew near, “think not that the Buddha has left<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">4</a></sup> you;” but he added, in interpretation of that saying, only this, “Ye have my words!3' He himself is gone whence he shall not return, and has left his followers comfortless,1 save only for that one stern counsel, “Be ye lamps unto yourselves. Be ye a refuge to yourselves. . . . Look not for refuge to any one besides yourselves”2 All of which considerations let us commend to the notice of such as feel attracted by the lordly dogmas of “ Esoteric Buddhism,” and Theosophy falsely so called ! Meanwhile the crowd of worshippers in the temple pre¬ sents, in the flickering lamplight, a strange and animated picture. It is impressive to see the devotion wherewith those who have made their fragrant offering humbly pros¬ trate themselves before the beautiful objects of worship. The most charming of these are some sacred bodhi- trees delicately carved in silver and gold, each with its little Buddha sitting under it in the conventional attitude of medi¬ tation. The visitors are also shown an image of Buddha, cut out of a single crystal, which, when a light is placed behind it, shines with a dazzling brightness, — and they are told of another, carved from a single emerald, which they are not permitted to see. Finally, they make their way toward that most holy chamber where, enclosed in successive shrines of jewelled<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">5</a></sup> gold, is treasured the sacred tusk, half an inch thick and an inch and a quarter long, said once to have adorned the jaw of the great Lord Buddha himself. A checkered history it has had since then. Concealed in the hair of the pious Princess of Kalinga, it arrived in Ceylon at the beginning of the third century of our era. Captured in 1315 by the Malabars, and borne away to India, and thence recovered, it eventually fell into the hands of a Portuguese Archbishop of Goa, who in 1560 pounded the same in a mortar and burned the dust thereof. From all of which vicissitudes it miracu¬ lously recovered itself, to repose at length in the peaceful splendour of its illustrious Kandyan home. The narrow steps leading up to its abode are blocked with an eager crowd of worshippers, who, having reached an ante¬ room separated by two curtains from the inner chamber of the relic, are allowed to go no further, but must surrender their offerings to one of the yellow-robed community, who pours them out before the shrine. The English visitors, through the kindness of the Apparition of the Library, are admitted by another staircase into the immediate presence of the relic. Here is an altar covered with fragrant temple flowers, and behind it a glass screen, and behind that the splendid shrine of gilded silver which incloses six other shrines of gold placed one within another, and adorned with emeralds, pearls, and rubies innumerable. And within the smallest and last is laid up the bit of ivory for which are poured forth day by day the reverence and devotion of count¬ less earnest worshippers. Other costly shrines .there are whereof one contains a hair from Buddha's head. While the travellers are regarding the beautiful display of precious metals and fine workmanship, and watching the constant accession of fresh floral offerings from the crowded ante-room, some privileged worshippers of evident distinction are solemnly ushered into the dim and silent chamber. The party consists of a native gentleman of rank, his sister, his wife, and his little son in the arms of a servant. The two ladies, who are young and handsome, are dressed in rich robes of white; splendid jewels surround their gentle, bronze-hued faces, and their glossy black hair is adorned with twisted pearls. Having presented their offerings of flowers, they prostrate themselves before the shrine with the utmost grace, and a rapt devotion that is touching to behold. Their awestruck faces and earnest, lustrous eyes are the most beautiful things to be seen to-night in all the crowded temple.</p>
+<p>Before leaving Kandy our travellers duly visit various other objects of interest. There is the dagoba near the temple, — a solid dome of masonry said to cover treasures buried of old in the ground; and there is the thriving Buddhist school ; and close beside it, planted on a mound of state, grows a venerable pipal or “ bodhi tree ” 1 with massive trunk and luxuriant foliage of broad, heart-shaped leaves, whereof each one terminates in a long, thread-like acumen. These leaves are joined to their stalks in such a manner as to cause them, at the least breath of air, to quiver with restless motion, reminding our travellers of that faint-hearted monarch of antiquity, the great King Hari-scandra, who “ being terrified, suddenly trembled exceedingly like the leaf of the pipal-tree.” 2 This Kandyan bodhi-tree is greatly revered, and for every branch of it that falls *to the ground a funeral ceremony is solemnly performed. The fallen bough<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">6</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">7</a></sup> is wrapped in a cloth and cremated, and the ashes thereof are buried. There is, moreover, to be seen the Audience Hall of the ancient Kandyar^Kings, adorned with pillars of carven teakwood. It is part of the palace builded about the year 1600 by Wimala Dharma. S. Paul’s Church is at so little distance from the Buddhist temple that the worshippers at the daily Services can hear the din of the temple tom-toms. Its congregations are large and devout, and the Church-work is carried on with vigour and success. The mission-work assumes to a great extent an educational form. The Industrial School for boys is a very useful factor in this kind of enterprise. It contains 1 forty-six boys, all of whom are Christians, with the exception of five who are to be baptised on Christmas Eve. One of these five once wore the yellow robe of a Buddhist devotee; apd the story of his escape from the temple in a servant’s dress, and his presenting himself for Christian instruction, is a romantic episode in native life. There are also vernacular and English schools wherein over 100 pupils are educated. Moreover, the Church Missionary Society has in Kandy a girls’ boarding-school, and a College which, since 1878, has been affiliated to the University of Calcutta. Nor must we forget to mention another most useful Church-school for very poor children, conducted with expenditure of much labour and some money by a Burgher lady and her seven daughters, whose noble devotion to Christian work is stimulating to behold, and whose constant kindness .to our travellers during their stay in Kandy is an instance of Christian charity of the wannest and most delightful kind. S. Stephen’s Church is served by a Tamil Clergyman<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">8</a></sup> (&lt;£ rather Barnabas ”) who has a congregation - of 200 Tamil Christians, all of whom have been baptised in S. Stephen’s, where all the Services are in Tamil. It would be unnatural to dismiss the subject of Kandyan Christianity without connecting therewith the well -loved name of Archdeacon Matthew. His grave is in the Chris¬ tian cemetery at Kandy ; and if any one desire to know what it is like to leave a loving memory behind, he should men¬ tion that name to any Kandyan Churchman he pleases, and watch the expression of the countenance he is addressing. At length the travellers set forth on their, upward journey to cold Nuwara Eliya, more than 6000 feet above the sea. As far as Nanuoya, the elevation whereof is over 5000 feet, they travel by railway, passing through scenery still wilder and more grand than that below Kandy. The jungle-forests grow darker and more northern in character, tea-plantations abound on the bare hill-slopes, while the rocky mountains grow ever bolder and more fantastic, until Adam’s Peak appears, rising in sheer and isolated grandeur to its height of 7352 feet above the sea-leveL Gazing at that steep and terrible mountain - crag, our friends recall strange Buddhist legends which in the course of many centuries have gathered thickly round it, — old tales of how the Kakkhasa demons brought sickness and fever on this land of Lanka, and how the “ divine sage ” Kakusandha journeyed hither through the air with 40,000 of his disciples, and, perching on the top of Devakuta (the same is Adam’s Peak), subdued by his power the raging fever throughout the Island of Gems ; stories, too, of Konagamana, of eminent wisdom, and other worthies beside, whose deeds were told long centuries ago by that incomparable Thera, the wise Mahinda, who in the hearing of thousands “ poured out the sweet draught of his discourse.5’ 1 And even now the learned may read them in that fifteenth chapter of the e Mahavansa/ ef composed equally for the delight and affliction of righteous men.” At length Nanuoya is reached, and there follows a five -miles’ walk to Xu war a Eliya through cool mountainbreezes (such as seem unnatural so near the equator), blow¬ ing over dark rhododendron forests that cover the mountain-slopes. For rhododendrons are great forest-trees in these regions, and often reach a height of no less than 70 feet. So unfamiliar are the scenery and the vegetation that one may well believe that pious Chinese pilgrim who journeyed in Ceylon in the seventh century, and tells how in these regions are “ high crags and deep valleys, . . . haunted by spirits that come and go;</p>
+<p>” 2 and scarcely would our friends be surprised were they to meet (as that pilgrim did in an island to the south of Ceylon) those men with the beaks of birds who live on the fruit of the coco-palm. But we must hasten upward to Nuwara Eliya’s grassy plain, whence rise the lordly mountain summits in the dis¬ guise of wooded hills. Of our travellers’ stay in this lofty region and all their expediences there, we will record but one expedition — that made to the summit of Pidurutalagala (called Pedro by Europeans), the highest mountain in Ceylon, boasting an altitude of 8295 feet above th&amp; sea. The walk to the top is about five miles long, and is achieved by our friends<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">9</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">10</a></sup> before breakfast on a fresh and sunlit morning long to be remembered. Soon after sunrise they start, while the hoar¬ frost is still glistening on the lawn and on the full-blown arum-lilies that fill the air with fragrance. Of the wonderful view which they hope to gain from the summit not a glimpse is visible on the way, fpr the narrow footpath is hemmed in by thick forests of rhododendrons, — a solid dark-green fence, broken only now and then by the blossoms of glowing crimson. But at length the topmost cairn is reached, and there lies spread out before them a yast, limitless prospect of such wild grandeur, such majestic beauty, as the eye of man may seldom look upon. Just be¬ side them, 2000 feet below, lies the green plain of Nuwara Eliya, a smooth-lawned valley nestled high up among the giant mountain-stops, its small lake, with smooth azure sur¬ face, gleaming softly in the radiant morning sunlight. On all sides rise the mighty mountains — some softly rounded and muffled deep in dark-green forests, others towering far off in rocky majesty, their solid masses transfigured and etherealised by wondrous rainbow hues — bright veils of purple sheen and floating haze of gold, and soft - blue slanting shadow. Twenty -three miles, away to the south¬ west, towering above the nearer One Tree Hill, stands Adam’s Peak, cutting the delicate sky with sharp edges of shelving rock. Southward, fourteen miles away, rises Kirigalpotta to its height of 7832 feet; south-eastward Namunakulakanda, at a distance of twenty -four miles, rears up his kingly head. Numberless other heights there are with strange, outlandish names ; — a princely company clad in majestic light, lifting themselves up from shadowy depths of the jungle - forest that, one vast and billowy sea, rolls on in darkly disordered waves away and away toward the mysterious blue of dim and infinite distance. Only on the eastern horizon, seventy-five long miles away, lies one radiant thread of light — the Indian Ocean’s bound¬ less plain. Such is the view. It may be right to add that a cloud is resting on Pedro’s summit, so that of all this extended prospect our friends see absolutely nothing. Soon they must bid farewell to Nuwara Eliya ; for Christ¬ mas Day is close at hand, and they have set their hearts on spending it at “Nazareth,” one of the most interesting Mis¬ sion stations in all the South of India. On their way down to Colombo they spend a delightful Sunday in Kandy, and take this opportunity to attend one of the Tamil Services in S. Stephen’s Church. After the Lesson (read by a member of the congregation) Father Barnabas moves down from the Chancel to the Font, and there follows the Baptism of a Tamil convert, — a lad of sixteen who has had to give up parents and home and all worldly prospects for the sake of this good confession. According to a Church custom among the Tamils, a freshly-plucked rose is laid on the surface of the water. Otherwise the Service is exactly the same as our own, and the travellers find no difficulty in following with their Eng¬ lish prayer-books. The worshippers, who, like their Priest, are all barefoot — for to enter a church wearing shoes would be the grossest irreverence — are attentive and devout; and the, singing is most hearty. The Service ends with a sermon from Father Barnabas, delivered with so much eloquence and such sweetness of gentle dignity that the travellers seem to themselves to understand every word. • After the Service they are most kindly welcomed by Father Barnabas, who speaks excellent English, and' by his wife and sons, who, understanding no European tongue, converse in the universal language of friendly smiles and pressings of hands and other signs of kindness. Mrs Bar¬ nabas, to do honour to the visitors, has donned her festal Tamil robe of soft, rich, apricot - coloured silk, the colour whereof well becomes her bronze complexion, and is relieved by a veil of snow-white muslin wound about the head. The beautiful wedding-necklace of gold is conspicuous, and she weareth ear-rings and anklets, and toe -rings very many. The travellers ask to be allowed to congratulate the newly baptised; but he is shy and silent, and soon shrinks away into the background, while Eather Barnabas tells them many things of Nazareth, where he himself was educated, and of his interesting work here in Kandy. This little scene is almost our travellers’ last impression of Ceylon, Next Friday is Christmas Day, and on the Wednesday afternoon they embark at Colombo for Tuticorin on a certain small steamship, Amra by name, whose vocation in life is to carry loads of Tamil coolies from Southern India to Ceylon, and back again when they have made their modest fortunes on the tea-estates of the island. On the present occasion 400 coolies are returning to Tuticorin; but the English travellers see little of them, being fenced in with a canvas screen on the little quarter-deck. Too soon the faery mountains of Ceylon fade away in the distance, and the steamer is alone in a tumbling sea. Going below is out of the question, and, mattresses being brought on deck, our friends go into a kind of hospital ward instead. Nominally reclining, they are in fact standing on their feet and heads alternately ; while overhead (or feet, as the case may be) the blessed stars dance reels the long night through. It is as when the gods and demons churned the ocean long ago, with Mandar the King of mountains for a churn and the serpent Vasuki for a rope; when “the roaring of the ocean, whilst violently agitated with the whirling of the mountain Mandar, was like the bellowing of a mighty cloud/' 1 Good night, dear friends, good night !​<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">11</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0038.jpg" alt="Page 38 of the scan: a picture, a plate or a page with little text." loading="lazy" width="510" height="691">
+<figcaption><strong>Scan page 38.</strong> Page 38 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0039.jpg" alt="Page 39 of the scan: a picture, a plate or a page with little text." loading="lazy" width="93" height="93">
+<figcaption><strong>Scan page 39.</strong> Page 39 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0042.jpg" alt="Page 42 of the scan: a picture, a plate or a page with little text." loading="lazy" width="563" height="774">
+<figcaption><strong>Scan page 42.</strong> Page 42 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0043.jpg" alt="Page 43 of the scan: a picture, a plate or a page with little text." loading="lazy" width="94" height="94">
+<figcaption><strong>Scan page 43.</strong> Page 43 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 31–56 of the <a href="https://archive.org/details/AmongTheGods">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p40-1">
+<p>From the travels of Hiuen Tsiang, translated from the Chinese by Samuel Beal, B.A.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>See £ Fa-hien’s Travels/ translated by James Legge, M.A., LL.D.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-2">
+<p>A fabulous number of years, hardly to be expressed in figures.&#160;<a class="footnote-backref" href="#fnref:p41-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>From * The Questions of King Milinda/ translated from the P&amp;li by T. W. Rhys Davids. Sacred Books of the East.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>It hath, been written, by no casual or superficial observer, but by one of the greatest authorities on the Buddhism of Ceylon : “ It is, I fancy, con¬ sidered a mark [Skt.] of culture in England to say that Buddhism is very like Christianity, if not almost as good ; . , , Buddhism is not like Christianity either in theory or practice. In theory if like Christianity at all, it is like Christianity without a Creator, without an Atoner, without a Sanctifier ; in practice it is a thin veil of flower-offering and rice-giving over a very real and degraded superstition of astrology and devil-worship.”</p>
+<p>From ‘The Book of the Great Decease/ translated from the P&amp;li by T. W. Rhys Davids. Sacred Books of the East.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Ficus religiosa.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>From the ‘Markandeya Purdna,’ translated by F. E. Pargiter, C,S.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>December 1891.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>See the ‘ Mahavansa, * translated from the original P&amp;li by George Tumour, C.O.S.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>From the travels of Hiuen Tsiang, translated from the Chinese by Samuel * Beal, B.A.&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>See the episode from the c Mahabharata,’ translated by Wilkins, quoted by Poley on the “ Devimahatmyam. ”&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-i.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. CHAPTER I">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. CHAPTER I
+</div>
+</div>
+</a>
+<a href="chapter-iii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. CHAPTER III">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. CHAPTER III
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

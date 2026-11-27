@@ -1,0 +1,541 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-amongthegods-text/chapter-i.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="chapter-ii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. CHAPTER I - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-chapter-i" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Among the gods (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMONG THE GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chapter-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 CHAPTER I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-chapter-i" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 CHAPTER I
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-chapter-i">Chapter 1: CHAPTER I<a class="headerlink" href="#chapter-1-chapter-i" title="Permanent link">&para;</a></h1>
+<h2 id="11-chapter-i">1.1 CHAPTER I<a class="headerlink" href="#11-chapter-i" title="Permanent link">&para;</a></h2>
+<p>CHAPTER I.</p>
+<p>FEOM LONDON TO THE ISLE OF GEMS. It is a cold and melancholy November morning in the year 1891. London never was smokier or smuttier in all its dingy life. A drizzling rain comes down unceasingly from the low and colourless sky, and the gloom of a chill and clinging fog is in the ends of the muddy streets. On a shadowy platform in Charing Cross Station, hard by the train for Dover, stand a father and his three daughters and his daughters’ Welsh maid, — “ an English family,” saith a critic of their former travels, “whether real or fictitious we know not.” This is really too bad ! Pray, Mr Critic, how would you like to have it insinuated that you were a figment of your own imagination? The travellers are already known to such as have perused their Palestine wanderings,1 and their introduction need not be a lengthy one. There is Irene the tender-hearted, and Philippa the business-like, and Sebaste, who gathers much<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup> wool in the course of every day. There, too, presiding over a small mountain of rugs and handbags, stands Elizabeth of cheerful countenance. And now they have bestowed themselves in their train and set forth on their six months9 journey. Overland they travel as far as Brindisi, where lies beside the quay the good Slip Britannia, looting very proud indeed of her 6000 tons. And late on a Sunday night she steams out to sea, carrying our travellers with her. Now, forasmuch as the business of this present scripture is to describe the travellers’ adventures in India and Ceylon, the sea-voyages thither and thence might with great pro¬ priety be omitted. But though sea-voyages in general may be but tedious things to write about, yet these particular specimens of that kind are so prosperous and so delightful that to pass them over in silence would be ungrateful indeed. Ungrateful, and, moreover, untrue; for the mental picture of India which, when the journey is done, will hang in Memory’s echoing hall, must, with its brilliant hues, be framed for ever in the shining blue of foam-flecked seas and the radiant, cloudless glories of boundless and sunlit skies. “Yery poetical, no doubt,” says Philippa dryly; but the tropics are too warm, I think, for such soaring flights of eloquence. How the flying -fish can go on as they do, I cannot imagine. Look at that little twinkling constella¬ tion of them. They have kept up with the ship for two minutes at least, and we are making sixteen knots an hour ! ” Under the cool shade of a double awning the travellers, reclining in their deck-chairs, are looking languidly forth on a world of golden sunshine and bright-blue sea and sky. Truly a region of peace and quiet is the Arabian Sea on a beams of prismatic light, a marvel to behold. Well may the Zarathustrian scripture call him “ the bright and glorious star ” 1 whom Ahura Mazda the Holy One hath “ established as a lord and overseer above all stars/’ North of him shines forth Procyon, while Castor and Pollux preside in state over the hosts of the north-east heavens. Capella darts her col¬ oured rays from far above the horizon ; away to southward glows and scintillates the glorious Aldebaran ; and Canopus casts his calmer beams in a gleaming path along the sea. It is a scene that calls to mind that strange similitude of Indian wisdom, which tells how the Supreme Being “ having prepared all created things, hath inserted and united Himself to them, but is at the same time distinct from them all. Just as the figures of the stars appear in water, but, if any one seeks to extract a star from thence, it is absurd. Such is his essence.” 2 Strange and unnatural look the brilliant constellations ; for many are new, and the familiar ones are fantastically out of position. Orion reclines on his back, Cassiopeia stands on her head, and the Great Bear, that generally well-conducted beast, is balancing itself on the end of its tail. But there are other things which make the night stranger yet. Contending with the splendour of the planets Venus and Jupiter shines the faint radiance of the Zodiacal Light in the west, and below in the water are the balls and streaks of soft, bright phosphorescence which float and dance backward from the prow of the ship ; and there is that mysterious, starlit distance stretching away and away like a vast gleaming pavement whereon rests the mighty dome of the dark-blue, starry sky;<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">2</a></sup><sup id="fnref:p17-2"><a class="footnote-ref" href="#fn:p17-2">3</a></sup> while the summer lightning from beyond the utmost horizon runs and gleams and flickers in weird and elfin light. Long, long ago the shores of the western lands sank down beneath the horizon. They are like some far-off dreamland now, and what was once the land of dreams will soon rise up from the sea, and will prove itself, for many a month to come, brilliantly and dazzlingly real. But we have had enough of the frame. Let us come to the picture itself. - It is early on a Sunday morning, and the sun is rising in a glow of liquid gold, when our travellers awake to find them¬ selves floating at anchor on the smooth waters of Colombo harbour. All around them is an expanse of sparkling blue, and beyond, against the background of the golden sunriselight, lies the coast of that Fairyland of ancient story, Simhala, the Island of Gems. Thickly fringing the water’s edge stand deep groves of coco-nut palms, luxuriant and graceful beyond the imagination of those who draw from rainless Egypt their notions of southern vegetation. Not all growing perpen¬ dicularly, as is the manner of date-palms, but bending and crossing one another in curving lines, the coco-nut palms are a thousand times more beautiful and fairy-like. Truly it is an alluring land, an enchanted island just risen in fresh¬ ness and beauty from the depths of the shining sea. This is that Kingdom of the Lion round which are gath¬ ered so many wonderful myths of immemorial Buddhist tra¬ dition. Of old, in the long-past days, no human beings lived therein, but spirits and serpent-princes ; and theirs was all the countless wealth of this the Sorrowless Land. Here, in their great iron' city the K&amp;kshasl demons dwelt ; and when merchants came to traffic with the friendly spirits, then would come forth those demon-women to the sound of the sweetest music, holding flowers and scents in their hands. But those whom they enticed within the walls of their city they “ shut up in an iron prison” and devoured them every one. After those days the island was inhabited by men not wholly human, the fierce descendants of the Lion King, a savage and cruel race who knew nought of mercy or pity. They were small of stature and of black complexion, in form like human beings, and having the hearts of lions. But already our travellers are rowing ashore in a quaint and curious boat propelled by oars which are poles terminat¬ ing in discs of wood ; and presently they find themselves in good time for Service in the Fort Church, where even the sweep and flap of the punkahs cannot dissipate the com¬ fortable sense of home, latitude and longitude notwith¬ standing. The travellers establish themselves in the Grand Oriental Hotel. Grand it is not (except so far as mere size goes), but Oriental it may fairly be called by virtue of its cool and comfortable absence of furniture, its multitudes of amiable lizards and majestic beetles, and the outlandish human figures which haunt its airy corridors. With a view to coolness, the bedrooms have no ceilings, and one gazes upward to the roof of the house, which roof is so constructed as to let in welcome air while excluding the terrible sun¬ shine. Instead of a window are folding-doors, always wide open, and leading into a shaded balcony. Thus one sleeps almost out of doors, and is awakened in the morning by the soft balmy air blowing across the coco-nut palms, from whose leafy crowns the rising sun is just disentangling himself. When the glorious sunrise has been sufficiently admired, one claps one’s hands for chota hazri , which presently appears. Chota hazri (which signifieth Little Breakfast) is the daintiest refection of the day, consisting of Ceylon tea and fresh bananas, with other local delicacies. It is brought by one of the white-robed Singhalese folk, — a strange figure that, with its bare brown feet, makes no sound at all as it softly glides along. The face is dark brown, with a silky black beard and quick, shining eyes. The fine black hair is glossy with coco-nut oil, and, being long like a woman’s, is twisted up into a neat little knob behind, while the top of the head is encircled by a narrow tortoise-shell comb of which the ends touch the forehead. Now is the time for sightseeing, for later in the day the sun will be too powerful to be braved out of doors; and accordingly the travellers sally forth to see the town of Colombo. Walking in this heat is neither pleasant nor prudent, and, they therefore patronise the jinrickshas. Now a jinricksha is a light chair on wheels furnished with two small shafts between which runs a native, pulling the con¬ veyance after him at a fabulous and exhilarating rate of progress. There are always dozens of these men hovering about the hotel door and anxiously waiting to be hired, so that there will be no difficulty in getting about the town; but to find the town is very difficult indeed — in fact, through¬ out their stay in Colombo our friends cannot honestly say that they ever have found it at all. With the exception of a small nucleus of native shops, it is so widely scattered as to be altogether intangible. Colombo extends over 6415 acres of ground* and consists chiefly of coco-palms, including also a lake and other natural features. Here and there one comes upon a house in wide grounds of its own, or a few native cottages, or a large park with a public building in it; but everything is miles away from everything else, and no .two points of interest lie in the same direction.</p>
+<p>The travellers give up the town in despair, and console themselves by visiting the Cinnamon Gardens instead. As they approach the part of the Gardens devoted to cinnamon¬ growing, a spicy fragrance 1 fills the air that is everywhere and always strangely balmy and sweet. The cinnamon-plant is cultivated as a bushy shrub, every part whereof has a strong and delicious scent. In the Gardens is an excellent Museum containing speci¬ mens of all the animals known in the island, — quaint, un¬ canny-looking beasts, and unfamiliar birds, and brilliant butterflies; gigantic buffaloes, and turtles, and sea- crea¬ tures innumerable. One can travel all over Ceylon within the Museum walls. Here are many skeletons of elephants, of whom the personal history is related by the intelligent Tamil Christian whose duty it is to do the honours of the Museum to visitors. One of the skeletons is that of a faith¬ ful and trusted elephant who spent thirty-seven years of his life as a Carrier in the service of Government, and died esteemed of all, at the age of fifty. Another is that of a “ rogue” elephant — that is, an unfortunate beast afflicted with a monomania which impels him to make for any human creature who comes in his way, and immediately trample him to death. Well-conducted elephants are ac¬ customed to go about in herds, but the furious “ rogues ” are excluded from all circles of jungle society, and rampage through the world alone, a terror to encounter. More interesting than outlandish beasts are the models<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">4</a></sup> representing types of the island’s various native races with their proper costumes; and especially attractive are some resplendent specimens of native jewellery, among which is conspicuous the wedding-necklace of gold, which is fastened by the bridegroom on the bride’s neck, and must never be removed so long as he lives. The strangest objects in the Museum are the masks of native “devil -dancers” who are called in to dance before the sick, and who wear different masks (each more hideously grotesque than the others) for the different demons to be propitiated, and the various diseases to be cured. When the disease is hatred of an enemy, the “ devil-dancer ” covers his face with the appalling effigy of a' demon whose terrific teeth and claws are in the act of crushing to death little human figures of wretched and helpless aspect. He then dances before the vindictive patient, and sticks pins into diminutive effigies of the ill-fated enemy in question. Leaving the Museum, our friends pursue their way under the towering coco-palms with their far-off crowns of foliage overhanging the giant bunches of slowly maturing fruit A very brown little boy waylays them with a couple of unripe coco -nuts, and the travellers, having purchased the same for two coppers, refresh themselves with the so-called milk, which is in fact a sweet juice not unlike that of a melon. At length they return to the hotel for breakfast, and become initiated in the mysterious delights of prawn and pumpkin curry seasoned with chutnee and grated coco-nut, while overhead the great punkahs sweep to and fro, and all around a multitude of white-robed Singhalese waiters scud noiselessly over the polished floors, proffering in obsequious silence all kinds of dainties to everybody. Every day spent in Colombo and its neighbourhood brings to our travellers fresh impressions of the profuse and ex¬ uberant beauty of this wonderful hothouse country. The roads, made of the red loamy soil, are of a rich crimson colour, which contrasts picturesquely with the lively green of the luxuriant vegetation. By the roadside grow Indian tulip-trees (vulgarly so called) with their delicate yellow flowers blushing crimson just before they fade ; while here and there is a flaming mass of the lettuce-tree’s yellow-green foliage, good to eat as well as to look upon. Everywhere are thick groves and forests of stately coco-palms, with a rich undergrowth entangled with bright flowering creepers which hide the bushes with trailing veils of crimson and purple blossoms. Gayest of all are the shoeflower-bushes covered with large, lily-like blooms of the most luminous carmine hue that heart of man can imagine. Here and there the darker foliage of the bread-fruit tree relieves the dazzled eye, and contrasts with the vivid groups of bananas that shade with their broad drooping leaves great clusters of crowded fruit. As they wander day after day among such surroundings of enchanting and unfamiliar loveliness, the travellers find themselves haunted by clouds of innumerable butterflies of large size and many colours. Their assembling at this season (when their life is nearly finished) is preparatory, saith native tradition, to their taking flight for Adam’s Peak in the interior, whereon they will worship the footprint of Buddha, and thereafter die content. Eor the Buddha came, in the days of old, to visit the Isle of Gems and to war against the spirits therein and the wicked serpent-princes. And when he was come to the island he &lt;f planted one foot to the north of the royal city,” and the other many miles away on the summit of Adam’s Peak. To this day at the top of that high mountain a footprint is seen in the rockiy more than five feet long and about two feet and a half in1 width. The Muhammadans deem it the trace of Adam’s foot, — of Siva’s the Hindus fancy; but the Buddhists aver and the butterflies know it to be Buddha’s most sacred footprint. Perhaps the most beautiful road in the neighbourhood of Colombo is the highroad to Point de Galle. Here and there by the wayside are palm-thatched native cottages surrounded with tall bananas; and overhead the thronging coco-palms bend far across the road, making a welcome coolness of sun-flecked shadow through which pass brightly clad natives, — white-robed Singhalese ; Muhammadans of Arab descent with caps of plaited silk; turbaned, grave -faced Tamils; and stately Buddhist monks clad in their graceful robes of the sacred golden colour. Through many centuries, through age¬ long changes, those yellow robes have endured, ever since, in the third century B.c., the teaching of the Buddha was brought by Mahendra, the mighty Arhat, from the far-off land of Magadha to Simhala the Island of Gems. A Prince was he of the royal house of Pataliputra, a younger brother of the great Asfika; but he banished from his heart all worldly desires, that he might gain in their stead the “ six spiritual powers,” together with the “ eight means of libera¬ tion,” and the excellent fruit of Arhatship. In a moment of time from distant Magadha he came to the Lion King¬ dom; and here he taught to all the people the Buddha’s sacred doctrine. Then there fell on those that dwelt in this island a true and believing heart, so that they builded an hundred monasteries that were filled with 20.000 monks<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">5</a></sup> walk through the sun-flecked shadows of the road to Point de Galle. All things are strangely dream-like in these enchanted regions, — always excepting the vigorous and interesting Church -work which is carried on in Colombo with no small measure of success. Tamil and Singhalese Services for the many native Christians are a matter of course; and there is much pastoral and evangelistic work, where¬ in it is necessary to use no less than four languages — English, Singhalese, Tamil, and Portuguese. The inmates of the prisons are not neglected, nor those of the pauper and leper hospitals ; and special attention is given to work among the Tamil coolies. Open-air preaching, begun under. Bishop Claughton, is still carried on by the Clergy, and is found to be a very valuable agency in gaining the attention of the heathen folk who would never enter the churches. Perhaps the most important branch of Mission-* ary enterprise in Colombo is the educational work carried on by various institutions, whereof one or two are visited by our inquisitive friends the travellers. Close to Christchurch Cathedral, surrounded by great tropical trees and undulating lawns of rich verdure, stands S. Thomas's College. It was founded by the first Bishop of Colombo in 1851, and in 1864 was affiliated to the University of Calcutta. Its object is the education of high - class natives ; and the foundation includes, besides the College proper, a Divinity School for the training of candidates for Holy Orders, and a Collegiate School which contains1 300 pupils. There is also, in connection with the College, a native Orphan Asylum for the plain'</p>
+<p>1 1892. Christian education of twenty orphan boys. The boarders number more than 100. Pupils are prepared every year for the Cambridge Local Examinations, and for those of the Calcutta University. The Divinity School is doing a most important work in training candidates for the Native Min¬ istry, which is found to be as needful and as invaluable in Ceylon as in every other Missionary Diocese. It seems to be from the formation in the island of a Native Minis¬ try that there dates that steady and progressive advance which has brought the number of Christians in Ceylon to 150,000. The Society for the Propagation of the Gospel alone supports in the Diocese eight Native Clergy as well as 200 lay agents. S. Thomas's College owes much to the liberal support of that Society,1 and so do I know not how many other beneficent and useful institu¬ tions in Colombo and the rest of the island. Thanks to the S.P.G., a distinctly missionary character has been impressed on the work of the Ceylon Church, so that the labours of almost every Chaplain and Catechist have now their Missionary counterpart. Yet so unobtrusive are the Society's doings that one hears not much about them, seeing that in every place it identifies itself with the Church organisation already existing, and is content to be, according to its unvarying rule, “the handmaid of the Church, not a substitute for it.” “We owe it to the S.P.G.,” wrote the Bishop in 1881, “that we not only have Missions, but are a Missionary diocese.” The help which the Society has given to S. Thomas's College is in itself an important contribution to the Church's work in Ceylon ; for it is impossible to estimate the amount<sup id="fnref:p28-1"><a class="footnote-ref" href="#fn:p28-1">6</a></sup> of the widespread Christian influence emanating from this one centre of high and efficient education. All the pupils at S. Thomas’s receive a Christian training, and these dark¬ faced students form a large and very reverent part of the congregation at the daily Cathedral Services. Heathen pupils attend the College for the sake of the secular education, but all alike are instructed in Christian doctrine ; and many are thus led to offer themselves for Baptism — a step which often involves the sacrifice of every worldly prospect, and the casting off of the convert by all his heathen relatives. Bishop’s College, for high-class girls and for boys under ten, is also doing very good work. The standard of teaching is being raised year by year; pupils are prepared for the Senior and Junior Cambridge Local Examinations, and the school will soon begin presenting candidates for the Matric¬ ulation Examination of the Madras University. The course includes all the subjects of a complete High School curri¬ culum, as well as careful religious instruction. Our travellers are present at the annual prize-giving, and a very pretty sight, on this festal occasion, is the schoolroom with its decorations of bright-hued flowers and its further adorn¬ ment with the dark-brown, intelligent faces of the pupils and the smiling countenances of all their delighted parents. One of the most charming sights in Colombo is S. Michael’s School and Orphanage, over which preside some S. Margaret’s Sisters sent out to Ceylon from East Grinstead. Of the fifty-six native orphans some are hardly more than babies, little dark-brown things with silky black hair, and wonderful lustrous eyes beaming with happiness and with very un¬ mistakable affection for their kind and devoted guardians. Youngest and prettiest of all the brown faces is that of the Tamil baby, christened Dorothea, and now 1 three years old. “Make a salaam to the visitors, Dorothea,” says the Sister; whereupon Dorothea clasps her tiny brown hands over her face, and then removes them with a bow and a baby- smile delightful to see ; after which the little round arms are held out to “Sister,” and Dorothea is rewarded with a kiss. Close by is S. Michael’s Church, wherein the travellers are present one afternoon at a Native Confirmation, and are greatly struck with the reverence of the forty or fifty candidates and of the many other Native Christians present. There are numberless other things (including the Tamil boarding-schools founded by the Church Missionary Society) which undoubtedly ought to be described; but it is time to leave the seaboard now, and to hurry our friends away into stranger and still more beautiful scenes, the interior regions of jungle-forests and towering mountain-peaks.<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">7</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0024.jpg" alt="Page 24 of the scan: a picture, a plate or a page with little text." loading="lazy" width="590" height="871">
+<figcaption><strong>Scan page 24.</strong> Page 24 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0025.jpg" alt="Page 25 of the scan: a picture, a plate or a page with little text." loading="lazy" width="587" height="469">
+<figcaption><strong>Scan page 25.</strong> Page 25 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 15–30 of the <a href="https://archive.org/details/AmongTheGods">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>See “ Sketches from Eastern Travel,” * Blackwood's Magazine,’ 1892f&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>From “ The V endidad,” translated by James Darmesteter. Sacred Books of the East.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-2">
+<p>From Halhed’s ‘ Sheeve Pouran/&#160;<a class="footnote-backref" href="#fnref:p17-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>Bishop Heber was perfectly correct about the “ spicy breezes,” notwith¬ standing aU that has been said to the contrary by contentiously- minded travellers unblessed with poetical noses.&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>distinguished for their power of abstraction ” and for their eminent wisdom. Prom that day to this their order has continued ; and still, in their graceful robes of yellow, they&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p28-1">
+<p>That other most useful and admirable institution, the Society for the Promotion of Christian Knowledge, also contributed £2000 to the endowment of S. Thomas’s College. ^&#160;<a class="footnote-backref" href="#fnref:p28-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>Christmas 1891.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. CHAPTER II">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. CHAPTER II
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
