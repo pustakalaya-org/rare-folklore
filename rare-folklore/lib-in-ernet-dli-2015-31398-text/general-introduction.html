@@ -1,0 +1,1237 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-31398-text/general-introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-ballad-of-raja-raghu.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>General Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#general-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+General Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Eastern Bengal Ballads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eastern-bengal-ballads.html" class="md-nav__link">
+<span class="md-ellipsis">
+Eastern Bengal Ballads
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+General Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="general-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+General Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+General Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-raja-raghu.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Ballad of Raja Raghu
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nuranneha-and-the-grave.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Nuranneha and the Grave
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shila-devi.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Shila Devi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mukut-boy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Mukut Boy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-nasar-malum.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Ballad of Nasar Malum
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-bharai-raja.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Ballad of Bharai Raja
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bagulathe-merchants-daughter.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Bagula—the Merchant’s Daughter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blind-lover.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Blind Lover
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ratan-thakur.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Ratan Thakur
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ballad-of-sannamala.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Ballad of Sannamala
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ballad-of-prince-birnarayan.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Ballad of Prince Birnarayan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chandrabatis-ramayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chandrabati’s Ramayana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-raja-mahipal.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Ballad of Raja Mahipal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tilak-basanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Tilak Basanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pir-batasi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Pir Batasi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opinions.html" class="md-nav__link">
+<span class="md-ellipsis">
+Opinions
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+General Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="general-introduction">General Introduction<a class="headerlink" href="#general-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="general-introduction_1">General Introduction<a class="headerlink" href="#general-introduction_1" title="Permanent link">&para;</a></h2>
+<p>Bengali—A Form of Frakrit.</p>
+<p>The Bengali writers of old knew our language</p>
+<p>‘ Banga-bhasa</p>
+<p>The name</p>
+<p>(Bengali Lanform of Prakrit. guage) by which we call it now was unknown in this country</p>
+<p>‘ Prakrit.’</p>
+<p>The old writers called it</p>
+<p>I have a century ago. given numerous examples of this from old Bengali poems my work Bangabhasa-O-Sahitya (p. 28, 5th edition).</p>
+<p>Such instances may be easily multiplied.</p>
+<p>Latterly Bengali was greatly Sanskritised, and this refined some Bengali was the 19th century writers called ‘ Gaudiya Sadhu Bhasha.’</p>
+<p>name which is a dignified to show the literate people gave to their language in order</p>
+<p>But epithet was not they had</p>
+<p>Sanskritised that this accepted by the masses.</p>
+<p>With the advent of the English the language</p>
+<p>Bengal</p>
+<p>‘ Banga Bhasa</p>
+<p>’ or the Bengali language, began to be called — an appellation which has now been universally adopted.</p>
+<p>From the 15th to the 18th century there was a regular craze among the classical writers of Bengal for effecting</p>
+<p>There our was, however, Sanskritisation dialect.</p>
+<p>standard</p>
+<p>Bengali orthography fixed the who</p>
+<p>Even 18th century.</p>
+<p>Sanskrit</p>
+<p>Pandits, the scrupulously observed</p>
+<p>Sanskrit the rules spelling words while writing worth not consider it</p>
+<p>Sanskrit, did canon when their while follow any such they wrote</p>
+<p>While book Bengali.</p>
+<p>copying</p>
+<p>Bengali even scholarly*</p>
+<p>The same writers were not at all particular about spelling. word was spelt in different ways by the pages writer in was copied by of a manuscript him.</p>
+<p>discrimination</p>
+<p>The Sanskrit and ?, observed in the use of *t, words were time imported course into largely some Bengali that the metrical verses different Sanskritie metres written</p>
+<p>Bengali by our poets, if only written in Devanagri characters, might be taken for easily</p>
+<p>Pandits of Poona or Kashmir un- Sanskrit the verses,</p>
+<p>But with acquainted</p>
+<p>Bengali.* the continued spelling to be corrupt in written literature for a long time.</p>
+<p>From beginning the</p>
+<p>18th century the Bengali the writers began to observe the incongruity of their action and remove such freaks and caprices in the spelling of tried</p>
+<p>The correction of words on words.</p>
+<p>Bengali the lines</p>
+<p>Grammar began commenced from Sanskrit that period.</p>
+<p>our language on model written the of Sanskrit grammar of Mugdhabodh which and lnini the rules were laid down for the guidance</p>
+<p>The</p>
+<p>Bengali writers.</p>
+<p>two languages, however, genius the are divergent as two poles.</p>
+<p>So all attempts our saddle language canons proved</p>
+<p>Bharatcnandra Sanskritie futile.</p>
+<p>the 18th century introduced</p>
+<p>Sanskrit and w'ords metres Bengali more than any other</p>
+<p>Bengali and poet succeeded to Bengali a form almost as dignified and stately giving as Sanskrit, so that even in the eyes of the</p>
+<p>Bengali purists ceased to be a contemptible patois had that been prior to the advent of that gifted poet.</p>
+<p>There was a time when the orthodox</p>
+<p>Christian writers had by all their hair-splitting and subtle ingenuity to tried prove that all the languages of the world were derived from Hebrew</p>
+<p>God which had delivered His message in the i For instance read the following Bengali hymn to Siva by Bharatchandra was attempt</p>
+<p>Equally the the BiWe.</p>
+<p>vain</p>
+<p>Sanskrit</p>
+<p>Bharatchandra Pandits of the age following that</p>
+<p>When prove that Bengali was derived from</p>
+<p>Sanskrit.</p>
+<p>the washed from of an</p>
+<p>English the face black paint off player of Othello on the colour is revealed stage, his real</p>
+<p>Even of Desdemona. which is sometimes as white as that too many mask orthography and if the artificial Sanskrit words, borrowed to embellish our languages in the comparatively modern age, are thrown off, our language will appear in its natural colour and show itself to be a whit not more dignified than any the various</p>
+<p>Prakrits loose Eastern India.</p>
+<p>The ballads have, beyond all shadow doubt, clearly shown that Bengali is a form of Prakrit, a? the Bengali writers themselves designated this dialect three or four centuries ago. Whether to Ardha Magadhi, its origin is to be traced Paisachi or, as late Dr. Anderson held, to Tibeto-Burman, is a controversial point of which this is not the proper place to</p>
+<p>But wash attempt the</p>
+<p>Sanskritic paint solution.</p>
+<p>off from its orthography and pronounce each word as the rural people do in the countryside, it will then be apparent that Bengali daughter</p>
+<p>Pandits is not</p>
+<p>Sanskrit all Ramgati Nyayaratna and Loharam Siroratna had supposed a view recently shared by Mr. Srinath</p>
+<p>Sen, Pandit</p>
+<p>Sarat Chandra Sastri and other representatives of the old school.</p>
+<p>adopted now</p>
+<p>Curiously though we have the</p>
+<p>Sanskrit orthography in all forms spoken written</p>
+<p>Bengali, the adheres dialect</p>
+<p>Prakrit.</p>
+<p>shall presently give a still list of some of the words from the Eastern</p>
+<p>Bengal</p>
+<p>Ballads taken down lips of the singers at random which from the will show the words of our language in unassumingly their natural Prakrit form.</p>
+<p>The purist may purse his brows and sneer at our language when presented in this nude shape but th6 this is still form</p>
+<p>Bengali and real current the country,'</p>
+<p>people may take objection, I for myself though the decent any hesitancy whatever that I not feel in declaring artificial Sansprefer this rural form of our language to the kritic shape in which we find our literature at the written avow my</p>
+<p>T am not ashamed present day.</p>
+<p>liking for form though it is so remote from the spoken</p>
+<p>Bengali, written the simple reason that I find in it diction, for its in my from my the very words which I heard childhood and which still possess their great and parents, kith kin appeal—as I hear them all around—when I to my return village home.</p>
+<p>The Ballads bring to me a lively message from my dear motherland and howsoever greatly I may admire</p>
+<p>Sanskrit and wonderful the Bengali pervaded lexicon, classics its with means importations can</p>
+<p>Sanskritic to my heart as this direct gift from our near and dear rural home.</p>
+<p>The list means given below exhaustive complete but it is surely an index to the language sort that has contributed and the characteristic simplicity</p>
+<p>Ballads. We are, however, so greatly accuscharm the tomed to the artificial form in our written literature that form may some of the readers the natural with a strike feeling of surprise even verging on disgust, need but I not be apologetic for this reason.</p>
+<p>List of words found in the ballads and their</p>
+<p>Sanskritic forms.</p>
+<p>&gt;21151 srtfii</p>
+<p>“tttsft wr?F</p>
+<p>C^tf^si ttw</p>
+<p>?I?5t?I</p>
+<p>FfST</p>
+<p>’Itf^</p>
+<p>'5(f^ ?Ft®l</p>
+<p>^mtf!</p>
+<p>Cate'S?</p>
+<p>msTEi f?f?t5J</p>
+<p>'SftSt?</p>
+<p>^7]?sitfJT</p>
+<p>'5I&gt;f’?ltJT</p>
+<p>'st’imm</p>
+<p>'s’lsrfJT</p>
+<p>»tsHl</p>
+<p>'551?</p>
+<p>&lt;5[?r^5ftS-</p>
+<p>'5(5mt?'l</p>
+<p>C?I»t</p>
+<p>?tfm mtfir</p>
+<p>^?t5i f5lSft»lW cwmtra ewErt^ w?tf5j</p>
+<p>?itf® eTtl^</p>
+<p>&lt;2JElf^J</p>
+<p>Ji-v^ 5 « king's"'</p>
+<p>*rt^f® tVtI c^c^»t</p>
+<p>Wf«f fwf% tsi^l fsi^l ft^¥l</p>
+<p>5t^I1</p>
+<p>&lt;2jf®</p>
+<p>CJl^</p>
+<p>3t^«l we’ll?</p>
+<p>*rtw?(</p>
+<p>FtTf?</p>
+<p>c?t'tw</p>
+<p>C?1W</p>
+<p>CW?®1 astt^*!</p>
+<p>nijFr«%</p>
+<p>^jt^n f^&lt;ir?tf^</p>
+<p>?stfS</p>
+<p>C*t5</p>
+<p>SJ»ttft</p>
+<p>'StRb'Sal afff® cmn</p>
+<p>Ct5</p>
+<p>The New Hinduism.</p>
+<p>It is well known that owe</p>
+<p>Sanskritisation this our language to the Brahmins of Kanauj who brought with of new them</p>
+<p>Hinduism to Bengal, message the earliest which hitherto ridden</p>
+<p>Buddhistic religion dissemiamongst the masses mainly in Pali and nated culture its</p>
+<p>The Sen Rajas Prakrit in Eastern India.</p>
+<p>were the great champions of the Brahmanic Renaissance so in those places where the Sen Dynasty had established their firm the rule known</p>
+<p>Brahmanism became firmly priestly religion planted.</p>
+<p>This Brahmanism was quite from the different earlier form of Hinduism which had flourished in the country in the palmy days of Hindu power.</p>
+<p>The Hindus and the Buddhists of ancient times were great navigators. Their naval activities throughout the world in anunanimously by cient days are facts admitted, and eulogised,</p>
+<p>Side by side with the glories of the Boro Bodro temscholars. ples of Java showing Buddhistic activities shine the splendid</p>
+<p>Prahmbarelics of the temples and of the Hindu colony XVi namin Bali. But the priestly religion which sprang up on the</p>
+<p>The old Hindu grave of old Hinduism forbade sea-oyage.</p>
+<p>‘ Svayambara customs favoured or election of bridegrooms girls themselves, but the new Brahmanism enacted the that the girls should Lave no voice matrimony but absolutely guided by the will of guardians.</p>
+<p>In ancient days was by her ordered father to take an excursion in Sabitri round neighbouring his royal chariot the countries all mate out proper and</p>
+<p>Damayanti, find for her,</p>
+<p>Rukmini Sakuntala and wrote letters conveying the bridegrooms they had elected, the messages of their devoted</p>
+<p>Such new were</p>
+<p>Hindu love.</p>
+<p>courses forbidden the community.</p>
+<p>The age was not limited in the marriageable girls palmy days of</p>
+<p>Hinduism.</p>
+<p>Even Gauri of Kalidas ancient who passed through penances and austerities wishing Siva to be her lord was grown-up lady on whose lips, already</p>
+<p>‘ Bimba beautiful as the fruit,’ Siva cast his gaze and lost for a moment control over</p>
+<p>This himself.</p>
+<p>account of all Kalidas gives lie to the traditional belief that custom of the child marriage owes origin union of Siva and the its</p>
+<p>‘ Gauri-dan</p>
+<p>The Durga.</p>
+<p>word is meanineless therefore the</p>
+<p>Kalidas s face account of Gauri a lady in the full bloom</p>
+<p>The new Hinduism solemnly laid it youth. down the that proper age girl’s marriage is seven the eighth year also her marriage is held propitious and it may be admissible with an ninth and tenth years her apology, but the passes her girl tenth and the year parents have failed to give her in marriage, all her ancestors up to the 11th generation, according to the</p>
+<p>Jurisprudence of the Brahmanic revivalists, would be doomed to hell.</p>
+<p>well-known also that in ancient times there was stringency caste-rules marriage.</p>
+<p>There are innumerable instances intermarriage between different</p>
+<p>The custom castes.</p>
+<p>‘Svayamvara’</p>
+<p>and the conditions suitor of a girl’s hands in the required fulfilled cases did not impose any restriction from the viewcertain</p>
+<p>There was a ge»ieral invitation to all people point of caste.</p>
+<p>of competition on such to try in the occasions.</p>
+<p>field are many important points which show a</p>
+<p>There such striking difference between the ancient Hinduism and the wonder how the Hindus who glory in modern. One would their Vedic religion, which is characterised by a broadness of sympathy for all—and particularly for the fair sex, could to human misery as they become so narrow and apathetic grown now, and maintain have that they are the still followers of the creed of the ancient Rishis.</p>
+<p>The of modern Hinduism is the distinguishing feature</p>
+<p>The Burans, or monopoly of all power by the Brahmins. more great part their later correctly interpolations, of promulgating the indisputable have the distinct mission</p>
+<p>The general belief is that the Brah- Brahmanic authority. min’s benedictions produce all earthly good fortunes and his</p>
+<p>.Why was the disc of curses cause all imaginable mischiefs. moon blemished with dark spots ?</p>
+<p>It is due to a Brahmin’s curse. Why is the water of oceans saline ?</p>
+<p>The reply again</p>
+<p>What mark is Brahmin’s is there on the breast of curse. the great God Vishnu?</p>
+<p>That of footprints of a kick by an</p>
+<p>Why was the great dynasty of Rakshasas angry Brahmin.</p>
+<p>Why in Lanka ?</p>
+<p>was the heaven of Indra deprived killed</p>
+<p>Why was the the Goddess of Fortune?</p>
+<p>the grace great clan of Jadus extirpated from the earth?</p>
+<p>The answer</p>
+<p>Brahmanic curse. In fact in the Pauranic these all works and in the Bengali permeated</p>
+<p>Brahmaclassics is good is declared to be the everything that nic influence of Brahmanic blessing and all misfortunes ascribed result and men stand equally to Brahmanic which gods ire,</p>
+<p>One come would an encyclopadic inass exposed.</p>
+<p>across and to glorify the Brahmins in invented legends tales the Bengali Mahabharata compiled by Kasidas, the. Hindus of</p>
+<p>In fact when the political domination of the Turks, the Brahpassed away to the hands of Bengal</p>
+<p>Hindu mins reorganised society by spreading all incredible tales and legends amongst masses of their the indicative</p>
+<p>They •divine commission to and guide the rule society.</p>
+<p>called Bhudev—gods • were and the vast the earth one man paying their tribute Hindu community stood</p>
+<p>No political</p>
+<p>Brahmin.</p>
+<p>worship autocratic the power have such sovereignty over the populace as could in Hindu India.</p>
+<p>Brahmins</p>
+<p>People shook in all their the -limbs if they offended a Brahmin fearing lest they would be overtaken by Brahmanic curse.</p>
+<p>the new Brahminism</p>
+<p>But what was taught not all</p>
+<p>This Brahmanic rule has a bright and redeeming side evil. which justly deserves praise, this would lead to a topic but with which our ballad literature is not at all concerned.</p>
+<p>the new Brahminism penetrated into</p>
+<p>I have said that of Bengal with the spread of the power of the the interior Sen Dynasty— the great of the Brahmins.</p>
+<p>patrons</p>
+<p>Those which beyond the pale of the political juriscountries lay</p>
+<p>Sens diction the retained their belief ancient Hinduism which a previous age had been considerably influenced by Buddhistic ideas.</p>
+<p>The Ballads.</p>
+<p>The chiefly] found ballads are those districts conquer,—in Bengal which</p>
+<p>Sen dynasty the could not Syihet, Chittagong and mainly in Mymensingh.</p>
+<p>There are undoubted proofs that at one time the whole over by ballads.</p>
+<p>was</p>
+<p>, The chief burden Qf Bengal flooded were songs the enterprising the adventures</p>
+<p>.of great</p>
+<p>New Hinduism, how- * princes and the devotion lovers.</p>
+<p>that no secular thing should eveti ordained be the subject</p>
+<p>Men’s of writiog.</p>
+<p>deeds should not be extolled, howevier great these men might</p>
+<p>Sexual romance was forbidden</p>
+<p>The literature of Bengali Hindus in society and literature. under the sway of Brahminism mainly consisted of translations from</p>
+<p>Purans and</p>
+<p>Calcutta Uniour</p>
+<p>Epics. versity Library out of about ten thousand old manuscripts, at least six thousand are translations with additions of some indigenous or something of Brahminic propaganda.</p>
+<p>stories The not emphatically poets did action, but praised stress</p>
+<p>Vaishnavism, it must be said^ was the devotion.</p>
+<p>revolting child of this Brahminic revival.</p>
+<p>It upset the social foundation of the Hindus caste and disseminating rejecting culture amongst the</p>
+<p>But inspite of this refractory masses.</p>
+<p>to God character of Vaishnavism it developed that devotion which was</p>
+<p>Brahminic Kenaissance the the gift anid in many common with new held view respects its Brahminism.</p>
+<p>But</p>
+<p>Vaishnavism the for spirit of Eenaiswould sance never have deep lower entered into the stratum of</p>
+<p>Brahmins the society the positively disliked that 'their spiritual message should be conveyed to the lower</p>
+<p>They have composed several Sanskrit castes.</p>
+<p>converses, demning work the</p>
+<p>Bengali the Epics translations and Purans.</p>
+<p>In the Brahminic districts of Bengal the ballads, they deal with human action and sexual love, were ousted and place we in their have a galaxy of Kirtan songs, and Kathakatas and</p>
+<p>Purans dissemination the texts mainly promulgated</p>
+<p>Vaishnavas, the the efforts But one who would make scrutinising search these districts also, might yet find scraps of ancient ballads here and there, showing that at one time the ballads had flourished are many</p>
+<p>There there other</p>
+<p>Bengal.</p>
+<p>parts references copper-plate the</p>
+<p>Sens and inscriptions which Pals one time of; an prove the existence</p>
+<p>The extensive throughout</p>
+<p>Bengal.</p>
+<p>literature ballads even was systematically discouraged ballad-literature</p>
+<p>It essentially belonged to the masses and dealt Yaishnavas.'</p>
+<p>topics as we have already said.</p>
+<p>Not to say of with secular even the Vaishnavas had laid the Senaissance-Brahmins, it down that all culture should be spiritual,</p>
+<p>.What are after all these topics of human deeds worth? The glory achieved by the had value not eyes the mightiest their</p>
+<p>What is the worth particle of dust of the feet of a devotee.</p>
+<p>romance ?</p>
+<p>This sexual so-called of all this literature mere and and vanity only infatuation love hankerings of gives exaggerated value to the illusion.</p>
+<p>and our mortal body of dust the</p>
+<p>Spiritual clay.</p>
+<p>love only thing to be sought.</p>
+<p>These views</p>
+<p>Renaissance-Bralimins shared also the by the Vaishnavas came as a great scourge on the old popular culture, and ballad-singing stood condemned and graduinsignificance—making way dwindled into for those ally songs which extolled devotion, praised devotees like Prahlad like Ram and Krishna and or Dhruva mortals deified epics claiming the great heroes of the from their descent</p>
+<p>In those parts of Bengal which became Gods.</p>
+<p>the strongballad-literature became gradually these ideas the hold extinct, so we do not any expect from striking discovery Western Bengal in this field.</p>
+<p>The</p>
+<p>Sens could not penetrate into the back-woods of</p>
+<p>Bengal where</p>
+<p>Hinduism Eastern the the old school</p>
+<p>These places adhered to the flourished for a long time.</p>
+<p>old custom of giving education by folklore and ballads. Mymenthe district—successsingh—‘especially the eastern part of fully combated the Imperial march of the Sens.</p>
+<p>Ballal Sen’s</p>
+<p>The enemies found shelter in that hilly region.*</p>
+<p>Hajangs,</p>
+<p>There is an ungracious reference the</p>
+<p>Bengali Ballads the Chaitanya Bhagabat, by Brindaban Das, a devout Vaisbnava writer of the 16tb century.</p>
+<p>are numerous evidences to prove this point.</p>
+<p>There</p>
+<p>See G-eneral Introduction to E. B. Ballads j</p>
+<p>Vol* I, Part I*</p>
+<p>Chakmas and the the</p>
+<p>Rajbansis the</p>
+<p>Kirats, established power the great Gupta Empire in the their after fall of good many localities near the Garo hills, and held sovereignlong time,</p>
+<p>Sens for successfully resisting the guerilla warfare.</p>
+<p>The of the Kansa, the Bhairab, the Dhanu, the banks Someswari and</p>
+<p>Brahmaputra the were where the places hill-tribes had adopted the essence of Shaiva</p>
+<p>Aryanised the</p>
+<p>Buddhist creed and attained a high influenced religion to which the ballads and folklore prevalent culture level in that country will supply a strong testimony. The political supremacy of these lands passed direct from the hands of the hill-tribes to those of the Turks, so that the new Brahminism its hold upon them. favoured by the Sen Rajas could not lay The jurisprudence of Raghunandan had no voice in the lands of Hajangs and Garos.</p>
+<p>In regions domineered by new</p>
+<p>Brahminism the</p>
+<p>Chattopadhyayas, the Bandyopadhyayas, the Mukhopadhyayas and became</p>
+<p>Gangopadhyayas amongst the kulins the the Brahmins. They had obliterated their old family surnames of Dhar, Kar, Das, etc., in order to show that their origin was divine and. that they had nothing to do with the people</p>
+<p>The which they created became their other castes.</p>
+<p>titles which absolute monopoly other caste was privileged to</p>
+<p>I need hardly say, are more or less of</p>
+<p>These adopt.</p>
+<p>titles, from names taken being the recent origin, special</p>
+<p>The</p>
+<p>Gangulys were the descendants those localities. Kanouj-Brahmins who had settled on the banks of the river</p>
+<p>The Mukhutis and the Chattatis were elevated to Gangur. Mukhopadhyayas and Chattopadhyayas and Bandaghatis to Bandyopadhyayas.</p>
+<p>the Eastern districts of Mymensingh the Chakrabar-</p>
+<p>The tys are still the kulins amongst</p>
+<p>Brahmins.</p>
+<p>Ghoshes, among Basus, Guhas and Mitras, the modern nobility the heard of there until recently, and the Kayasthasj were not</p>
+<p>Thus it will Dattas occupied the highest status in society. be seen that in those remote eastern parts the old order still prevailed though at the present day the western influence is gradually penetrating into these woody lands.</p>
+<p>The Pathans and other people obtained the possession of these places, as I have said, not from the Sens but from the</p>
+<p>Someswar Singh, a Brahmin general hill-tribes direct.</p>
+<p>Garo one</p>
+<p>Vaisya from</p>
+<p>Durgapur and upcountry, ousted</p>
+<p>1280</p>
+<p>Near Sherpur there 'was occupied the place in chief named an independent</p>
+<p>Samanta.</p>
+<p>had</p>
+<p>Dilip called Gar Jaripa.</p>
+<p>(The word Jarip being an near fort</p>
+<p>Majlis Humayun, incorrect form of</p>
+<p>Dilip.)</p>
+<p>general Feroj Sha, killed this Dilip Samanta in 1491 and occupied his</p>
+<p>Dilip Samanta was a Koch, and the Koch tribe had kingdom. spread up to Savar, in the north of Dacca where Dhimanta Sen, son of Bhim Sen^ a relation of Ballal, defeated them in</p>
+<p>Isha Khan, one of the twelve sub-lords of the 12th century. Bengal, occupied</p>
+<p>Jangalbari in Kishoregunj (Mymensingh)^ on Lakshman Hazra of the Rajbansi sudden attack</p>
+<p>In the same way tribe in 1580.</p>
+<p>Madanpur,</p>
+<p>Bokainagore, and where Kaliajuri, other places the the district Aryanised hill-men reigned as independent chiefs passed the hands of the Pathans in the</p>
+<p>13th aird 14th centuries.</p>
+<p>reason that the for this rich ballad-literature published by the</p>
+<p>University has been mainly found from</p>
+<p>The these remote eastern message they bear is localities. unique—distinct from the culture of the Brahmanic Eenais-</p>
+<p>The western sance.</p>
+<p>districts of Bengal, as have said,</p>
+<p>They totally drove the ballads away.</p>
+<p>have been long for centuries safe in these eastern strongholds, and this mode of popular education folk-literature has continued in these eastern stronghold—remote from the the new influence of Brahmins.</p>
+<p>The female characters the ballad-literature bear striking affinity with those of the standard Sanskrit works</p>
+<p>Some of the heroines of the Gupta period.</p>
+<p>the ballads so many and Urbasis.</p>
+<p>They choose</p>
+<p>Sakuntalas are like tiheir own lords without waiting the permission of the for</p>
+<p>The pre-nuptial love is romantic in each case, the parents. fair ones breathing an air of perfect freedom in the matter of the election of their bridegrooms.</p>
+<p>It is strange that even the illiterate poets of these rural districts are found quite familiar</p>
+<p>‘ swayamhara,' which in their of the word with the spirit they name</p>
+<p>The time had of</p>
+<p>Ichcha bar. local districts course long gone by when a Hindu king would proclaim the swayambara of daughter the inviting the princes his come and participate in the comsurrounding countries</p>
+<p>Such a course in those days when the</p>
+<p>Hindu had petition. lost their political supremacy would be more or fraught less</p>
+<p>Portuguese and Magh pirates with danger.</p>
+<p>and sometimes of Mahomedan young members aristocracy would get opportunity to come and forcibly seize the beautiful girls, was but consistent with safety, a free far still, was choosing mates scope given the for their girls and had not shut the portals against sexual society its romance.</p>
+<p>.Women love even when their often showed devoted and opposed them. parents guardians country poet hundred and one sweet sings that there are things so sweet to a woman as when nothing but the world, she gets for her husband one whom</p>
+<p>The uncle she loves.</p>
+<p>Bhatukram, had</p>
+<p>Sonai, arranged her marriage with a Mahomedan autocrat, but the wrote girl her letter « lover asking him to carry her</p>
+<p>Bhelua when she came off. to know that her father was not her inclined to give marriage her ground the lover, his inferior palace;, and away social status, left her father’s with fled</p>
+<p>Such instances -may the lover.</p>
+<p>be easily multiplied.</p>
+<p>Old Bengali literature breathing the air of priestly renaissance which we come field in seldom rigid such across love-romances. The ballads reveal an astonishing freedom in our women to which the modern Hindus are not accustomed.</p>
+<p>The age-restriction is nowhere in romantic this literalove and then</p>
+<p>Since the heroines ture.</p>
+<p>all first fall it is natural to suppose that all of them should have marry, stage where the present passed that society would commit them to the absolute care of their guardians in matrimonial rendering them the veiled toys of the inner matters, into apartments when mere</p>
+<p>Sometimes we find a girl children.</p>
+<p>before her marriage and still there attaining her</p>
+<p>21st year is no hurry about her felt by her guardians.</p>
+<p>In one ballad a very sober and simple Brahmin girl of orthodox community</p>
+<p>This man plays her heart lover offers private.</p>
+<p>The father is shocked at the conduct perfidiously with her.</p>
+<p>young man and asks his daughter to make a choice the numerous from amongst her other but suitors, the girl refuses to marry and prefers a life of celibacy. Such conduct in a Brahmin could not permitted in the girl present Hindu society.</p>
+<p>The society described in these ballads free as sky, where the lovers sing their love-songs like larks.</p>
+<p>a rich merchant—absconds with Bhelua,—the daughter of forcibly parted from him by a tyrant who but her lover</p>
+<p>She remains harem takes a fancy for her.</p>
+<p>the the wicked Abu Baja for days and months much like Sita in the</p>
+<p>Thence Asoka Garden.</p>
+<p>she flees to the palace of a friend of her mate, but this friend proves and traitor conspires</p>
+<p>For nearly a year during which she passed her to kill him. days in the utmost anguish of heart, she is carried off and on from place to place prize like precious booty, paying the inevitable penalty of</p>
+<p>But beauty.</p>
+<p>it is curious that after all these vicissitudes of her fortune she is not only cordially admitted to her father’s home, but even the father agrees her lover accept her tis daughter-in-</p>
+<p>The couple married with great law.</p>
+<p>eclat on the sea.</p>
+<p>such and forgiveness we Instances toleration seldom</p>
+<p>It may be</p>
+<p>Hindu literature of the Eenaissance find the case that this ballad was to a certain tainted by extent Tibeto-Burman influence, for in the Hindu society of remote Eastern parts of Bengal there is surely a Mongolian element</p>
+<p>The conduct of Bbelua, freedom female the air. must all through unexceptionable and without said, blemish, though not with quite the consistent ideal Brahmanic purity.</p>
+<p>The caste seldom proves a bar to the union of lovers. some king permission ballads gives general the prince—his any woman marry might whatever sou,</p>
+<p>(vide Mukut</p>
+<p>Roy, her status society p. 93). believe before the rigorous priestly element was introduced,</p>
+<p>‘ Pratilom there had been many marriage, now cases condemned by the Hindu society.</p>
+<p>In some parts of Hindusnow a Hindu may take a Moslem than even</p>
+<p>Raja wife she may harem where her 'allocating separate for her own</p>
+<p>The follow religious practices.</p>
+<p>sloka was one time dead letter, but actually society were marry from the privileged stalwarts</p>
+<p>Prom we conclude without any caste.</p>
+<p>all the.se evidences any throughout hesitancy that vast this literature in Bengal absolutely no preponderance of there ballads</p>
+<p>Brahmanic modern</p>
+<p>Everything the ideas.</p>
+<p>described fresh, lively and vivifying.</p>
+<p>The new jurisprudence</p>
+<p>Hindus of the forbidding seaof Mymensingh and had voyage hold the people Chittagong and long time.</p>
+<p>Beautiful for interesting accounts towards are the the ships sailing distant home and countries return laden with their cargo. When came merchant back native shore with his it was the ladies who had to him rich merchandise, accord welcome</p>
+<p>They adorned the landing ghat.</p>
+<p>all first prows ships with vermilion, and made offering the the grain,—observing and grass tufts other religions was landed ashore.</p>
+<p>In this matter before the cargo rites the accounts given our Lal'ad-poetry striking offers contrast with</p>
+<p>Kabithose sea-voyages described Kankan,</p>
+<p>Kshemananda,</p>
+<p>Ketakadas and other</p>
+<p>Bijaygupta,</p>
+<p>They have Benaissance-poets.</p>
+<p>given incredible legends about the ancient sea-voyages with a free play of their unrestrained imagination, which sometimes read like Arabian</p>
+<p>Kabi</p>
+<p>Kankan while describing Nights the perilous tales. condition of the sailors in a stormy sea directs his ill-seasoned humour at the East Bengal passages may be</p>
+<p>Such pilots. praised as powerful satire but they do not us any give idea</p>
+<p>In the ballads we have many animated life in the sea.</p>
+<p>The descriptions storms vast waters.</p>
+<p>horrors commotion when the large waves rise like hillthe sea tops rending the very bosom of the vast waters and touching sky,—the the sails and snapped the ropes being off and crew wind, appearing violent gusts the helpless and small like pygmies commotion that dreadful nature,— the bewildered from disabled pilot steering the course ship holm and the the controlling the great whirlpools below looking monsters like dreadful with mouths—all gaping these are portrayed in such a life-like seem colour that the midst of the sea participating in the general panic and desperate struggle of the voyagers.</p>
+<p>Such descriptions very are vivid the ballads from covered</p>
+<p>Chittagong</p>
+<p>In the ballad of Nasar sea-side.</p>
+<p>the Harmads—the Portuguese Malum the figures and Burmese pirates—have been presented with their picturesque bent on attacking merchant-vessels and dress, plundering were men</p>
+<p>They the booty.</p>
+<p>with coats short stature of scarlet colour, hats and stripped turbans, and their leader had always</p>
+<p>They telescope hand.</p>
+<p>committed his inhuman whom the atrocities captives they killed,</p>
+<p>The mutilated or sold the southern countries.</p>
+<p>duties</p>
+<p>Malum captain was are clearly defined.</p>
+<p>not only navigation but in drawexpert generally him with kept ing charts the birds sea.</p>
+<p>which possessed an instinctive knowledge particular species would</p>
+<p>; where waters were shallow of the sea these birds by their shrieks.</p>
+<p>danger-zone</p>
+<p>I do not know'</p>
+<p>the indicate</p>
+<p>The Malum mere if this part of the account is legend. knew from sky varying observation the the condiand weather take precaution w'hen the could tions</p>
+<p>Tamasa danger.</p>
+<p>Gazi’s account anticipated his women voyage very interesting.</p>
+<p>finds many doing marketing, ploughing and populous city while men perform the such duties functions, of kitchen.</p>
+<p>Burmese</p>
+<p>The This w'omen.</p>
+<p>evidently refers shores with small enlivened occasionally describes are hilly ranges where the deer and graze and buffalo drink freely narrow</p>
+<p>The from and small fountains water-courses. merchant with cocoanut unfamiliar trees, wonders of water the bearing cups trees at the tall</p>
+<p>In the Bay they generally traded in</p>
+<p>Many dry top.</p>
+<p>fish.</p>
+<p>where water the descriptions the sea entering are the storm drenched the dry producing bad ship fishes which vultures and other birds of prey the odour, invited swoop down carry them and sky hovering the march</p>
+<p>Bhelua the ballad the naval off.</p>
+<p>The war-fleet consisted expedition is graphically described.</p>
+<p>The of them contents each of fourteen ships.</p>
+<p>are</p>
+<p>The was mentioned.</p>
+<p>ship laden with</p>
+<p>Korans front and to ensure divine war scriptures, sanction for</p>
+<p>The meeting righteous cause.</p>
+<p>several fleets when marriage was to be from</p>
+<p>Bhelua’s four directions, and celebrated turbulent presented superb sea, and the poet shows considerable power majestic spectacle,</p>
+<p>Abu ceremony which grand delineating the</p>
+<p>Raja made was the victim conspiracy secret the</p>
+<p>We know from these ballads that it was wronged heroine.</p>
+<p>custom some merchant families of Bengal the the tc perform the wedding of a betrothed couple One merchant says—“ Sea is ray home ” (Vol.</p>
+<p>the deep.</p>
+<p>Part</p>
+<p>All this shows the extent of commercial activities p. 146). conducted on the sea by the people of this ancient land where in thel4th century or a was sea-voyage earlier forlittle bidden.</p>
+<p>Occasionally the scenes described the sea are</p>
+<p>The sandy isles where there is scarcely picturesque. seen any human habitation, desert-like without any sign of vegitation—where their body lazily, the crocodiles stretch half in water and half in the sandy hatching shore, their eggs—are presented with the vividness scene enacted</p>
+<p>Sometimes before one’s hundreds eyes.</p>
+<p>the sailors see cocoanut foams the waves, fruits carried the knowing one from what came island they floating in such superabundance.</p>
+<p>The Hindus and Mahumedans.</p>
+<p>We have up to now published 54 ballads.</p>
+<p>these least 15 were composed by Mahomedans.</p>
+<p>many cases though a ballad was composed by a Hindu used sung by Mahomedan</p>
+<p>As the purists of Brahmiminstrels. nic Renaissance gradually imposed mure and more stringent regard some rules morals, social the finest of ballads breathing refreshing freedom air were condemned unholy,, and Mahua,</p>
+<p>Kamala,</p>
+<p>Kajal</p>
+<p>Rekha, Bhelua and many other ballads great beauty poetical charm and bore ban</p>
+<p>Brahminic the canons and were from</p>
+<p>Hindu homes.</p>
+<p>owe expelled their to Mahomedan</p>
+<p>‘Gayans’ who istence did not set a pin’s fee at the angry look of the</p>
+<p>Brahmins.</p>
+<p>The 'poet</p>
+<p>Jamat- ^ ulla, whose another name was probably</p>
+<p>Amir, wrote the most excellent ballad of</p>
+<p>Maniktara.</p>
+<p>have been able to recover only a part of this interesting ballad.</p>
+<p>Its realistic with scenes give actual visions the life light all and shade a rural atmosphere.</p>
+<p>Jamat-ulla is a perfect</p>
+<p>His description master of the poetic style.</p>
+<p>of the villagethe young friends who gradually became quack Tinkari, of confirmed dacoits, of Vasu’s love-romance and the rich repast served in his father-in-lavv’s house are graphic and enlivened by sparkling humour. The wonderful Maniktara—-the heroine of the tale,—is</p>
+<p>We have great space here figure.</p>
+<p>and complex for analysing unique the character this woman.</p>
+<p>She was domestic trained well for for and her stratagems incommartial life, the revealed worthy are</p>
+<p>Machiavelli.</p>
+<p>Jamat-ulla’s plete ballad close knowledge of Hindu him does great society credit.</p>
+<p>a whit inferior to Alwal, the author of not this Padmabati {vide Bangavasa 0 Sahitya, 5th ed., pp. 478-86). He occasionally at his Hindu friends but that cuts joke</p>
+<p>The is w'ell merited and there is no about sting poet of Dewan Mansur</p>
+<p>Madina,</p>
+<p>Bayati, author is a prince of</p>
+<p>Madina, and the devoted the poets best his rustic creations, has justly drawm admiration from llomain Eolland.</p>
+<p>B'urunneha and Manjur Ma of Basar Malum, The ballads composed by Mahomedan poets display remarkable literary powers. Some of the Moslem poets whom I have named here the shoulders of the average Hindu poets of above far rise</p>
+<p>If our Moslem brethren still contend old Bengali literature.</p>
+<p>is essentially Hindu in</p>
+<p>Bengali that the old literature its</p>
+<p>The Bengali mistaken. character they will be very greatly Moslems have as much ground to take pride in their motherthe Hindus and themselves, if a true estimate tongue of merit is made by impartial critics, I am not sure whether the palm w’ould be carried by Hindus or Mahomedans.</p>
+<p>It is to Moslem patronage that the</p>
+<p>Bengali literature first due footing and recognition the of the obtained society</p>
+<p>In the countryside where the Fakirs and learned in Bengal. Moslem culture by Bengali songs singers still spread their they command an audience far larger than and aphorisms, the writers do in our modern literature.</p>
+<p>cultured so-called of ballads,—of the Manasa The cult and of folk-literature lore generally— aie of Mahoalmost in the hands entirely medans in Eastern Bengal.</p>
+<p>But though most of authors are devout these followers of Islam yet their heart is not debased any narrow</p>
+<p>The poet of Manjur ill-bred sentiments of racial prejudice. Ma puts was it in the moutl) of his hero wife that his fairy of Bhest, a veritable flag of heaven, sacred as a Tulasi loaf and beautiful as Dasabhuja. The Mahomedan poet of the ballad Nuranneha pays his salute to the Pirs and</p>
+<p>Saints deities—Buramai</p>
+<p>Hindu and w’cll as to the</p>
+<p>Srimai local says, “ The</p>
+<p>Another Mahomedan his prologue.</p>
+<p>poet Moslem and the Plindu ai'c like ropes from the same bundle. One calls Him,</p>
+<p>Alla Rashul and</p>
+<p>Hari.”</p>
+<p>Such the other preliminary verses breathing good will and appreciation are very common in these quote another ballad-literature. verse from a Mahomedan poet which lias the same catholic</p>
+<p>“ Ram</p>
+<p>Rahim, and and</p>
+<p>Vishnu idea.</p>
+<p>Bisniilla are the different names of the same Being.” The Mahomedan wHter</p>
+<p>“ I pay my humble of Nizam the</p>
+<p>Dacoit ballad says, ivoran—the to Nur</p>
+<p>Nabi wnrd and tribute of respect of God</p>
+<p>I next salute the shrine of Vrindaban wuth all its associations of Radha and Krishna, and to the memory of Sita—the to Ram—the chaste womanhood jewel and</p>
+<p>The Moslems dynasty</p>
+<p>Raghii.” prince of the the ballads are generally most loud in their profession such magnanimous the Hindus and feelings, are not slow in giving a fitting response to them.</p>
+<p>of Kanka the ballad and Lila we find how the cult of</p>
+<p>Satyapir was, promulgated by a Mahomedan Fakir with the</p>
+<p>Hindu young help</p>
+<p>The poet Kabi Ivanka was a well-known poet.</p>
+<p>writer the sixteenth century—a contemporary of Chaitanya. was a devoted disciple of a Mahomedan Pir and had such him ate the refuse from love that respectful for his</p>
+<p>Mahomedan Master’s plate without any scruple.</p>
+<p>and</p>
+<p>'Jhe the Hindu poets have described love-tales the vi'hich lovers belonged to the two communities.</p>
+<p>one different case a Mahomedan princess falls with</p>
+<p>Kshatriya love youth and in another there is a most devoted love verging on martyrdom between a Brahmin girl and a Mahomedan youth. In yet another instance we find a Hindu widow of high status in society running away with her Mahomedan lover.</p>
+<p>All of</p>
+<p>Mahomedans. these three ballads written are the ballad of Chandravati composed by</p>
+<p>Nayanchand the poet we find Jaychandra, a Brahmin youth, marrying a Mahomedan girl.</p>
+<p>Such accounts never created any racial bitterness. They did not originate from communal prejudices but were products of guileless hearts which believed that the blind social and communal deity was indifferent to all considera-</p>
+<p>The Hindus and</p>
+<p>Mahomedans the enjoyed tions.</p>
+<p>these</p>
+<p>A Moslem poet who never ballads alike.</p>
+<p>cared for the clusive interests or prejudices of his community writes the</p>
+<p>\: “ Do not trust my brethren on a cow which following verse pastures near a hill (any moment is allowed to graze in the not, my brethren, it may</p>
+<p>Trust killed tiger). on a house that stands on the banks of a river (such houses washed away in Eastern</p>
+<p>Bengal are generally the Padma, the Brahmaputra and other big rivers every year). Trust not, my brethern, on the wife a Mahomedan and on the beard of a Hindu (the author means to say that the Mahomedans allow their women the right and divorce a Hindu of taking another mate.</p>
+<p>So the security of hus-</p>
+<p>The Mahomedan keeps band cannot be theirs.</p>
+<p>the beard compulsion whereas the Hindu matter religious and shaves to-morrow keeps to-day his off</p>
+<p>The Mahomedan</p>
+<p>Maniktara poet the ballad will).</p>
+<p>many some passes jokes the incongruous customs good the</p>
+<p>Hindus, but one the tone no Hindu and friendliness any take will that could offence.</p>
+<p>That a large section of the Buddhists, maltreated by the Hindus after the downfall of</p>
+<p>Buddhism</p>
+<p>Bengal, eventually accepted Islam will be seen from supplementary the by Ramai portion of the Sunya Puran which</p>
+<p>Pandit, and written the prophets the angels the that Mahomedans incarnated themselves in Bengal and</p>
+<p>Orissa in order to punish the</p>
+<p>I have got a copy of an old</p>
+<p>Brahmins-. Bengali poem of the Nath Cult with w'hich long rpe of the relationship that existed between the account follovv'- ers of the Natha cult and of Islam is given.</p>
+<p>It is clear from this book that a large section professing the Natha had cult a pro-Moslem tendency which no doubt ultimately developed in many turning Mahomedan</p>
+<p>One of them converts.</p>
+<p>“ The the apostles of the Natha cult sings in strain this Moslem prophets and Saiyads are but the manifesta-</p>
+<p>Pirs,</p>
+<p>He philosophically interprets the tions of thee, oh lord ‘Roja’ ceremony of the Mahomedans and pays his respects</p>
+<p>When to some of the distinguished ‘Sheks’ and Dervishes. we find this spirit in a scripture of the Natha cult preserved</p>
+<p>Dharma temple we reminded of are naturally the Sanskrit work Sekh Subhodaya to Halayudha, attributed written in honour of a Mahomedan saint.</p>
+<p>There are many evidences to prove that the earlier days of Mahomedan conquest, the Hindus tried to assimilate</p>
+<p>Some of the best elements of Islam in their religion.</p>
+<p>the Mahomedan Pirs and Fakirs, especially a band of Aulias who came from</p>
+<p>Arabia, lent their powerful support in bringing about this happy union and the</p>
+<p>15th</p>
+<p>IGth centuries.</p>
+<p>came into existence the cults Out of this feeling</p>
+<p>Satya Pir and Manik Pir which were broadbased on a sympathetic appreciation of all that is good in the two communities. The how Mahomedan ballad-makers have clearly indicated they made the atmosphere of Bengal congenial for their habitation</p>
+<p>Hindus nighbourhood terms of perfect the the</p>
+<p>Wh^^n we come and amity, goodwill peace.</p>
+<p>across the present state of communal trouble contrast-' do we what</p>
+<p>It is noo surely due to any bitterness inherent in the find? Hindu or the Mahomedan</p>
+<p>; the seed has come flying in the air from some unknown region.</p>
+<p>After a careful study of this ballad-literature I find that there are some points in which the Mahomedan poets have for a Hindu easily surpassed the Hindus.</p>
+<p>It is impossible views may however broad living in an enhis poet, vironment of orthodox ideas as he does, to depict a character</p>
+<p>Manjur of sympathy the true spirit as the like Mahomedan</p>
+<p>Such sympathy for the fallen has poet done. girl is impossible to be shown by a Hindu poet whose heart would naturally revolt against a wife false spite all things that might be said in her defence.</p>
+<p>The</p>
+<p>Bengali old</p>
+<p>But abounds with</p>
+<p>Baramasis.</p>
+<p>no Baramasi I literature think matches wealth domestic and the pathos love the Baramasi of Dewan Madina. which</p>
+<p>Kabi find Kankan very powerful Baramasi in his doubt gives Chandi Kabya, but Fullara’s misfortunes, though they possess great pathos, cannot be a match for the exquisite touches of the account associated with the field-work realistic rustic pair during the twelve months of the year that we find</p>
+<p>The of Madina and Dulal in fact gives a</p>
+<p>Madina.</p>
+<p>love picture the nuptial the cottage ideal peasants. The which began romantically gradually love the pair bond developed into an adamantine daily co-operation</p>
+<p>The very nature of in household work.</p>
+<p>drew their duties them to one another till one was indispensable for the other. They were flesh of flesh and the blood of blood literally the of each other. No poet has done so much to show the sacred tie which bound a peasant with his wife as the poet Mansur has done fidelity, purity and child-like portraying the trust and dependence of a peasant wife. The repentant Dulal, catastrophe, comes in slow paces to his deserted fearing home beholding sights which confirm his presentiments. He favourite cow the house reduced to a skeleton, the sees evidently with no one to give it grass or water, straying away shed,—the wife loosened from its from pet bird of his its beautiful cage and crying piteously from the roof of the house, —the favourite cat mewing in despair near the kitchen which</p>
+<p>The mango-plant deserted the evidently mistress.</p>
+<p>been reared up by the couple with so much care which had found by a goat or cow, and the hedge raised eaten its protection broken</p>
+<p>These the situations for places.</p>
+<p>does not huddle together fashion, poet inartistic and but they given pauses gradually are intervals after accentuating the effect of the coming tragedy.</p>
+<p>poet—the author of Nasar Malum—is</p>
+<p>Moslem</p>
+<p>Another almost an equal of Mansur Baiti in giving domestic touches. We have no space here to review the poetry of this wonderful ballad which the reader will find in volume.</p>
+<p>the presimt We wonder how the heart of these Moslem poets, untrammelwho orthodoxy led by social</p>
+<p>(and probably inherited the spiritual culture of a more catholic religion than the modern Hinduism) was a veritable store-house of such fine poetical</p>
+<p>The ballad of Nuranneha evinces remarkable poetical ideas.</p>
+<p>Even such a</p>
+<p>Kheda</p>
+<p>Hati powers.</p>
+<p>prosaic ballad the or Elephant-capture has been redeemed by lively touches of true poetry which we scarcely expected in such a dry subject. The Mahomedan peasantry of East Bengal living in the Gangetic valley, which abounds with rich landscapes enlivened by large rivers, have got from their picturesque country not only a fresh and warm heart pulsating with domestic tenderness —but power subtle analyse the psychology also human under the emotional and heart, pain spell joy—dwelling in the infinite calm of their rural atmosphere.</p>
+<p>Ballads and</p>
+<p>Vaishnava Padas.</p>
+<p>ask my readers</p>
+<p>I should carefully the</p>
+<p>F^'udy four,</p>
+<p>Maliua, Sham Ray, Andha Bandhu and -Maishal ballads</p>
+<p>They sparkle like gems of the same brilliance and liandhu.</p>
+<p>But their chief with interest quality.</p>
+<p>lies their unmistakable way the very sentiments giving us in an our great poet Chandidas with all the rhythm and wealth of emotional thought rendered so familiar to as by him.</p>
+<p>These which bring message, ballads find spiritualised by Chandidas, martyrdom highest the cause</p>
+<p>The and heroes heroines these ballads love.</p>
+<p>care any</p>
+<p>They trample not for caste canon.</p>
+<p>for social ordinance imposed on women upon every form of in Hindu</p>
+<p>The runs through society.</p>
+<p>heroine often great sacrifices but she form for not stereotyped love, cast and stamp which has individuality peculiarly</p>
+<p>The own.</p>
+<p>linguistic forms her used the ballads</p>
+<p>The times verge on words very</p>
+<p>Chandidas.</p>
+<p>the situa-</p>
+<p>Chandidas songs tions described find their lyrical dramatic counterpart in actual incidents described the</p>
+<p>Read how the the song of Dhoparpat prince ballads.</p>
+<p>dark night waiting exposes himself to rain in for the it will appear that the well-knowm poem washer-maiden and of Chandidas etc., has been pictorially illustrated in the ballad. The Andha Bandhu’s flute and effect remind one of many charming passages its w'onderful</p>
+<p>The very of Chandidas dealing with Krishna’s divine flute. language seems to be similar in some places. The exuberance of lyrical ideas in the Maishal Bandhu in all their flowering and poetry which beauty discloses touches the exquisite</p>
+<p>Sham Ray and of Nannur.</p>
+<p>Maishal inspired the poet Bandhu are more dramatic but still both of them possess superabundance of emotion investing the drama of love with</p>
+<p>What we charm.</p>
+<p>the greatly regret a truly lyrical modern versions of Cbandidas’s poems is a lack of order in</p>
+<p>The editors have often times, in the arrangement of songs.</p>
+<p>conforming the the craze of rules poetics, failed to</p>
+<p>In the modern editions grasp the original order of the songs. occasionally a song comes to us like an unconnected piece. Heading between the lines one would see that these songs were not only sung were probably but there intervening</p>
+<p>The play'^ers with prose narrations which are missing now.</p>
+<p>artistic gestures and motions also supplied gaps their are now plaining the situations, and these missing.</p>
+<p>links Both in the ballads and in Chandidas’s lyrics there is an un-</p>
+<p>The mistakable element dramatic former being skill.</p>
+<p>form left no composed narrative have the often the blanks supplied acting stage.</p>
+<p>many Chandidas’s poems, however, omissions to be are</p>
+<p>Take imagination supplied the the reader.</p>
+<p>for instance, the song referred to above.</p>
+<p>fw’g c*lt?l sitCT fnttfs '®%1</p>
+<p>In this poem the first line is evidently addressed to the lover, of the rest some appear said confidence Radha’s maiden-friends and otlicrs are a- soliloquy addressed</p>
+<p>All these gaps which originally used to be herself.</p>
+<p>filled and are now explanations prose gestures artistic be supplied by the reader’s imagination only.</p>
+<p>curious thing of ah the Vaishnava to find that it is Chandidas alone who has a marvellous poets of Bengal, affinity and close resemblance with our early ballad-makers.</p>
+<p>mentioned by me In the three out of the four ballads the heroine is of low birth,—a fact which cannot fail to remind us of the inspiration which</p>
+<p>Chandidas derived from</p>
+<p>Bami. Even in Andha Bandhu, though the the social</p>
+<p>.tatus mentioned, between blind lover not the pair love between two</p>
+<p>Another unequal thing characters.</p>
+<p>both the hero and heroine noticed this ballad that same stand and the purity level devotion. most of the other ballads cannot retain the intethe heroes their original impulse grity but betray the fair ones, turning treacherous. Here, however, the man and the woman are almost equally conspicuous and their devotion the man ballad an extraordinary sacrifice.</p>
+<p>this does</p>
+<p>She whom act renunciation committing suicide. his heart has along yearned with to meet, the all all thirst of a warm passion has arms offered herself his without his seeking, but the great opporrejects and tunity triumphantly rises above the from situation, superior sense duty.</p>
+<p>these figures have giant*s</p>
+<p>All</p>
+<p>Love them strength.</p>
+<p>has given heart steel bear worst the fortune,—it shafts has ill fortified them against every thought of worldly pleasure and endowed with spirit of martyrdom. their soul a true forget that they were transgressors of social laws,—that they often parents,—that gave great pain were their they better than social outlaws.</p>
+<p>Yet, these figures rise far above those of the ordinary mortals of this mundane world of ours. Here do we the true character emotion see a divine revealed beauty.</p>
+<p>instinctively that all its feel the bloom .as the flowers forest tributes all this man godly and heaven with feeling in that itself, its myriads of stars, comes every wonder night to look with devotion who with them the upon these angels carry of heaven. We find ballad-literature many very air the martyrdom instances emotional besides love, course of long centuries which has phraseology developed in made of Bengal our language</p>
+<p>This dear land sweet.</p>
+<p>of martyrdom where of ours w’as once a spacious frail field women and green youths proved giant strength their</p>
+<p>The heroic emotion secular sweet sacrifices.</p>
+<p>side shown in the ballads and the spiritual side we find developed</p>
+<p>The</p>
+<p>Vaishnava which heaven the literature. Vaislmavas had risen became accessible because here in this country tiiere was a great culture of tender feelings, to which</p>
+<p>The undoubted our literature bears testimony.</p>
+<p>rural advent of one whom his atmosphere was prepared the for or the Moon of loving countrymen has called Navadwip.</p>
+<p>Prom a reference to Andha Bandhu we find that it was but from the mannercomposed sometime after Chamlidas, and isms, the style, the spirit of the tale other points, Ave suppose that the pact of this ballad did not live are led in a distant age,—the ballad-maker might have been even</p>
+<p>None of these show any spirit his contemporary.</p>
+<p>ballads</p>
+<p>The of imitation copying.</p>
+<p>show’ that the similarities in the same age and were imbued with the same poet lived</p>
+<p>The language of the four ballads and of Chandidas's spirit. lyrics seems to be of a particular epoch and not the result of imitation.</p>
+<p>The unmistakably prove as to wdiy the religion ballads</p>
+<p>Chaitanya had on popular imaginasuch a strong hold tion. The emotional poems sprang up as an indigenous plant a high order and leading renunciation this soil</p>
+<p>Bengal is the chosen Chaitanyaism is a fruit of that plant.</p>
+<p>’udiich no other the emotional creed a sense in ’soil place can lay an equal claim to the message spiritual</p>
+<p>The ballads prove development Chaitanya.</p>
+<p>the the history of Vaishnavism in Bengal.</p>
+<p>Chronological considerations should not lead us to wrong</p>
+<p>The earliest of these ballads may be'traced to conclusions. the 10th or 11th century^ though their language has underchanges gone considerable in course of their recitations</p>
+<p>The have through four ballads several centuries. named appear</p>
+<p>14th-16th but to belong the centuries; majority productions the love-ballads are postage. The Chaitanya poetry and tradition of their also its have come down from a remote age.</p>
+<p>however, phraseology, In a ballad of Mahipal the origin of which may be traced a passage which the 10th century bears close thei'e in Maishal Bandhu and resemblance with a song another many centuries after.</p>
+<p>composed in Bhelua,</p>
+<p>It is this old poetic tradition of the earlier ballads that serves to illustrate the history of the growth of Bengali Vaishnavism.</p>
+<p>Sati is now out of date and held to be a</p>
+<p>The practice barbarous founded and compulsion.</p>
+<p>superstition rite Many</p>
+<p>Europeans, however, have borne testimony to the uncompromisingly attitude of some of devotion and heroic</p>
+<p>No one will stand to defend this rite now-a-days the</p>
+<p>Satis. but let us not—the descendants of Satis—decry them in the women</p>
+<p>The and the missionaries.</p>
+<p>Satis these spirit sisters prompted by the same our ballads divine are</p>
+<p>They that the Bengali nation feeling prove sacrifice.</p>
+<p>and great renunciation ages after sacrifices acts had become ready to receive a message from heaven.</p>
+<p>This message came through Chaitanya.</p>
+<p>Kanchanmala and Malancha-</p>
+<p>Stories like Kajal-Rekha, mala are some of the oldest in our folk-lore.</p>
+<p>Inspite of the that We find in them the women of supernatural element gold—unsurof pure and unalloyed these tales are figures passed by any literature outside our province.</p>
+<p>character subsequent folk-lore also, the v^omen have risen far the</p>
+<p>What nation could ordinary heroines. above the level the princess who loved a woman the type produce of her husband to</p>
+<p>She craves permission youth? the blind is no morbid sentimentalism in her.</p>
+<p>There join her lover.</p>
+<p>bed the away from golden her She smoothly slips the companionship husband’s consent palace with her would have</p>
+<p>Any man.</p>
+<p>other writer poor blind disfigured her by an abnormal colour. But the Bengali rustic purity—white and immaculate ice preserved her has</p>
+<p>She abandons a loving husband who transparent as crystal. is fondly devoted to her—and demands that he should give of atrocity has been</p>
+<p>This beggar.</p>
+<p>piece blind her the in her conduct graceful and easy that we find rendered the white heat of virtue only—the element of extraordinary</p>
+<p>The poet has challenges our admiration. devotion which in human psychology and a most complex knot unravelled</p>
+<p>The trial by which made the whole thing simple and easy.</p>
+<p>Kanchanmala the tested</p>
+<p>Sannyasi the story the what we harder than find her devotion strength</p>
+<p>The the Eamayan.</p>
+<p>poet’s study book</p>
+<p>7th the wonderful—he weak point human the nature hits in a woman’s character with an unerring aim.</p>
+<p>Let us not because they come from rustic great disparage these gifts</p>
+<p>The diamonds and nothing hands.</p>
+<p>rubies their lose value, though picked up and delivered to the jewellers by the Garos of the Aracan jungle.</p>
+<p>I do not consider our peasants be unlettered,—the civilizing uncultured, though they may of Buddhism the Vedic and influence religion, of the come down to them as heritage, and if one Jain creed has them mixes with a short time that they will find the elements possess great culture transmitted all through many long centuries, though they may not possess even a bare knowledge of letters.</p>
+<p>-1th volume does not contain transla-</p>
+<p>This part the</p>
+<p>Malayar</p>
+<p>Baramasi, tions</p>
+<p>Laments</p>
+<p>Jiralani,</p>
+<p>Pari xli Banu (Begum</p>
+<p>Shaha</p>
+<p>Suja), and Sona Rai-Chand Ray. The original texts of these ballads will be found in Part II, allow me</p>
+<p>Want Vol.</p>
+<p>did not give the space</p>
+<p>Malayar</p>
+<p>Baraabove translations here the ballads.</p>
+<p>from masi is important comes the pen of the cele-</p>
+<p>Banu</p>
+<p>The</p>
+<p>Kanka.</p>
+<p>throws</p>
+<p>Pari brated poet ballad further light on days the unfortunate prince the last Suja.</p>
+<p>Behala,</p>
+<p>October 20,</p>
+<p>1931.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0016.jpg" alt="Page 16 of the scan: a picture, a plate or a page with little text." loading="lazy" width="587" height="945">
+<figcaption><strong>Scan page 16.</strong> Page 16 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0017.jpg" alt="Page 17 of the scan: a picture, a plate or a page with little text." loading="lazy" width="587" height="945">
+<figcaption><strong>Scan page 17.</strong> Page 17 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0045.jpg" alt="Page 45 of the scan: a picture, a plate or a page with little text." loading="lazy" width="587" height="945">
+<figcaption><strong>Scan page 45.</strong> Page 45 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 12–45 of the <a href="https://archive.org/details/in.ernet.dli.2015.31398">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Contents">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Contents
+</div>
+</div>
+</a>
+<a href="the-ballad-of-raja-raghu.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. The Ballad of Raja Raghu">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. The Ballad of Raja Raghu
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

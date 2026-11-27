@@ -1,0 +1,982 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-31398-text/ballad-of-sannamala.html">
+<link rel="prev" href="ratan-thakur.html">
+<link rel="next" href="ballad-of-prince-birnarayan.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. Ballad of Sannamala - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-ballad-of-sannamala" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. Ballad of Sannamala
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Eastern Bengal Ballads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eastern-bengal-ballads.html" class="md-nav__link">
+<span class="md-ellipsis">
+Eastern Bengal Ballads
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+General Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-raja-raghu.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Ballad of Raja Raghu
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="nuranneha-and-the-grave.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Nuranneha and the Grave
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shila-devi.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Shila Devi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mukut-boy.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Mukut Boy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-nasar-malum.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Ballad of Nasar Malum
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-bharai-raja.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Ballad of Bharai Raja
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bagulathe-merchants-daughter.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Bagula—the Merchant’s Daughter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blind-lover.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Blind Lover
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ratan-thakur.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Ratan Thakur
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. Ballad of Sannamala
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="ballad-of-sannamala.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. Ballad of Sannamala
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-ballad-of-sannamala" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 Ballad of Sannamala
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="ballad-of-prince-birnarayan.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Ballad of Prince Birnarayan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chandrabatis-ramayana.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Chandrabati’s Ramayana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-raja-mahipal.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Ballad of Raja Mahipal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tilak-basanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Tilak Basanta
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pir-batasi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Pir Batasi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opinions.html" class="md-nav__link">
+<span class="md-ellipsis">
+Opinions
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-ballad-of-sannamala" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 Ballad of Sannamala
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-ballad-of-sannamala">Chapter 10: Ballad of Sannamala<a class="headerlink" href="#chapter-10-ballad-of-sannamala" title="Permanent link">&para;</a></h1>
+<h2 id="101-ballad-of-sannamala">10.1 Ballad of Sannamala<a class="headerlink" href="#101-ballad-of-sannamala" title="Permanent link">&para;</a></h2>
+<p>BALLAD OF SANNAMALA</p>
+<p>PllEFACE TO SANNAMALA</p>
+<p>The ballad of Sannamala was collected by Babu Chandra Kumar De from Mymensingh about two years ago. composed measures not exactly in the style of the brisk</p>
+<p>Each of the couplers</p>
+<p>‘Payar chhanda.’ usual the first three or four cantos contain seven or eight does letters.</p>
+<p>conform metre which not the</p>
+<p>Tripadi either old</p>
+<p>The metre Bengali classics is called the ‘Lachari chhanda.’ used reminds us of considerable part this ballad that used in the aphorisms of Dak and Khana and some</p>
+<p>From</p>
+<p>Ghatak</p>
+<p>Bengali the old</p>
+<p>Karikas.</p>
+<p>the archaic words from used the ballad also this peculiarity of metre I conclude that the was composed original ballad</p>
+<p>17th century.</p>
+<p>Of course no one the beginning the can say with any degree of certainty that a particular ballad epoch belongs the material used in fixed literary it may generally be traced to still older times than when</p>
+<p>He generally poet actually put it down in writing.</p>
+<p>collects and remnants popular traditions the old lost ballads, giving them a place in his new composition.</p>
+<p>incomplete</p>
+<p>There promise ballad. this preliminary part that the character of Sannamala would in such a manner as to cantos developed the latter make match our for the other heroines balladunfortunately we</p>
+<p>But have got only the first literature.</p>
+<p>present moment of re-hope and part there at the is now lost.</p>
+<p>it stands this covering the portion that</p>
+<p>The main portion being</p>
+<p>278 contains only. ballad lines lost, the development of the chief characters cannot be traced. So we cannot give any credit to the poet power for his</p>
+<p>But can there stage. characterization this denying the fact that lyrical beauty there considerable in the poem which cannot but</p>
+<p>Wherthe readers.</p>
+<p>strike ever a woodland scene is introduced the description becomes and</p>
+<p>For vivid instance the picturesque scenery life-like. of the forest where princess Sannamala is exiled full charm</p>
+<p>There is another such account poetical</p>
+<p>267).</p>
+<p>garden young the attached the palace the princess—the</p>
+<p>The whole of our exiled Sannamala.</p>
+<p>friend and and fresh leaves an ballad delightful reading its impression of the beautiful landscape of</p>
+<p>Bengal with rural all her tender domestic associations.</p>
+<p>ballad-literature we come over again in contact this with heroism akin</p>
+<p>Behula’s</p>
+<p>There are so sacrifice. many songs</p>
+<p>Bengali containing accounts of a hero old sacrifices made by his being snake and bitten the consort for restoration of his life that we are often reminded of this marshy Gangetic valley of ours full of reptiles, snakes and poisonous wotms and havoc made by the annual them on human lives.</p>
+<p>The story of Behula being associated with a religious cult has survived many tales of a similar and found nature for being enriched by the poets field of many successive generations, and in this ballad as also in that of Malua and Pirbatashi we find a poetic imagination in a budding stage, which attained its flowering point the conception of</p>
+<p>Behula.</p>
+<p>There is no doubt that at one time the puja of Manasa Devi was the greatest national festivity</p>
+<p>The abundance</p>
+<p>Bengal.</p>
+<p>worms poisonous this country accounts for the great popularity achieved by the songs of this class.</p>
+<p>There are occasional stanzas in this poem which would remind one of Chandidas’s lyrical poem.</p>
+<p>For instance page</p>
+<p>271 where the heroine complains of her wretched luck destroying the very trees, the cool shade of which she seeks for refuge, and utters similar sentiments, the passage seems to us to re-echo the ideas of our great lyrical poet.</p>
+<p>PEEPACE TO SANNAMALA</p>
+<p>261 enjoyed the small poetical piece ballad as a full of this we cannot give any</p>
+<p>Beyond charming lyrical beauty.</p>
+<p>As I have apologised higher credit to the in' regard poet. to my poor English translation of many a ballad I also do so</p>
+<p>The lyrical beauty of a Bengali song very particularly here. is very hard to reproduce in English translation specially in poems which scarcely bears indigenous the translation</p>
+<p>The any sign of alien</p>
+<p>Gitanjaii is a production influence.</p>
+<p>age and the poet is profoundly conversant with the of this poetry of the West. Hence his translation enjoys a peculiar decided advantage over the classical Bengali lyrics—an and unmixed product of the poetic imagination of the children of</p>
+<p>My own limitations—as regards English composithe soil.</p>
+<p>I am tion —is also a great drawback which painfully aware.</p>
+<p>One more</p>
+<p>The prophecy of thing before</p>
+<p>I conclude.</p>
+<p>was one time astrologers held inviolable the ballad-literature we have often got country’s law.</p>
+<p>the of inhuman cruelty shown to a child on account instances have prophecy.</p>
+<p>anecdote astrologer’s similar that described ballad the</p>
+<p>Kajal this story Rekha</p>
+<p>One might suppose that</p>
+<p>(Vol. II, Parts I and II).</p>
+<p>fiction but we have these stories are pure instances of such barbarous superstition even in our own days.</p>
+<p>Referring to the old history of Bengal we find that Maharaja Pratapaditya</p>
+<p>Jessore who had the courage to fight with the Moghuls was about to be in his childhood because of a slaughtered</p>
+<p>The astrologers at his birth assembled in similar prophecy.</p>
+<p>and prophesied misfortune father’s court that great his family and the country if the child was would overtake the</p>
+<p>The father was about to kill him but interallowed to live.</p>
+<p>Ray saved his life.</p>
+<p>Basanta uncle</p>
+<p>This cession of his anecdote is related in all the biographies of Raja Pratapaditya.</p>
+<p>Sannamala.</p>
+<p>Manik the Bright Jewel) was born in the</p>
+<p>Ujal</p>
+<p>(lit. royal house and gradually attained her puberty.</p>
+<p>Bright she was as the sun, moon and the stars—she was her mother’s darling and occupied her whole heart.</p>
+<p>The palace was brightened by her presence and the doors and gaL'^ways glimmered wdth the light emanating from her person.</p>
+<p>Swarnaraala—a</p>
+<p>The parents gave her the name of garland of gold.</p>
+<p>Plenty of elephants and horses the Raja had in his stalls.</p>
+<p>his name and fame were Throughout the eastern districts supreme.</p>
+<p>was that his coins used to be measured in rich</p>
+<p>But immense master wealth, the Raja had no scales.</p>
+<p>Who, male after his demise, would light the issue.</p>
+<p>alas, evening lamp in the palace?</p>
+<p>Lacking much-coveted fortune, the whole house in this</p>
+<p>The Raja and seemed to be enveloped in gloom.</p>
+<p>his queen were sad but their tears were all in vain.</p>
+<p>By trade one can obtain wealth, but without the grace of the presiding deity of children—mother</p>
+<p>Sasthi—how could one get a son?</p>
+<p>In the gateway of temples and in the shrines of firs they avowing the offering of were seen often prostrate fall valuable gifts, but the unlucky Raja got.no son, no daughter,</p>
+<p>[Prose—After long time, passed between hope and despair, at last a daughter was born to the Royal pair. They endearingly called her by the name of Sannamala.]</p>
+<p>She had the lustre of gold, hence they her Sannacalled mala—the garland of gold.</p>
+<p>prided in her—</p>
+<p>‘ There is the moon in the</p>
+<p>The parents there,—but who can match sky and numberless stars are</p>
+<p>Sannamala 0”! Sannamala ?</p>
+<p>They said—' Is our not more glorious than the moon ^</p>
+<p>She is like a large diamond, which is worth all the wealth of seven emperors.’</p>
+<p>grew—at first a baby of a few</p>
+<p>She days and gradually then, when she became a child months growth her six under special care was so rapid that she soon after looked like sat on her mother’s lap and smiled; a grown-up</p>
+<p>She girl. the smile like a fountain of light scattered its glimmer on the sari, and the mother in pride edge of her mother’s flowing used to imprint a hundred kisses on her darand affection ling’s sweet lips.</p>
+<p>eyes—they</p>
+<p>Large and were beautiful her looked like</p>
+<p>Her long hair, whether they were bound in braids or stars.</p>
+<p>fell below her knee-joints. lay dishevelled,</p>
+<p>‘ What do</p>
+<p>The queen often said to her attending maids, avowing great you see? I have got this little treasure after offerings to the temple of gods.’</p>
+<p>The Raja called all the famous astrologers of the province to his court.</p>
+<p>‘tell me how will learned men,’</p>
+<p>the</p>
+<p>Raja, said about her future—I will reward and all daughter fare</p>
+<p>How long will she live? you with gold weighed in baskets. Will her married life be happy or unhappy?’</p>
+<p>astrologers—</p>
+<p>The</p>
+<p>‘ Are we to tell the plain truth?</p>
+<p>Will you take offence if w^e do so?’</p>
+<p>The Raja—</p>
+<p>Do not fear.’</p>
+<p>‘ Tell the plain truth.</p>
+<p>The astrologers said</p>
+<p>‘ Hear us, oh mighty prince.</p>
+<p>This daughter of thine is born under unhappiness the the angel influence and</p>
+<p>For this misfortune.</p>
+<p>daughter you will lose all that</p>
+<p>No evening lamp will be lighted in your house. you have.</p>
+<p>‘ Your elephants and horses will die mysterious!}' of some disease and suddenly in the hour of noon when all epidemic would be wide awake your will catch fire and eyes palace be reduced .to ashes.</p>
+<p>‘ Your wealth great disappear a sudden.</p>
+<p>will all Slowly but will your condition be reduced to that of surely a street beggar.</p>
+<p>‘ You will have to wander about like a mad man from city to city and forest to forest and in great synipathy for your sad lot the milch cows will abstain from taking grass. Even melt at the sight of your distress.</p>
+<p>All your the stone will your hopes will vanish like mist.</p>
+<p>great city scarcely will be a lamp lighted.</p>
+<p>If you want to escape the dire misfortune in store for you, banish the young princess at once.’</p>
+<p>The created lamentations all over the vast city.</p>
+<p>oracle The king, the queen and the attending maids in particular shed incessant tears in great grief.</p>
+<p>The daughter enquired, ‘Why should you, dear parents, manner?</p>
+<p>to assuage your pain order cry this if it a portion of my heart, be required to cut off gladly shall do so.’</p>
+<p>The sat on the same couch, they and queen king the word was but shed spoke not tears.</p>
+<p>secret fire burning in the mother’s heart, which could get no outlet.</p>
+<p>The Queen.</p>
+<p>‘ I have nourished you all these years bearing the throes when you came to the world first, and oth^r child-birth pain too manj to enumerate ever since, the intensity which a mother alone knows.</p>
+<p>‘ One who has nourished his pet bird with all the affecheart may one’s own partially feel when parting tion what I am with feeling in a far greater degree now.’ Saying embraced she her daughter and cried this dear like one helpless.</p>
+<p>‘ Oh my darling—after you have been exiled, what pleabind me sure will there to this palace?</p>
+<p>If one’s priceless jewel is lost, why should one keep the knot which</p>
+<p>When you will be gone one had tied in one’s sari for it? what shall I do with kingdom?</p>
+<p>this court the life will of exile with you.’</p>
+<p>The daughter consoled her weeping mother thus not, oh mother, feel sad on my</p>
+<p>Permit account. me to</p>
+<p>You have brought me to the world to the forest. but it isnot in the power of parents to alter the decree of fate. —It is written in the luck of your unfortunate daughter that she should be sent to exile*</p>
+<p>It is not in your power to alter that inexorable decree.’</p>
+<p>For seven days and nights there was great sorrow in the palace, and on the eighth day</p>
+<p>Raja the accompanied his daughter to a distant forest.</p>
+<p>In the depth of the forest the tiger growled and the lion</p>
+<p>The king employed day-labourers to build a cottage roared.</p>
+<p>The cottage was made of plants and there for the princess. creepers in the shape of a bower and the king while said bidding his daughter adieu</p>
+<p>* Oh, what a woe was reserved for you, my darling the best room of the palace were you born.</p>
+<p>golden couch strewn over with blooming flowers would you lie down have now</p>
+<p>You the palace* in this wretched live poor cottage^ soul!’</p>
+<p>267</p>
+<p>Crying like a helpless man, the father parted with the daughter who that cottage one month.</p>
+<p>lived for full</p>
+<p>A merchant was passing by the river.</p>
+<p>He was ordered to carry out the wishes of the king of his country within</p>
+<p>The Raja had provided him with fixed time.</p>
+<p>seven ships</p>
+<p>There were seven sails attached to each of the full of gold%</p>
+<p>He had already travelled seven countries and had ships.</p>
+<p>months.</p>
+<p>was ordered to bring to provision for seven king the things that wished.</p>
+<p>failed to do so capital punishment was to be inflicted on him.</p>
+<p>The sea was deep and the water was playing restless what</p>
+<p>But chance overtook the ships</p>
+<p>They dance.</p>
+<p>evil became stranded in a shoal when approaching the forest.</p>
+<p>sailors— ‘Go</p>
+<p>The merchant said to his and captain and see what god or god-like saint is there in it the forest who requires to be propitiated.</p>
+<p>due will give offerings. How strange that a shoal has formed midst the the</p>
+<p>If within seven months I cannot return with the deep sea things I have been ordered to collect I shall be executed the king’s order.’</p>
+<p>The captain and the sailors landed there for inspection.</p>
+<p>lions and tigers roaming for prey. They saw</p>
+<p>They found mates peacocks dancing with their spreading their lovely</p>
+<p>The and antelopes were seen running in great deer tails.</p>
+<p>They saw the besides forest-nymphs, speed.</p>
+<p>birds Hiramon and the boughs of Daruk trees, they species saw gold-coloured pigeons which looked bright the sun.</p>
+<p>corner of this wilderness they saw a damsel of bright</p>
+<p>She was beautiful as an angel. colour.</p>
+<p>came</p>
+<p>They and to the merchant all they saw reported<sup id="fnref:p312-1"><a class="footnote-ref" href="#fn:p312-1">1</a></sup> she was the presiding angel of the forest or a wood-nymph. We never saw a woman so beautiful as this girl.’</p>
+<p>The merchant came spot where the to the was, girl accompanied by his people.</p>
+<p>The damsel was sleeping on the ground spreading the</p>
+<p>The merchant aw'akened end her sari over flowing</p>
+<p>‘ Oh dear mother.’ her from her sleep by addressing her,</p>
+<p>‘ From where have you come, oh lovely girl?</p>
+<p>Evidently you are a princess. Why have you come to live in this wilder-</p>
+<p>Why the moon come down from ness?</p>
+<p>should the sky and lie on the hard ground of this earth ?</p>
+<p>your parents are alive, dear girl, their hearts must be hard stone pangs you to a life of bear the separation, subjecting exile in this dreary forest.’</p>
+<p>The</p>
+<p>Princess.</p>
+<p>‘ It is true, I was once a turned princess.</p>
+<p>people</p>
+<p>I pass my life and doomed me this forest life. cruel in great unhappiness in this forest.’</p>
+<p>She told every detail about her to the merchant who hearing the sad story determined to take the girl away from</p>
+<p>‘ Whatever my fate may reserve for me</p>
+<p>I am that forest. determined to take her with me,’</p>
+<p>he said.</p>
+<p>As soon as the maiden</p>
+<p>It is a wonderful tale.</p>
+<p>touched</p>
+<p>The and went on in a swift course.</p>
+<p>she -floated the ship a halo of light round the ships.</p>
+<p>spread beauty the girl glimmered Like a star the beauty the the surface</p>
+<p>The became bright with the glow of seven ships waters.</p>
+<p>After seven months the merchant returned that beauty. his own country.</p>
+<p>on the way he derived</p>
+<p>This lime wherever landed double profits by his trade</p>
+<p>; by selling goods worth a pan he earned one fcahan, selling ordinary spices he diamonds got</p>
+<p>The mind the merchant was filled with joy.</p>
+<p>price. In full speed he came back to his country seven days before</p>
+<p>When the ships laid the time of seven months.</p>
+<p>specified anchor at the landing ghat the seven wives of the merchant came up for giving a fitting reception.</p>
+<p>They made an offersacred grass, holy oil and vermilion to the prows of ing home and and the ships wealth carried the cargo the contained in them.</p>
+<p>They carried the great riches and valuable goods home. What else did they take with them?</p>
+<p>They besides seized the greatest treasure of the ship, vw., the beautiful damsel whom they discovered there to their wonder.</p>
+<p>The merchant had an only son prized by him as the one eye of a blind man, which had</p>
+<p>The still a power of sight.</p>
+<p>The merchant had youth was very handsome.</p>
+<p>him given some literary and he had besides some training education now was twenty and years trade.</p>
+<p>old this girl whom his father had brought there.</p>
+<p>met stage he the</p>
+<p>The girl and the youth read and wrote the sitting same floor.</p>
+<p>The merchant’s son had taught the princess how to read and write.</p>
+<p>Their meeting at this early stage was the moon at the dawn.</p>
+<p>and</p>
+<p>The happy as that of the sun sleep became wide eyes of the passer-by heavy-laden with</p>
+<p>The hungry man forgot open if he saw the beautiful pair.</p>
+<p>who the pangs of hunger at the happy</p>
+<p>Every one sight.</p>
+<p>‘ Lo bow saw them exclaimed beautiful the pair They look, like a golden bird and its mate</p>
+<p>She carried a basket for plucking flowers every day and her flowing hair touched her feet when</p>
+<p>She she walked.</p>
+<p>weave every day with the flowers she garland used</p>
+<p>It was to be presented to the merchant’s son and plucked. she wove it into a garland with the utmost skill.</p>
+<p>When</p>
+<p>I will now tell what happened one day.</p>
+<p>she was writing her pen dropped on the groiind.</p>
+<p>Youth had just dawned on her and her mind was looking for something she did not know.</p>
+<p>She felt and inactive and said to indolent</p>
+<p>\: “ I do not feel quite at ease. the merchant’s son</p>
+<p>I cannot rise from my seat.</p>
+<p>Will you kindly pick up that pen from this my earnest the ground for me.</p>
+<p>comply with</p>
+<p>Please</p>
+<p>I have no mind in my</p>
+<p>I am request.</p>
+<p>studies.</p>
+<p>indifferent</p>
+<p>If you do me this again make favour I will not to duty.</p>
+<p>I will not sit here.</p>
+<p>I will go similar request you. elsewhere and find a seat for me apart, next time.’</p>
+<p>The Youth.</p>
+<p>pick pen for you but the before I do so will promise to me that you will marry</p>
+<p>The Princess.</p>
+<p>‘ Such promises and vows are needless.</p>
+<p>live here at sad at the thought of my own the mercy of others.</p>
+<p>feel drove me from house hard father his the lot.</p>
+<p>He banished me and astrologers said that I was unlucky.</p>
+<p>Such was my cruel fate ordained left me in a deep jungle.</p>
+<p>companion to whom I had providence that the open my mind and unburden myself.</p>
+<p>I embraced could the trees and told them the tale of my woes</p>
+<p>True, crying. I saw the very leaves of the Daruk down on the trees fall</p>
+<p>I slept on the hard ground. ground sympathy.</p>
+<p>Alas were my</p>
+<p>The ground became wet couches then ? where with my tears which I shed incessantly.</p>
+<p>‘ If you will marry me you will</p>
+<p>The into danger.</p>
+<p>fall goddess of fortune will frown at you. Who is there, friend, who would court misfortune in this way?</p>
+<p>Driven 'away as I am by parents and relations personification of evil luck what would you do with me, my friend</p>
+<p>Abstain from you want marry, your parents this foolish course.</p>
+<p>a handsome you</p>
+<p>There will be plenty will get princess. such ready to offer themselves as br^es.</p>
+<p>‘ So unlucky am I that if I seek the shadow of a tree for taking rest under it, fire from some mysterious catches source and down.</p>
+<p>go to burnt drink a drop of water to allay my thirst the dries up as it catches ray river your beautiful palace do not, I pray you, make breath. place for cne so unlucky as my poor self.’</p>
+<p>The Youth.</p>
+<p>have decided my course.</p>
+<p>‘ But you prattle in vain.</p>
+<p>If my I want to marry whole goods and cargo are you.</p>
+<p>alter my vow.</p>
+<p>I must marry you lost in trade I will not it may and would not care what bring on me.</p>
+<p>misfortune I have turned mad at your beauty.</p>
+<p>Whether it be good or of my is myself who responsible for the result evil</p>
+<p>You are not at all liable to any blame.</p>
+<p>Touch me, action dear one, and promise that you will marry me.’</p>
+<p>The Princess.</p>
+<p>‘ Here do I the vow sit on the ground and take that from to-day I am a servant at thy feet.’</p>
+<p>The merchant’s son now picked up the pen and handed it to the princess.</p>
+<p>The beauty the report princess’s spread and far</p>
+<p>Every citizen, every villager heard of it.</p>
+<p>The wide.</p>
+<p>king to know of it of the country came and all bis subjects had</p>
+<p>Her beauty had the glow of the moon this for their topic.</p>
+<p>The merchant had brought her and the light of the lamp.</p>
+<p>The daughter on king’s from the jungle.</p>
+<p>hearing this report from her people sent two of the female attendants of the palace named Chamar and Dhamar with offer</p>
+<p>They come her friendship the beautiful to the girl.</p>
+<p>‘ The merchant’s and house report of the princess said, found in the jungle has spread far and wide and the king’s make friendship daughter Rupavati desires that she should</p>
+<p>She has exchanging with flower-garlands her.</p>
+<p>already engaged drummers and musicians and invited all people of the neighbourhood</p>
+<p>To-day for celebrating the occasion.</p>
+<p>make the princess will formally the girl of the jungle her friend.’</p>
+<p>the front the palace garden of beautiful</p>
+<p>There in the spring season, seated on the boughs flowers.</p>
+<p>the cuckoo</p>
+<p>The sang day flower plants, long.</p>
+<p>all champa and other flowers of the garden were of a superior quality and did not fade or lose their lustre for a long time.</p>
+<p>rows There one gandharaja could with see plants blooming flowers.</p>
+<p>Atashis were seen in abundance fringing the garden with their yellow</p>
+<p>The two the borders of line. friends—the princess and the girl of the jungle—were bound in fast embrace and they wandered about garden while the the cuckoos sent their gay notes to the sky.</p>
+<p>them</p>
+<p>Both young and them were both were</p>
+<p>Their added grace to the garden and presence beautiful. both of them plucked flewers and wove garlands with them.</p>
+<p>One day by chance the hair of the girl was caught in the some of an Akra' thorns plant luxurious black this<sup id="fnref:p317-1"><a class="footnote-ref" href="#fn:p317-1">2</a></sup><sup id="fnref:p317-2"><a class="footnote-ref" href="#fn:p317-2">3</a></sup></p>
+<p>The Princess.</p>
+<p>is my girl who</p>
+<p>She with the friend, the puts</p>
+<p>She and I had a pleasant ramble in the garden merchant. yesterday.</p>
+<p>The Prince.</p>
+<p>What sort of woman is your friend ?</p>
+<p>May I have a look at her?</p>
+<p>The Princess.</p>
+<p>She is a paragon of beauty.</p>
+<p>There is none in the world to match her.</p>
+<p>Her long flowing hair seem to kiss her feet. They are sc beautiful that one could stake a lakh of rupees</p>
+<p>She was found the merchant for that hair alone.</p>
+<p>saught in a jungle.</p>
+<p>her friendship account of her extraordinary beauty.</p>
+<p>you, brother, she</p>
+<p>I tell fairy, the glowing light that imanates from her body spreads</p>
+<p>She seems halo round she walks.</p>
+<p>her scatter beaaty like golden rays all around.</p>
+<p>The Prince.</p>
+<p>Will you, sister, show me your paragon beauty on some pretext or other?</p>
+<p>There was an invitation for the girl from the palace the</p>
+<p>The two friends met and embraced each next day.</p>
+<p>other and they were full of glee.</p>
+<p>saw</p>
+<p>The prince who lay hidden behind a the tree girl from a distance and became maddened by the sight.</p>
+<p>The Prince.</p>
+<p>Oh sister of my heart, know that I have taken a vow.</p>
+<p>The Princess.</p>
+<p>iWhat vow have you taken^ brother?</p>
+<p>The Prince.</p>
+<p>One who has such a fine stuff of hair must be mine.</p>
+<p>marry her.</p>
+<p>If I fail to do so, I shall starve myself to will death in this parlour of mine.</p>
+<p>The day got her friend into confidence in one princess order to sound her mind.</p>
+<p>She related her whole story from her early life in the palace of her father the princess down to that of her exile in the forest.</p>
+<p>She omit not did to tell her of the vow she had taken to marry the son of the</p>
+<p>“ Our marriage merchant.</p>
+<p>She concluded by has saying, been finally settled though no body knows of</p>
+<p>“ Listen to me, my fair friend, do not disclose the story of our love and marriage to any one.</p>
+<p>I tell you all in conday my dropped from my hand.</p>
+<p>One</p>
+<p>The pen fidence. son of the merchant picked it up for me and I promised him touching the pen that I would marry him.</p>
+<p>There were champa flowers there which plenty and tagar, atashi</p>
+<p>‘ From this day I am witnessed my vow as I said to him a servant at your feet.’ ”</p>
+<p>The the whole story to her brother, who princess told felt a wrong impulse and waited for an opportunity to carry out his wicked plan.</p>
+<p>He shut himself up in his parlour.</p>
+<p>He would not touch any meal, nor sleep at night. There was great consternation and the queen became ma4dened at this in the whole city</p>
+<p>Enquiries were made as to what condition of her son. wanted and the informers that he wanted told certain valuable thing.</p>
+<p>‘ What is it?</p>
+<p>’ was the query from all sides.</p>
+<p>‘ It is the jewel from a serpent’s hood.’</p>
+<p>The king called the merchant to him and said you are to bring a jewel from a serpent’s hood within six months.</p>
+<p>you fail, you members killed with all the will</p>
+<p>The merchant pondered for a while thinking your family.” thus spent my whole life in trade</p>
+<p>Now my hair have is grey and my gums are toothless.</p>
+<p>visited many prinkings and famous ports. cipal cities of the world, capitals of I never came across a jewel from a serpent’s hood.</p>
+<p>Nobody pure myth, has though seen have heard many people speak of it.”</p>
+<p>The merchant in a sad tone said to his</p>
+<p>“After son, all</p>
+<p>I am doomed death—probably I shall be these years,</p>
+<p>The king devoured by one of the big tigers of the jungle. has ordered me to bring a jewel from a serpent’s hood.</p>
+<p>But where that jewel is nobody knows.”</p>
+<p>The Merchant's Son.</p>
+<p>‘ ‘ But father, why should you go on such an errand in this</p>
+<p>I am quite ready for it being in the full vigour of old age?</p>
+<p>You have grown very old; enjoy the fruits of your youth. well-earned rest at home.</p>
+<p>Order the ships to be ready. shall go on a sea-voyage.”</p>
+<p>did not the opposition listen offered his</p>
+<p>He settled his course and undertook the voyage. parents.</p>
+<p>The Merchant’s Son to the Girl.</p>
+<p>*^I have come to bid you farewell at this hour of leaving</p>
+<p>I am bound for distant lands in search of a country.</p>
+<p>My old father was about from a serpent’s hood. jewel</p>
+<p>I have resolved to go myself.</p>
+<p>cannot but this Wait here with patience and w'e shall meet again.”</p>
+<p>said nothing but wept, and with her</p>
+<p>The beautiful girl tears washed the youth’s feet and wiped them with again said, “ Your feet I know to be my</p>
+<p>She her flowing hair. sole stay—I do not know what is good and what is bad for</p>
+<p>I pray to god that He may me relying on your love alone. protect you in foreign lands.”</p>
+<p>He started with his ships which displayed red and blue drums</p>
+<p>Seven hundred ship proceeded beat the flags.</p>
+<p>; the citizens everywhere were startled and made enquiries—“Who is it that sails so pompously? ” The through the waves answer was—“ It is the son of a great merchant.”</p>
+<p>Everywhere he got a splendid reception.</p>
+<p>returned home was months.</p>
+<p>There from jewel after six</p>
+<p>He had brought</p>
+<p>It was all a myth.</p>
+<p>with serpent’s hood. him hundreds of serpents from the seas and hills and mountains—He had with him a large number of snake-charmers. The them</p>
+<p>Amongst snakes were innumerable.</p>
+<p>were Sankharaja, Maniraj, Machm, Ghilbaka, Khaia and Gokhura, but none of these had any jewel on their hoods.</p>
+<p>The by his men that there were jewels was</p>
+<p>Raja told on the hoods of these reptiles, but the merchant’s has son secured them himself and deceived the king.</p>
+<p>The king said, ‘ The merchant’s son should be doomed to be stung by those</p>
+<p>Provided this is done my son’s life will be saved.’ serpents. By the command of the king the merchant’s son was bound hand and foot and thrown near the serpents.</p>
+<p>The poison instantly entered the body of the young man and he was straightway killed.</p>
+<p>The merchant’s son lay dead, with his body blackened</p>
+<p>There was nothing of that golden lustre by poison.</p>
+<p>his</p>
+<p>The merchant’s wife placed the corpse handsome person left.</p>
+<p>and began her cry loudly.</p>
+<p>The^ merchant sat lap near by and wept.</p>
+<p>The sympathy and great citizens grief assembled there and expressed their sorrow.</p>
+<p>The custom of the country was that the body of a person</p>
+<p>A large raft was killed by snake-bite should not be burnt. made of banana stems and the corpse was floated on .it.</p>
+<p>The girl all the while shed silent tears sitting close the corpse.</p>
+<p>The</p>
+<p>Girl,</p>
+<p>The sea</p>
+<p>Oh, great king, you are the lord of justice.</p>
+<p>The is dry to-day.</p>
+<p>impossible has taken place because</p>
+<p>The under whose had shade taken luck.</p>
+<p>tree ill down and reduced</p>
+<p>You been refuge has burnt to ashes.</p>
+<p>Permit me to go with the are the country.</p>
+<p>lord the he was my husband.”</p>
+<p>; know that corpse</p>
+<p>“ Oh great merchant,” she said again, ‘‘ you do not know</p>
+<p>We two were</p>
+<p>But you are my father-in-law.</p>
+<p>married</p>
+<p>He has and whole was kept a thing the secret.</p>
+<p>left of my youth. me wretched as I am dawn</p>
+<p>Permit the me, father-in-law, to accompany the corpse.”</p>
+<p>Addressing the corpse she said, " Who is it whose ready dinner I had seized depriving a hungry man of his food,—so cursed me know some that he not past life?</p>
+<p>by me of its mother’s milk when what calf was deprived some and sucking death.</p>
+<p>throttled past life the darling son of a doting mother devoured tiger or as a serpent ate the young ones of a bird laid in its nest. Some must</p>
+<p>I have committed in a past such crime great should my leave me at this life or why young husband early youth of mine?”</p>
+<p>floated on the waves the river the corpse she the volume of the adding shed river’s incessant tears</p>
+<p>She like one maddened by grief followed the course water.</p>
+<p>With onwards.</p>
+<p>edge of proceeded the the raft</p>
+<p>The away wiped she her beautiful her tears.</p>
+<p>sari girl husband through the banks of the pursued her dead thus river.</p>
+<p>End of the first Canto. (Incomplete.)</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0302.jpg" alt="Page 302 of the scan: a picture, a plate or a page with little text." loading="lazy" width="587" height="945">
+<figcaption><strong>Scan page 302.</strong> Page 302 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0303.jpg" alt="Page 303 of the scan: a picture, a plate or a page with little text." loading="lazy" width="587" height="945">
+<figcaption><strong>Scan page 303.</strong> Page 303 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0307.jpg" alt="Page 307 of the scan: a picture, a plate or a page with little text." loading="lazy" width="587" height="945">
+<figcaption><strong>Scan page 307.</strong> Page 307 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0323.jpg" alt="Page 323 of the scan: a picture, a plate or a page with little text." loading="lazy" width="587" height="945">
+<figcaption><strong>Scan page 323.</strong> Page 323 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 302–323 of the <a href="https://archive.org/details/in.ernet.dli.2015.31398">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p312-1">
+<p>The</p>
+<p>maiden whom and</p>
+<p>conclusion.</p>
+<p>said</p>
+<p>saw possesses superhuman</p>
+<p>beauty.</p>
+<p>could</p>
+<p>not ascertain if&#160;<a class="footnote-backref" href="#fnref:p312-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p317-1">
+<p>The</p>
+<p>were</p>
+<p>torn</p>
+<p>princess</p>
+<p>your treasure</p>
+<p>said,</p>
+<p>off.</p>
+<p>They are in a dishevelled state.’ hair again, friend.</p>
+<p>The Princess.&#160;<a class="footnote-backref" href="#fnref:p317-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p317-2">
+<p>Dear sister of my heart, will you tell me who is it that came to our garden yesterday?’</p>
+<p>Ahra-Alangium hexapetalum.&#160;<a class="footnote-backref" href="#fnref:p317-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="ratan-thakur.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. Ratan Thakur">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. Ratan Thakur
+</div>
+</div>
+</a>
+<a href="ballad-of-prince-birnarayan.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. Ballad of Prince Birnarayan">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. Ballad of Prince Birnarayan
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

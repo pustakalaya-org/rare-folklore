@@ -1,0 +1,839 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-21488-text/lecture-iii-the-linguistics-of-the-lower-culturevariability.html">
+<link rel="prev" href="lecture-ii-the-economic-life-of-the-lower-cultureanalysis.html">
+<link rel="next" href="lecture-iv-structuresex-divisionsteknonymykinship-and.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. LECTURE III. The Linguistics of the Lower Culture—Variability and Imitations - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-lecture-iii-the-linguistics-of-the-lower-culturevariability-and-imitations" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. LECTURE III. The Linguistics of the Lower Culture—Variability and Imitations
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Primitive Culture Of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-primitive-culture-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE PRIMITIVE CULTURE OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-i-complexity-of-indian-cultureanalysis-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. LECTURE I. Complexity of Indian Culture—Analysis of Fundamental Elements
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-the-economic-life-of-the-lower-cultureanalysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II. The Economic Life of the Lower Culture—Analysis of Motives, Religious and Other
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. LECTURE III. The Linguistics of the Lower Culture—Variability and Imitations
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-iii-the-linguistics-of-the-lower-culturevariability.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. LECTURE III. The Linguistics of the Lower Culture—Variability and Imitations
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lecture-iii-the-linguistics-of-the-lower-culturevariability-and-imitations" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 LECTURE III. The Linguistics of the Lower Culture—Variability and Imitations
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-structuresex-divisionsteknonymykinship-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV. Structure—Sex Divisions—Teknonymy—Kinship and Grouping—Exogamy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-lifebirth-and-ritesinitiation-and-ritesthe.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V. Life—Birth and Rites—Initiation and Rites—The Educational System—Marriage—Social
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-lecture-iii-the-linguistics-of-the-lower-culturevariability-and-imitations" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 LECTURE III. The Linguistics of the Lower Culture—Variability and Imitations
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-lecture-iii-the-linguistics-of-the-lower-culturevariability-and-imitations">Chapter 3: LECTURE III. The Linguistics of the Lower Culture—Variability and Imitations<a class="headerlink" href="#chapter-3-lecture-iii-the-linguistics-of-the-lower-culturevariability-and-imitations" title="Permanent link">&para;</a></h1>
+<h2 id="31-lecture-iii-the-linguistics-of-the-lower-culturevariability-and-imitations">3.1 LECTURE III. The Linguistics of the Lower Culture—Variability and Imitations<a class="headerlink" href="#31-lecture-iii-the-linguistics-of-the-lower-culturevariability-and-imitations" title="Permanent link">&para;</a></h2>
+<p>of Relationship—Principles of Loans—General Clafesificatory System</p>
+<p>Abstracts—Effect</p>
+<p>Concreteness, Lack of General Characteristics, Conditions—Phonetics and Tones—Education in the Lower Culture Special Linguistics—Secret and Special Languages^Sign and Gesture Language—^Tabus on Names as Things—Legends and Myths—Folklore and Poetry—Dances.</p>
+<p>What can we learn of the mental habits of the lower culture by studying the language spoken there ?</p>
+<p>Shall we learn what will interest us most from the structure of the languages, or from the vocabularies, or from the way in which new ideas or things are dealt with and spoken of ?</p>
+<p>There is a deal of social history and social effort in every word, since there must at least be a concord between speaker and hearer as to the significance and</p>
+<p>Yet as M. Levy Bruhl fitly reminds import of the sounds.</p>
+<p>“ II est probable que par suite des migrations des melanges des absorptions de groupes les uns par les autres, nous ne rencontrons nulle part une langue correspondant exactement a la mentality qui s'exprime dans ses repre-</p>
+<p>The sentations collectives " (1).</p>
+<p>instance classical<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">1</a></sup></p>
+<p>They asked one another what they had got one evening. with them to eat with</p>
+<p>Each mentioned a their rice.</p>
+<p>gwomishi, amusa, thing, atusheh, mugishi, different etc., including as some understood it, dried akelhe, fish,</p>
+<p>They agreed to meat, and various kinds of vegetables. pool their good things and share alike, ^nd sat down pre-pared for a feast, each one thinking how he had scored</p>
+<p>When thfey by agreeing to share with his neighbours. opened their loads, they all produced chillies the nature of these forms of speech are tendencies to and demerits making the formation variation for dialectical differences, just as there are groups marked by “ a peculiar vagabond strain ” (4).</p>
+<p>When</p>
+<p>" one classificatory system describing the of the great landmarks in the history of mankind,”</p>
+<p>Sir</p>
+<p>‘‘ the distinction between James Frazer finely puts it that the system of group relationship and the system of individual relationship coincides, broadly speaking, with the and between savagery the distinction civilisation boundary between the lower and the higher strata humanity runs approximately on the line between the one mode different modes two counting the kin, counting it by groups the other by individuals.</p>
+<p>Reduced to its most general terms, the line of cleavage is between collectivism and individualism savagery stands on the civilisation stands on the side of side of collectivism individualism ” (5).</p>
+<p>have found what myself that affects one member of a social group is believed to affect others of his social group, so that " The sense of social solidarity is such that all members of the social unit are constrained by custom to regard the tabued object by them, and dangerous potentially therefore as we find avoided ”</p>
+<p>Thus in studying the cases, them in India, where the classificatory system—either in full vigour or in a modified but still identifiable form, the structure of social units and continues to indicate relations, we may note this expression their social mentality as conclusive evidence of the social interests of the groups examined.</p>
+<p>“ The Dravidians are</p>
+<p>It has long been known that of a complete and typical system of the in possession</p>
+<p>Much classificatory‘or group system of relationship ” (7) has to be done ero we can determine the part which the South of India has played in the long past in shaping the social scheme as it now exists for “ many of the greatest Hindu teachers were Dravidians and at the present day is in the Dravidian region that the temples are most splendid, the Brahmans strictest and most respected ”(8). Among the Birhors, that broken wandering folk of the hills and jungles of Chota Nagpur, Sarat Chandra Roy system with the finds classificatory special force, clan exogamy and the features due recognition</p>
+<p>The evidence kinship through the father’s side (9).</p>
+<p>" The “ language ”</p>
+<p>and unmistakeable.</p>
+<p>striking</p>
+<p>{Mamu)</p>
+<p>same term Birhor uses the kinship for his mother's brother and his father’s sister’s husband, and similarly the same term [Hatom)</p>
+<p>is used for the father’s sister and the mother’s brother’s wife and to this day these two relationships cross-cousin marriage in which are combined in one and the same person, is not un-</p>
+<p>From the most backward known tribe ”</p>
+<p>this tribes speaking Munda languages</p>
+<p>I turn to the of the any the most advanced, Khasis, rate linguistic power, of this group and there find a prohibition against daughter man’s the marriage with mother’s</p>
+<p>By reason of brother so long as that uncle is alive (11). this notable prohibition, due, as I think, to the development of Khasi society on special is no there lines (12) common term for maternal uncle and father-in-law as in the cases such as Garo, where these marriages are pre-</p>
+<p>But as evidence of the order scribed or preferred.</p>
+<p>this relation, 'U Kni, as he things which once existed, called, is also the husband of the father’s sister, thus preserving an</p>
+<p>In the archaic feature structure.</p>
+<p>social term Kha for male relations, we have direct evidence of the recognition of male kinship side by side with a matrilineal system developing from conditions still prevailing</p>
+<p>Among the Sema Nagas, " If otheramong the Garos.</p>
+<p>marriage wise with the mother’s suitable, brother's preferred ” (14). daughter, father’s son, sister’s This preference finds expression in the use of one and the same term Angu, for mother’s brother and wife's father and of the same term Ani (which is a common Naga and Kuki foim)</p>
+<p>sister, and the husband’s for the father’s</p>
+<p>Sema terms of relationship exhibit curious mother (15). features which may be due to the extraordinary social</p>
+<p>Thus in Dravihistory of this very mixed people (16), dian, in Munda and in Tibeto-Burman forms of speech linguistic forms which can be correlated are preserved with modes of social structure, typically associated with lower culture.</p>
+<p>Nothing in their experience can be more " concrete ” more direct and constant in interest than the behaviour which by social custom they have to observe towards other members of the group in which they live.</p>
+<p>Thus the classification of persons with whom by marriage and by the have they marriageability special rules relating is obviously a matter of prime interest, since relations, the “ classificatory system,” as is called, of relationnotable forms among people its most is found in ship whose languages afford evidence of a very low power of</p>
+<p>Only the special prominence general. classification which given attention the matters are social associated by custom with can the various relations, life, and explain this feature of their mental it behoves for the principles on which the us to search diligently classificatory system is based, a task to which</p>
+<p>I shall return later when discussing social structure.</p>
+<p>On what principle does one language borrow words</p>
+<p>We read that</p>
+<p>“ Whereas other Nagas from another ? readily borrow new words from Assamese or Hindustani and assimilate them into their own tongue (this is particularly noticeable in Serna) the Angami invents a word of purely Angami form.</p>
+<p>Thus an Angami speaks of a steamboat as mi-ru, while the Serna literally fire-boat, who on the Ahgami principle could perfectly well coin the word ami-shuka, would never dream of using anything but jahaz, even when speaking in his own tongue to other</p>
+<p>Similarly, while the Angami always speaks of a Sernas. gun as Mist (= fire-stick) the ordinary word used by the Serna is alika, which really means the cross-bow used by his Chang and Sangtam neighbours,</p>
+<p>01" mashcho, which the Angami word ” seems be borrowed from In a note we find that “ Some Angamis who went with the Naga Labour Corps to France saw aeroplanes for the first time, but were at no loss at all for a word, dubbing them</p>
+<p>{— flying kepronya machines)</p>
+<p>without hesita-</p>
+<p>Is there an5d:hing'to show why one group tion borrow should from sources while freely foreign its neighbour should ingeniously invent words true to the</p>
+<p>Am I wrong in saying that we have cases current form ? of word formation on natural principles in instances such as the Kukis who give the name Miaocha to the harmless</p>
+<p>There are Munda speaking folk who call necessary cat ?</p>
+<p>words</p>
+<p>Pusi (19).</p>
+<p>There such are descriptive cheklaohi, the Meithei for a snipe which means the bird</p>
+<p>There are words which enshrine a that calls chek chck. local m5d:h as the Meithei Nong-Thang-Kuppa, the flash of the Rain God’s dao.</p>
+<p>I remember my of mental aspect interest this activity when a Thado Kuki, who was quite unacquainted described my with without tent hesitation tents, " pon~in ”</p>
+<p>Angamis, the</p>
+<p>Uterally cloth-house, Lhotas, Sernas and</p>
+<p>Changs from Mr. Hutton).</p>
+<p>(letter As a matter of curiosity upon comparing the various words for gun in the hill dialects, I find that the Meithei it Nongmei, meaning thunder-fire, the Lushei calls calls it Mei-Thei-Paw, the Thado</p>
+<p>Si-lai, the Lakher call call it Mepum, while in Kachin a flint lock is Miha.</p>
+<p>The word appears in these words, for mei, including fire, the Kachin form, though the actual word for fire Kachin seems to be wan, which seems to be related to the form ban, commonly meaning sky in ntany dialects. Whatever the exact meaning of the Lushei word,</p>
+<p>In Chang it is nemthing—^iron silai, it is clearly a local word.</p>
+<p>Konyak and Ao have words of the same import. tube. In Ao said to mean the prang tube, is prang-pung,</p>
+<p>We may an onomato-poeic compound.</p>
+<p>therefore conclude that all these people drew on the resources of their own language for a word for gun, using various methods, visual and analogy, auditory description, concrete de-</p>
+<p>Yet the thing itself came to them from scription, etc.</p>
+<p>To turn to another area and another external sources. linguistic family, I find that the word for iron in Santali and Mundari Mdrhdt (20) .conforms to local structure, but in the broken speech of folk such as the</p>
+<p>Birhors, the Juangs and Kharrias (21) who all get their supplies of it is loha, an Indo-Aryan the metal from Bengali traders, people who</p>
+<p>The Santals and Mundas iron word.</p>
+<p>are have developed a strong economic system, and are able themselves and to maintain against their institutions external pressure more successfully than feeble folk like is a member in many</p>
+<p>The village smith the Birhors. cases of the group, not an outsider.</p>
+<p>It is quite legitimate to infer that many groups in the lower culture are able their own their own speech, material invent new words to describe new objects.</p>
+<p>But before we can formulate any definite principle for the preference in any of a loan word over a word of indigenous given case fabrication the general circumstances of the intercourse between the groups have to be known, and it is possible of other novelties weight must be as in the case that allowed to the prestige factor.</p>
+<p>As to the general characters of languages of the lower culture in India, Sir George Grierson says of the Munda languages that “ they belong to that class which possesses a richly varied stock of words to denote individual things and ideas, but is extremely poor in general and abstract terms. ...</p>
+<p>In a similar way nouns denoting relationship are seldom conceived in the abstract, but a pronominal suffix restricting the sphere of the idea is usually added ” (22).</p>
+<p>The languages of the hills of Assam (except Khasi, which is a member of the Austric family and has evolved on distinct lines, arriving at a grammatical device by means of which at will any root can be treated as an abstract) exhibit the same characters, the richly varied stock of words, the absence of abstract terms, the rigid definition of relationship terms by pronominal prefixes</p>
+<p>Precisely the same phenomenon is found in other parts of the world as in America and in Melanesia where, tells us (24) " The nouns which take the as Dr. Rivers true possessive pronoun in Melsinesia are of three kinds for parts of the body, and terms of relationship terms terms denoting expecially possession.”</p>
+<p>the close trend towards individual ownership and individual relations which were started by the contact of the indigenous with immigrants who disturbed the cominhabitants munal of the country they organisation invaded, are</p>
+<p>Melanesian ascribed these features linguistics. the same way the importance of the body, due to foreign ideas, gave ” to parts of the body that social interest which made a definite system of nomenclature necessary.”</p>
+<p>remembered terms connection that this relationship are classificatory, so that ” The term</p>
+<p>‘ father all those whom the applied to instance, father for would call brother, and to all the husbands of those whom</p>
+<p>‘ sister,’ both brother and sister being the mother calls used in a far wider sense than among ourselves ” (25). The trend towards individualisation which is civilisation marked.</p>
+<p>ownership individual variously property, while there are evidences of communal rights in Q^rtain forms of property, as where thatching grass “ is usually village or clan property " (26), it may be said to be well established, since it extends to “ special trees though they may grow on the land of another personso much so that a dispute will arise as to the ownership is actually growing on tW ground of a of a tree which</p>
+<p>The third person not dispute ” (27).</p>
+<p>party the use of possessive affixes to parts of the body which, after all, survives in our own speech since we say,</p>
+<p>“ I have washed my hands,” when a</p>
+<p>Frenchman says, ” I have washed the hands,” may be susceptible of the simple explanation that the most elementary advance in consciousness is that of self as distinct from other members of the same group, so that the use of possessives would</p>
+<p>Languages</p>
+<p>Santali have follow on such this fact. preserved forms of inclusive and exclusive plurals, which might, as in Melanesia, " have arisen through a definite a need fon the between need, social distinction acts performed by one or both of two peoples living in close intercourse with one another and yet preserving in large their own customs and interests ” (28).</p>
+<p>The measure clans—each composed</p>
+<p>Santali features society, marked from the others by separate ” passwords,” and separate group worship, with strong social solidarity may be deemed to afford the elements required for the this phenomenon need explain called social Melanesia.</p>
+<p>At the same time Naga society is composed of clans, each acting as independent social units in many matters there seem to be no precise interest, but of social dications of the use of the linguistic device of inclusive</p>
+<p>It may be plurals among Naga and exclusive tribes.</p>
+<p>exists but has not been recorded.</p>
+<p>device that the may be that it does not exist because the Naga tribes on original home have travels from absorbed their their other groups on terms of equality.</p>
+<p>Intermarriages, the clan exogamy and rather than practice local the of sub-groups (29) may development explain the also absence of this feature.</p>
+<p>What, then, are we to make of the habit of mind disclosed by the possession of a “ richly varied vocabulary ”</p>
+<p>" the which of some different varieties particular animal are denoted by means of different terms where we should us*e one and the same word ”</p>
+<p>Can we be is the outcome of satisfied with the explanation that “ a tendency to coin a separate word for every individual concrete conception ” ?</p>
+<p>As Sir George Grierson reminds</p>
+<p>“ This passage from which</p>
+<p>I have in the quoted, peculiarity is shared by most languages spoken by tribes in a primitive stage of civilisation</p>
+<p>This tendency concreteness expression associated intelligibly enough with a poverty of abstract or rather of ideas, linguistic devices to express abstract ideas which may be</p>
+<p>In estimating the nature and extent a different thing.</p>
+<p>this tendency concreteness expression, remembered that evidence of the power of these groups to classify and systematise their the lower culture afforded by expression conditions the linguistic existence among them of the classificatory system in whole</p>
+<p>Be it also remembered that as we have seen or in part.</p>
+<p>field of experience by allowing equal they extend their even superior validity to dreams and other impressions derived from the uncontrolled activities of the lower levels of consciousness which they conveninterpret either tionally or by reference to special persons which has much the same practical effect as the conventional method. is clear that every individual specimen of any one of the varieties of some particular animal (which varieties are denoted by means of different terms) , will be described by the same term as any other individual member of the same variety, and be identified with all the other indivi-</p>
+<p>" In Lushei we find nine dual members of that variety.</p>
+<p>’ and twenty</p>
+<p>‘ ant words translations different for</p>
+<p>‘ basket.’ ”</p>
+<p>word</p>
+<p>There one nine the are doubtless kinds of ant which an expert entomologist would classify</p>
+<p>There are many correctly, but they are different kinds. uses to which a basket may be put and the shape and size of basket suitable for one purpose are not suitable</p>
+<p>They are different things, and are for other purposes.</p>
+<p>and spoken recognised</p>
+<p>The different</p>
+<p>, things. ' interest ”</p>
+<p>in each in kind differs case, degree.</p>
+<p>all, systematists in modem scidlice do not appear After to be in perfect accord at all times in all matters pertaining to their craft, so that the evidence of the nature and extent in the lower culture of classification in matters of special interest has pe(iuliar value to us in forming a correct estimate of their conditions.</p>
+<p>The test is a fair one, since the language of a group is significant in a high degree of the mental of that life group.</p>
+<p>this then, the lower culture test, is characterised by linguistics, and in definite features its framing further estimates their activities other directions the evidence of linguistics as to the concreteness of their mental attitudes must be taken into account.</p>
+<p>We know something in this country of the idea that " Le progrfe de la civilisation s’est produit par une action reciproque de la main sur I'esprit et de</p>
+<p>I’esprit sur la main ” (31).</p>
+<p>is characteristic of this level of culture where there is no machinery that everything tends to be</p>
+<p>May</p>
+<p>I quote myself once again ?</p>
+<p>distinct. individual, A chance remark may let in more light than all the careful inquiries and systematic notes.</p>
+<p>I was once in a village track and had shown them the beaten far from the</p>
+<p>I had given them practical illustrations magic lantern. of the utility of a repeating pistol</p>
+<p>I had amused them with a galvanic battery, and when all was over,</p>
+<p>1 was hospitality by the camp fire and had enjoying their listened to tales of the bad old days when they were left severely alone by restraining influences.</p>
+<p>The conversation flagged until I asked a man who had hung about me all day what of all that I had shown was the most sur-</p>
+<p>That started a discussion which ended prising to him. in a verdict that the strangest thing that the Sahib-log had brought within their ken was coined money, and on further inquiry I found that its uniformity was the special feature which had so excited their interest.</p>
+<p>Nor is this to be wonde;ed for at the level of their civilisation of machinery all their crafts are innocent everything make they tend^ to variety, everything individual. This feature of material their reflected their life language, for they have a separate name for articles and actions which we classify together.</p>
+<p>They insist on the points of difference while we classify by Identities” (33).</p>
+<p>A chance incident may reveal a social</p>
+<p>I was ideal. busy learning Thado Kuki and had reached the stage where ” useful phrases,” conversational small talk were</p>
+<p>I asked of my interpreter what being acquired.</p>
+<p>is the</p>
+<p>Now what Thado for I have enough to eat.</p>
+<p>Ka-va-tai. is the Thado for I have enough to drinkka-kam-tai. Proud in the possession of polite useful phrases,</p>
+<p>I went on, and reached my next village ahead of my coolies and</p>
+<p>As in duty bound, they brought out stoops interpreter. of zu, for the rice beer is refreshing to a weary man, and</p>
+<p>I had had a glass I tried the new phrase.</p>
+<p>Zu kawhen away waving dusky the kam-tai, gracefully said,</p>
+<p>The village immediately dissolved into laughter, Hebe.</p>
+<p>said something improper when and</p>
+<p>I had feared</p>
+<p>When merely meant the grateful.</p>
+<p>interpreter</p>
+<p>" zu ka-kam-tai ”</p>
+<p>him what asked meant. arrived it means to be dead drunk.</p>
+<p>Then Huzur, he said, saw that the limit of saturation for a Kuki was not mine, in the matter of rice beer.</p>
+<p>A word as to what may be learnt from a study of the phonetics and of the grammar of languages of the lower preserved by groups</p>
+<p>There of the lower are culture. culture methods of using sound which have either been discarded or have never been possessed by more advanced</p>
+<p>There phonetic which, groups.</p>
+<p>differences are Rivers surmised</p>
+<p>Melanesian those characterising languages, " must be due to definite structural differences in the organs of speech, and it is most unlikely that these could be produced by such of environment differences regions ” (33).</p>
+<p>Thus within the far-reaching exist identifications may be effected by the scientific investigation and correlation of phonetic data, especially those recorded among groups of the lower ..culture, since,</p>
+<p>“ the typical Jungle Tribe .of Mr. Richards has urged, South India does not speak a typical Dravidian tongue, but a grotesque caricature of it” (34).</p>
+<p>As to the more prominent features of social mentality as they seem to be revealed by the set forms or gramof languages of the lower matical structure culture, do not think we shall ever reach a true estimate of the the involved the significance real social effort establishment of so many different organised modes of communicating with fellow men, members of the same social group, as to common needs, until we depart fully from our own traditionalism.</p>
+<p>It ought to be possible, as Sir Richard Temple urged years ago, to frame a theory of Universal grammar (36).</p>
+<p>Various are the devices which are used in the lower culture for grammatical purposes.</p>
+<p>marks</p>
+<p>Andamanese Complexity methods the the dialects where they use prefixes whose function is purely to modify the meaning of a root, and so to form, combination with the root, a pure stem, (36) prefixes to indicate personal possession of an intimate nature, where there is classification (an important piece of evidence of their mental power)</p>
+<p>of things animate and inanimate. Or take the Santali verb whose mysteries are sketched in outline by</p>
+<p>Sir George and</p>
+<p>Grierson (37)</p>
+<p>consider the of a language which can convert any word ingenuity into a verb by adding a simple suffix.</p>
+<p>Or again, in the Tibeto-Burman there dialects are languages with wealth of tones (38), others that employ determinatives to bring out shades of meaning with a remarkable pre-using again, grammatical cision (39), others, couplets, complexity and grammatical order, but all efficient</p>
+<p>But all this comes slowly these phenotheir purposes. mena are the work of many generations.</p>
+<p>There have been changes, for in the songs and popular ritual formulas archaic modes often now preserved of speech are mutilated as to have become completely unintelligible.</p>
+<p>is the harvest which awaits the scholar who shall Rich in hand the comparative take of the analysis archaic speech as preserved in the song and ritual of the lower culture and trace the life history of the speech, for there is a “ biology of speech,” and laws of that science can be best discovered by examination of the lower culture and is available much for which there its forms of speech,</p>
+<p>Nor are we concerned only with material from India. the diversity and range of linguistic devices as evidence of the power of the human mind.</p>
+<p>They afford evidence of the strength and constancy of social life.</p>
+<p>Thus special in and importance attaches to the institutions created by society by means of which the education of the lower culture is carried on and the traditions preserved without</p>
+<p>The the aid elements are writing.</p>
+<p>often artificial obvious enough which make for variation and modification of the mental life of the lower culture, but at the same time the elements and factors in social life which make for continuity and stability possess a vitality and vigour altogether remarkable.</p>
+<p>Education.</p>
+<p>The educational system of the lower culture is simple. It centres in an Institution known as the Men’s House, which, as Hutton Webster has shown, is of world-wide</p>
+<p>In India we know it as the Morung or occurrence</p>
+<p>Nagas</p>
+<p>Pakhonval Kichuki the the the the Nokpante</p>
+<p>Garos the the Meitheis the Mandaghar Zawl-buk of the Lushais of the the Giti-ora of the Mundas and Birhors Bhuiyas</p>
+<p>Oraons,</p>
+<p>Maria the</p>
+<p>Jonkh-erpa the</p>
+<p>Malers,</p>
+<p>Kandhs (47),</p>
+<p>Gonds Gonds, the</p>
+<p>Gotalgarh the Chattisgarh and the Feudatory the</p>
+<p>States (48), while Kurumbas know it as “ the pundugar chavadi, meaning literally the abode of vagabonds ” (49).</p>
+<p>is not uni-</p>
+<p>They h^ve, however, versal since the Santals have it not. a village official, the Jagmanjhi, “ whose most important duty is apparently to look after the morals of the boys and girls, and if he is at all straightlaced, they must often lead him</p>
+<p>. and Jagmanjhis have a hard life admitted to me that they have plenty of such love affairs to arrange ” (50).*</p>
+<p>The Khasis do not have this, but they are acquainted with it among their neighbours, the Bhois and Lalungs, for they have a special word, ha trang (51)</p>
+<p>The Andamanese</p>
+<p>Jarawas, the widest group, for build in the rains a communal hut, which shelters several</p>
+<p>“ even families (52), and custom demands that the homes they are careful to maintain this order, viz., placing the bachelors and spinsters at either end of the and married building the couples the space</p>
+<p>Among tween ” (53).</p>
+<p>the house the</p>
+<p>Meitheis itself no longer built, but the words, PSkhonval and Ningonval, show that they once possessed this institution, and they still have village officers, the Pakhonlakpa and Ningonwho</p>
+<p>Jagmanjhi correspond the lakpa, the disappearing among Nagas, for we Santals (54). find that with the Sernas " It is occasionally found in a miniature form not unlike a model of a Lhota morung. Such a model is often built in times of scarcity, the underlying idea apparently being that the scarcity may be due to the village having neglected to conform to a custom</p>
+<p>A miniature morung which has been abandoned. ... of this sort is always built when a new village is made (55).</p>
+<p>“ In these days when alarms and excursions are no is only used " on the longer in the order of things, occasions of ceremonies and gennas which, by traditional call for a house definitely allotted to the young usage, men of the clan. ...</p>
+<p>At other times it is used merely as a casual resort for the village bucks and perhaps as</p>
+<p>. among the Memi they an occasional sleeping place young are used by the young the well girls men both in some cases using the same house, the young men sleeping on an upper shelf and the girls below them. The probably great propriety publicity entails was was guard the haviour ” (66), house. sleeping place of the men of the community except the very old, who alone were allowed to sleep in the village.</p>
+<p>(Chiru, Kom and Tikhup) allowed no The Old Kukis woman these buildings</p>
+<p>Its social enter</p>
+<p>(56a).</p>
+<p>" a useful seminary importance lies in the fact that it was for training young men in their social and other duties and an institution for magico-religious observances calculated to secure success in hunting and to augment the procreathe young men ” (57).</p>
+<p>The Pax five power</p>
+<p>Briteconomic morality, spread</p>
+<p>Christian the annica, progress have contributed to the decay of the institution</p>
+<p>There are which had its abuses as well as its uses (58).</p>
+<p>Thus among in the adolescent grades, age-grades, life. the Oraons a boy is admitted at about 11 or 12 years of age, when he is called a Puna Jokhar.</p>
+<p>Three years later of the middle he becomes a Majh-turia Jokhar or lad grade, in which he stays for three years at the end of which he becomes a Koha Jokhar, retaining his membership of the Institution to all intent and purposes till he has one or two children (59).</p>
+<p>The interesting feature is that the education in social is largely carried on by the adolescents themmatters selves, orally and by example, on purely traditional lines.</p>
+<p>isolated by social</p>
+<p>The formation of special groups, reasons, within a society, leads to specialisation in the use of words of the common stock and as Meillet (60) has shown, the opposite is true, viz., that a word may pass from</p>
+<p>The lack of econoa special group to the common stock. mic specialisation in the lower structure is characteristic. But equally characteristic are the clearly marked divisions by age and sex, by social standing, by relationship, so in the that there are features of the lower social life which, given the would culture necessary conditions, linguistic developments by special facilitate specialisation consequent on parallel, conterminous or aterminous</p>
+<p>Thus as a result of the special functions associations. which women perform in the social ecopomy, there have developed in many groups special words used only by women, whose influence as a factor producing variation would be enhanced by the possibility of local exogamy, bringing in women of alien stock, as mothers, directing the early education of the young.</p>
+<p>as with the Todas</p>
+<p>There secret languages are who are often brought into intercourse with Badagas and Tamils, from whom they seek by this means to keep their</p>
+<p>Mr. Hutton finds that ” There conversation secret.</p>
+<p>is a practice which seems to be known in most Serna villages of inverting or altering th'e order of words in a sentence in a word, so as to make the language syllables meaningless gibberish to anyone not knowing the slang. There does not seem ta be any fixed system on which</p>
+<p>There does not seem to be any very this is done. real advantage gained by the use of this slang beyond irritate one’s neighbours who do of being able to that not know it, by speaking it in their presence. ... the same time it is said that the Serna slang is used with some effect in trade, as it is possible for one man to warn another that the price asked by a third is too high.</p>
+<p>is also said to be useful in intrigues and un- This slang is used to make offensively personal remarks doubtedly and to abuse strangers who do not understand village, apparently the only one, In one Serna</p>
+<p>Aichisagami, the whole village has acquired this slang, and to it has almost become the ordinary such an extent that language of the village and is normally used by the people</p>
+<p>The in speaking to one of the village another. result of this in Aichisagami has been the production of secondary slangs based on the first, which are spoken by a number of the villagers in the same way that what may be called primary slang is used in other villages (62).” This is perhaps an exceptional case, but it gives an indication of a way in which the diversity of dialects characterising this area may have arisen, and the alterations may, is clear, extend to the order of the words, thus modifying the structure as a whole.</p>
+<p>Can we say that the languages of the lower culture as I have sketched them, are on an artificial not a natural there any of thought rela'^ion between the basis spoken language and what is called the language of signs ? Pieces of charred wood, chillies, bullets, stones, splintered bamboos, all these things are used as messages (63), whose whose meanings as import, symbols, are clear all.</p>
+<p>this method Perhaps with development of graphic art, of communication may become more extended.</p>
+<p>But it is to the use of sign or manual language that</p>
+<p>I must turn. Parler avec les mains, c'est a la lettre, dans une certaine les mains. ... mesure, penser avec</p>
+<p>Si done la langue orale dferit et dessine, dans le dernier detail, les positions, les mouvements, les distances, les formes et les contours, c’est que le langage par gestes emploie precisement ces</p>
+<p>"Among the Angami Nagas moyens d'expression the language of signs has reached a high state of developa dumb man</p>
+<p>. indeed the writer has known ment make a long and detailed complaint of an assault in which nothing was missing except proper names, and even these were eventually identified by means of the dumb man’s description of his assailants dress and personal appearance ” (65).</p>
+<p>This language not symbolic, not visual the message system referred to above, but is descriptive and</p>
+<p>Herein we may ponder the findings of the concrete. French linguist who holds that ” Le langage visuel est probablement ancien que langue auditif aussi visuels en usage aujourd’hui la plus part des langages d6riv6s du langage sent simplement auditif ”</p>
+<p>(65a).</p>
+<p>Words of a value, are possessed concreteness, significance in social life such that it is sometimes customary to place a ban upon words which by their association with sacred things or persons are thought to be able to influence the affairs of man.</p>
+<p>Thus a ta'bu is placed by the Mai Saren Santals on the word mal “ when engaged in a religious ceremony or when sitting on a panchayat moments questions ” (66)</p>
+<p>the determine tribal when their membership of the group is in special promin-</p>
+<p>A Savara has no name for a numeral above twelve ence. because “ One day, long ago, some Saoras were measuring grain in a field, and when they had measured 12 measures of some kind, a tiger pounced in on them and devoured</p>
+<p>I know of a village whose chief, a religious them ” (67).</p>
+<p>if such a distinction be rather than a secular authority, in any degree valid, “ must not use abusive language to anyone whatever the provocation, nor must he lay an imprecation on anyone ” (68)[(because so sacred is he as th* man of the village that his word would have power to destroy since his words and acts are needed to make the village prosper.</p>
+<p>Among the Angamis, " Bad language must be avoided while a child's first cloth is being woven, as if bad language is used under such circumstances the child that wears</p>
+<p>Variations m for the worse ” (69).</p>
+<p>will be affected the factors which regulate the formation of social values would thus expression in variations linguistic find values.</p>
+<p>Legends and Myths.</p>
+<p>I have described the languages of the lower culture</p>
+<p>“ artificial without aid preserved the</p>
+<p>India current among the however,</p>
+<p>There hill writing." tribes of Assam (70) a myth that they once possessed this it because they used skins while their more art but lost</p>
+<p>One day dogs the used boards. prudent neighbours got at the skins, ate them all, and so destroyed forever</p>
+<p>One tribe points to a bodkin now used to pin the art. their hair up as the pen they once owned and ako as part of the same myth tell how, " to distinguish the sexes apart, the men tied their hair in front while the women</p>
+<p>The men shortened their cloth and tied it behind. made it into a waistcloth, while the women lengthened cloth, makiAg it a petticoat."</p>
+<p>Arts as useful their as that of writing have been lost (71).</p>
+<p>It is often possible that there may be some shred of truth in these narratives which are told as true, as giving an account of a noted and notable, if negative, feature in their social environ-</p>
+<p>What ment, and as myths.</p>
+<p>are therefore classifiable made them think it necessary for them to account for</p>
+<p>WTiat made them accept their ignorance of writing ?</p>
+<p>As I said of another this account of their loss of the art ? tale, " We may infer that the particular mechanism of the explanation was selected and the explanation itself in harmony with popular accepted because they were social phenomena of this ideas of causation as regards</p>
+<p>It gives us a glimpse into the minds both of those order. who invented the tale and of those who accepted it and adopted</p>
+<p>There clearly has article faith (72). been contact with a society which practises the art writing, such as the Meithei culture, but as evidence of the mentality which accepts as valid such a tale, myths</p>
+<p>Risley records</p>
+<p>Santal specially interesting. "concerning the origin of the five additional septs. The eighth tribe, Baske, at first, belonged to the seven, but by reason of their offering their breakfast (baske) to the gods while the Santals were still in Champa they were formed into a separate sept under the name of Baske. The Besras</p>
+<p>9) were separated on account of the their eponym, who was immoral behaviour called</p>
+<p>The tenth Besra, the licentious one.</p>
+<p>sept, Pauria, are called after the pigeon and the eleventh. Chore, after the</p>
+<p>; and the story is that on the occasion of a famous lizard tribal hunting party the members of these two tribes failed to kill anything but pigeons and lizards, so they were called after the names of these animals.</p>
+<p>The twelfth sept, the Bedea, was left behind and lost when the Santals went up out of Champa.</p>
+<p>They had no father, so the story goes—at least the mother of their first elncestor could not say who the father was and for thi^ reason they were deemed of lower rank than the other septs.”</p>
+<p>(73) These tales are good evidence that Santals consider themselves able to accept some irregular mode of worship, specially licentious behaviour, signally poor luck in hunting on a conspicuous occasion, or illegitimacy, as grounds for the formation of a new group.</p>
+<p>is psychological evidence as regards the people who regard these accounts of social divisions as adequately explained by the tale.</p>
+<p>is not historical evidence that the divisions were created under</p>
+<p>Of tales whose purpose would the circumstances stated. seem to be purely aesthetic, there is a store collected from</p>
+<p>They may be classified as Contes, ” those all over India. which seem to be told, not for the explanation of any custom or the handing down of any record, but simply and solely for the sake of the tale itself.</p>
+<p>Here are fcury tales, animal stories, and cynical observations of human</p>
+<p>As psychological documents they possess foibles ” (74). a significance apart from any evidence yielded by them</p>
+<p>" When a social condition is mentioned incidentally for incidentally, or is revealed by the general colouring of a myth we can be confident that it is not the pure product of imagination, but has a definite historical value ” (76).</p>
+<p>In the folk tales told by the people as amusement, for their aesthetic value, resides a mass of interesting information, and one of the puzzles scientific anthropology for the distribution in many parts of the is to account</p>
+<p>Have they travelled during the world of identical tales. long ages from one common centre or are they the products of the human mind working on similar experiences,</p>
+<p>Convergence, similar inventions—^to which contact, attaining results ? common independent conditions, of these shall we incline ?</p>
+<p>It is easy in a way to construct hypotheses as to the transmission, through a series of a tale found to be common to both intermediaries, Naga and Saptal, such as the Naga tale of the Rat Princess and the Greedy Man (76).</p>
+<p>Actual direct transmission would be impossible by reason of the fundamental differences of language.</p>
+<p>Of the poetry of the lower culture there are in the songs of the Nagas as recorded and translated by Mr. Hutton, sense, " Behind sure evidence of a real poetical their spontaneous of deep melancholy.</p>
+<p>vein geniality lies The thought of death is never far from them, and the fear is a potent</p>
+<p>There is a factor in their lives. tendency in the vast majority of their songs to animadvert on the brevity of -life and the dread finality of death.” an example at random it may not be out of place to give a rough rendering of a part-song sung at the Thekrangi genna by the young men and girls of Khonoma and being in point of fact of an almost flirtatious tendency.</p>
+<p>Men.</p>
+<p>Seeds are in the earth and seeds keep falling to the earth.</p>
+<p>Men take them away but still they spring up.</p>
+<p>if m^m die, he riseth not again.</p>
+<p>But</p>
+<p>Women.</p>
+<p>Girls, delay not too long to marry.</p>
+<p>When your hair groweth long you grow old.</p>
+<p>When you grow old you die.</p>
+<p>The moon waneth yet it waxeth again.</p>
+<p>Both.</p>
+<p>But when I lose my beloved there is no more meeting. (77).</p>
+<p>Dances.</p>
+<p>In the combination of song and dance, of the spoken social emotions, and expressions the fancy, the the acted representations of the deeds told of in speech, we have a height of aesthetic attainment to which the lower</p>
+<p>Sir W.</p>
+<p>Ridgeway avers that culture often attains. “ wide induction leads irresistibly to the conclusion that Tragedy and serious Drama, wherever they are found under the sun, have their roots in the world-wide belief in the continued existence of the soul after the death of the body ” (78).</p>
+<p>Throughout the lower culture are found ritual dances always part of cultural complexes now in connection with the honoured dead, now with the agricultural rites which secure prosperity for the living, both of a practical purpose return and since constituted of those society, that constant separated from with those relation that are them, derives its substance and its wellbeing from this</p>
+<p>“ Among the Garos dancing dual estate.</p>
+<p>. appears to form a very prominent feature of every social function as well as of religious ceremony ” (78a). With the Angamt Naga “ Dancing, singing and dhan-pounding, as a rule, go hand in hand with ceremonial dress</p>
+<p>. the songs sung include both songs particular traditionally assowith and ciated the occasion sometimes archaic language not fully understood except by those skilled in them in common use which may be well songs fancied by the singers ” (79).</p>
+<p>For the Khasis “ dancing forms part of all the Khasi festivities, and is an important adjunct of some of their religious festivities ” (80).</p>
+<p>The Nongkrem dance, one of the greatest festivals in the Khasi Hills " is really part of what is known as the pom-blang, ceremony, performed by the or goat killing Siem of Nongkrem or Khyrim</p>
+<p>. to Ka Blei Synshar the ruling goddess) that the crops may prosper and that there may be a successful era for the people of the State.</p>
+<p>A goat sacrificed and then the sacrifice followed by a dance of twenty-two men armed with swords and and shields chowries</p>
+<p>Having danced</p>
+<p>(flyfiaps). before the altar the party returns to the house of the Siem priestess and executes another dance in the great court-</p>
+<p>The Siem and certain selected persons dance in yard. front of the rishot blei or holy post of Khasi oak inside the house of the Siem priestess, the dancers being entertained with dried fish and ginger.</p>
+<p>Then follows the great dance of girls and men in front of her house ...</p>
+<p>girls who dance only the unmarried</p>
+<p>, then there ka shad mas tieh, or the dance of the men.</p>
+<p>After time two men some gyrating time rapidly for approach one another and clash their swords together in mock comb^it.</p>
+<p>Dancing forms part of the ceremony of placing the ashes in the sepulchre of the clan "</p>
+<p>From the Central Provinces and Chota Nagpur comes the same combination of song and dance and imitative</p>
+<p>Russell observes that “ The dances of the action. Kol symbolical enactments partly tribe consist which events they accomdesired successfully</p>
+<p>Some variations of the dance. Colonel Dalton plished. states, represent the different seasons and the necessary</p>
+<p>The acts of cultivation that each brings with Bhils danced at their festivals and before battles. The object was battle by obtain success going through an imitation of a successful battle beforehand.</p>
+<p>The Sola dance of Gonds and Baigas in which they perform the figure of the grand chain of the lancers, only that they together instead strike their sticks hands they was probably once clasping pass, imitation of a combat.</p>
+<p>It is still sometimes danced before their communal hunting and</p>
+<p>In these fishing parties. mimetic rehearsals of events with the object of causing them to occur we may perhaps discern the origin of the arts both of acting and dancing.</p>
+<p>Another, and perhaps later form was the reproduction of important events or those which had influenced history.</p>
+<p>For to the primitive mind, as already seen, the results were not conceived of as instrumentally caused by the event itself and of its life and personality.</p>
+<p>Hence by the re-enactment of the event the beneficial results would be again obtained or at least preserved in undiminished potency and vigour. This was perhaps the root idea of the drama and the sacred heroic episodes the representation stage ”</p>
+<p>I carry this further and assert that they dance these dances not as representatives, but as the living reincarnated personalities of those who fought and won these battles who thus made the crops to flourish who in this manner and by preparations became mighty these distinction and eminence the chase, whose tn the arts which are so important to society, were thus achieved and signalised.</p>
+<p>Les fonetions mentales dans des Socidt^s Infirieures,</p>
+<p>151.</p>
+<p>Census Report,</p>
+<p>249.</p>
+<p>1911,</p>
+<p>184,</p>
+<p>186,</p>
+<p>193,</p>
+<p>2'he Sernas,</p>
+<p>266.</p>
+<p>The Lushei Kuki</p>
+<p>Clans,</p>
+<p>Folklore of the Old Testament,</p>
+<p>The Naga Tribes of Manipur, 199</p>
+<p>Frazer, Totemism and Exogamy,</p>
+<p>241.</p>
+<p>Eliot, Hinduism and Buddhism, xxxiii.</p>
+<p>Journal of the Bihar and Orissa Research Society, December, 1917, p. 643.</p>
+<p>Ibid., p. 548.</p>
+<p>The Khasis, p. 78.</p>
+<p>Man In India,</p>
+<p>(2) 25 sq.</p>
+<p>Ibid., p. 28.</p>
+<p>The Sernas, p. 132, p. 141.</p>
+<p>Dictionaries, Tangkhul, Lushei. Thado.</p>
+<p>The Sernas, p. 379.</p>
+<p>The Angamis, p. 296.</p>
+<p>Ibid., note.</p>
+<p>L.S.R., iv. p. 248.</p>
+<p>Ibid, p. 247.</p>
+<p>Ibid, p, 247.</p>
+<p>L.S.R, iii., part</p>
+<p>History of Melanesian Society, ii., p. 490.</p>
+<p>Kinship and Social Organisation, p.</p>
+<p>The Angamis, p. 77, p. 141.</p>
+<p>Ibid., p. 78.</p>
+<p>History of Melanesian Society, ii., p. 487.</p>
+<p>The Angamis, p. 115.</p>
+<p>iii. part</p>
+<p>1, p.</p>
+<p>Levy Bmhl, op.</p>
+<p>cit., p. 179.</p>
+<p>The Naga Tribes of Manipur, p. 123.</p>
+<p>History of Melanesian Society, ii., p. 471 cf. Language (Jespersen), p. 266.</p>
+<p>Presidential Address to Mythic Society, p. 19.</p>
+<p>Journal of the Royal Asiatic Society, July,</p>
+<p>1899.</p>
+<p>Ibid., p. 17, p. 28.</p>
+<p>iv., pp. 46-61.</p>
+<p>iii., part</p>
+<p>1, p. 4,</p>
+<p>Ibid.,</p>
+<p>Primitive Secret Societies, pp.</p>
+<p>1-19.</p>
+<p>The Angamis, p. 49.</p>
+<p>The Meitheis, p. 61, p. 163. The Garos, The Kuki Lushei Clans, p. 21. Journal of the Bihar and Orissa Research Society, June, 1919, p. 239. The Mundas, p. 385. Descriptive Ethnology of Bengal, p. 247. Tribes and Castes of the Central Provinces,</p>
+<p>131.</p>
+<p>iii.,<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">2</a></sup></p>
+<p>Social Structure. Structure—Sex</p>
+<p><em>Scan pages 52–76 of the <a href="https://archive.org/details/in.ernet.dli.2015.21488">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p52-1">
+<p>the rapidity with which a community may change all the</p>
+<p>which</p>
+<p>supposed</p>
+<p>generally</p>
+<p>characteristics</p>
+<p>are indicate its race " (2) is to be found in the tangle of tribes on the North-East Frontier of India,</p>
+<p>all in a relatively low state of culture, where " in two generations</p>
+<p>all but</p>
+<p>Languages the vaguest traces of their origin are lost are changed with every few miles</p>
+<p>Indeed,</p>
+<p>of migration.</p>
+<p>that they soon</p>
+<p>languages</p>
+<p>these</p>
+<p>characteristic split up into dialects which are not mutually intelligible.</p>
+<p>Among the Sernas “ Seven Thus as Hutton tells the tale. men of different villages happened to meet by the road&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>Castes and Tribes of S. India, iv.</p>
+<ol>
+<li>Descriptive Ethnology of Bengal, p. 214</li>
+</ol>
+<p>see also pp. 217, 218. Khasi- English Dictionary, s.v. Ka trang, Census Report, 1901, vol.</p>
+<p>iii., pp. 62, 78. The Andaman Islanders, p. iQ n. The Meiiheis, p. 61. The Serna Nagas, p. 37. The Angami Nagas, p, 49. Lushai Kuhi Clans, 68a.</p>
+<ol>
+<li>The Oraons, pp. 211 Hahn, Einfuhrung in das Gebiet der [Skt.] p. 64, Hahn, ibid., The Oraons, p. 215. 60. VAnnie Sociologique,</li>
+</ol>
+<p>ix., p. 14 sq. 60a. Language (Jespersen),</p>
+<p>p. 254 et seq» The Todas, p. 616. The Serna Nagas,</p>
+<p>p. 296 5^. The Angami Nagas, p. 292. Levy Bruhl, Les Sociitis Infirieures, p. 180* The Angami Nagas, p. 291. B5a. Le Langage (P. Vendryes), p. Tribes and Castes of Bengal,</p>
+<p>ii. 228. Castes and Tribes of Southern India,</p>
+<p>p, 312. The Naga Tribes of Manipur, p. 181. The Angami Nagas, p. 219. The Naga Tribes of Manipur, p. 30. Rivers, The Disappearance of Useful Arts. The Naga Tribes of Manipur, p. 199 c. Tribes and Castes of Bengal,</p>
+<p>ii. 227. The Angami Nagas, p. 253. Rivers, Sociological Significaiice of Myth</p>
+<p>Folklore,</p>
+<p>xxiii., p. 311. The Angami Nagas, p. 272</p>
+<p>Folklore of the Santal Parganas, p, 168. The Angami Nagas, p. 39. Dramas and Dramatic Dances,</p>
+<p>p. 385. 78a. The Gatos,</p>
+<p>p. 5i. The Angamis, p. 194. The Khasis. p. 155 The Khasis, pp. 166, 157. Tribes and Castes of the Central Provinces,</p>
+<p>i. 128,&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="lecture-ii-the-economic-life-of-the-lower-cultureanalysis.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. LECTURE II. The Economic Life of the Lower Culture—Analysis of Motives, Religious and Other">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. LECTURE II. The Economic Life of the Lower Culture—Analysis of Motives, Religious and Other
+</div>
+</div>
+</a>
+<a href="lecture-iv-structuresex-divisionsteknonymykinship-and.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. LECTURE IV. Structure—Sex Divisions—Teknonymy—Kinship and Grouping—Exogamy">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. LECTURE IV. Structure—Sex Divisions—Teknonymy—Kinship and Grouping—Exogamy
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

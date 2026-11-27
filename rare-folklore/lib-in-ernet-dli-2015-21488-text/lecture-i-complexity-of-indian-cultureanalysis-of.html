@@ -1,0 +1,665 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-21488-text/lecture-i-complexity-of-indian-cultureanalysis-of.html">
+<link rel="prev" href="the-primitive-culture-of-india.html">
+<link rel="next" href="lecture-ii-the-economic-life-of-the-lower-cultureanalysis.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. LECTURE I. Complexity of Indian Culture—Analysis of Fundamental Elements - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-lecture-i-complexity-of-indian-cultureanalysis-of-fundamental-elements" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. LECTURE I. Complexity of Indian Culture—Analysis of Fundamental Elements
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Primitive Culture Of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-primitive-culture-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE PRIMITIVE CULTURE OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. LECTURE I. Complexity of Indian Culture—Analysis of Fundamental Elements
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="lecture-i-complexity-of-indian-cultureanalysis-of.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. LECTURE I. Complexity of Indian Culture—Analysis of Fundamental Elements
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i-complexity-of-indian-cultureanalysis-of-fundamental-elements" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE I. Complexity of Indian Culture—Analysis of Fundamental Elements
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="lecture-ii-the-economic-life-of-the-lower-cultureanalysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LECTURE II. The Economic Life of the Lower Culture—Analysis of Motives, Religious and Other
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iii-the-linguistics-of-the-lower-culturevariability.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LECTURE III. The Linguistics of the Lower Culture—Variability and Imitations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-iv-structuresex-divisionsteknonymykinship-and.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. LECTURE IV. Structure—Sex Divisions—Teknonymy—Kinship and Grouping—Exogamy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lecture-v-lifebirth-and-ritesinitiation-and-ritesthe.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. LECTURE V. Life—Birth and Rites—Initiation and Rites—The Educational System—Marriage—Social
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-lecture-i-complexity-of-indian-cultureanalysis-of-fundamental-elements" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 LECTURE I. Complexity of Indian Culture—Analysis of Fundamental Elements
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-lecture-i-complexity-of-indian-cultureanalysis-of-fundamental-elements">Chapter 1: LECTURE I. Complexity of Indian Culture—Analysis of Fundamental Elements<a class="headerlink" href="#chapter-1-lecture-i-complexity-of-indian-cultureanalysis-of-fundamental-elements" title="Permanent link">&para;</a></h1>
+<h2 id="11-lecture-i-complexity-of-indian-cultureanalysis-of-fundamental-elements">1.1 LECTURE I. Complexity of Indian Culture—Analysis of Fundamental Elements<a class="headerlink" href="#11-lecture-i-complexity-of-indian-cultureanalysis-of-fundamental-elements" title="Permanent link">&para;</a></h2>
+<p>Dream Vsdues and Social Life—^Prepotency of the</p>
+<p>Past—Mind and</p>
+<p>Reincarnation—^Language Body—^Belief</p>
+<p>Product</p>
+<p>Social Assimilation of Customs and the Relations of Higher with Lower Cul-</p>
+<p>Customs—^The ture-Value and</p>
+<p>Comparative</p>
+<p>Selective situ Method—Common Elements and Range of Variable Elements.</p>
+<p>Before</p>
+<p>I attempt to define the lower culture or to let me describe its geographical distribution</p>
+<p>India, clear the ground by emphasising the fact that primitive characters are not to be looked for in Indian culture as it now is for " existing savage races are not merely peoples who have been in the stream left behind of progress. They are not simply examples early stages the of human development beyond which culture other</p>
+<p>It can be shown that each one peoples have progressed. of them has a highly complex history in which rites and customs introduced from elsewhere, perhaps from some highly-advanced society, have blended with others of a</p>
+<p>Though existing really primitive or infantile kind. cultures may not be primitive in the sense that they represent simple and uncontaminated stages social devefcpmmt, we can safely accept the primitive character of their mentality and take them as guides to the history of mental development, though they are of very questionable value as guides to the order of social development.” ^). We must therefore dismiss from our minds such catch, words as arrested development or continuity pf</p>
+<p>Let us remember the antiquity of India, the progress. eom^^xity of its social groupings, and the immense rMige of its culture.</p>
+<p>Elements.</p>
+<p>We are all psychologists nowadays.</p>
+<p>True, the psyche is seldom mentioned in the discussions of this rigorous</p>
+<p>As I look for the elements of the mental makescience.</p>
+<p>in the lower folk find attitude culture, their characterised by the dominance of tradition, and I can ask you from my own knowledge to accept the view put. forward by Dr. Rivers whose eminence as a psychologist is as secure as his distinction both as an anthropologist and a historian of the past of human societies.</p>
+<p>From his personal knowledge of the lower culture</p>
+<p>India, Melanesia and the Torres Straits, he finds that " it is a investigation among of ethnographical striking feature people of lowly culture that it is impossible to obtain any rites and customs even when explanation rational such explanation w'ould seem to us obvious.</p>
+<p>The people are content to follow without question their social customs and to practise the often highly elaborate rites of their it has been so ordained by their religion merely because</p>
+<p>For my part I think the lack of rational fathers ” explanations of institutions or customs can be associated to dream</p>
+<p>Thus with the value assigned experiences. " The Tangkhuls say that a man who is attacked by a buffalo will lose any lawsuit in which he happens at that if a man</p>
+<p>They also believe that time to be involved.</p>
+<p>is attacked by a buffalo, he will suffer dreams that he</p>
+<p>They attach to the dream precisely similar misfortune. the same significance as to the actual event.</p>
+<p>Does this mean that their dreams are as substantial and p&lt;fesess the same measure of reality as the facts of their waking</p>
+<p>If this conclusion were legitimate on these facts, vision ? the dream life would have a continuity with the waking</p>
+<p>The interlife and possess a specific reality for them. pretation of unusual dreams is left to the maiba or to some wise old man.” (8)</p>
+<p>yith the Andamanese there are ” certain individuals</p>
+<p>(lit a dreamer) who are credited known as oko-pai. ad powers such with the possession supernatural second sight and of a mysterious influence over the for-</p>
+<p>He exploits his tunes and fives of their neighbours." reputation thoroughly and must show proof from time to</p>
+<p>He can bespeak property which then time ofihis power. is not available for presentation to anyone else. y credited with the power of communicating in dreams with the invisible powers of good and evil and also of seeing the spirits of the departed or of those who are ill.” (3a)</p>
+<p>Among the Serna Nagas</p>
+<p>" there are probably many other forms of genna practised by the thumomi new who, probably forms whatindeed, invent and whenever kind they ever see fit."</p>
+<p>omens, dreamer, interpreter clairvoyant. Dreams, like omens, are not the exclusive province of the thumomi, and happen to anyone.</p>
+<p>Indeed, most Sernas believe in their own dreams and take note of them as forecasting events to come, in particular those of hunting area we and war."</p>
+<p>Throughout find a constant this belief in and attribution of authority and prestige to those who dream dreams, who see visions, and are thereby known to be in touch with sources of power external to the individual.</p>
+<p>Of the Kols, it is said that " Daher gibt der Kol viel auf Traume well seine Seele im Schlafe heller sieht and mit der Geisterwelt verkehrt, die ihr im wachen Zustande mehr oder minder verschlossen</p>
+<p>Traume sind ist. dem *Kol Offenbarungen</p>
+<p>Geisterwelt ”</p>
+<p>aus der take these cases as samples of the ample evidence that " many peoples still trust greatly to the value of dreams daily conduct "(5). as guides to the ordering of their</p>
+<p>" the The dream which becomes form experience infancy "</p>
+<p>sleep ”</p>
+<p>" the manifest has characters which modem psychology regards as " due to the removal</p>
+<p>The dem sleep of the higher controlling levels ” termination of conduct by reference to experience divested of higher controls, especially when that class of experience is deemed of special value, will help to understand the behaviour—using large sense—of that word the-</p>
+<p>Yet we must confess that " the determinalower culture. tion of social behaviour by the unconscious is not confined is only somewhat more obvious in it to rude culture but than among more highly civilised peoples ” (7).</p>
+<p>Further,, practice of referring, unusual dream experiences in the to " some wise old man,” we see a means whereby the wise old man may influence traditional evaluations to his own advantage or to the advantage of his own class, and a means by which the continuity of tradition can secured from</p>
+<p>That novel excessive inroads ideas.</p>
+<p>in and modifications of important elements of changes the social fabric have occurred from time to time is certain even in the most lowly groups, and we thus can realise how these changes can be -effected.</p>
+<p>These beliefs have a real objective existence.</p>
+<p>They</p>
+<p>They are are therefore proper material for examination. associated with and form part of a whole of an organically inter-related interdependent corpus or mass of traditional institutions and customs, which cover the whole field of</p>
+<p>How vast that field is we may realise by social activity. remembering that " an elaborate philosophy ” (8) has been advanced evolved the</p>
+<p>Australian group.</p>
+<p>least Systems in their way no less elaborate are to be found among groups of the lower culture in India.</p>
+<p>The traditional views, as we regard them, are in truth living forces, harmonised,</p>
+<p>^cial tending harmonised, continuity with all other manifestations of social activity, because these beliefs are lived rather than thought out,</p>
+<p>What we regard as traditional vequs plMot que pensdes. and unreasoned, because it appears unreasonable to us, is in the lower culture viewed as reasonable and valid, even more authoritative and important than the data</p>
+<p>Thus in which with us serve as the basis of reasoning.</p>
+<p>culture—^from a framing our the lower definition psychological aspect—^we must assign due weight to these factors— -th^ dominance of tradition or custom and the superior validity allowed to experiences—dreams, hyperaesthetic apparitions and the like—which seem to spring from the liberation of the unconscious elements of mind from the controls imposed by education and normal life. The formation of special interests and values by these processes deserves attention as a possible source of other</p>
+<p>The actions and reactions of the lower cultural features.</p>
+<p>its physical environment affected by culture with are</p>
+<p>“ Environment ” is more than the physical these habits. environment (9), complex and difficult of analysis as that</p>
+<p>The society in which we live and move and have</p>
+<p>The past—ageour being is part of our environment.</p>
+<p>is—forms part of our environment, long as for active in shaping "the conditions as well as our institutions</p>
+<p>The prepoteifcy of is a charof the present.</p>
+<p>the past lower</p>
+<p>Current the the lower acteristic culture. culture are ideas as to the nature of man, psychological ideas they may be called, which express clearly after the manner of the lower culture an unmistakable recognition as well as an explanation of the dominion of the past. The ideas we form of the nature of the physical environment, of the nature of our relations with the physical environment, with our fellow-beings, both with those who constitute our society and those who are members of other affect and help to with our own, contact societies</p>
+<p>We know determine our behaviour.</p>
+<p>the processes that forgetting—of repression—are unwitting not less important, not less worthy of critical investigation than of memory (10).</p>
+<p>of human culture</p>
+<p>The student those finds matter for study in the processes which produce stagnation, even retrogression, which cause the abandonment of useful arts</p>
+<p>(11), which cause societies to refuse to adopt new modes of life—calculated and proved to be efficiency—^judged by material greater results than the old and traditional methods (11a), which have the support of sanctions ordinarily classified as religious —^in reality—tradition, nothing else.</p>
+<p>These are " witting repressions ” which—assuming the well-known form of the tahu, impose restrictions on human activity sometimes of an absurd nature oft&amp; of"serious economic disadvantage, as when people place a ban on milk, a most valuable form of aliment (Ub).</p>
+<p>All these are the fruits of the reactions, under the dominance of tradition, of man’s mental activity with his environment. Let us remember—what in a purely mechanistic explanation of psychology we might overlook—^that, after all, " Institutions effects not the causes of mental are the traits, "(12) , and " It was the machinery of the brain which fire and found out the discovered the uses iron elements which compose the earth, sun and stars dismovements covered laws which the regulate the</p>
+<p>Nothing is 1;oo small and nothing too great planets. to faU within the compass of its machinery ”</p>
+<p>is mind that matters</p>
+<p>I remember that most. was shown the war stone at Maikel, and was told the tale of the woman who inadvertently and by an accident saw</p>
+<p>She died as the result of her imprudthe sacred thing.</p>
+<p>Col. Shakespear tells how “A Lushai named Kela ence.</p>
+<p>on the road he me. a rat which stood up visited Aijal in the middle of the road and held its paws to its head. ‘ What a curious rat,’ he said.</p>
+<p>Two da57s after he reached his home such certainly died.</p>
+<p>see rat ‘ thianglo*</p>
+<p>This incident happened a short time ^ ago no one had ever heard of such a rat having been seen before and the unusualness of the occurrence coupled with the death of Kela was, to the Lushais, proof positive its being the cause of his death ” (18a).</p>
+<p>There are wereleopards and weretigers among the Sernas, men and women whose soul passes into a tiger or leopard</p>
+<p>; during sleep the soul is the leopard with its full faculties, but the man dies as soon as he heare " that his leopard body has</p>
+<p>The son</p>
+<p>Lizotomi whose of Yemithi been killed. leopard body was killed at Sagaini, heard the news as he was returning to his village, and expired on the spot</p>
+<p>A curious example of the power of for no other reason. the Serna mind over the Serna body.” (13b)</p>
+<p>Reincarnation Beliefs.</p>
+<p>It is not enough to assert dogmatically that the lower culture is what it is because it is dominated by tradition. Proof is required, and that proof must show the existence of some social idea or belief which, as the core of all social beliefs and the institutions which represent these beliefs in action, can be regarded as capable of explaining how has assumed the dominance assigned tradition That social idea or belief I find to be the belief in reinis composed the belief that society concarnation, stantly recurring units so that the activities of these units, their relations one with another, their social duties and always are regulated reference the liabilities, the duties and tradition of the activities, the relations, liabilities of those deceased members of the social group who are regarded as having returned to the group in their</p>
+<p>” I am my grandfather,”</p>
+<p>says persons.</p>
+<p>thio belief. " Therefore</p>
+<p>I act and behave in all social contingencies as my grandfather behaved.</p>
+<p>in any contingency am confronted by a novelty, by a combination circumstances which it would seem had not presented itself to my grandfather,</p>
+<p>I consult those old men of the group whose knowledge of my grandfather exceeds mine and by their interpretation of the circumstances I am guided to the action which is appropriate to the personality of my grandfather.”</p>
+<p>Such is the line of thought.</p>
+<p>I shall show how the system of social education in the lower culture is, and can only be, inspired by traditionalism, how the the constant succession idea reincarnation, identical units, affects all expressions, simple and complex, of social activity, inspires and explains social structure</p>
+<p>Where ancestorand is the cardinal ideal of social life.</p>
+<p>in some makes worship appearance, whether its measure in descent from the idea of reincarnation or as the result of other factors, it is obviously an* element of prepotency in the determination of social values in the</p>
+<p>Thus there are ideas* stillr active direction of tradition.</p>
+<p>of the lower culture which in shaping] the institutions derive their strength from, as they lend their support to,, social forces of the traditional order and structure.</p>
+<p>The great vehicle of tradition</p>
+<p>Tradition is society.</p>
+<p>The human society and society units tradition. which compose society change constantly, even rapidly.</p>
+<p>are slower—^less The changes which society undergoes perceptible—and therefore society appears to be immobile—changeless—but there are limits to social memory,</p>
+<p>The dominance there are variations.</p>
+<p>tradition dominance over the individual (13a). the society Therefore it is in group life that its dominance in the lower</p>
+<p>This dominance culture can be best studied.</p>
+<p>after all, a question of degree, for we are aU to some extent</p>
+<p>The unit of our study under the social law (14).</p>
+<p>is the</p>
+<p>The strength of group life can be well shown by group. Indian examples.</p>
+<p>Group Solidarity.</p>
+<p>We learn from a Settlement Officer, who some years ago investigated the condition of the wretched people who had not been included in the great Reserve where</p>
+<p>" the exploitation by the landlord that impossible, Sonthal does not regard himself as a separate unit but as part and parcel of the village community whose head and representative with the outisde world is the Manjhi</p>
+<p>As he</p>
+<p>" It has been in a further passage, says remarked by the ways experienced of the officers Sonthals that the village conununity is socially the unit amongst the Sonthals, not the individual ” (16).</p>
+<p>Of the Nagas in Manipur, years ago I found that " What gives is the vague fear that validity to these unwritten laws something may happen if they are broken.</p>
+<p>Something,</p>
+<p>Why this terrible death of a tribesman has happened.</p>
+<p>it happen ?</p>
+<p>WTiat more logical than the answer did that it happened because a sin has been committed. There is always the disturbing thought that not always nor of necessity does the sinner bear the punishment of sin and the genna system strengthened, social his solidarity is maintained, by the idea of vicarious punishment which makes it the business of each man to see that his neighbour keeps the law” (17).</p>
+<p>Among the Nagas of the north are,found similar social</p>
+<p>One is reminded, says Mr. Hutton (17a)</p>
+<p>of the tabus. reason given by some Sernas for reaping by hand only, because one man once slashed his stomach and killed</p>
+<p>How easily such himself when reaping with a dao. a notion may spring up can be gathered from a single instance which came under my notice of a tabu on an to Kohima with</p>
+<p>I was going up from Zubza Angami. Srisalhu, of Khonoma, when we met a large snake in the it, but Srisalhu would not join</p>
+<p>I started to beat road.</p>
+<p>When I had killed it, he said that it was kenna for that his home him</p>
+<p>The reason was kill snakes. Khonoma, or rather his father’s home, had been inhabited</p>
+<p>When Srisalhu removed to a new site, the by a snake.</p>
+<p>in the new house. snake appeared</p>
+<p>(It might easily be transferred from one building to another in a dhule or paddy or in part of the thatch).</p>
+<p>It still lives in Srisalhu ’s house and is frequently seen, having survived two re-fact impressed Srisalhu, who talked</p>
+<p>This buildings. over with the other men of his kindred, who considered that a man who had a snake like that in his house ought</p>
+<p>Accordingly it is now regarded not to kill snakes at all. as kenna for Srisalhu and his household to kill snakes.</p>
+<p>this kenna descendants are</p>
+<p>Srisalhu's prolific, will doubtless in time affect a whole kindred.”</p>
+<p>Languages.</p>
+<p>To turn to another manifestation of social activity, to the means of communication, I may remind you that twenty years ago a great scientific task was carried out by Sir George Grierson,</p>
+<p>Linguistic? Survey of viz., the</p>
+<p>To complete the analysis of the essential char- India. acteristics of the lower culture I must assay the material.- yielded by those splendid</p>
+<p>Let us not investigations.</p>
+<p>that langage pour premiere forget condition I'existence des society humaines dont il est de son cote I’instrument indisp«nsable et constamment employ^</p>
+<p>En effet le langage est done 6minemment un fait social.</p>
+<p>exactement dans entre qu’a proposee definition</p>
+<p>Durkheim une langue existe independamment de chacun des individus qui et bien parlent, qu'elle n’ait aucune r^alit^ en dehors de la somme des individus question, cependant, outre est elle generality, extyrieure a chacun d’eux ce qui le montre, e’est qu'il ne depend d’aucun d'eux de la changer et que toute de I’usage provoque une ryaction (18).</p>
+<p>Landyviation guage-sounds, produced and varied and controlled by the will acting on the organs of speech, oral cavity, lips, cavity, uvula and tongue, nasal organs throat, teeth, is the ingestion and mastication and whose primary use convention between preparation involve food, speaker and hearer as to the significance of the sounds</p>
+<p>We may le meme langage. so formed.</p>
+<p>Il faut parler study languages under the aspect of their phonetics, the sounds peculiar to each social group, of their structure,</p>
+<p>We may analyse their for there is no one sealed pattern. vocabularies, the words or sounds which by social convention are attached to specific ideas and things. cannot overlook their general characters, their power of meeting new ideas with new words or new combinations their power getting behind words, the familiar achieving—however of sensation and parmultiplicity tially—a classification which abstraction general</p>
+<p>We know that experts are now busy on the qualities. scientific record of the phonetics of the Indian languages, we know that unusual combinations of sounds are to be found in common use in many social groups in India, perhaps vestigial evidence of minute physical differences of the of the vocal structure organs.</p>
+<p>learn that - there is a great diversity of structure in Indian languages, ranging from a wonderful complexity to monosyllabic that there are many devices, tones, generic simplicity determinatives, couplets and combinations, infixes, prefixes, suffixes, which Indian social giDups employ to eke out the material—scanty enough in many cases—^which</p>
+<p>They would has them.</p>
+<p>allowed the tradition utter thoughts that arise and there are no words.</p>
+<p>There are vocabularies which, like those of the primitive languages of the New World (19), are marked by a number of indeexpressing some pendent words each variation, often of some action, or each expressing a minute, different object which we should describe by a class name</p>
+<p>They are marked again like the languages of the New W'orld by a strong personalisation which clings to the parts of the body and the members of the social group (21). as shown by the use of pronominal affixes.</p>
+<p>Whether or not in this phenomenon we may see the influence of the to communal development opposed individual possession is a matter for thought and consideration (22). What is certain is that language—preserved by methods tradition—retains the impress social conditions even when those conditions have ceased and that language is determined by reflects them and conditions, social describes them.</p>
+<p>Material Culture.</p>
+<p>In the domain of material culture, which I define as activities in utilising or the expression of the social what is more significant—^refusing to utilise the properties of the products of their immediate physical environment I seek the distinctive characteristic of the lower culture in the attitudes taken up in regard to the natural resources on which they are dependent for their means liveli-</p>
+<p>There are still groups where hood.</p>
+<p>is not agriculture practised, where the weapons of the chase Are the prosticks, bows whose strings are ducts of nature, stones, sinews, where the dominion of nature is almost absolute.,- But there are many degrees in the lower culture.</p>
+<p>If a group in its material activities refuses experiment, declines the trial of new methods, and is illiberal of naturalisation towards fresh attitudes, it is in jeopardy of stagnation, even of retrogression, it must be assigned to the</p>
+<p>Thus we return to the general position lower culture. that the essential characteristic of the lower culture of mind exclusively by dominated habit which, the novel experiences tradition, refers traditional all forms, which adapts introduced or customs only rites by so modifying them that they their vigour lose novelty and “ acquire the primitive or infantile character</p>
+<p>We may of the culture which assimilates them ” (23).</p>
+<p>denaturalisation and times witness process this for there some cases where the new idea assimilation, can be assimilated only by a modification of the structure of the culture into which it has been introduced.</p>
+<p>These moments of partial assimilation—of social indigestion are often disruptive to a far greater extent than we might</p>
+<p>They mark expect.</p>
+<p>stage progress.</p>
+<p>Since cultures, lower as well as higher, have an immense history behind them, we may expect to find in them both surorgans which that vivals, say, retain their still individuality and functions and have therefore achieved some measure of congruity and harmony with the general social organisation, as well as vestigial customs, which we may regard as once active, even essential, but not obsolete and meaningless, which survive (24) solely because they satisfy some aesthetic need or because they are harmless and purely neutral in social vsdue.</p>
+<p>Whether we can ever ascertain the general principles</p>
+<p>Each on which assimilation proceeds is hardly probable.</p>
+<p>It may be we case has to* be considered on its merits.</p>
+<p>"if two shall find that 'in in Australia (24a)</p>
+<p>India, races are at •a decidedly different level of culture is extremely improbable that there would be any amal-</p>
+<p>The weaker and less cultured gamation on equal terms. would certainly be exterminated by the stronger and more</p>
+<p>Contact does not always or of neceshighly cultured." sity involve amalgamation.</p>
+<p>Imitation, with the limitations of differences of speech and of material resources, there has been in plenty, since the prestige of the superior</p>
+<p>In the process of imitation culture leads surely to this. we may expect to find that much that was vital in the transformed and metaoriginal models has been lost, morphosed so that the compromise formations which result do not resemble eithep originals in essentials, analogy to the results in the human world of marriages across a racial frontier (24b).</p>
+<p>That there has been, that there is still, peaceful penetration of the lower by the higher culture, is undeniable. But it is also true that there have been violent destructions of social groups of the lower by the higher, of the higher by the lower.</p>
+<p>Indian history is full of such cases.</p>
+<p>" amalgamation The two conditions requisite for cultures on equal terms ” cannot be laid down definitely, there are many facts with which we are not now but specifically concerned, to indicate that the effects of the interpenetration of cultures which, by reason of its long history, characterises Indian culture as a whole, are not less manifest in modifications of the social attitudes of the higher culture than in those of the lower culture.</p>
+<p>Method.</p>
+<p>“ To see life steadily and to see it whole "</p>
+<p>is no bad maxim for the student of the lower for each culture, custom must be interpreted as part of a whole, in the light of the nature of the whole of which it is a part (25). Each custom derives support and validity from all the and support and customs other the whole, gives</p>
+<p>Laurence Gomme turn them. validity</p>
+<p>Sir its warned us long years ago that " We must knOw the exact position of each item before we begin to compare, or we may be comparing absolutely unlike</p>
+<p>Customs things. and rites which are alike in practice can be shown to have originated from quite different causes, to express quite different motifs and cannot, therefore, be held to belong a common warning</p>
+<p>This class' '(26).</p>
+<p>specially</p>
+<p>Convergence L</p>
+<p>Indian applicable conditions. deniable in some cases, such as female infanticide.</p>
+<p>It is easy to select a fact recorded by a perfectly competent and impartial observer and by neglecting the context to find what</p>
+<p>Qui is wanted.</p>
+<p>sait trouver chercher.</p>
+<p>sait The comparative method in unscientific hands becomes the selective method and is open to the criticism which Sir Laurence Gomme passed on</p>
+<p>The only way is to treat the social life as a psychological unity just as, in the study of the psychology of individuals, the whole man is</p>
+<p>That means we have taken as the unit for investigation. to ascertain the degree of congruity which any custom belief or institution has with the general mental life of the group and with the whole body of rites, customs and institutions to determine whether it is in organic harmony with them or is a survival, retaining some validity and utility, not altogether out of harmony with the general activities, or is to be classed as vestigial, existing solely because it does no harm, and tolerated so long, and only</p>
+<p>Each social group is a different so long, as it is harmless.</p>
+<p>Each group differs from other groups, sometimes unit. by reason of what we are compelled to call racial differences, in other cases by reason of different factors in past history or in present circumstances—differences of en-</p>
+<p>We may seem to be vironment (27).</p>
+<p>difficult a in as position as the schoolboy when asked to find out the sum of three oranges, two apples and five plums on the plea that they are fruit and are all sold at one and the same</p>
+<p>Fundamentals come</p>
+<p>The elements must shop.</p>
+<p>first. be separated out and then only can we constitute our elements common all human</p>
+<p>There are unities .%</p>
+<p>All are made groups, high or low, Western or Eastern. up of men and women.</p>
+<p>All need food.</p>
+<p>All get their</p>
+<p>For the raw material food from the bounty of nature. of food, clothing, shelter and implements all depend on</p>
+<p>All the mature individuals in a group natural products. have passed through a period, which rfnay be very prolonged, of dependence on others for their sustenance and</p>
+<p>Men and women, high and low, by reason of nurture.</p>
+<p>The sex their sex differences, have different functions.</p>
+<p>The problems is natural, inevitable, universal. division this struggle with and within which the conditions nature engender are fundamentally identical for us all. But that very fundamental identity is often obscured by the differences in the standpoint from which the problems are viewed at different</p>
+<p>Therefore in levels of culture. examining and classifying our material, is permissible to consider how any problem has been or can be stated for and by any social group, how many solutions of such problems are possible for any group with due regard to the mental powers of that group and its technical abilities and its resources as provided by its physical environment. Then we may endeavour to ascertain why any particular solution of a given problem was preferred, what factors decided</p>
+<p>Convergence, the preference.</p>
+<p>diffusion borrowing, independent invention, centralisation round a common core.</p>
+<p>Such are the theories of origins. not an easy task, and no very certain results can be the complexity</p>
+<p>Indian assured, since culture</p>
+<p>Le vrai primitif exists great, even in the lower levels.</p>
+<p>What we find is a number of groups who rank nowhere. in material things with very lowly people, who yet have complex and invented systems ingenious religion, systems, so that the intellectual development ranges to</p>
+<p>We shall find our the highest fancies of fine philosophy. material among the folk that dwell in the jungles and inaccessible hills of the continent, among that welter of tribes who nestle among the hills of Assanf and*Burma up to the Himalayas, yielding evidence of their lowly culture in the simple and elementary economic organisain the characteristics of their speech as well as in tion, the strength and persistence of sentiments which enwrap</p>
+<p>Some are timid their lives in a close mantle of custom.</p>
+<p>it may be of what were once and feeble folk, remnants mighty strong</p>
+<p>Others quick are warriors, tribes.</p>
+<p>All have a long, unwritten history behind them. revenge.</p>
+<p>in any real sense Few, if indeed any, are the original inhabitants of the secluded spots where they now dwell. They:may teach us something of the mental development of human society, for among them are preserved in full vitality modes of thought in sharpest contrast with the spirit of science which seeks " by the constant interrogation of physical and social facts, to penetrate the secret laws which govern them ”</p>
+<p>Rivers, Dreams and Primitive Culture, p. 24.</p>
+<p>Rivers, op.</p>
+<p>cit., p.</p>
+<p>Naga Tribes of Manipur, p. 129.</p>
+<p>3a. Man, E. H., The Andaman Islanders, pp. 28, 29</p>
+<p>3b. Hutton, Serna Nagas, p. 231, 246.</p>
+<p>Hahn, EinfUhrung in das Gebiet der Kols-Mission, p.</p>
+<p>116.</p>
+<p>Rivers, op. cit., p. 5.</p>
+<p>Rivers, Instinct and the Unconscious, p. 230.</p>
+<p>Rivers, Dreams and Primitive Culture,</p>
+<p>Lang, Anthropological Essays presented to (Sir) E. B. Taylor, p. 211.</p>
+<p>McDougail, The Group Mind, p. 209 sq.,</p>
+<p>Ellen Semple. Influence of Geographical Environment passim.</p>
+<p>Rivers, Instinct and the Unconscious, p. 18.</p>
+<p>Rivers, Festskrift Tillagrad Edvard Westermarch. lla. Naga Tribes of Manipur, p. 47. llb. Naga Tribes of Manipur, p. 182.</p>
+<p>McDougail, op. cit. p. 117.</p>
+<p>Keith, Engines of the Human Body, p. 235. 13a. The Lushei Kuki Clans, p.</p>
+<ol>
+<li>13b. The Serna Nagas, p. 205.</li>
+</ol>
+<p>Cf. Durkheim, M^thode Sociologique, p. 10, passim.</p>
+<p>Report on the Condition of the Southals in the Districts of Birbhum, Bankura, Midnapore and Balasore, M. C. McAlpine, I.C.S., p.</p>
+<p>Ibid., p. 70.</p>
+<p>ArchivfUr Religions^tvissensckaft, xii. 450. 17a. Angami Nagas, p. 396. 18. VAnnie Sociologique, vol. ix., p. 1.<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">1</a></sup> The Economic Life of the Lower Culture—Analysis of Motives, Re-</p>
+<p><em>Scan pages 8–24 of the <a href="https://archive.org/details/in.ernet.dli.2015.21488">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p24-1">
+<p>lAstory of the New World called America, vol.</p>
+<p>ii, p. 103. Linguistic Survey of India, vol. iii., part</p>
+<p>1, p. 6 (characteristics of Tibeto-</p>
+<p>iv., p. 23 (characteristics of Munda languages). Biirman Languages),</p>
+<p>vol. Ibid, See Rivers, History of Melanesian Society, vol.</p>
+<p>ii., p. 488 sq. Rivers, Dreams and Primitive Culture, p. 24. Haddon, Folklore, xxxi. p, 12. Sir Baldwin Spencer, Pres. Address Aust. Association, 24a.</p>
+<p>1921, Sir Arthur Keith, Nationality and Race, p. 9. 24b, Mithode Sociologique, p. xv. Folklore as an Historical Science, p. 171. McDougall, op,</p>
+<p>cit., p. 209. Payne, op,</p>
+<p>i., p. 277,</p>
+<p>cit., vol.&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-primitive-culture-of-india.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: THE PRIMITIVE CULTURE OF INDIA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+THE PRIMITIVE CULTURE OF INDIA
+</div>
+</div>
+</a>
+<a href="lecture-ii-the-economic-life-of-the-lower-cultureanalysis.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. LECTURE II. The Economic Life of the Lower Culture—Analysis of Motives, Religious and Other">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. LECTURE II. The Economic Life of the Lower Culture—Analysis of Motives, Religious and Other
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

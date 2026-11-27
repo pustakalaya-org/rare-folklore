@@ -1,0 +1,594 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-180910-text/chapter-ix-raja-rasalu-and-raja-sirikap.html">
+<link rel="prev" href="chapter-viii-rasalu-s-adventure-with-tilliar.html">
+<link rel="next" href="chapter-x-the-treason-of-queen-koklan.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. CHAPTER IX. RAJA RASALU AND RAJA SIRIKAP - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-chapter-ix-raja-rasalu-and-raja-sirikap" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. CHAPTER IX. RAJA RASALU AND RAJA SIRIKAP
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Adventures Of The Panjab Hero Raja Rasalu (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adventures-of-the-panjab-hero-raja-rasalu.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ADVENTURES OF THE PANJAB HERO RAJA RASALU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i-rasalu-s-early-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I. RASALU'S EARLY LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-rasalu-s-first-triumphs.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. RASALU'S FIRST TRIUMPHS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii-rasalu-s-return-from-exile.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III. RASALU'S RETURN FROM EXILE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv-raja-rasalu-and-mirshikari.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV. RAJA RASALU AND MIRSHIKARI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v-raja-rasalu-and-the-swans.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V. RAJA RASALU AND THE SWANS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi-raja-rasalu-and-raja-bhoj.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI. RAJA RASALU AND RAJA BHOJ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii-raja-rasalu-and-the-giants-of-gandgarh.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII. RAJA RASALU AND THE GIANTS OF GANDGARH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-rasalu-s-adventure-with-tilliar.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. RASALU'S ADVENTURE WITH TILLIAR
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. CHAPTER IX. RAJA RASALU AND RAJA SIRIKAP
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-ix-raja-rasalu-and-raja-sirikap.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. CHAPTER IX. RAJA RASALU AND RAJA SIRIKAP
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-ix-raja-rasalu-and-raja-sirikap" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER IX. RAJA RASALU AND RAJA SIRIKAP
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x-the-treason-of-queen-koklan.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X. THE TREASON OF QUEEN KOKLAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi-the-fate-of-rani-koklan.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI. THE FATE OF RANI KOKLAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii-the-death-of-rasalu.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII. THE DEATH OF RASALU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="envoy.html" class="md-nav__link">
+<span class="md-ellipsis">
+ENVOY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="short-household-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+SHORT HOUSEHOLD TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-the-punjabi-verses-which-occur-in-shara1-s-version.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX. THE PUNJABI VERSES WHICH OCCUR IN SHARA1<'S VERSION OF RASAL&
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-geographicus-indices.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX GEOGRAPHICUS INDICES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-ix-raja-rasalu-and-raja-sirikap" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER IX. RAJA RASALU AND RAJA SIRIKAP
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-chapter-ix-raja-rasalu-and-raja-sirikap">Chapter 9: CHAPTER IX. RAJA RASALU AND RAJA SIRIKAP<a class="headerlink" href="#chapter-9-chapter-ix-raja-rasalu-and-raja-sirikap" title="Permanent link">&para;</a></h1>
+<h2 id="91-chapter-ix-raja-rasalu-and-raja-sirikap">9.1 CHAPTER IX. RAJA RASALU AND RAJA SIRIKAP<a class="headerlink" href="#91-chapter-ix-raja-rasalu-and-raja-sirikap" title="Permanent link">&para;</a></h2>
+<p>CHAPTER IX.</p>
+<p>rAjA RASALU AND rAjA SIRIKAP. Rasdlti and Sirisftk. Sirisftk wakes and speaks. His w.^mings and his counsel, Rasdhi continues his journey. The weaver and his cat. The two villageboys. The old soldier and the goat. Rasdlu's arrival at Sirikot. Sirikap's magtc stornis. Rasdlu and the castle-gong. Rasdlu and Princess Jhudhdl.</p>
+<p>Meeting of the Kings, Their enigmas. Their play.</p>
+<p>Rasdlu's losses. Rasdlu's cat and Sirikap's rat^,</p>
+<p>Sirikap's final defeat. His fitgkt and re-capture</p>
+<p>The birth of the Princess Kokldn. The magicians.</p>
+<p>The end of Sirikap. Rasdlu's departure with</p>
+<p>Kokldn. SAVING departed thence, Riji Rasdlu journeyed on towards Sirikdt, the Fort of Skulls.</p>
+<p>At the .close of the day he halted, and having pitched his tent and eaten his supper, he walked" forth to Ipok for the body of Sirisuk, the brother of Rajd Sirn»Pt v^o, as his name implies, was surnamed</p>
+<p>RAJA RASALa AND RAJA SIRIKAP. ‘The Beheader.* He found the corpse lying stiff and cold on the ground, and turning to his parrot, he said, —</p>
+<p>” This man is dead. Who now will advise us about Raja Sirikap ?*’</p>
+<p>“Offer up your prayers to God,” answered the parrot, “ and I think the body will sit up, because it is not really dead, but it lies here under the spell of Sirikap's magic.”</p>
+<p>Then Rasalu, when he had first washed his face, his hands, and his feet, stood and prayed in these words : —</p>
+<p>“ God, within the forest lonely</p>
+<p>Night hath fallen o’er the dead;</p>
+<p>Grant him life a moment only,</p>
+<p>Light within his eyelids shed;</p>
+<p>Then this corpse that lieth pronely.</p>
+<p>Four words to speak will lift his head.” The king’s prayer was heard and God granted Sirisuk his life, for at once the dead man awoke and raising himself he began to speak. “Who has disturbed me ?” said he,<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">1</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">2</a></sup><sup id="fnref:p116-3"><a class="footnote-ref" href="#fn:p116-3">3</a></sup><sup id="fnref:p116-4"><a class="footnote-ref" href="#fn:p116-4">4</a></sup><sup id="fnref:p116-5"><a class="footnote-ref" href="#fn:p116-5">5</a></sup></p>
+<p>1 journey towards the castle of your elder brother Sirikap, to wage battle with him/' said Rasalu.</p>
+<p>Then Sirisuk began to laugh.</p>
+<p>“ What are you laughing at?" enquired Rasalu.</p>
+<p>“ I am his own brother/' replied Sirisuk, ** and yet he killed me without pity. Do you think he will spare you ? Besides, you have not even an army, while his army is numerous. How do you intend to cope with him ?"</p>
+<p>“ Assisted by your advice," answered Rasalu, “ I trust I shall be fully able to fight and to subdue him."</p>
+<p>Then said Sirisuk, — “ When you begin to draw near the city, he will raise his magical storm and blow you away to some other country. And if you evade that, he will bury you under a storm of magical snow. And if you escape that, then, when you strike the gong which hangs before the castle-gate, and when the noise of the gong shall sound in your ears, you will lose your senses, and becoming crazed you will be driven out of the place. And if perad venture you avoid that peril, then, when you pass under the swing of his daughter Jhudhal who swings in the porch of palace, which is fifty yards high, you will begin to. rage with frenzy and you will become the sport of the inmates, because the effect of that sw^ing is that whosoever passes beneath k goes raving mad. And if by good fortune and the favour of God</p>
+<p>/?A/A RASALU AND RAJA SIRIKAP, 89 you overcome that danger, Raja Sirikap will then play choupat with you, and his wife and daughters will sit before you to divert your eyes, and in the meantime you will lose the game, and Sirikap will win it, after which he will cut off your head. But if he cannot prevail oyer you in that way, he will call forth his rats, Harbans and Harbansi, who are kept for that very purpose, and who wWl come and take away the wick out of the lamp, and there will be confusion, and Sirikap will make you the loser and himself the winner, after which he will take your head from off your shoulders. It is better for you to turn back, and not to go to Rajd Sirikap.’* “ I will certainly go to him,” answered Rasdlu. “If you insist upon going,” said Sirisuk, “you must endeavour to avoid all the perils of which I have warned you. Therefore do you now take out of me two of my ribs. On your way you will meet a cat which you must carry with you, and which you must feed from time to time with my ribs. Then, when you are playing choupat, and when the Rdja cries out ‘ Harbans !* let loose your cat, so the cat will kill the rat and the game will be yours.**</p>
+<p>Saying these words, Sirisuk drew out of his side two of his ribs, and gavd them to Raj 4 Rasalu, who took them and kept them carefully by him as he journeyed. Having started afresh, he came to a village where a cat was busy assisting an old weaver in his work. *‘0 weaver,” said Rasalu, “have you no son, nor any servant, that this wretched cat is helping you ?” “ I am a poor man,” answered the weaver, “ and no other creature in the house have I, excepting my cat.”</p>
+<p>Rasalu, offering the man twenty rupees, bought the cat and took her with him, and as they went along she sucked at the ribs of Sirisuk.</p>
+<p>Rasilu came next to a certain place where he saw two boys playing together. One of them made a small pool of water, and called it the river ^Ravi,’ and the other made a similar pool and called it the river ‘Chena.’ Just then up came a third boy who stooped down and drank up the water out of both the pools.</p>
+<p>Resuming his journey, Rasdlu next saw an old soldier washing clothes on the bank of a river. He was a discharged pensioner who had done good service, and who had received as his reward the grant of a horse and sixty villages. His vouchers or pension-papers were tied up in his turban, which was lying at some distance from him upon the ground. When his back was turned a stray goat came by and ale lip botlx his turban and his vouchers, and off disebyieri jig his loss the poor soldier, who was on</p>
+<p>RAJA^ RASALU AND RAJA SIRIKAP. his way to claim his recompense, began to lament most bitterly. Having observed these things, Rasdlu continued his march, and at last approaching the city of Sirikot, the capital of Raja Sirikap, he pitched within a mile of the fortress, and there he tarried. When the king of that place heard of the arrival of this redoubtable champion, he raised his magic storms in which many trees and houses were swept away. The next morning he enquired of his daughter, saying, “ See if that man is still there !” The girl looked out of the window and said, — “ He and his horse are there still.” Then Sirikap proclaimed in the city — “To-night there will be a heavy fall of snow. Take care of yourselves.” As the evening approached the snow began to come down, ari^ it continued falling all night, until every place in the city was buried many a yard deep. When morning broke the king again addressed his daughter, saying, —</p>
+<p>“ See if the man is still there 1”</p>
+<p>" Sir,” answered 'she looking out, “he is standing there still, and the snow has not touched him.”</p>
+<p>When the storm was over Rdjd Ras^lu entered the city, and, going to the castle gate,, he took up the mallet, and smote the gdhg such a terrific blow that mallet and gong were both smashed into pieces. Then said he to his horse, “ If I venture to pass beneath the lady's swing my senses will leave me/'</p>
+<p>“ Sit firmly in your seat," answered the horse; will reach her at a single bound, and the moment I reach her do you sever the swing with your sword.”</p>
+<p>With these words the horse leaped into the air and carried her rider to the lofty archway, when Rasalu with one stroke cut through the silken cord of the Princess Jhudhal’s swing, and down fell the witch to the ground. Alarmed and* indignant, she went running in to her father, crying out and saying —</p>
+<p>“ Some one has come to-day, O king,</p>
+<p>Who kills and kills throughout the town;</p>
+<p>He smote my ropes, and spoilt my swing.</p>
+<p>And I, Jhudhd!, came tumbling down;</p>
+<p>The mallet flew in fragments eight,</p>
+<p>In fragments nine down fell the gong;</p>
+<p>O flee, my Sire, and baffle fate,</p>
+<p>Your final hour you’ll scarce prolong !”</p>
+<p>“Daughter,” said Raja Sirikap, “do not distress yourself, and do not fear. Soon I shall kill him, and you will see his head upon the bloody walls which I have built of the heads of others.” As bespoke Rasalu himself entered the palace, and Sirikap rose and offered him a couch covered with a green cloth. which had been woven by means of magic and charms, arid upoh that he invited him to rest</p>
+<p>But RasAlu rejected his offers. ** I ask you noi for c^^^ said he. ^*Give me a</p>
+<p>RAJA RASALU AND RAJA SIRIKAP, seat all woven in white, because white is fair and candid.” “ So shall it be,” answered Sirikap, ** but first you must correctly guess the answer to an enigma which I shall set you, and then a white covered couch shall be at your service.” “ Say on,” said Raja Rasalu. Sirikap then spoke to him as follows : —</p>
+<p>“ Who of four-fold beard is he,</p>
+<p>Of azure foot and neck so ruddy 1</p>
+<p>I’ve told the chief as you may see,</p>
+<p>My riddle well the wise will study.” "This riddle of yours,” answered Rasalu contemptuously, "is childish, and the answer is easy: it is an arrow. If you doubt it, take one out of my quiver, and regard well its four-bearded head, its blue steel foot, and its ruddy shaft. And now if you are satisfied give me to sit upon the white-covered couch.” "My riddle you have rightly guessed,” replied Sirikap. “But now put one to me, and if I cannot give you the true answer, the white-covered couch shall be yours.”</p>
+<p>Then said Rasalu ^ y<sup id="fnref:p122-1"><a class="footnote-ref" href="#fn:p122-1">6</a></sup></p>
+<p>Rasdiu challenged his adversary to divine the answer, but Sirikap exercised his powers in vain. At last he was compelled to give it up, and Rasdlu said to him, “You have not discovered the answer : grant me therefore the white-covered couch," and without another word Sirikap gave it to him. But the queen, who had been watching and listening, began to tremble with fear, until her husband went up to her and cheered her, saying,</p>
+<p>“Do not grieve — I shall cut off this fellow’s hes^ in a minute and send it over to you, because many others have come in like manner, but none have escaped my hands at last.”</p>
+<p>Then said Sirikap to Rasdlu, “ Wherefore have you come to me ?”</p>
+<p>“ It is reported,” answered he, “ that you are a tyrant, and that you have slaughtered thousands of innocent men. Therefore have I come to your castle, to challenge you to arms.” “Beit so,” replied Sirikap. “ Everything shall of course be ordered as you desire.” Then said he again, “ For you and me to fight together in public would be anything but creditable. Far better is it that you should coinQ and play choupat with me, and that; the coji^cror should cut off the Joser’s head."</p>
+<p>/^A/A RASALU AND RAJA SIRIKAP,</p>
+<p>To this proposal Raja Rasdlu willingly agreed, so the choupat was brought, the lamp was lighted, and the two kings sat down to play.</p>
+<p>As the game began, Sirikap chanted for luck saying</p>
+<p>“ Beneath this lamp’s uncertain ray</p>
+<p>Two kings contend in rival play;</p>
+<p>O changeful (^ame, change thou for me,</p>
+<p>What Sirikap wills the same should be !” ^Hearing this charm, Rasalu observed, — “ That which you have now repeated is essentially wrong, since in your verse you have not mentioned the sacred name of God. What you should have said was this : —</p>
+<p>“Beneath this lamp’s uncertain ray</p>
+<p>Two kings contend in rival play</p>
+<p>O changeful Game, change thou for me,</p>
+<p>What God decrees the same shall be.” With these words the game began. Rdja Sirikap repeating incantations over his dice threw them, and Rasalu lost Sialkdt. Then Rasalu waxed wrath, and in his anger he wagered all his servants, his goods, and his whole kingdom, all of which were also won by Sfrikap. The third time he staked his mare Bhaunra-Irdki and his ’</p>
+<p>parrot Shddi, which were also won by Sirikap: the fourth time he lost his arms ; and the fifth and last time he lost his own life. Then Sirikap sprang to his feet, and drawing his sword he prepared to cut off his rivars head. But Rasalu said, . “It is true I have lost my head, and you have a right to act as you please. Nevertheless, I would look towards my own kingdom once more. Suffer me therefore to ascend for that purpose to the roof of your palace.”</p>
+<p>Sirikap consenting, Rasalu went up to the palace roof, and began to gaze towards Sialkot, and as Jae gazed in sorrow he smote his hands upon his thighs and uttered a sigh. Now the cat was concealed in his clothing, and when Rasalu smote himself she cried out, upon which the king remembered her, and rejoiced.</p>
+<p>“ O you luckless little beast,” said he, “ you have not yet done me a service at all, but now let me try my fortune once more.”</p>
+<p>Coming down into the palace, he said to Sirikap, ‘‘ By whom were you created ?”</p>
+<p>“ By Him who created you,” answered he.</p>
+<p>“ If you really believe this,” said Rasalu, permit me to try one more game in His name.”</p>
+<p>“Certainly,” answered Sirikap, and the two kings again sat dowti to play.</p>
+<p>Then Rasalu exclaiming, “In the name of God," threw the dice, and won back Sidlkdt. In the second jRA/A RASALU AND RAJA SIRIICAP, game? he won back his kingdom and all his subjects. In the third he recovered his horse and his parrot, in the fourth his arms, and in the fifth game he regained his own head.</p>
+<p>The two kings were now quits, but Sirikap pressed for another trial and the play proceeded. Fortune however had deserted him, and in the first game he lost his capital city Sirikdt, in the second all his kingdom, his furniture and army, and in the third his wife and children. Fiercely and warily he now contended for the fourth ganie upon which he had wagered his head, and finding that he made no way he cried out, “ Harbansa, Harbansa y* when at once his male rat appeared on the scene. He stole in and ran towards his master in response to the summons, but meanwhile Rajd Rasalu had brought out his cat from his sleeve, and set her down in the shadow of the lamp. Then as the rat approached to meddle with the lamp, the cat pounced upon him and swallowed him up. Sirikap in his despair now cried out, “ Harbansi, Harbansi, look sharp, Harbansi !” But the female rat which had witnessed the fate of her mate replied from a safe distance,<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">7</a></sup></p>
+<p>The next moment the fourth game came to an end and Rasalu was again the victor. Drawing his sword he approached Sirikap to smite off his head, but his opponent besought him saying, “You begged my permission to look towards your country and I gave it. You will allow me then, for the sake of God, to go and see my family, but first I would venture a game in the name of God as you did.’*</p>
+<p>Rasalu accepted his offer, and the game was once more resumed, but again Sirikap lost. Then said he, “ I would now, if you will permit me, go and bid adieu to my family, after which I will shortly return.”</p>
+<p>Rasalu agreed, and the defeated king going to his wife and daughters said to them, “ Put on your jewels, attire yourselves royally, and presenting yourselves before Rasalu endeavour to subdue him with your beauty.”</p>
+<p>So his wife and daughters apparelled themselves in their best and adorned themselves with rich orna ments and bright jewels, and going to Rdjd Rasalu they began to parade their charms. But he heeded them not, neither did he look at them attentively, but he asked of them, “ Where is Sirikap ?”<sup id="fnref:p127-1"><a class="footnote-ref" href="#fn:p127-1">8</a></sup><sup id="fnref:p127-2"><a class="footnote-ref" href="#fn:p127-2">9</a></sup></p>
+<p>RA/A RASALU AND RAJA SIRIKAP. Going to the council of ministers he enquired where their master generally sat. Some said, “ He may be in his chamber of mirrors.’ Others said, “ fie may be in his subterranean dwelling.” But the rest said, “ He is a king, and he must have gone whithersoever it pleased him.” Then Rasalu began to search the court and the palace. From chamber to chamber he passed ; in some places he found miserable captives, in others the bodies of dead men and women, and in others precious stones and valuable ornaments, but nowhere could he discover Sirikap. I.eaving the palace he went to the stables, and, as he looked and looked in every corner, his eye rested on a manger filled with litter which seemed to be alive. “ What is the matter,” said he, “ with this horselitter that it swells and sinks and swells again ?” Going up to the manger, he tossed out the litter, and there, crouching miserably beneath it, was found Rijd Sirikap. “ Ah,” said Rasalu, " (loubtless you are some mean fellow, since you have hidden yourself in this filthy place.” And he caught him ,by the neck and dragged him along to the chamber in which they had played, exclaiming as he went. “ O villain, hundreds of heads you have smitten off in your time with your own JOO hand, and all for pastime, yet you never grieved or shed a tear. And now when the same fate is to be your own you sneak away and bury yourself in horse-dung T'</p>
+<p>Now an event had occurred 5n the palace of which Rasdlu was not aware. One of the favourite wives had given birth to a daughter, and the magicians and wizards had met Sirikap and had told him, saying, “ Sire, we have sought for the interpretation of this mystery why ruin should have fallen on your house, and we divine that calamity has been brought by your infant daughter whose destiny has crossed your own. She has come in an evil hour. Let her now be sacrificed, and let her head be thrown into the river and your crown and head will be secure.” And Sirikap had answered, "If my life depend on her, go, cut off her head, and mine may haply yet be preserved.” So a slave-girl was despatched to bring the infant to the magiciaiis. And as she carried it along from the apartments of its mother, she cried, while she caressed it, " O, what a pretty child, I should like to save it.” It was jflfet at this moment as she crossed the court that Rajd Rasdlu appeared from the stable, dragging Siring, and he th^ overheard her remark.</p>
+<p>Whe#| areVyou taking that child ?” said he.</p>
+<p>RAJA RASALU AND RAJA SIRIKAP. loi</p>
+<p>“ This is the king’s child, born only this very night,” answered the slave girl. “ The Brahmin soothsayers have declared that she is the cause of all her father’s troubles, and now her head is to be taken off and thrown into the Indus.”</p>
+<p>When Rasalu looked at the child he loved it, and he said to the girl, “ Follow me.”</p>
+<p>Having entered the chamber, he released his victim, who said,</p>
+<p>“ Rasalu, say now, what is your purpose ?”</p>
+<p>“ I am going,” answered he, “ to cut off your head.”</p>
+<p>“ For the sake of God,” said Sirikap, “spare me and grant me my life, and in lieu of your wager, take one of my daughters in marriage,” “ I want none of your daughters,” replied Rasalu, “ I want only your head.” Sirikap then humbled himself more and more, pleading for his life and saying, “ Sir, have mercy I” At last Rasalu relenting said, “You shall be spared on certain conditions. In the first place you will take an oath never to play cJwupat with any one again. In the next you ^ill free all your miserable captives. And in the tlj^ird pl^ce, you will draw five lines with’ your nose on a red hot griddle.”</p>
+<p>All these terms were accepted by Sirikap, who took the oath, and released his prisoners, but when the red hot griddle was produced he began to excuse himself not to make the lines. But Rasalu caught him by the back of the neck, and holding his nose to the griddle, he marked it with lines until his nose was burnt down to the bridge, after which he loosed him and let him go. Tlien Sirikap, seeing himself in such a state of shame and disgrace, ran away into the wild woodlands, and never returned any more.</p>
+<p>After this Rdjd Ra.salu, having established a government of his own, mounted his charger, and at the head of some chosen followers, whose lance-heads gleamed in the sunlight, and whose accoutrements clashed merrily, he rode proudly away. With him in a magnificent litter, accompanied by her ancient nurse, travelled the infant daughter of Sirikap, whose name was Kokal, or Kpklan, the sweet- cooing Dove. She it was who in after years, when she grew to woman’s estate, became his beautiful, but ill-fated consort.</p>
+<p><em>Scan pages 115–131 of the <a href="https://archive.org/details/in.ernet.dli.2015.180910">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p116-1">
+<p>Here you have been lying asleep for twelve years,** answered Rasalu, “ Whait kind of sleep is this ?**&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>Who are you ?” asked Sirisuk.&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-3">
+<p>I am Rasdlu,*’ answered the king.&#160;<a class="footnote-backref" href="#fnref:p116-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-4">
+<p>Are you the real Rasdiu or another ?** said Sirisuk.&#160;<a class="footnote-backref" href="#fnref:p116-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-5">
+<p>Where are you going ?**&#160;<a class="footnote-backref" href="#fnref:p116-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p122-1">
+<p>Within your city boundary A wonder I dlinotc A horse and sixty villages Were swallowii^ by a goat; Then came a bald-head urchin</p>
+<p>Of most capaciptts maw, ' Who stooped him down and guzzled up</p>
+<p>The Ravi and Chend.”&#160;<a class="footnote-backref" href="#fnref:p122-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>A curse to your service, O kinjj, A curse to your handful of "grain ! lam off to the hills, and my teeth Shall nibble the herbage -again.”&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-1">
+<p>In fear 'of his life,” answered they, “ he has fled away,”&#160;<a class="footnote-backref" href="#fnref:p127-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p127-2">
+<p>It does npt h^after,” said Rasdlu, “ .Wherever he goes 1 wi^ search for him and find him out.”&#160;<a class="footnote-backref" href="#fnref:p127-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-viii-rasalu-s-adventure-with-tilliar.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. CHAPTER VIII. RASALU&#39;S ADVENTURE WITH TILLIAR">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. CHAPTER VIII. RASALU'S ADVENTURE WITH TILLIAR
+</div>
+</div>
+</a>
+<a href="chapter-x-the-treason-of-queen-koklan.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. CHAPTER X. THE TREASON OF QUEEN KOKLAN">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. CHAPTER X. THE TREASON OF QUEEN KOKLAN
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
