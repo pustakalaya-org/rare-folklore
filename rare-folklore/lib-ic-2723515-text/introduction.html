@@ -1,0 +1,1374 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2723515-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="tibetan-tales.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tibetan Tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="tibetan-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+TIBETAN TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king-mandhatar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KING MANDHATAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kusajataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KUSAJATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adarshimukha.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ADARSHIMUKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-clever-thief.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CLEVER THIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sudhana-avadana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SUDHANA AVADANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-jivaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PRINCE JIVAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaushadha-and-visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAHAUSHADHA AND VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahakasyapa-and-bhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAKASYAPA AND BHADRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vpalavarna.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. VPALAVARNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krisa-cautami.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KRISA CAUTAMI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svsroni.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SVSRONI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="over-reached-actor.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. OVER REACHED ACTOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dumb-cripple.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE DUMB CRIPPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rsiyasringa.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. RSIYASRINGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VISVANTARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-punishment-of-jivarice.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE PUNISHMENT OF JIVARICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magician-s-pvpil.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE MAGICIAN'S PVPIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-five-lovers.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE FIVE LOVERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="virtuous-animals.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. VIRTUOUS ANIMALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hen-the-mouse-and-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE HEN, THE MOUSE, AND THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oxen-as-witnesses.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. OXEN AS WITNESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stubborn-and-the-willing-oxen.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE STUBBORN AND THE WILLING OXEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-as-calumniator.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE JACKAL AS CALUMNIATOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-otters-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE TWO OTTERS AND THE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blue-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE BLUE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-guilty-dogs.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE GUILTY DOGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="credulity-punished.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CREDULITY PUNISHED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-revengeful-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE REVENGEFUL CROW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-united-pheasants.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE UNITED PHEASANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="three-tales-about-artists.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THREE TALES ABOUT ARTISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>I N T R O D U C T f O K In an Appendix to his “ Buddhism in Tibet,” l)r. Emil sahlagintweit has given “ An. alphabetical list of the books and memoirs connected with .Buddhism.” Although not completely exhaustive, it occupies thirty-live pages, and contains references to more than a hundred separate works, and a much larger number of essays and other literary articles.</p>
+<p>Of those books and articles, the titles of about sixty allude to lib et.</p>
+<p>To them may he referred readers who wish for detailed irforiaatieu about that country, its literature, and its religion.</p>
+<p>A ll that it i.s proposed to do here is to say a .few words about the Tibetan work from winch have been extracted the talcs contained in the,present volum e; to give a short account of the enthusiastic Hungarian scl olar, Csoma Ivorb.si, who had so much to do with making that work known to Europe; and to call attention to any features which the stories now before us may have in v nioii with European folk-tales. To do more, without mere.iy repeiiting what has been already said, would require a rtire amount of special knowledge; and it may safely be asserted that remarks about Buddhism, made by writers who do not possess such knowledge, are seldom of signal value.</p>
+<p>The tales contained in the sacred books of Tibet, it may ' be as w ell to remark at the outset, appear to have little that is specially Tibetan about them except their language. ; Stories possessing characteristic features and suffused with local colour may possibly live in the memories of the ^ "suddenly divmppeaied.</p>
+<p>Therefore the king ordered t holy objects to be brought forth from the treasury, and be attached to the points of standards, and treated wi the utmost respect and reverence.</p>
+<p>After that all we w ell: the king became prosperous and long-lived, childr were born beautiful, famine and pestilence came to ? end, and in their place appeared hapidness, and welfai With the date of this event Sanang Setsen connects tl introduction of Buddhism into Tibet; but according Tibetan historians, says Schlagintweit, "the earliest peric of the propagation of Buddhism, which reached down ti the end of the tenth century A.D., begins with Kn Srongtsan Gampo, wdio was born in the year 617 A.l and died 698.”</p>
+<p>This l;ing is said to have sent a missio to India in the year 632 A.D., the result of which was tl iTiventioii o.t a Tibetan alphabet, bused upon Devanaga characters, and the translation into Tibetan of India sacred books.</p>
+<p>In his introduction of Buddhism into h kingdom he is said to have been "most energetical supported by his two wives, one of whom was a Bepalef the other a Chinese princess. Both of them, who throng out their lifetime proved most faithful votaries to t faith of Buddha, are worshijjpdd either under the gene: name of Dolma (in Sanskrit Ta.va), or under the respocti names of Dolkar and Doljang.”</p>
+<p>After making consid( able progress during the reign of this monarch, the nt religion lost ground under his immediate successors. “ B under one of them, Thisrong de tsan,. . . Buddhism beg: to revive, owdng to the useful regulations proclaimed 1 this king. lie it was who successfully crushed an attem, made by the chiefs during his minority to suppress tl new creed, and it is principally due to him that the Bnc dhisr faith became henceforth permanently established.”</p>
+<p>Towards the end of the ninth century, continues Schh gintweit. Buddhism was strongly opposed by a ruler wh “ commanded all temples and monasteries to be deraolishe: the images to be destroyed, and the sacred books to b succe.-'sor is also said to have died ‘ without religion; ’ but his grandson was favourably inclhied towards Buddhism, and rebuilt eight temples. “ VVith this period we have to connect ‘ the second propaga­ tion of Buddhism; ’ it received, especially from the year 971 A.D., a powerful impetus from the joint endeavours of the returned Tiheian priests (who had lied the country under me preceding kings), and of the learned Indian puest Pandita Atisha and his pupil Brorn-slon.</p>
+<p>Shortly before Atfsha came to Tibet, 1041 a,d., the Krda Chakr"a doctnno, or Taulrika mysticism, was introduced into Tibet, and in the twelfth and thirteenth centuries many Indian refugees settled in the country, who greatly assisted the libetans in the translation of Sanskrit books,”</p>
+<p>It is prcjbably from this period that the Kah-gyur dates.</p>
+<p>In the fourteenth century arose the reformer Tsonkhapa who “ imposed upon himself the difficult task of unitinc.’ md reconciling the dialectical and mystical schools which rihetan Buddhism had brought forth, and also of oradilatmg the abuses gradually introduced by the priests.” •.raditiou asserts that he “ had some intercourse with a ftrauger from the West, who was remarkable for a long rose. Hue believes this stranger to have been a European mssioiiary, and connects the resemblance 0? the religious \:ervice in libet to the Eoman Catholic ritual with the uffirmation which Isonkhapa might have received from his Homan Catholic priest.</p>
+<p>We are not yet aide to decide the question as to how far Buddhism may have sorrowed from Christianity; but the rites of the Buddhists .'numerated by the Erench missionary can for the most traced back to institutions peculiar to •juddhism, or they have sprung up in periods posterior to Isonkhapa. 1 Mr. Ehys Davids has remarked that, “ As in India dtei^ the expulsion of Buddhism, the degrading worship if Siva and lus dusky bride had been incorporated into</p>
+<p>^ Emil ScWagiutvvfit, “ Bmidhiem in Tibet,’’ pp. 60-70. ^^■^^Krahinanisiri froia the wild and savage devil-worship of the dark non-Aryan tribes, so as pure Euddhism died away in tlio North, the Tantm system, a mixture of magic and witchcraft and Siva-worship, was incorporated into the. corrupted Buddhism.” ^</p>
+<p>Of this change for the worse, evudence aljout which there can be no mistake is supplied by the Tibetan sacred books.</p>
+<p>Dr. Mahin, who has made himself accprainted with the contents of some of their volumes in the original, says," “ There are passages of great beauty and great good sense, the most abstruse meta­ physics, and the most absurd and incredible .stories ; yet not worse than those told in the Talmud, which erpal or even surpass them in absurdity.”</p>
+<p>On New Year’s day 1S20, a travellei' started from Buch­ arest on, an adventuroirs journey towards the East.</p>
+<p>.His najne was A lexander Osoina Kbrosi (or de Kerbs),® and ho was one of the sons of a Szekler military family of .Egerpatak, in the Transylvanian circle or Hungary.</p>
+<p>In 1799, when he seems to have been about nine yeans old,* ho was sent to the Prot.estant College at Nagy-Enyed, where he studied for manj' yeans with the idea of taking orders. In 1815 he was sent to Germany, and there he studied for three years, chiefly at the Univensity of Gottingen wtiere he attended the lectures of the celebrated Orient.nlist Johann Gottfried Eiehhon,i.</p>
+<p>After his return from Germany, he spent the greater part of the year 1819 in studying various Slavonic, dialect,s, first at Tcmesvar ii. Lower Hungary, then at .Agram. in Croatia.</p>
+<p>.But he soon.i resolved to apply himself to less-known tongues. ^ “ Bucklhisin,” p. 207.<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">1</a></sup><sup id="fnref:p7-2"><a class="footnote-ref" href="#fn:p7-2">2</a></sup></p>
+<p>“ Among other liberal pursuits,” he wrote in i83 5,’- “ niy favourite studies were philology, geography, and history.</p>
+<p>Although my eclesiastical studies had prepared me for an honourable employment in my nath'e country, yet my inclination for the studies above-mentioned in­ duced me to seek a wider field for their future cultivation. As my parents w'ere dead, and my only brother did not want rny assistance, I resolved to leave my native country and to come towards the East, and, by some means or other procuring subsistence, to devote my whole life to researches which may be afterwards useful in general to the learned world of Europe, and in particular may illus­ trate some obscure facts iu ancient history.”</p>
+<p>Having no hope, he says, of obtaining “ an imperial passport” for his journey, he procured “ a printed Hungarian passport at Nagy-Enyed, to come on some pretended business to Bucharest,” intending to study Turkish there and then to go on to Constantinople.</p>
+<p>But he could obtain neither instruction in Turkish nor the means of going direct to ’ Constantinople.</p>
+<p>8o he set forth from Bucliarest on the I St of January 1820, and travelled with some Bulgarian companions to Bhilippopolis.</p>
+<p>Tidings of plague forced ihim to turn aside to the coast of the Archipelago, whence ;he sailed in a Greek ship to Alexa.ndria.</p>
+<p>Driven from i:hat city by the plague, he made his way by sea to the ,3east of Syria, and thence on foot to Aleppo.</p>
+<p>From that kity he proceeded to Bagdad, which he reached in July, travelling part of the way on foot, “ with different cara~ vans from various places, in an Asiatic dress,” and the rest “ by water on a raft.”</p>
+<p>In September be left Bagdad, travelling in European costume 011 horseback with a caravan, and in the middle of next month he arrived at Teheran.</p>
+<p>In the capital of Persia be spent four months. In March 1821 he again started with a caravan, travelling I In ft ]​(jttcr, containing a I'net</p>
+<p>R.oyal Asiatic Society,” .ami from sketch of liis life up to tiiat time, which are taken the passages cited which waa pihli»hed in 1834 the above as (luotations. first volume of the “ Journal of the</p>
+<p>Armenian., aiul, after a stay of six months in Khorasan, arrh'ecl in tlio middle of November at .Bokhara. There he intended to pass the avinter: but at the end of five days, “ affrighted by freqxent exaggerated reports of the approach of a numerous E,ussiau army,” he tra­ veiled with a caravan to Kabul, where he'arrived early in January 1823. Atthe eiidof a fortnight hoagain set out with a caravan. Making acquaintance on the way with Eunjeet Sing’s l ’rench officers,Generals AllardandVentura,heaccompanied them to Lahore.</p>
+<p>B y their aid he obtained permis­ sion to enter Kashmir, with the intention of proceeding to Yarkand; but finding that the road was “ very difficult, expensive, and dangerous for a Christian,” he set out from Lon in Ladak, the farthest point he reached, to return to Ijahore.</p>
+<p>On his way hack, near the Ka.shmir frontier, hfc met Mr. Moorcroft and returned with him to Leh.</p>
+<p>There lIr. Moorcroft lent him the “ Alphabetnm Tibetanurn,” the ponderous work published at Eome in 1763, compiled by Father Antonio Agostino Giorgi out of the materials sent from Tibet by the Capncbin Friars.</p>
+<p>Its perusal induced him to stay for some time at Leh in order tc, study Tibetan, profiting by “ the conversation and instrncij tion of an intelligent person, who was well aoquainte^i with the Tibetan and Persian languages.”</p>
+<p>.During th| winter, which be spent at Kashmir, he became so iff terested in Tibetan that he detorroined to devote himsel; to its study, so as to be able to “ penetrate into thosd numerous and highly interesting volumes which are t(( be found in every large monastery.”</p>
+<p>He commnnicateo his ideas to Air. Moorcroft, who fully approved of hii= plan, and provided him with money and official recom-, mendations.</p>
+<p>Starting afresh from Ivashrnir in May 1823. he reached I.eh in- the beginning of June..</p>
+<p>From that city, he says, “ travelling in a south-westerly direction, I arrived on the ninth day at Yangla, and from the 20th of June 1833 to the 23d of October 1824 I sojourned in Zanskar (the mo.st south-western province of Ladakh),</p>
+<p>T applied myself to the Tibetan literature, assisted^ — by the ITima.’'</p>
+<p>With the approach of w nter he left Zanskar, and towards the end of iSfovember 1824 arrived at Sabathd, In the letter which lie wrote during his stay there, in January 1825, ho says, “ At my first entrance to the British Indian territory, I was fully persuaded I should be received as a friend by the Groverument.”</p>
+<p>Nor was he disappointed. As at Bagdad and Teheran, so in India was the Hungarian pilgrim v eleomed and assisted’ by the British authorities In 1826 he seems (says Dr. Archibald Campbell to have paid a secoml visit to Western Tibet, and to have continued to study in the monasteries of that country, liviu" in the poorest possible manner.” till 1831.</p>
+<p>In the autumn of that year Dr, Cauipb(^fpmet him at Simla, » dressed in a coarse blue cloth loosepwn, extending to his heels, and ■&gt; i small cloth cap of the Same material. He wore a grizzly eard, slimmed the society of Enrope.an.p and passed his hole tmie in study.”</p>
+<p>It is nmch to be regretted that he record ot his residence in the monasteries in inch ho.passed so long a time, in one of which, “ with e thermometer below zero for more than four months ■ 1 was precluded by the severity of the weather from’ 'imng out of a room nine feet square.</p>
+<p>Yet in this situam lie read from morning till evening witlioui. a fire the mnd formmg his bed, and the walls of the buildim^ his otectmn against the rigours of the climate, and stm he Hected and arranged forty thousand words in the Ianlage of pbet, and nearly completed his Dictionary and I'ammar.” ^</p>
+<p>Day after day, says M. Pavie.^ he would sit , a wretched hut at the door of a monastery, reading .Toiiroal of th« Asiatic Siwiety</p>
+<p>A second article by Dr. Cnrapbeil colliding a letter from Lie ut. -Colon'-i Quoted by Dr. CampbeU from</p>
+<p>Ijloyd ■was oubliRbiad it» vrri ^itorial avLcle by Professor it, parH,</p>
+<p>Ikon in the supplement to the interesting article on Tihet enmicnt ( a.ette of 9th July in the</p>
+<p>Journal ot Asiatic Society sdrie, tom, lo (July iSj7l</p>
+<p>J ‘ ■-N7Jiengal, vol, xi,, jart i, p. 305.</p>
+<p>P.uddhiistic works with a Lama by his side,</p>
+<p>When a page was finished, the two readers wouicl nudge each other’s elbo^'s.</p>
+<p>The question w’a.s which of them was to turn over tiie leaf, thereby exposing ins hand for ,the nioBient, unprotected by the long-furred sleeve, tir the risk of being frost-bitten.</p>
+<p>In hlay 1S32 he went to Calcutta, where he met with great kindness from many scholars, especially Professor H. H. Wilson and IMr. James Prinaep, and, alter a time, he was appointed assistant-librarian to the Asiatic Society of Bengal.</p>
+<p>A t Calcutta lie spent many years, and there his two principal works, the “ Essay Towards a Dictionary, Tibetan and English,” ^ and the “ Grammar of the Tibetan Langaiage,” were brought out at the exiiense of Government in 1834.</p>
+<p>In the beginning of 1836,” says Dr. Campbell, “ his anxiety to visit Lassa. induced him to leave Calcutti: for Titalya, in the hope of accomplishing his design throirg): Bootau, Sikira, or Nipal.”</p>
+<p>Of his life in Titalya, whehe seems to have spent more than a year, seme account given by Colonel G. W. A. Lloyd, who says, “ He wou not remain in iny house, as he thciught his eating ai Jiving with me would cause him to h&lt;3 denrived. of t' familiarity and society of the natives, with whom it w his wish to be: colloquially intimate, and f therefore r him a common native hnt, and made it as comfortable I could for him, hut still ire seemed to mo to lie misera off.</p>
+<p>I also got him a servant, to whom he paid three four rupees a month, and his living did not cost him nr than four more.” Towards the end of i. 837" he returned to Calcutta, have been favoured by a very accomplished linguist, t Eev. S, C. Malan, D.D., Lector of Broad Windsor, Dor:-:<sup id="fnref:p11-1"><a class="footnote-ref" href="#fn:p11-1">3</a></sup><sup id="fnref:p11-2"><a class="footnote-ref" href="#fn:p11-2">4</a></sup></p>
+<p>0 was at one time secretary io the Asiatic Society of with an account of his acquaintance with Csoma residence</p>
+<p>J)r. Mahin writes as follows:_ at Calcutta.</p>
+<p>“ As regards Csoina de Kdrds, I never think of him witiilut interest and gratitude.</p>
+<p>I had heard of him, and seen us lAetan Uraunnar and Dictionary before leaving E rrand</p>
+<p>And one thing that used to make me think a five</p>
+<p>1 IS voyage interminable was my longing to become icquauited with one who had prepared the way for the ilmo,st raytliical.</p>
+<p>For neither Father Georgi’s nor Abel Remnsat s treatises went very far to clear the mystery.</p>
+<p>Jue of my early visits, then, was to the Asiatic Society’s , use [m Calcutta], where Csoma lived as under-librarian ' toimd him a man of nuddle stature, of somewhat straime pression and features, much weather-beaten from his ■vels, but kind, amiable, and willing to impart all he</p>
+<p>He was, howtwer, very .shy, and extremely disinfisied.</p>
+<p>Althongli I had to ero.ss the river to come to 0,1 requested him at once to give me one iesson a week Iihetan, and he agreed to do so most readily.</p>
+<p>But I iM not make him consent to take any money.</p>
+<p>He told to come as often us I liked, on the .condition that his -ungwas to he free, for the pleasure and love of it. course thi.s prevented me from visiting him as freiitly as 1 should otherwise have done, yet I went to 1 for a lesson as often as I dared to do so.</p>
+<p>Althoimh, ■eqiientiy asked Jiim to come and stay in my house for ■nge or air I never could prevail upon him to come ng to h,e shyness and retiring l.abits.</p>
+<p>But as I haprerson who was troubling himself ut Iibetan, he and I became very good friends duriiio' whole of my (alas! too .short) stay in India.</p>
+<p>Arid u-i Korotii, but hi.s Tibetan les. Payie says, in tl^e article .&lt; Ihese t u n S i i s study into a sort oi' cell, iron wbTch he scarcely ever down the during OUT stay in hen„</p>
+<p>' stnilin^ at his owi absorbed m</p>
+<p>Prahxnans vvlio were copym;<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">5</a></sup></p>
+<p>a subject of universal rogrol that be did not live witness its appearance in print.</p>
+<p>The following tribute j bis merits as a scholar was contributed, soon after ris death, by Professor Albrecht Weber to “ Trtibner’s Becord.” “ Professor F. Anton von Schiefner was a distingniahed holar of most various attainments. His specialty, how­ ever, was Tibetan, and more particularly the investigation &gt;f Buddhist legends of Indian and Occidental origin, a ollection of which in English will soon be published y Messrs. Trubner &amp; Ct</p>
+<p>He had, moreover, devoted Jmsolf with rare pertoverance and disinterestedness to le utilisation and publication of the labours of two jholars whose own restless activity would, without him, tavo been almost entirely lost to the scientific worldamely, those of the Einnic linguist, Alexander Gastrin, id of the Caucasian linguist, Baron von Uslar.</p>
+<p>One might -sit venia verho— almost say that both men had found in chiefner their Homer.</p>
+<p>He edited the labours of Castrhn [most wholly from the posthumous papei-s of that brave nd modest man, who, from 1838 to 1849. explored, under le greatest privations, the inhospitable regions of Norway, apland, and Siberia, where the tribes of th(i Finnic race ■e seated.</p>
+<p>Castrfcu''s Eeiseerinnenmgen and Beiseherichte, iited by Schiefner, present a vivid picture of the hardlips Gastrin had to go through, and xvhich finally caused is premature death, in 1852, at the age of thirty-nine. 7e have lying before us the twelve volume.s of his moyedan and Tungusian Grammars and Vocabularies, i well as those of the languages of the Buryats, Koibals, aragasses, Gstyaks, &amp;c.; his ethnological lectures on the Itaic races, and those on Finnic mythology— all worked it by Schiefner’s deft hand, and edited by him from &gt;35 to j86i.</p>
+<p>In connection therewith Schiefner also ade a German translation of the Finnic national epos alevala, and also one of the Hero-Sagas of tire Mimissin ■tars.</p>
+<p>Schiefner was more advantageously situated in linguist, Major-General von Uslar (i8 i6 to 1873), wrift: in the Russian language, with whom, until the Genera death, ho Avas always able to confer directly. Schiefner s own and entirely independent Avork on t Ihush language (1856), by the accuracy with Avhich hitherto (juite uncultivated and altogether strange depa. nient Avas opened to linguistic investigation, had obtaii for the author general appreciation, the united effurti both scholars have furnished surprising resrdts as rega these highly peculiar languages of the Caucasian rm taineers— the Avares, Abchases, Tchetcheuzes, K i i' milks, Kurines— which by their extraordinary souua well as by their most singular grammatical strac' produce so very strange an impression.</p>
+<p>The penintercourse with .soldiers of Caucasian origin, garris at St. Petersburg, was herein of high iraportauc, Schiefner.</p>
+<p>His amiable and open manner in persi intercourse, characteristic of the whole man, bore 1 excellent fruit in this case.</p>
+<p>Science, and especially St. Petersburg Academy of Sciences, has by Schiefn death sustained a heavy, indeed a quite irreparable, loss the edition of the Kah-gyur on Avhich Profes Schiefner. worked appears (says M. Vasilief, the au{ of the " History of Buddhism ”) to have been that in volumes, printed at Pekin during the eighteenth cent: and presented to the Asiatic lIuseum of the St. Pet burg Academy of Sciences by the Asiatic Departmen the Ministry of Poreigii Aflairs, which had receiver, about the year 1850, fiom the Russian Mission in Chi j A complete list of Professor had migrated thither from Boh. boluefner s wi'itings is given in a he stu.lied in the University i memoir by F. Wiedemann, read at</p>
+<p>Petersburg from 1836 to 184c a meeting of the Imperial Academy tlicn for two years in the Ihiiv of Sci .rices, December u , 1.879, of Berlin. In 1848 he was apm and reprinted in the 16th volume of one of the librariami of the Im the “ anssiHcheKevuo.”</p>
+<p>Prom this</p>
+<p>Academy of Kciences, of whi it aripeara that he was born at Keval bcc.ame a member a few in 1817, the son of a merchant who later. j^ ^ ^ W n o tes to the present volume signed S. are by Prol:^^'sk;r Schiefner.</p>
+<p>A few others Iuito been added, consisting ' tor the most part of extracts from Professor Monier Williams’s Sanskrit Dictionary.</p>
+<p>The forms of Indian aarncs adopted by Professor Schiefner have been retained n the English translation, with certain modificai ions— y . ueing substituted for /, for instance, ah for tsh, and j for dsh.</p>
+<p>It ought to be stated that Professor Schiefner made several important corrections on the sheets which he pre­ pared for the use of Ms English translator, and therefore the English version will sometimes be found to differ materially fronj the German text.^<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">6</a></sup><sup id="fnref:p16-2"><a class="footnote-ref" href="#fn:p16-2">7</a></sup><sup id="fnref:p16-3"><a class="footnote-ref" href="#fn:p16-3">8</a></sup><sup id="fnref:p16-4"><a class="footnote-ref" href="#fn:p16-4">9</a></sup><sup id="fnref:p16-5"><a class="footnote-ref" href="#fn:p16-5">10</a></sup> ^’q European folk-tales the longer legends of the Kalr gyur bear but lift].e resemblance, though many of tin fables about animals, and other short stories towards th end of the present volume, have their counterparts in th. West.</p>
+<p>Here and there, however, even in the long narra­ tives of the legendary class, certain features may be recog nised as being common to both Europe and Asia. moral of King Mandliatar’s story (N”. i), for instance seems to be identical, dillerent as is its machinery, witl that of a story which is current in many Western lands d'hat monarch, after conquering the whole earth, ascendi into the heavenly home of the thirty-three gods, and it allowed to share the throne of their chief, Sakra or ludra Eut at last he wishes for too much.</p>
+<p>“ He came to the con elusion that he must expel the king of the gods, RakfS from his throne, and take into Iris own hands the govern mmit of both gods and men.”</p>
+<p>As soon 03 he had conceive tiiis idea, “ the great King Mandhatar came to the end c his good fortune,” and soon afterwards he died.</p>
+<p>The me familiar form of the European story, which iuculca' a similar moral teaching, is the German tale of '"ih Fisherman and his AVife ” (the 19th of Grimm’s Colleo vion).</p>
+<p>In it, a grateful fish for a long time accedes tf every desire expressed by the fisherman.</p>
+<p>He and hi wife become first rich, then noble, and eventually roya' I’ lit the fisherman’s wife is not satisfied with being queen.</p>
+<p>She wishes to be the Pope, and the fish fulfil her desire.</p>
+<p>Even then she is discontented, and at las she demands to be made God.</p>
+<p>AVhen the fish is told thi tivlcon. Among linguistic works may burg, 1S41 (an adaptation (or mentioned</p>
+<p>Csonia iCijrd.st 8</p>
+<p>German pul)lio,accor(iing to Jtiscbl, o (grammar of tte Tibetan Lanof Coonia Kdrdsi s w-ork); P. guago,” Calcutta,</p>
+<p>1834, and his</p>
+<p>I ’oucaux’s “ Grammairode laLang<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">11</a></sup></p>
+<p>husband, it replies, “ Go back, and you vxill find ,ier in her hovel.”</p>
+<p>Tiie fisherman’s good fortune has come \:o an end.</p>
+<p>He and his wife are poor folks once more. In a Hesse variant the husband's final wish is, '‘ Let me be God, and my wife the Mother of God.” i A curious parallel to one of the incidents in King ,fandhatar’.s story is afforded by a Polynesian myth. die crown of King Utposhadha’s head, according to the Tibetan tab, “ there grew a very soft tumour, somewhat resembling a cushion of cotton or rvool, without doing him luy harm.</p>
+<p>When it had become quite ripe and had iroken, there came forth from it a boy, shapely and handjome.”</p>
+<p>Mr. Gill tells us in his interesting “ Myths and .-iongs from the South Pacific ” (p. lo), that Tangaroa and Kongo were the children of Yatea, the father of gods and '•ten, and his wife Papa.</p>
+<p>“ Tangaroa should have been orn first, but gave precedence to his brother Kongo. ew days after the birth of Kongo, his mother Papa suffered fom a very large boil on her arm.</p>
+<p>She resolved to get id of it by pressing it.</p>
+<p>The core accordingly Hew out; it was Tangaroa!</p>
+<p>Another account, equally veracious, says that Tangaroa came right up through Papa’s head.</p>
+<p>The precise spot is indicated by ‘ the crown ’ with which all their descendants have since been horn.”</p>
+<p>Professor ^chiefner mentions that a suggestion has been made to he effect that “ the name of Iftposhadha may be a trans- .jrmation of the Greek Hephmstus, though the part which ;he latter plays in the Greek myth at the birth of Athene of a different nature.”</p>
+<p>But this seems to be going unnecessarily far. The story of Ku^a, Ho. 2, may be linked with the num.efOiis European variants of the tale which we know so well under the title of “ Beauty and the Beast.” The principal feature of that tale is the union of a beautiful maiden with a monster of some kind, whose monstrosity is eventually<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">12</a></sup> cured b)' her love and devotion.</p>
+<p>The Beast with the Beairty is linked is generally a supernatural n. and possesse.s the power of at times divesting itself monstrous or bestial envelope or husk, and appearing i its real form as a fairy prince or other brilliant being, is, as a general rule, only at night in the dark that i transformation takes place.</p>
+<p>In some cases, as in Cupid and Psyche story, the wife is forbidden to lor, upon her husband.</p>
+<p>He visits her only in utter darkne.s' P)Ut in many versions of the story she is allowed to s' her pseudo-monster in all his brilliant beauty.</p>
+<p>Pie often a deity, whom some superior divinity has degrade from the sky and compelled to live upon earth under monstrous shape.</p>
+<p>One day the wife lays her hand.s o. her husband’s monstrous envelope or husk and destroys it P’he spoil being thus broken, the husband either flies awa’ to heaven or remains living on earth in uninterrnpt. beauty. In some of the European variants, the original idt having apparently been forgotten, the transformation ap pears not only grotesque but unreasonable.</p>
+<p>P’hus in Wallachinn tale (Schott, Ko. 23), a princess is married " a pumpkin,” or at least to a youth who is a pumj)kin b day.</p>
+<p>Wishing tp improve her Imshand, she one" day pu him in the oven and bakes him, whereupon he disappeai for ever. In a German story (Grimm, Ho. 127), a prince who has lost her way in a wood is induced to marry a iron stove.</p>
+<p>But the disfiguring “ husk” is in most cas' the hide or skin of some inferior animal, an ass, a moiil: a frog, or the like, or else the outside of a hideous m Sometimes it is a brilliant female being who is after t fashion '‘ translated.”</p>
+<p>Thus an Indian story^ tells of prince who was obliged to cake a monkey as his w'i But when she liked she could slip out of her raoukey sk and appear as a beautiful woman arrayed in the mo maguilicent apparel.</p>
+<p>She adjured her husband to tai</p>
+<p>&gt; Asiatic Jo'urnal, Nf;w Scries, vol. it, 1833.</p>
+<p>cate of her “ husk ” during her absence from if' Jbrt; me day he burnt it, hoping to force her to be alwa-ys ^utifiil.</p>
+<p>She shrieked</p>
+<p>I burn! ” and disappeared. In Eussian variant of the same story a prince is compelled ;0 marry a frog, which is “ held in a bowl ” while the mar- ■mge servrice is being'performed.</p>
+<p>But when it so pleases frog-wife '‘ fling.s off her skin and becomes a fair aaideu.</p>
+<p>One day he burns her “ husk,” and .she disapears.</p>
+<p>In the Tibetan story of Kula, the “ Bea.st” is nerely an ugly man disfigured by “ the eighteen sic^ns of ncomeliness.”! On that account it was decided thiff “ he rast never be allowed to approach his wife by dayli»ht.” ut she caught sight of him one day, and her suspicions ere aroused.</p>
+<p>So she hid away a lighted lamp in her oorn, uncovered it suddenly when her husband was with er, shrieked out that he was a demon, and 'tied away. • ter a time, however, won by bis military reputation le said to henself, “ As this youth Kusa is excellently dowed with boldness and courage, why should-1 dislike</p>
+<p>And straightway “ she took a liking for him,” lust<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">13</a></sup></p>
+<p>oiler who was commissioned by various perso. animals, or other objects, passed by him on his y^yask certiiin questions on his arrival at his destioatio The latter story is one which is familiar to h^astern hnro In one of its Russian variants a peasant hospitably receiv an old beggar, who adopts him as his brother, and invi, him to pay him a visit. On his vray to the beggar s hoim. he is appealed to by children, who say, “ Christ s brothe ask Christ whether we must suffer here long.’’</p>
+<p>Later or girls engaged in ladling water from one well into anothe beg him to ask the same question on their account. Vi he he arrives at his journey’s end he becomes aware that n beggar friend is Christ himself; and he is informed th. the children he had passed on the w'ay had been curse by their mothers while still unborn, and so were unaK to enter Paradise; and the girls had, while they we alive, adulterated the milk they sold with rvater, and we) therefore condemned to an eternal punishment resemhl' that of the Danaides (Afanasief, " Legendui,” No. 8). judgments attributed in the Tihet.an talc to King Adars mukha, and in another Tibetan work, the “ D-anghm” (: Professor Schiofiier has remarked) to King d/dges-pa, for the subject of a story well known in Piussia under tl title of “ Shemyakin Sud,” or “ Shemyaka’s Jndgmcnj It exists there as a folk-tale, but it belongs to what m be called the chap-book literature of the country, and^ is derived from literary sources.</p>
+<p>A variant given Afanasief (“ Skazki,” v., Ko. 19) closely resembles pait^ the Tibetan tale. ’ A poor man borrowed from his ri brother a pair of o.xen, with which he ploughed Ids plot ground.</p>
+<p>Coming aAvay from, the field he met an old mi who asked to whom the oxen belonged. “ To my broths was the reply.</p>
+<p>“ Your brother is rich and stingy,” s the old man; “ choose which yon will, either his son si die or his oxen.”</p>
+<p>The poor man thought and thoug He was sorry both for the oxen and for his brother’s s ‘Q last he said, “ better let the oxen die.”</p>
+<p>“ Ee it as you wish,” said the old man.</p>
+<p>When the poor man reached us home the oxen suddenly fell down dead.</p>
+<p>The rich &gt;.rother accused him of having worked them to death, and irried him off to the king.</p>
+<p>On his way to the king’s irt the poor man, according to the chap-book version Skazki,'' viii. p. 325), accidentally sat down upon a baby id killed it, and tried to commit suicide by jumping off bridge, but only succeeded in crushing an old man whose )ii was taking him into the river for a bath.</p>
+<p>He had so had the misfortune to pull off a horse’s tail without eaniug it.</p>
+<p>When summoned into court for all these ivoluntary offences, he took a stone in his pocket tied up . a handkerchief, and stealthily produced it when he was acl up before the; judge, saying to himself, “ If the judge against me I will kill him with this.”</p>
+<p>The judge ied that the stone was a bribe of a hundreu roubles nch the defendant wished to offer liirn; so he gave judgent in his favour in each case.</p>
+<p>The poor man wjis to '.ep his lirother’s horse until its tail grew again, and to any the woman whose child he had crushed, and to md under the bridge from which he had jumped and ow the son of the man he had killed to junip otf the idge on to him.</p>
+<p>The owner of the horse, the husband the woman, and the son of the crushed man were all 'h to buy off the culprit whom they had brought up for Igment.</p>
+<p>The satirical turn of the story and the allusion bribe-taking are characteristic features of the Kussian riauts of this well-known Eastern tale.</p>
+<p>The liussian )ry takes its title from the notorious injustice and ipression of ITinco Demetrius Shemyaka, who blinded 3 cousin, Vasily II., Grand Prince of Moscow, and for a ne usurped his throne.</p>
+<p>To this day an unjust legal cision is known as a Shemyaka judgment.</p>
+<p>But in the stern versions of the story, which are numerous, there no mention of injustice; stupidity, however, is someles attributed by them to the judge.</p>
+<p>Thus in the Kathil Sarit Sagarai the story of Devabhuti tells li^ r tii'j excellent wife of the learned Brahman of that name “ wen into the kitchen garden to get vegetables, and saw i donkey belonging to a washerman eating them.</p>
+<p>So sh took up a stick and ran after the donkey, and the anim' fell into a pit as it was trying to escape and broke hoof. When its master heard of that, he came in a pass’ and beat with a stick and kicked the Brahman woma Accordingly she, being pregnant, had a miscarriage, bi the washerman returned home with his donkey.</p>
+<p>The her husband, hearing of it, came home after bathing, an after seeing his wife, went in his distress and complaiuL to the chief magistrate of the town.</p>
+<p>The foolish mr immediately had the washerman, whose name was Balasui brought before him, and, after hearing the pleadings. both parties, delivered this judgment: ‘ Since the donl hoof is broken, let the Brahman carry the donkey’s for the washerman until the donkey is again fit for we. and let the 'wmshennan make the Brahman’s wife pregna again, since he made her miscarry.</p>
+<p>Let this be the pu ishment of the two parties respectively.’</p>
+<p>When t Brahman heard this, he and his wife in their despair to poison and died.</p>
+<p>Ai:d when the king heard of it, he j to death that inconsiderate judge.”</p>
+<p>As they deal with the subject of wise judgment, 1 seventh and eighth stories may be spoken of next. of them describes the cleverness of a girl, the other t of a lad.</p>
+<p>Each of them is very popular in the East, c both of them find more or less complete counti’rparts the West.</p>
+<p>There is a well-known group of folk-ta familiar to most European and Asiatic'lands, the thei of which is the sharpness of a woman’s wits.</p>
+<p>Just there thrive among the common people of all countr many jeers and llouts against women, such as the prove)<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">14</a></sup> ^ ^ ^ ^ ^ H ian ’s hair is long, but her mind is short,” and ^^Hroraan is worse than a dog, for it does not bark at master,” or stories illustrative of a wife’s obstinacy, or perfidy, so there flourish by their side numerous uilar arguments in favour of women, generally conveyed uhe form of stories.</p>
+<p>In the Perso-l’urkish story-book ' Ihe 1‘orty Viiders,” a tale accusing women frequently u'nates with one told in their defence.</p>
+<p>The franiewoi'k the collection is as follo^rs:— A wicked (|ueeu calumites her stepson as Phosdra calumniated Hippolytns. is father sentences him to death.</p>
+<p>P&gt;ut the forty ministers .ercede for him, each of them daily telling a ta’e of ich the aim generally is to show how little reliance X be placed on a woman.</p>
+<p>Each nigiit the queen tells a -Uy which is usually of quite the opposite tendency, uting out that men are miserable creatures, and that / arc morally inferior to women.</p>
+<p>A t the end of the ty days and nights, the prince is allowed to speak in own defence (having been during that period prohibited the astrologers from opening his lips), and all goes</p>
+<p>Among*encomiums upon women, the atorj- of akha (forming No. 7 of the present collection and a t of No. 8) is entitled to rank high.</p>
+<p>Her discretion, lligence, and thoughtfulness for others, entitle her to lonourable place among the heroines of popular fiction. ! of her decisions of a knotty legal point is specially resting, as it belongs .to the cycle of which Solomon’s 'merits in the case of the two disputing mothers is the " knowm example.</p>
+<p>The actual mother and that: adopted ther of a boy dispute as to which is really bis mother, e point is legally important, for with the possession of boy goes that of his deceased father’,s homestead.</p>
+<p>The e is referred to the king, whose ministers investigate it, ■ in vain.</p>
+<p>A t length Visiakha is consxilted.</p>
+<p>She re- }s, “ "VYhat need is there of investigation ? Speak to the women thus: ' As we do not know to wdiich of you the boy belongs, let who is the strongest take the boy.’</p>
+<p>Wheu oacli of them has laid , hold of one of boy's aaiids and he begins to cry out on account of pain, the real mother will let go, being full of compasi for him, and knowing that if her child remains alive will be able to see it again.</p>
+<p>Hut the other, who hat compassion for him, will not let go.” *</p>
+<p>Professor Schie has called attention in a note to the article in “ Ansi: by the late Professor P&gt;enfey on the somewhat similar of “ Die Kluge Dime,” and to the A'aiiant of the Au’ii story given in Mr. Spence Hardy’s “ Manual of Buddhi There is a well-known folk-tale about a woman’s in gence, of which the Pussian variant may be cited It is the 6th of Khudyakoffs collection of “ Great Ku Popular Tales” (Moscow, i860).</p>
+<p>A. peasant girl w intelligent that she solved all the problems propos her by a certain judge.</p>
+<p>Charmed by her clevcrno married her.</p>
+<p>But he stipulated that if she ever ' fault with any of his legal decisions she :vas to be div and was hound to retuia at once to her father’s ci Only she wuis to be allowed to take away with her ever thing site liked best in her husba#d’s house went well for some time with the judge and his wife.</p>
+<p>A t length she heard 1dm deliver a prepos judgment in court, and she could not help prot against it.</p>
+<p>Accordingly she was ordered to return father’s hut.</p>
+<p>She obeyed, but she took Avith lier the to Avhom she had administered so much liquo: leaving, that she was able to drive him in a cart quilly sleeping.</p>
+<p>When he awoke, and found hims his father-in-law'’s cottage, he naturally asked he got there.</p>
+<p>“ I brought you away with me,” replif divorced Avife.</p>
+<p>“ You knoAv I was entitled to take whatever I liked best in your house, and I chose ' There is a very interesting story of the same k:<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">15</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">16</a></sup></p>
+<p>A iew days iMilore he &lt;Iied ho gave Dr. Campbell “ a rapid summary of the manner in which he believed hi.s native land was pos.seased by tl;e original ‘ Huns,’ and his reasons for tra cin g them to Central or Eastern Asia.” Dr. Campbell gathered from his conversation that “ all his hopes 'of attaining the object of tlio long and laborious search were centred in the discovery of tlio country of the ‘ Voogars.’</p>
+<p>This land ho believed to be to the east and nordi of Lassa and the province of Kham, a’.id on the northern confines of China; to reach it was the goal of Ids most ardent wishes, and there he fully expected to find the tribes he had hitherto sought in vain.”</p>
+<p>On the way Jie ho}ied to make great literary discoveries, and he would dilate in the most enthusiastic manner “ on the delight he expected to derive from coming in contact with me of the learned men of the East (Lassa), as the Lamas</p>
+<p>Ladakh and Xiinsun, with whom alone he had previous jinmunion, were confessedly inferior in learning to those •■f Eastern Tibet.”</p>
+<p>Ho w is generally reticent about the benefits which scholars might derive from his contem­ plated journey, but “ What would Hodgson, Tournour, and some of tiie philosophers of Europe not give to be in my place when I get to Lassa! ” was a freg^uent exclama­ tion of his during his conversations with Dr. Campbell before his illness. The Asiatic Socie'ty of Bengal at once placed a thousand rupees at the disposal of Dr. Campbell for the erection of a monument above the remains of the Hungaidan pilgrim. And the Government of India has since given iustruc- Cions that the grave of this genuine and disinterested ocliohu' shall be for all time placed under the care of the British liesideut at Darjiling.^ To the Hungarian enthusiast may be fairly applied, A'ith a slight climige, the words which Brofessor Ma.x ^ For this eieco of information 1 availed himself of Uia .stay in Sikkim n indebted to Lieut.-Col. T. V.</p>
+<p>U&gt; bCvidy the Tibotan hin,nmge, of ■will, .vlui lias himself been omwhich he has pnlilished a jSauual. tideiit at Darjiling, mid who</p>
+<p>]iP3 written with reference to Hiouen-tliaang, the Chinese pilgrim, who spent so much time “ quietly pur­ suing among strangers, within the bleak walls of the cell of a Buddlust college, the study of a foreign language,” that there was ‘•'something iit his life and the work of hia life that places him by right among the heroes of Greece, the martyrs of Eome, the knights of the Orusades, the explorers of the Arctic regions; something that makes it a duty to inscribe his name on the roll of the worthies of the luiman race.” Althougli the language and literature of Tibet occupied so much of Csoma Kdro.h’s time and thoughts, y.et main object of his life was to work out the mysterious problem as to the origin of the Hungarian nation. According to .IM. Jtrles Mohl, it was a remark of Blmnenhach’s about the possibility of discovering in Asia the original home of the prehistoric ancestors of the Magyars, which, first turned the attention to the subject of the young Hungarian, who was then studying medicine at Gottingen.</p>
+<p>According to Hunfalvy,^ his fancy maj' have been fired by He Guignes’s opinion, published a little be­ fore 1815, that the Huns had wandered from the western borders of the Ghinese empire, first to the neighbourhood of the Volga, and then on to I’annonia.</p>
+<p>But the fact of Csoma Koi'bsi being a Szekler by birth, says Hnnfalvy is regarded as one of the reasons for his looking for tlia origin of his nation and language in the seat of the ancient Huns.</p>
+<p>For the Hungarian chronicles had for centuries nourished in the Szeklcrs the belief that they were the direct descendants of the Huns of Attila.</p>
+<p>In a letter which, he wrote h(.ime during his stay in Teheran, dated the 2i.st of December 1820, he said;— “ Doth to satisfy<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">17</a></sup><sup id="fnref:p27-2"><a class="footnote-ref" href="#fn:p27-2">18</a></sup></p>
+<p>xxi my own desire, and to prove my gratitude and love to iny nation, 1 ha'e set off, and must .search for the origin of ray nation according to the lights which I have kindled in Germany, avoiding neither dangers that may perhaps occur, nor the distance I may have to travel.</p>
+<p>Heaven has favoured my course, and if some great misfortune does not happen to me, I sluill within a shqrt time be able to l.)rove that my conviction was fonndjid upon no false basis.”</p>
+<p>During his stay in Calcutta, bitv'een his expedi­ tious, he experienced ‘"'the bitterest moments of his life,” being conscious that up to that time he had fruitlessly</p>
+<p>' ed for the origin of the llungariams.</p>
+<p>It was that</p>
+<p>..,ing, says .llunfalvy, which drove him forth upon the dgrimage which proved fatal to him.</p>
+<p>“ Acnoi’ding to nis conviction, the country inhabited b) the Dsugnr or I);5ungar race, dwclliug'to the iiorth-i- rst ot .Lhassa, on the western frontier of CUnna, was the goal which he had been seeking all bis life, the region in which he might hope at length to discover the Asiatic descendants of the ancestors of his Hungarian forefathers.”</p>
+<p>The foundation of his hopes, as expressed a few days before his death to Dr. Campbell, was as follows;— “ In the dialects of Europe, the Sclavonic, Celtic, Saxon, and German, I believe, the eoplc who gave their name to the country now called unpary Avere styled Ilmiger or I.mgur, Oongar or Eoongar; and in Arabic, Turkish, and Persian works there are notices of a nation iu Ceutrfd Asia reiembling . in many respects the people who came from the East into Iliuigary.</p>
+<p>In these languages they are styled Oogur, WooguT, Voogur, or Toogur, according to the pronuncia­ tion of the Persian letters; and from the sdme works it might be inferred, he said, that the country of the Yoogurs was situated as above noted.”</p>
+<p>His views, however, on this subject are not accepted by Ids countrymen.</p>
+<p>Jiis ’ opinion “ was based upon a false fouudation,” says Jlunfalvy, and consequently his labours in that particular ' field have remained without result.</p>
+<p>P)Ut as a scholar iu X^^^^^rtjgeneral, as a specialist in everything which concerns Tibet, and as a single-minded, self-sacriticing student, he is held in high honour in his native land, as may be learnt from the oration which was delivered in his honour at Pest on the 8sh of October 1843 by Baron Joseph Eotvos, who vras at oiie time the Minister of Public Instruction for Hungary. “</p>
+<p>On this subject I have been favoured wiih a letter (in English) from the Plungarian linguist and explorer Professor Arrniuius Vambdry,</p>
+<p>In it, after stating that scarcely anything is known in Hungary about the early years of Csorna Kbrosi, he pmoceeds to say:— “ We only know that it was the study of Oriental languages in Germany wr gave him the idea of tiie possibility of finding a people ,. Asia speaking our language, and closely connected with,</p>
+<p>This, of course, was a mistake, for Hungarian, a mixed tongue consisting of au IJgrian and a Tiirko-Tatar dialect, has undergone fwj genetic perioils— ou(? in the ancient seat between the Urals and the Volga, and another after the settlement on Paiinonia, where also large Slavonic elements inserted themselves.</p>
+<p>It wms thus a sheer im­ possibility to discover in Asia a language similar tn ours, although a considerable amount of affinity can be jiroved, partly iu the Ugrian branch (the Ostyak and the Vogul), partly in the Jlastern Turkish, unadulterated by Persia' and Arab influence. “ This knowledge, however, is the result of recent in­ vestigations, and poor Kordsi could have had hardly any notion of it.</p>
+<p>His unbounded love for science and for his nation drove him to the East without a penny in his i pocket, and most curious is the account I heard from an old Hungnrian, Count Teleky, regarding the outset of ' Korosi’s travels.</p>
+<p>The Count was standing before the gate of his house in a village in Transylvania, when he saw Keirosi passing by, clad in a thin yellow nankin dress, wicli a stick in his hand and 0. small bundle. ‘“ Where are you going, M, Kbrosi ? ’ asked the Count. ‘“ I am going to Asia in search of our relatives,’ was - the answ'er,</p>
+<p>“ And thus he really Avent. . , undergoing, as may easily he conceived, all the hardships and privations of a traveller destitute of means, living upon alms, and exposed, be­ sides, to the bitter deception of not having found the looked-for relatives.</p>
+<p>xnd still he went on in his un­ flagging zeal, until, assisted by your noble countrymen, ho was able to raise himself a memorial by his Tibetan studies.</p>
+<p>“ 1 suppose that, when dying in Ladalc . . . lie always had his eyes directed to the steppes north (jf Tibet, to the Taagus country, where, of course, he would have again n disillusioned.</p>
+<p>“ Kdrdsi Avas therefore a victim to nnripe philological speculation, like many other Hungarian scholars unknown to the world.</p>
+<p>But his name will he always a glory to our nation, and 1 am really glad to hear that [some one] . . . has devoted time to refresh the memory of that great man.— Yours v e r y sincerely,</p>
+<p>“ B udai’Kst,</p>
+<p>20, 1882.’’</p>
+<p>About the time Avlien Csoma Kdrosi Avas starting from Bucharest on his adventurous pilgrimage, another equally genuine and disinterested scholar', Mr. Brian ITdirghtou Hodgson, Avas commencing his long residence in Nepal. laving continuously iu that country for three-and-twenty years, and occupying from 1831 to 1843 the important post of Britisl 1 Resident at Ivathin andu, he Avas able to succeed iu making the immense collections of Buddhistic works Avhich he afierwards, Avith a generosity as great as his industry, made gratuitously accessible to European scholars.</p>
+<p>“ The real beginning of an historical and critical study of the doctrines of Buddha,” says Professor Max Muller (“ Chips,” i. 190), “ dates from the year 1824.</p>
+<p>In that year Mr. Jlodgson announced the fact that tire original documents of the Buddhist canon had been preserved iu Sanskrit iu</p>
+<p>But there is no need to dAvell the monasterie.s of Nepal.” here ou the Avell-kuoAvu fact that aii immense amount of imRODUCTioN.</p>
+<p>V a i l</p>
+<p>Ik. jW gaiiskrit literature was discovered by Mr. Hodgson ill JSTepal, and presented to the .R.oyal Asiatic Society, the .Asiatic Society of Bengal, and the SomiU A&amp;iati(iut of Paris.</p>
+<p>'We have at present to deal only with the stores of information which he extracted from Tibet. Hodgson not only established blie fact, Professor Max Mtiller goes on to say, “ that some of the Sanskrit doculuents which he recovered had existed in the monasteries of Nepal ever since the second century of our era,” but he also showed that “ the whole of that collection had, five or six hundred years later, when .uuddliisra bccanie de­ finitely established in Tibet, been translated into; language of that country.”</p>
+<p>Of the sacred canon of th Tibetfurs, translated into their language from Sanskrit, Mr. Hodgson received a copy as a present from the Dalai Lama, and this he presented to the East India Company. As early as 1828 he printed in the •■ Asiatic .Peseurches” (vol. xvi.) an article on Nepal and Tibet, in which ho stated that “ the body of P-hotiya {ic., Tibetan] literature now is, and long has been, a mass of translations from Sanskrit; its language native; its letters (like its ideas) Indian.” ^ To that statement ho in 1837 appended l.his note; “ It is needless now to say how fully these views have been confirmcrf by the researches of De K orbs. is but justice to ray self to add that the real nature of the Kahgyur and Staiigyur was expressly stated and proved by me to the secretary of the Asiatic Society some time before M. De Kiirbs’s ample revelations were made. Complete copies of both collections have been presented by me to the Ilonovirahle East India Company, and others j-roenred for the Asiatic Society, Calcutta; upon the latter M. De Koros worked.”</p>
+<p>It was a fortunate combination which brought the special knowledge and the patient industry of Csoina Korosi into contact' with the immense mass of materials obtained by Mr. Hodgson from Tibet. &gt; See, however, an nccormt of Tibetan non-BwIdhiBtic works in Jonrnat of A. S. of B., j88i.</p>
+<p>the sucred cai-.^n of the Tibetans the following description is given by I’rofessor Max Miiller, who refers to Kbppens “ lieligion des lluddba” as his authority:'^ “ .ft consists of two collections, commonly called die Kanjur and Tanjur.</p>
+<p>The proper spelling of their names is Bkali-hgyur, pronounced Kah-gyur,^ and Bstan-ligyur, pronouucen Tan-gyur.</p>
+<p>The Kaujur consists, in its different editions, of lOO, 102, or 108 volumes folio.</p>
+<p>It comprises 1083 distinct works.</p>
+<p>The Tanjur consists of 225 volume.s folio, each weighing from four to five pounds in the edition of Peking.</p>
+<p>F '''do.ns ot this colossal code were printed</p>
+<p>■ king, Lhassa, and other places.</p>
+<p>The edition of the ijur published at Peking, by command of the Emperor aian-Lung, sold for £600.</p>
+<p>A copy of the Kanjur wa.s bartered for 7000 oxen by the Buriates, and the same tribe paid 1200 silver roubles for a complete co]iy of the Kanjur and Tanjur together.</p>
+<p>Such a jungle of religious literature— the most excellent hiding-place, we should think, for Lamas and Dalai-Lamas— was too much even for a man who could travel on foot from Hungary to Tibet.</p>
+<p>The Plungarian enthusiast, however, though he did nob translate the whole, gave a moat valuable analysis of this immense Bible in the seventeenth volume of the<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">19</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">20</a></sup><sup id="fnref:p32-3"><a class="footnote-ref" href="#fn:p32-3">21</a></sup><sup id="fnref:p32-4"><a class="footnote-ref" href="#fn:p32-4">22</a></sup></p>
+<p>great use lias ever been made except by two scholars.</p>
+<p>Csoma Ivorosi, as has been already stated, pub­ lished uu “'Analysis of the Tibetan Work entitled the Kah-gyur,” and an “ Abstract of the Contents of the Astan-Agyur: ” and M. P, E. .Foucaux brought out at Paris in 1847 his “ Pgya Tch’er Pol Pa, ou Ddveloppement des Jeux, contenant I’llistoire du Pouddha ^akya-Mouni, traduit sur la Version Tibdtaine du Bhalihtryour, et Eevu sur 1 Original Sanskrit (Ijalitavistilral.”</p>
+<p>.M. Eoucaux's excellent work is too well known to reg” '</p>
+<p>. more than a passing notice here.</p>
+<p>But as Csoina Korbsi’s Ana are probably less familiar, it may be wmll to extract f, them a shore account of the different sections of L colossal Tibetan collection.</p>
+<p>The fir.se of it.s two parts, he remarks, is styled Ka-gyur, or vulgarly .Kan-gyur,^ i.e., “ Tiunslation of Command­ merits,” being versions of Sanskrit writings imported into Tibet, and translated there between the seventh and tliirteenth centuries, but mostly in the ninth.</p>
+<p>Tlie copy on which he worked at Calcutta, consisting of 100 volumes, “ appears to have been printed with the very wooden types that are mentioned as Iiaving been ])repare&lt;i in 1731,”</p>
+<p>Tlii.s first part comprises seven divisions, which ' are in fact distinct works.</p>
+<p>These he names as folbw s:—</p>
+<p>Dulvco (“ Eiscipliue,” Sanskrit Vinayii).</p>
+<p>This divi­ sion occupies tldrteou volumes, and deals with religious discipline and the educatio.i of persoirs who adopt the religious life.</p>
+<p>It is subdivided into seven parts as fol­ lows :— 1. “ The Basis of Discipline or Education.”</p>
+<p>4 vols. 2. “ A Siitra ou Emancipation.”</p>
+<p>30 leaves, 3. “ Explanation of Education.”</p>
+<p>4 vols. 4. “ A Sdtra on Emancipation for the Priestesses or hluns.”</p>
+<p>36 leaves. 5. “ Explanation of the Discipline or Education of the<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">23</a></sup></p>
+<p>Priest^56ses or Nuns, in one volume with the preced­ ing tract.”</p>
+<p>6. “ Jiiscellaneous Llinutia; concerning Eeligious I)i.sc i p l i i i ' 2 vols.</p>
+<p>7. The chief text-book (or the last work of the Dulva class) on education.</p>
+<p>2 vols.</p>
+<p>Slds-rah4nji-plm~rol-tu-pliyin^^^^^^ (by contraction SMr-l^'liyin, ]&gt;ronouuced 8her-ch'Mn), hans. Frajnd parainitd; Eng. ‘ Transcendental wisdom.’ ”</p>
+<p>This division ’ occupie.s twenty-one volumes, which all “ treat of specu­ lative or theoretical philosojihy, i.e., ihoy contain the psvcholocical, logical, and metaphysical terminology of I the Buddin.st3, without entering into the disc 'ission of any ; particular subject.”</p>
+<p>3. “ 4ixn0s-Tf)yi'.s~'plied-po-ch!hi, or by contraction P hal- •'ch’hen, Sims. Bv.ddhavatansaJca, . . . itssociation of Bud- ! dhas, or of those grown wise,”</p>
+<p>This division contains six volumes, the subject of the whole being “ moral doctrine and metaphysics. There arc descriptions of several TaiMgatas or Buddhas, their provinces, their great qualifica­ tions, their former performances for promoting the welfare of all cauimal beings, their praises, and several legends. Enumeration of several Bodjmatwas, the several degrees of their perfection.?, their practices or mann,ers of life, their wishes, players, and efforts for making happy all animal beings.”</p>
+<p>4. “ T)lco7i-mch’hog-hvtsdgs-pa, or by contraction Dkonhrtsdg.^i (pronounced kon-tsdgs).</p>
+<p>In Sans, liatna-kuta, the ‘ Jewel-peak,’ or precious things heaped up, or enumeration of several qualities and perfections of Buddlia and his instructions.</p>
+<p>The subject, as in the former division, still consists of morals and metaphysics, mixed with many legends and collections of the tenets of the Buddhistic doctrine.”</p>
+<p>5. “ iEfo-S(fJ (Sans. S'dtmnta), oe simply Mho (Sans. Sdtra), signifying a treatise or aphorism on any subject. In a general sense, when the whole Kdh-gyuT is divided except the Hgynd are compreheiided in the M 'ic class.</p>
+<p>l-*ut m a parnciuar sense fiiere are some treatises which have been arranged or put under this title.,</p>
+<p>They amount to about 270, and are contained in thirty volume-s.</p>
+<p>The subject of the worka contained in these thirty volumes IS various. . . . The greatest part of them consist of the moral and metaphysical doctrine of the T3uddhistio svstem, the legendary accounts of several individuals, with allu­ sions to the sixty or sixt} -four arts, to medicine, astronomy and astrology.</p>
+<p>There arc m.any stories to exemplify the consequences of actions in fo.rrner transmigrations, de­ scriptions of orthodox and heterodox tlieories, moral' and civil laws, the six kinds of animal beings, the places of their habitations, and the causes of theii’ being born there ■ cosmogony and cosmography according to the .buddhistic notions, the provinces of several Buddlias, exmnplary con-, duct of life of any ISodMmtwa or .saint, dc!'</p>
+<p>It is tlio second volume of this section which M. Toucaux has translated.</p>
+<p>6. ‘‘ My(i-na%-lm-ida5-fa,ist by eentraotion Myang-Miu (San.s. Ain&gt;d7ia),’'tivo vols. The title of these two volumes IS in banslcrit MahA parinirvdna sdira. . . . A stUra on tlm entire deliverance from pain.</p>
+<p>Subject, Shakya’s death under a pair of Sdl trees near the ciiy of Xush^. or ICdma^ 'nipa. in Assam..</p>
+<p>Great lamentation of all sorts of animal beings on the approaching death of Sluikya, their offeriim.s ,t or sacrifices presented to him, his lessons, especially with regard to the soul.</p>
+<p>Jfis last moments, his funeral, how Jua relics were divided, and where dejiosited.”</p>
+<p>7. '^ llgyud-^dd, or .simply lUjyml, Sans. Tantra, or the 1 antra Class, in twenty-two volumes.</p>
+<p>These volumes in genera] contain mystical theology.</p>
+<p>There are descriptions 0 several gods and goddesses, instructions for preparing the mandalas or circles for the reception of these divini­ ties, offerings or sacrifices presented to them for obtainirm tiieir favour, prayers, nymns, charms, Ac., &amp;c., addressed</p>
+<p>Tliere are also some vorks on astronomy, astroology, medicine, and natural philosopliy.”</p>
+<p>second great division of the Tibetan sacred . t)oks (Jsoma Kdidsi gives only a brief abstract, “ without lilentioning the Sanscrit titles of the works ” from which iris contents have been translated.</p>
+<p>It will be sufficient to plTote the opening lines of his article. I “ The Bstnn-llijijur is &gt;a compilation in Tibetan of all prts of literary works, written mostly by ancient Indian . I'andits and some learned Tibetans, in the first centuries iitnv the introduction of Buddhism into Tibet, commencing c. ith the seventh century of our era.</p>
+<p>The whole makes &gt;25 volumes.</p>
+<p>It is divided into classes, the and VWo {Tantm and Svira classes in Sanscrit).</p>
+<p>The llgyud, mostly on tantriht rituals and ceremonies, makes 87 Volumes.</p>
+<p>The Mcdn, on science and literature, occupies 36 volumes.</p>
+<p>One separate volume contains hymns or (raises on several deities and saints, and one volume is Siie index for the whole.” ^ In the year 1830, while Csorna Kdrdsi was still pursuing his studies in the monasteries of Western Tibet, a Itussian official, Baron Schilling do Canstadt, was beginning to look (for Tibetan books in Eastern Siberia.</p>
+<p>His first visit, he *^ ■'ys,^ to the monastery of Tchiko'i, twelve leagues from ifLchta, the town in which he was stationed, made him aware that it possessed a copy of the Kah-gyur, as well as other sacred books, which were ranged on either side of<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">24</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">25</a></sup><sup id="fnref:p36-3"><a class="footnote-ref" href="#fn:p36-3">26</a></sup><sup id="fnref:p36-4"><a class="footnote-ref" href="#fn:p36-4">27</a></sup><sup id="fnref:p36-5"><a class="footnote-ref" href="#fn:p36-5">28</a></sup> the altar, wrapped in red and yellow coverings.</p>
+<p>As t. F Eussinn ecclesiastical mission to I’ekin was then on t p ’ point of 'starting from Kiachta, he oiTered to obtain by J ' means from China such books as the priests might rtapiirH' They gladly accepted his offer, and made out lists ] Tibetan books, which proved of great service to hi especially after they had been supplemented by t auditions wliieh wore made by a Lama who visited 1. at Kiachta.</p>
+<p>He still further ingratiated himself wuh ( priests by presenting them with a lo or tum-ium, wh ^ he procured from the nearest Chinese town, as well as the respect he showed for their sacred books.</p>
+<p>For wl he was allowed to handle a volume of their copy of Kah-gyur, he took care to touch the margins only of leaves, not the holy printed part.</p>
+<p>It happened that the chief of a tribe of Tsongols pses.sed a copy of a part of the Kah-gynr, and this he gr! to the appreciative stranger, who rose still higher in opinion of the natives when they found iiiat he '' ; ue' ordered a silken wrapper to be made for each volumes presented to him.</p>
+<p>Ho himself was delighte says, at becoming “ the proprietor of the first Tibetan ■ lis s! of any length which had up to that time passed into.</p>
+<p>iffics hands of a European.” After all this he was W(dl rece</p>
+<p>&gt; or 1 wherever he went.</p>
+<p>A prediction had been made a &gt;v: : 's before that a foreign convert to Buddhism, destine^..' 1 i spread that religion in the West, Avas about to ■’ iw,' Mongolia, and this prophecy was interpreted in his favrlu; I'n, The Buriat Lamas oven looked upon him as “ a K hou ghan, an incarnation of an important personage in 'i, i :u?/ Buddhis. F.'mtheon.”</p>
+<p>After a time he organised a ba of copyists, sometimes twenty in number, who lived -■ tents in ids courtyard, and frecpiently consumed as rmict b as a hundred pounds of beef in a day, besides much briej i tea, a caldron being kept always on the boil for tb use.</p>
+<p>A t the cud of a year he po.sscssed a collection^f flW 'u al and Tibetan book '-!, containing t'K'o thousand works iparate treatises, opening to visit the temple of Subulin, he found he Lamas ivoro rnanufactiuing an enormous prayer</p>
+<p>He offered to got the printing of the oft-repeated</p>
+<p>\: done for them at St. Petersimrg, w heiebj their nachine woaicl be rendered far more efficacious than if hey trusted to native typography.</p>
+<p>They accepted his ffer gladly, and to prove their gratitude, presented to im, in the name of the tribe, a complete copy of the Lah-gyur which they possessed, having obtained it from Mongol Lama.</p>
+<p>Loth parties to this transaction were qually pleased; for when the printed leaves came from t. Petersburg, it was found that each of them contained 500 repetitions of the sacred formula, and the w'ords iere printed in red ink, which is 108 times more effica- OU3 than black; and the paper itself was stamped with le same words instead of bearing the maker's name. Lie le Bnriates were charmed, and so was the European ’ .bliophiie, who had got possession of what he had scarcely oped ever to obtain, a copy of the Kah-gvur in lo i lis si &gt;lumes, printed in the monastery of ETartang in bVestorn fficji ibet.</p>
+<p>This copy, after the death of Baron Schilling de or i iiDstadt, was purchased from his heirs by the Emperor icholas, and presented to the Academy of Sciences. M. Vasilief, the well-known author of the “ History of , _ u d d h i s m , ” which has been translated from Pussian into renoh and German, says^ that when he was at Pekin he ade inquiries about the .Kah-gyur and Tan-gyur, and he as shown the building in which they used to be printed. ut no edition, he was told, had been hrouglit out for -1.16 time.</p>
+<p>Some of the wood blocks were lost, others d i j the Eussiati mission,' These copies are now in St. Peters­ burg.</p>
+<p>TJuj llongol Buriatos of Eussia, M. Abisilief state.s ai'e even more devoted to their religion, and looh to Lhassc more longingly than their kinsmen in Mongolia- itself</p>
+<p>They read thei4» sacred books, or hear them read, in.</p>
+<p>Tibetan, and are edified, even though they do not com­ prehend.</p>
+<p>A n y one who wishes to comniand a reading o' the Kah-g^ur or Tan-gyur addresses himself to one o) _ the monasteries which possess those works, pays a certain price, and provides tea for the Lamas.</p>
+<p>A reading of tlu, , Kah-gyur, it seems, used to come to about fifteen pound ■ at one oi the monasteries, exclusive of tea.</p>
+<p>A t a give signal all the Lamas flock together, and take their jdaeg according to seniority.</p>
+<p>Before each are placed a wumbe of leaves of the work, and off they set, rdl reading. once, so that the entire performance occupies only a fc hours, after whicii each reader receives his share of th offering made by the orderer of the function.</p>
+<p>Of the Kii.ssian scholars who availed themselves c the presence of the two editions of the K-.ih-gyur at Si Petersbtug, the luo.st enthusiastic and inclmstrions wa the late Professor Anton von Schiefner.</p>
+<p>Prom the Dulvn the first of the seven divisions of tiiat work, he translate into German the legends and tales, an Englisli versk ’So wlucli is containc'd in the present volume.</p>
+<p>His Gormai versions all appeared in the “ Melanges Asiatiques tire du Lullotiu de I’Acadi-mie Impdiiale des Sciences de St I’dtersbourg ” .(tom. vi.-viii.), with the exceptions of Eos 2 and 5).''''idch were published in the “ Memoire,s ” o. that Socidy (.series vii., tom. xix., No. 6).</p>
+<p>Professof Schifciner, if la? had lived another year, would have doubt less supplied a number of additional notes, and woulc have written an Introduction to the work.</p>
+<p>His himentec death on November i6, i8So, has deprived the presen* volume of what would probably have been one of its mo.st interesting parts.</p>
+<p>It was at lTof'.'s?or Scliiefner’.s expres.s</p>
+<p>It I wish that the present translation was undertaken.</p>
+<p>« c;reat calluction of jongs amJ talr*.? from Onfril</p>
+<p>Trobon der Vi.lkslitteiatur dor tdrkiscbcn Sldmmo</p>
+<p>'irioud," vol. iii. pj&gt;. 347-354).</p>
+<p>Tlioro was oiico a khan who uudcrstocHl tbo Jui.gnuge of biitla. owitrod Ilia vizier ouo day to find out wlial tro gwso had aaid to each otlior aa they flow pa^t, thr^atouing to put him to death if iio failed t&lt;i do .50. The vizier applied for help to the khau’a M’iao daughter, who gave liiin the infor- Illation he required. JIo proininod net to mention his iuformuii*. but ha broke his iiromiso.</p>
+<p>Tho klmn woa go angry u-ith hU daughter, whou lio found out that it wa.a -she. who hail told tJie vizier wiint the geeao had aaid, that ho gave her in inarriago to tli most miiwrablo specimen of humuaity he could find.</p>
+<p>She proved an e.xcellout wife to her unsightly und poverty-stricken husband, mid ho «rd she prospored in eou-s. quoiiee.'</p>
+<p>o story of the cleverness of Mahaushudha (No. 3)</p>
+<p>J the counterjuirt of that of Viiffikliu. who herself</p>
+<p>I a part in the tale, which is told at soinowJiat tedious h. Homo of its incidents will bo familiar to readers</p>
+<p>Tostem folk-talcs.</p>
+<p>I’rofoi'sor Schiofner has called tiou (in a footnote to pagu 129) to several variants</p>
+<p>; story of tlic mystic fowl— somotime.s a cock, aoino-</p>
+<p>* a hen or goose, a layer of golden oggs— the enter of s is destined to bccomo a king.</p>
+<p>It forma the openf the German story of "Tho Two Hrethors" (Grimm, o, vol. iii. pp. 103-107); but in it the peculiarity of ini is stilted to bo tlmt the eating of it-i heart and enables tlu) cater to beooino rich,</p>
+<p>Tluoo Ifiissian iL3 of the story are given by Afonasiof in his eolloc-</p>
+<p>A "Kufwiau ropular Talcs ” (v.. No, 53, viii., No. 26,</p>
+<p>'I - 464' 7)*</p>
+<p>‘licm the cater of the biixi or t of it bocoinw a king, ifany mytliolcgists'* rocogni.'ie<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">29</a></sup><sup id="fnref:p40-2"><a class="footnote-ref" href="#fn:p40-2">30</a></sup></p>
+<p>the golden egg the Sun, which may be looked upon as a gleaming egg laid every morning i.iy the brooding Night. Bat the king-making power attributed to the bird’s eaten flesh remains a mystery.</p>
+<p>In the story of Maliaiishadha, the boy Bahvannapana, who has eaten the head of the mystic cock, is elected king by the ministers at a certain court on account of his good looks.</p>
+<p>Having gone forth in search of some successor to their deceased monarch, they find him sleeping under a tree, “ the shadow of which never moved from his body,” and they exclaim, “ As he is extremely handsome, and is well provided with signs, we will invest him with the sovereignty,”</p>
+<p>In the East- European variants the fortunate youth is frequently chosen as king because his taper, when he takes one to church, kindles of its own accord.</p>
+<p>One of the task.s which Mahaushadha is called upon to execute by way of proving his cleverness is “ to supply some rice which had no' been crushed with a pestle, and yet was not uncrusl and which had been cooked neither in the lionse nor of the house, neither with fire nor yet without f and to send it “ neither along the road nor yet away f the road, without its being shone upon by the dayli: but yet not in the shade,” by a messenger who shoul “ not riding, but also not on foot” (page 139).</p>
+<p>Sir tests frequently appear in European folk-tales.</p>
+<p>Thu one of the lathuanian Tales (Schleicher, No. i), a ge’ man promises to many a village maiden if she can ' certain conditions, saying, “ If you come to me ne, clothed nor bare, not riding nor driving nor walking along the read, nor beside the road, nor on the footp in summer and likewise in winter, then will I maiTy y The abduction of the mule which was watched by men (page 142), one of whom sat on its back while others held its four legs, is evidently a reminiscence ingenious theft commemorated in many such stori<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">31</a></sup></p>
+<p>sheep thm (piige 175) are novel.</p>
+<p>The latter, as a plan of working on the body through the eye, may he compared with Jacob’.s use of the rods which he placed “ in the watering-troughs when the flocks came to drink ” (( •enesis xxx. 38).</p>
+<p>The “ Clever Thief” (Ko. 4) is one of the nrrmerous valiants of the well-known story which we generally associate v/ith the treasure of Ehampsiuitos.^</p>
+<p>As Pro­ fessor Schiefner has pointed out some of its Western parallels (pp. 37 and 43), it is not necessary to do more here than to add a fevr references to those wdiich he has given.</p>
+<p>Professor hclriefner has himself written on the subject.^</p>
+<p>The most recent commentator is Professor G. Maspero, who has devoted to it four pages of the In­ troduction to his collection of ancient Egyi&gt;tian tales.® Ihe name of Ehampsinitos, he says, is a Greek form of the Egyptian name Eam-sis-si-nit, or Eamses the son of Eit.</p>
+<p>Two objections, he rem.arks,, have been made to the supposition that the story is of Egyptian origin.</p>
+<p>One is the nature of the masonry employed by the builders of the treasury, which has been stated not to be in keeping with Egyptian architectural practice.</p>
+<p>The other is the shaving of the beards of the drunken soldiers who had hieen set to watch the corpse of the clever thief's comrade. This has been said to be an incident evidently not of Egyptian origin, seeing that in Egypt only barbarians wore beards. But Professor IMaspero impngns both objection.s. He shows that some Egyptian temples did actually possess hiding-places resembling that described in the story; and as regards the shaving, he points out that in the first place ICgyptians could wear beards, and did wear them when they felt inclined, and that in the second<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">32</a></sup></p>
+<p>the soldiers who gviarded the corpse would helonO X_J a tribe of Lybian origin of the name of Matiou, and therefore he fully entitled, in their capacity of_ foreigners, to w'ear their beards.</p>
+<p>A modem Greek variant of the story has been lately discovered in Cyprus,^ and Mr. ,,,, . ,, Tawney has recently translated an Indian variant,® which i? &gt; offers a striking resemblance to the Gaelic tale of “ The Shifty Lad.” »</p>
+<p>The Tibetan tale, however, is more nearly akin to the Egyptian form of the story than to that which it takes in this Indian variant.</p>
+<p>The story of Prince Sudhana (No. s) has several points in common with Western folk-tales.</p>
+<p>One of these is the capture by the hunter I'halaka of the celestial ^maiden, the Kinnari Manohara, who becomes Sudhana s bride. This is effected by means of a “ fast-binding chain which the hunter throws around her when she is bathing in a lake</p>
+<p>Her companions lly away heavenward, leaving her a captive on earth.</p>
+<p>This incident will at once remind the reader of the captures of “ swan-maidens ” and other supernatural nymphs, which so frequently occur in popular romance.</p>
+<p>It is usually the swan’s feather-dress or birdhusk on which the liberty of the captured maiden depends. Whde she is deprived of it she must live on earth as a inortal’s wife.</p>
+<p>But if she can recover it, she becomes a bird once more, and soars heavenward,</p>
+<p>Manohara is captured by moans of a magic chain.</p>
+<p>But her power of ilyim^ through the air depends upon her possession of a ievvel. So long as she is without that, she remains a slave; when she recovers it, she become.^ free and flies aloft.* Sudbana’s visit to the palace of bis supernatural wife s<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">33</a></sup><sup id="fnref:p43-2"><a class="footnote-ref" href="#fn:p43-2">34</a></sup><sup id="fnref:p43-3"><a class="footnote-ref" href="#fn:p43-3">35</a></sup> ^ ^ 'Stoui her ladies, bear a strong resemblance to the adventures which befall the heroes of many tales current in Europe. A mortal youth often ohtains, and then for a time loses, u supernatural wife, generally rep.re3ented as the daughter of a malignant demon.</p>
+<p>He makes his way, like Sudhana, to the demo]i’s'abode.</p>
+<p>Thera tasks are set him, which he accomplishes by means of his wife’s help.</p>
+<p>One of these is that he shall recognise her when surrounded by her numerous sisters, each of whom is exactly like hex in appearance and dress.</p>
+<p>He calls upon her to step forth from among them; she does so, and the recognition takes place.</p>
+<p>As a specimen, of an European variant of the tale may be taken the llussian story of “ The W ater-King” (“ Eussian Folk-Tales,” FTo. 19).</p>
+<p>In it a prince steals the dress of one of the water-king’s twelve daughters while they are bathing.</p>
+<p>Her sisters become spoonbills and fly away, but she remains in his power till he restores her dress. Then she also flies away in spoonbill form.</p>
+<p>When he arrives after a time at her father’.s palace, she aids him to accomplish the tasks which, are set him.</p>
+<p>At last the water-king says, “ Choose yourself a bride from among my twelve daughters.</p>
+<p>They are all exactly alike in face, in hair, and in dress.</p>
+<p>If you can pick ont the same one three times miming, she shall be your w ife; if you fail to do so, I .shall have you put to death.” The maiden whose dress ho had stolen and restored enables him to succeed in this task also.</p>
+<p>The recognition of Sudhaua by his wife, brought about by means of a ring, is an incident of which frequent use is made in folk-tales.</p>
+<p>When a demon’s daughter, or a princess who has been emslaved by a demon, has enabled a hero to escape along with her from that demon’s power, she often warns him that he will forget her if he, on his return home, kisses his motlier (as in “ Two .Kings’ Children,” Grimm, No. 113), or does something else which lie has been forbidden to do. X55_.ffl2:^ways neglects the. 'vvarning and forgets his wife.</p>
+<p>But eventually she manages to remind him of her existence, usually by means of a ring.</p>
+<p>In the similar story of “ The Mastermaid ” (“ Tales fro7n the .Norse,” No. 11), the re­ cognition is due to a golden apple, and two golden fowls which the hero and heroine had carried off from a giant’s palace.</p>
+<p>In “ The Battle of the Burds ” (Campbell’s “ West Highland Tales,” No. 2), the prince forgets the giant’s daughter after being kissed by “ an old greyhound,” but remembers her when he hears a conversation between a golden pigeon and a silver pigeon which spring out of a glass offered to his forgotten love.</p>
+<p>Similar parallels to this story will be^ found in most of the large collections of European folk-tales.</p>
+<p>A curious feature in the story is the ablution to which Manoharii is subjected after her stay among mortals (p. 71), in order that “ the smell of humanity” may be “ washed off her.”</p>
+<p>In a similar story in the “ Katha Sarit Sagara,^ a hero who has been deserted by his celestial spouse, Bhadra, wanders long in search of her.</p>
+<p>A t length he reaches a mountain lake to which come “ to draw water many beautiful w'omen with golden pitchers in their hands.” .tie a.sks them why they are drawing water, and they reply, “ A Vidyadharf of the name of Bhadra is dwelling on this mpuntain; this water is for her to bathe</p>
+<p>Whereupon he slips into one of the pitchers the jewelled ring which his wife had given him.</p>
+<p>And so it comes to pass that when “ the water of ablution ” is poured over her, the ring falls into her lap.</p>
+<p>She recognises it, and all goes well. The long history of “ Prince Jivaka, the .King of Physi­ cians” (No. 6), has little in common with Western folk-lore. The cures he performs, by either opening the skull and removing from the brain headache-producing centijjedcs, or else eliminating such similar intruders by a less heroic operation, may. however, be likened to somewhat similar<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">36</a></sup></p>
+<p>of surgical treatment mentioned in European folivtales.</p>
+<p>Tims in a modern Greek story ^ a girl is relieved from the presence of a number of snakes which had taken up their abode within her by being suspended from a branch of a tree above a caldron of boiling milk, the vapour arising from which induced the reptiles to come forth.</p>
+<p>There s an English story also of a country clergy­ man who could obtain uo rest from headaches, till at last he induced the village blacksmith to hit him on the head with his largest hammer.</p>
+<p>The ecclesiastic’s skull cracked beneath the blow, and out came sufficient swarms of ear- Avigs to account for liis complaint.</p>
+<p>But this story requires verification.</p>
+<p>The cure effected at p. 103, to which no parallel is found in the variant of the legend in Mr. Spence Hardy’s “ Manual of Buddhism,” though the skull-opening incident occurs in it (p. 242), resembles that brought about by Kirtisena in the case of King Vasudatta’s headache iji the Katha Sarit Sagara.^</p>
+<p>She learnt how to treat the malady from a Eakshasi, who gave the following instruc­ tions as to how the king might be cured, unaware that a human being was listening :■— “ First his head must be anointed by rubbing warm butter on it, and then it must be placed for a long time in the heat of the sun, intensified by noonday.</p>
+<p>And a hollow cane-tube must be inserted into the aperture of his ear, which must communicate with a hole in a plate, and this plate must be placed above a pitcher of cool water.</p>
+<p>Accordingly the centipedes will be annoyed by heat and perspiration, and will come out of his head, and will enter that cane-tube from the aperture of the ear, and, desiring coolness, wdll fall into the pitcher.” Kirtisehii carried out these instructions, and the result was that she “ extracted from the head of that king, through the aperture of the ear, one hundred and fifty centipedes.”</p>
+<p>The lovely maiden Amrapali, the Dryad-like nymph<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">37</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">38</a></sup></p>
+<p>emerges (p. 85) from the kadali tree in the amra grove, closely resembles the tree-maidens who figure in some European popular tales.</p>
+<p>In the 21st of Hahn’s “ Griechische Miirchen,” the stem of a laurel opens and forch comes “ a 'wondrously fair maiden.”</p>
+<p>In the sixth story of Easile’s “ I’entamerone,” a fairy comes forth in the same way from a date spray, and in the second from a bilberry twig.</p>
+<p>The homes of the nymphs of this class are as often flowers as trees.</p>
+<p>In a Eussian story (Afanasief, vi., Ko. 66), the heroine is transformed after death into a wondrous blossom.</p>
+<p>A t midnight “ the blossom begins to tremble, then it falls from its stem to the ground, and turns into a lovely maiden.”</p>
+<p>In the sanm way the heroine of the German story of “ The Pink ” (Grimm, Is'o. 76) becomes a flower at her lover’s wish; and. many other similar instances might ’ne quoted.</p>
+<p>A ll such ideas as these appear to have been originally con­ nected with the tree-worship which formed so important a part of the religion of our remote ancestors, and on which so excellent a work was written a few years ago by the late Wilhelm Mannhardt.^</p>
+<p>Of special interest, as dealing with this kind of worship, is the opening of the Buddhistic legend of Mahakasyapa and Bhadra (No. 9).</p>
+<p>Tree-worship existed long before Buddhism was heard of, and it has succeeded in maintain­ ing its existence in many lands up to the present day. 1'here is no lack of stories relating to i t ; but it is not often that we obtain so clear an insight into the ideas of tree-worshippers, or arc favoured with so detailed an account of the rites which they were wont to celebrate, as are afforded by the description of the childless Brahman’s appeal to the Nyagrodha tree (p. 187).</p>
+<p>It serves to illus - trato the confusion existing in the minds of tree-wor­ shippers between the material tree and its spiritual tenant. Q.he .Brahman Nyagrodha, the tree’s namesake, first caused the ground, in its neighbouriiood to be “ sprinkled, cleansed,<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">39</a></sup></p>
+<p>adorned.”</p>
+<p>Then he set up flags and banners^ and provided a profusion of perfumes, flowers, and incense. Finally, “ he prayed to the tree-haunting deity,” promising to pay that divine being due honour if a son should be born to him, but tlireatening, in case he should remain childless; to cut down the tree and split it into chips, destined to be consumed with lire.</p>
+<p>In another passage of the Kah-gyur (vol vi., p. 280) Professor Schiefner remarks in a note appended to this passage, “ .BhagaVant gives directions that, in case it is absolutely necessary to fell a tree, the work-masters of the Ehikshus shall draw a circle around it seven or eight days before felling it, offer up perfumes, flowers, and oblations, recite taniras and utter spells, proclaim abhorrence of the path cf the ten vices, and moreover say, ‘ Let the deity who inhabits this tree find another dwelling.</p>
+<p>ITitli this tree shall a religious or ecclesiastical work be accomplished.’</p>
+<p>Seven or eight days after this the tree may be felled.</p>
+<p>But if any change be perceptible, it must not be felled.</p>
+<p>If none is perceptible, then it may be cut down.”</p>
+<p>One of the stories of the “ Panchatantra ” (the 8th of Book 5) may be compared with the opening of No. 9, so far as tree-worship is concerned, and w ith. the already quoted (in illustration of No. i) German story about a wife’s un~ reasonable wishes.</p>
+<p>A weaver, who wanted timber for a new loom, was about to fell a tree, rvhen the spirit udiich resided in it protested against the operation, and promised, if the tree was spared, to fxilfil any wish the wmaver might express.</p>
+<p>The weaver assented, but before specifying ins wish he went home and consulted Iris wife.</p>
+<p>She recom­ mended him to ask for an additional pair of hands and another head, for by their means he would be able to keep two looms going instead of one.</p>
+<p>The weaver took his wife’s advice, and requested the tree-spirit to render him two-headed and four-armed.</p>
+<p>“ No sooner said than done. In an instant he became equipped with a couple of heads and four arms, and returned home highly delighted with acquisitions, iSTo sooner, however, did the villagers^ '*^ him, than, greatly alarmed, they exclaimed, ‘A goblin! a goblin I ’ and between striking him with sticks ami pelting him with stones speedily put an end to his existence.” ^</p>
+<p>The greater part of No. 9, the account of the ascetic life led by Bhadra and her husband, belongs to a -different world from that of folk-lore, but iu the “ Acta Sanctorum,” and in some popular legends derived from that source, parallels may be found equally conducive to edification.</p>
+<p>In ISTo. 10, also, we are taken away from the region of folk-tales, but this time into that of such literary fictions as form a part of the “ Thousand and One Nights.” also, is not of a very edifying nature ; hut it is. valuable as showing what utter nonsense many of the corrupted Buddhistic legend.s contain, and illustrating the custom prevalent among literary Buddhists (one in which they were perhaps surpassed by the Christian compilers of such works as the “ Gesta llomanonim ”) of appending an unexceptionable moral to a tale of an unsavoury nature. The ra]​(idity with which the narrator, at the dose of the story of Utpalavarna, passes from the record of her disso­ luteness to the account of her conversion is somewhat startling.</p>
+<p>The same remark applies also to the close of the history of Kri^a GautamI (No. 11).</p>
+<p>That narrative is as little edifying, for the most part, as the legend which precedes it.</p>
+<p>One of the tricks resorted to in it, the lengthening at will, by means of some magical substance, of the nose of an obnoxious individual, frequently figures ill popular tales.</p>
+<p>In one of the stories from Central Asia (J'iilg, “ Mongolische Marcben,” No. 14), the fairies elongate an intruder’s nose to such an extent that they are able to tie seven notes in it.' But they perform that operation I'y sheer force.</p>
+<p>In European folk-talcs the abnormal growth of the nose, or the sudden appearance of horns or the like, is generally cau,sed by the magical properties of some fruit or other apparently harmless substance ^ Piof. Moniar'Williams, “ InJian Wisdom,” 3d adit., pp. 514-516. ^^•:^Cl^ira, Ko. 122, iii., 204, Ilahn, No. 44). In the present case, the means employed for the lengthening of the nose is a piece of wood, and a piece of another kind of wood reverses the operation.</p>
+<p>In the folk-tales the magical substance which produces the wished-for result is generally discovered by accident.</p>
+<p>In the Tibetan legend its dis­ covery is due to its employer’s observation of a raven, which lengthened its beak by rubbing it on a piece of wood when it wanted to get at a corpse otherwise out of its reach, and afterwards reduced it to its normal pn'portions when it h.id finished its meal.</p>
+<p>The magic lute which plays so important a part in the story of SusronI (No. 12) is of course closely related to all the musical instmments of magic power which both literature and folk-lore have rendered familiar, from the harp or lyre of Orpheus or Amphion to the pipe of the Piper of Hameln, the danceinspiring fiddle of the German tales of “ Eolaud” and “ The Jew in Thorns” (Grimm, Nos. 56 and xio), the magic flute which an angel gives to the strong fool of the modern Greek story of Bakala (Hahn, No. 34), and a number of similar iustrumenis capable of making trees and rocks reel and men and women wildly skip. these dance-compelling instruments many mythologists recognise symbols of the wind.-^</p>
+<p>One of the most inter­ esting of the European folk-tales in winch such instru­ merits occur is the Esthonian story of “ Pikne’s Bagpipes,” of which a full account is given by A. de Gubernatis in his “ Zoological .Mythology” (i. 159--161), taken from Dr. Lowe’s excellent translation of .Kreutswald’s collection (Ehstuische Marcben,” No. 9).</p>
+<p>In it the thunder-god is robbed of his bagpipes (tom-pil, “ Edhreninstrument”) by the devil, who hides it away in hell, keeping it in an iron chamber guarded by seven locks.</p>
+<p>The consequence is ^ “ Tlie s.ime power of the wind pipe it? a symbol of the storm-aons: which is signified by the harp of</p>
+<p>(of the Maruts) which makes all Orpheus is seen in the story of things dance” (Mnnnhardt, “ Ger- Amphion ” 'Cox’s “ Mythology of manischo Mythep,” p. 174). the Aryan Nations,” ii. 249). “ The that the clouds no longer yield a drop of ram.</p>
+<p>Ihe thunder-god, luider the form of a boy, obtains access to hell, and persuades the devil to let him play on the magic bagpipes.</p>
+<p>Thereupon “ the walls of hell quaked, and the devil and his associates fainted away and fell to the ground as though dead.”</p>
+<p>Eeturning home, the thunder-god “ blew into his thunder-instrument till the ralu-gates opened and gave the earth to drink.”</p>
+<p>The termination o£ the history of SusronI is closely akin to that with which all complete variants of the “ Puss in Boots ” story should end.</p>
+<p>They ought always to conclude with the ingratitude of the hero or heroine of the tale to the cat or fox or other animal which has made itself useful.</p>
+<p>The Marquis de Carabas ought to have proved ungrateful to the Booted, Cat, just as 6usron! neglected to give her benefactor, the jackal, the daily meat which she had promised it.</p>
+<p>The asseverations of the king’s wives in this story, and those of the hero and heroine of No. i8, may bo compared with the similar affirmations of the heroine of the 26th of M. Legrand’s “ Contes Populaires Grecs.” In it a king suffers from a strange malady, three branches having grown over his heart.</p>
+<p>His disguised sister tells him her story, and adds, “ If I tell the truth, O my king, may one of the branches break which is over your heart! ” By three such, asseverations she breaks all three branches.</p>
+<p>"I'lie story (No. 13) of the actor who dramatises the life of Buddha, and is punished for his audacity in making fun of the Six Bhikshus, soars high aliove the region of folk-lore.</p>
+<p>And there is but little in European popular fiction which can be likened to the legend of</p>
+<p>I he Dumb Cripple” (No. 14), who pretended to be unable to speak or walk, in order that he might not be made a king, reflecting that, “ if he were to be invested with sovereign power, this would not be a good thing, seeing that in consequence of a sixty years’ reign which he had accom­ plished in a previous state of existence, he had been born again in hell, and that he now ran the risk of going to hell</p>
+<p>The same remark hoh's good of the not very edifying history of Rshyasriuga or Gaz(dle Horn (No. 15), the ascetic who, out of spite, prevents rain from falling until his asceticism and his magic power collapse together. The story of Vi^vantara (No. i6), the princely Eodisat, who not only gives away all liis property and retires into the forest of penance, but even surrenders his two children to a cruel slave-owner, and finally hands over his wife to stranger wdio demands her, has been already told by Mr. Spence Hardy in ins “ Manual of _Buddhism” (pp. 116—124), under the title of “ The Wessantara Jataka;” but as it is one of the most touching of trie class of legends to which it belongs, having in it more of human interest than such narratives generally contain, and as the Tibetan variant is the more poetic and pathetic of the two renderings of the tale, I’rofessor Schiefner has done good service by translating it.</p>
+<p>Such acts of renunciation as- the prirrcely Bodisat accomplished do not commend themselves to the Western mind.</p>
+<p>An Oriental story­ teller can describe a self-sacrificing monarch as cutting slices of flesh off his own arms and plunging them into the fire in honour of a deity, and yet not be afraid of exciting anything but a religious thrill among his audience. To European minds such a deed would probably appear grotesque.</p>
+<p>And so the Eastern tales in p/raise of self-sacrifice do not seem to have impressed the lay mind of Europe.</p>
+<p>On ecclesiastical literature they probably exerted considerable influence.</p>
+<p>But folk-tales do not often deal with such heroic operations as were performed by I’rince Vi^vantara in cutting himself loose from all worldly ties in order that nothing might prevent him from becoming the consummate Buddha.</p>
+<p>TJie sorrows of MadrI, the princely ascetic’s wife, who is reduced by her husband’s pa.ssion for giving everything away first to exile and poverty, then to hitter grief on account of the loss of her dearly loved little children, and finally to slavery, but who submits to all her husband’s commands, may be compared "^vith those of the patient Grisildes Aviiose. praises Chaucer lias smig in “ The Gierke’s Tale.”</p>
+<p>The Clerk states in his prologue that the story was one which he “ lerned at Padowe of a worthy clerk” whose name Wfxs “ Praunces Petrark, the laureat poete; ” Petrarch having freely translated it in the year 1373 from Boccaccio’s “ Decamerone.”</p>
+<p>'This stor3^ however, appears to have been current in Italy for some time before.</p>
+<p>In folk-tales the similar sorrows of a wife rvho is condemned to a series of humiliations by a harsh husband are often described;' but the husband’s conduct is generally ac­ counted for by the fact that his wife had ,at first rejected him with contumely, and he had made up bis mind to retaliate.</p>
+<p>Patient Grissel’s husband had absolutely no excuse to plead for his cruelty, nor can much be said in extenuation of that of such a husband as the German “ King Thrushbeard” (Grimrn, No. 52), the Norwegian “ Hacon Grizzlebeard ” (“ 'lales from the Norse,” No. 6), or the Italian “ King of Pairland,” the husband of the proud Cintiella (Basile’s “ Pentamerone,” No. 40),</p>
+<p>The Itussian variant of “ Patient Grissel’s Story ” (Afanasief, V. No. 29) seems worthy of mention, as not being likely to be familiar to Western Europe. A king marries a peasant’s daughter on condition that she shall never find fault with anything he says or does.</p>
+<p>She makes him an excellent wife, and never opposes his will, even when he takes her children from her, pretending that they are to be put to death, in order that his neighbours might not laugh at them as being sprung from a pe.asant mother; or when he sends her back to her father’s hut, and then recaUs her from it as a servant, and orders her to get ready the room intended for his new bride.</p>
+<p>But the liussian story, as it stands alone (with the exception of the opening), is proba’oly an echo from abroad.^<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">40</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">41</a></sup></p>
+<p>Nidanakatha or “ The Three Epochs” (trailsin Mr. PJiys Davids’s “ Buddhist Birth-Stories ” p. 33), there is an account of the great generosity of Mangala Buddha.</p>
+<p>“ The .story is, that when he was performing the duties of a Bodhisatta, being in an existence corre­ sponding to the Vessentara existence,^ he dwelt with his -wife and children on a mountain.”</p>
+<p>One day a demon named “ Sharp-fang,” hearing of his readiness to bestow gifts, “ approached him in the guise of a Brahmin, and Lived the Bodhisatta for his two children.</p>
+<p>The Bod­ hisatta, exclaiming, “ I give my children to the Brahmin, cheerfully and joyfully gave up both the children, thereby causiiig the ocean-girt earth to quake.</p>
+<p>The demon, standing by the bench at the end of the cloistered walk, while the Bodhisatta looked on, devoured the children like a bunch of roots.</p>
+<p>Not a particle of sorrow arose in the Bodhisatta as he looked un the demon, and saw his mouth as soon as he opened it disgorging streams of blood like flames of fire; nay, a great joy and satisfac­ tion welled within him as he thought, ‘ My gift was well given,’ and he put up the prayer, ‘ By the merit of this deed may rays of light one day issue from me in this very way.’</p>
+<p>In consequence of this prayer of his it was that the rays emitted from his body when he became Buddha filled so vast a sphere.” Another strange Indian story about self-sacrifice is that of the Danava or Titan Namuchi,^ who “ did not refuse to give, any­ thing to anybody that asked, even if he were his enemy.” Having practised asceticism for ten thousand years “ as a drinker of smoke,” he was allowed by Brahma to be­ come, like Balder, proof against all the ordinary forces of nature.</p>
+<p>After that he frequently made war against India, and often overcame him. . When the gods and the Asuras churned the ocean of milk with the mountain Mandara, Namuchi received, as his share in the products<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">42</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">43</a></sup> ^;.2ii5f ehuniing, a horse vrbich had the power of restoring to life, by a sniff, any Asura whom the gods had killed. This gave him great power.</p>
+<p>At length Indra went to Namnchi and asked for that horse as a gift.</p>
+<p>!Namuohi gave it, and Indra, “ as he could not be slain by any other weapon, killed him with foam of the Ganges, in which he liad placed a thunderbolt.”</p>
+<p>However, he was born again as “ an Asura composed all of jewels,” and ho conquered Indra a hundred times.</p>
+<p>“ Then the gods took counsel together, and came to him, and said to him, ‘ By all means give us your body for a human sacrifice.' Wlien he heard that, he gave them his own body, although they were his enemies: noble men do not turn their backs on a suppliant, but bestow on him even their lives.”</p>
+<p>The story of a charitable monarch, whose uprightness and generosity are put to a severe test by a deity, occurs as a folk-tale in Miss Maive Stokes’s “ Indian Fairy Tales ’ (No. 13).</p>
+<p>It properly belongs to literature, in which it has assumed various forms, one of which has been made known to English readers by the late Sir hlutu Cooraara Swamy in his “ Arichandra, or the Martyr of Truth; a Drama translated from the Tamil.”</p>
+<p>The story as told by an Indian ayah takes this form.</p>
+<p>There was a king named Harchand, who “ used to pray a great deal to God, and God was very fond of him,” but thought fit to test his goodness.</p>
+<p>So one day, when ho had promised an ascetic “ two pounds and a half of gold,” all his wealth wa,s turned into charcoal.</p>
+<p>In order to keep his word, Harchand was obliged to sell his wife and child for a pound and a half of gold, and then he sold himself for the other pound. Having become the property of “ a Dorn, that is, a man of a very low caste, who kept a tank into which it was his business to throw the bodies of those who died,” he was oliarged with the care of the tank, and ordered to take a rupee in payment for each adult corpse, eight annas for a dead child, or a piece of cloth, in case the bearers of the body had no money.</p>
+<p>One day his wife arrived, bearing of bis son, who bad died.</p>
+<p>She bad no money, bitt she said to herself, “ 1 know that man is my husband, so he will not take any money for throwing his child into the water.”</p>
+<p>But he was so honest, in the interests of his master, that he insisted ux)on a fee, which had to be paid at the expense of his wife’s single covering.</p>
+<p>Eventually all went well, the dead boy was restored to life, and when the reunited royal family returned home, “ the garden was in splendid beauty i the charcoal was turned back into gold, and silver, and jewels; the servants were in waiting as usual, and they went into the palace and lived hapx&gt;ily for evermore.”</p>
+<p>The principal theme of “ The EulfUled Prophecy 17) is one that often occurs in popular tales, many of which are devoted to proving how impossible it is for a man, whatever crimes be may commit, to escape from his destiny.</p>
+<p>The “ Two Brothers” (No. 18) is_ one of the great cycle of moral tales in which goodness is contra,3tcd with badness, to the temporary advantage but eventual discomfiture of the latter.</p>
+<p>The blinding of the good brother by the bad is an incident suggestive of the open­ ing of the well-known folk-tales of “ True and Untrue (“ Talcs from the Norse,” No. i), the “ Two Wanderers” (Grimm, No. 107), and a great number of similar stone.s, to many of which references are given in vol. iii. p. 189, of Grimm’s collection.</p>
+<p>Stories about ungrateful wives are popular in Asia. In No. 21, “ HoW a M'oman reexuites love,” a husband twice saves his wife’s life, once by rescuing her from his brothers, who proposed to feed upon her when destitute of other food in a desert, and again, by supplying her with food and drink, much to his own inconvenience, when she was faint from hunger and thirst.</p>
+<p>“ He sliced^ some flesh off his thighs,” says the narrator, “ and gave it to her to ea t; and then he opened the veins of both his arms and gave her the blood to drink.” Tn spite of which, she consjured against him with a handless and footless crix-iple.</p>
+<p>a one of the Indian variants of the story (“ Pajachataatra,” iv. 5), the husband's self-sacrifice takes a more poetic form.</p>
+<p>In the midst of a forest a wife suffered intensely from thirst.</p>
+<p>Her husband went to seek water. When he came back with some his v'ife was dead. voice was heard saying that if he would give up half of his own life hers would be renewed.</p>
+<p>lie immediately pronounced a formula by which he surrendered half of his life, and bis wife was thereby resuscitated.</p>
+<p>Soon afterwards, being in a garden one day during the absence of her husband, she heard a cripple singing so beautifully that she fell in love with him at once.</p>
+<p>So she took au early opportunity of pushing her husband into a well. After which she led a wandering life, carrying about the cripple in a basket on her head.</p>
+<p>But her husband, who had not been killed by his fall, escaped from the well, and at length confronted her one day in the presence of a king, and demanded back the half of his life which he had given her.</p>
+<p>She uttered formal words of surrender and feU dead.</p>
+<p>The Indian variant of the story in the Da^akumaracharita is closely akin to the Tibetan, the husband as.suagiug his wife’s hunger and thirst by means of his own flesh and blood, and being rewarded by being pushed into a well by his wife, who had fallen in love with a cripple whose hands, feet, nose, and ears had been cut off by robbers,^</p>
+<p>This story appears to be the original of a singular IMougol tale (Jiilg’s “ lilongolische Marchen,” p. 105).</p>
+<p>A man and his wife were walking along near a cli&amp;l when they heard so lovely a voice resounding that the woman said to herself, “ I should like to belong to the man who possesses so charming a voice,” and she pro­ ceeded to push her husband into a well.</p>
+<p>Then she set off in search of the possessor of the voice.</p>
+<p>When she found him, he turned out to be a loathsome invalid, whose groans<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">44</a></sup></p>
+<p>teen rendered melodious by the ecuoing cliff.</p>
+<p>Full of remorse, she tried to make up for the murder of her husband i:)y carrying away the invalid, under whoso disagreeable weight she pined a way and e ventually died (Benfey, “ Panchatantra,” i. pp. 436-444).</p>
+<p>The form assumed by the story in the Ivatha, Sarit Sagara^ is almost identical with that in the Kah-gyur.</p>
+<p>The end, however, is more savage in the Indian than in the Tibetan variant.</p>
+<p>After the ungratefulness of the wife had been exposed, the king’s ministers “ cut off her -lOse and ears and branded her, and banished her from the country with the maimed man. And in this matte.'- Fate showed a becoming combination, for it united a woman without no.se and ears with a man without hands and feet.”</p>
+<p>In the “ Three Snake Leaves” (Grimm, No. 16), a wife who has been resuscitated after her death by her husband conspires against him with a ship-captain and has him Hung into the sea.</p>
+<p>lie is saved, however, .and she and her accomplice are ultimately dis­ covered and sentenced to be drowned. The story of “ The Grateful Animals and the ITngrateful Man ” (No. 26) is one that is very widely spread throughout Asia, and has made its way into many parts of Europe.</p>
+<p>The merits of the lower animals were, in Eastern stories, fret^uently contrasted with the demerits of man, so far at least as gratitude is concerned, many centuries before such ideas as have in modern times led to the formation of societie.s for the protection of animals had exercised any influence over European thought.</p>
+<p>In the present instance a hunter, who draws out of a pit a lion, a snake, a mouse, a falcon, and a m.in, is rewarded by the two beasts, the bird, and the reptile, and by their aid is enabled to ^'scape from prison, after having been thrown into it in consequence of the machinations of the man he had .saved.</p>
+<p>In the “ Panchatantra ” (Appendix to Book i. story 2) a Brahman rescues a tiger, a monkey, a snake, and a man, with similar results.</p>
+<p>From the work of which<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">45</a></sup> the “ Panchatantraie the Sanskrit representative, the story made its way, about 750 x.v&gt;., into.the Syriac '■ Ivalilag and Damnag,” and the Arabic "Kalilah and Dimnuh,” and thence, about 1080 a.d., into Synieou Seth’s Greek translation from the Arabic, and the Latin translation (throngli the Hebrew) by Joannes of Capua in the second half of the thirteenth century, and so into the Spanish, German, French. Italian, and English translations of different versions of the Arabic work.'</p>
+<p>It occurs also iu other works of Buddhistic origin, lu a story from the Hasavahinl, quoted by Spiegel in his “ Anecdota Palica,” .an inhabitant of Benares rescues from a hole a dog, a snake, and a man.</p>
+<p>The dog and the snake are grateful, and by their means their rescuer is enabled to escape the impalemeat to which he had been condemned in consoqueuce of the malice of the ungrateful man he had rescued along wicn them.</p>
+<p>There can be little doubt th:it it was from Indian, and probably Buddhistic, sources that such grateful animals made their way into European folk-tales— as the ants, fish, and birds of the “ White Snake" (Grimm, No. 17); the lions, bears, wolves, foxes, and hares of “ The Two Brothers” (No. 60); the ants, ducks, and bees of “ The Queen Bee ” (No. 62); the horse, ducks, stork, and bees of “ The Two Wanderers ” (No. 107); and the boar, mouse, and monkey of “ The Eaitliful Beasts” (Grimm, IC4 of first edition, afterwards omitted); not to speak of the numberless counterparts of these grateful creatures in tire folk-tales of every European land! Of the rest of the stories, the greater part belong to the class of animal fables.</p>
+<p>Alany of them are old acquaint­ ances under a new guise.</p>
+<p>“ The Ungrateful Lion ” (No, 27), for instance, which tells how a woodpecker extracted a bone from a lion’s throat, and was supposed by the lion to be sufficiently paid for his trouble by its escape from his jaws, closely resembles the fable of the wolf which paid<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">46</a></sup></p>
+<p>ilar coin its long-billed benefactor.</p>
+<p>“ Tlie W olf and the Sheep ” (No. 29) is the familiar fable of “ The W olf and the Lamb,” but the final argument of the wolf is different.</p>
+<p>The story of the ass which insists upon singing at the wrong time, and so is caught trespassing, and is punished (No. 32), has made its mark in European literature.</p>
+<p>The jackal which acts as arbiter between the two otters (No. 34), and takes as its share the main part of the fish they catch, leaving only the head and tail for them, closely resembles the well-known legal eater of the dis­ puted oyster and presenter of the oyster-shells to the two claimants who had referred their dispute to his decision, The moral of the tale in which the lion is saved by the. jackal (No. 35) is the same as that of the fable of the netted lion which the mouse rescued by gnawing its bonds.</p>
+<p>The blue-stained jackal (No. 36) is one of the disguised animals about which many fables are current in the West, such as the ass in the lion’s hide, or the cat which fell into a shoemaker’s tub, and afterwards played the part of a nun.</p>
+<p>And the monkeys w'hich see tJie reflection of the moon in a well, and think that it has fallen out of the sky into the water, and form themselves into a chain whereby to draw it out (No. 45), are closely related to the foolish persons of the W ise Men of Gotham class, to whom various similar follies are attributed in many lands.</p>
+<p><em>Scan pages 4–60 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tibetan_Tales:_Derived_from_Indian_Sources/nid=2723515">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p7-1">
+<p>Tha exact date of In.'S birth h.',r-;&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p7-2">
+<p>In a letter to the writer of the</p>
+<p>ivit been ascertained, bnt one of hi.'^ introdnetion.</p>
+<p>.Hungarian biographers statoa that</p>
+<p>In Hungarian his n.anie would</p>
+<p>he was .ibout thirty when lu: stai-ted be written Koro.si Osemfv .Sdndor;</p>
+<p>e.astwarcl iii 1820.</p>
+<p>Another asserts ill French, Alex-widre C.soma do</p>
+<p>that he waa born in the Transyl- Kiiriis ; in English, ho signed him-</p>
+<p>yaiiian village of Kiiros, on the 4tl</p>
+<p>of April l [Skt.] self Alex.ander Osortia. liordsi, the name .Kih-osi bein,g an adjectivi'.I form, meaning “ of Koriis.”&#160;<a class="footnote-backref" href="#fnref:p7-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-1">
+<p>“ The work of Csoina Je Korha&#160;<a class="footnote-backref" href="#fnref:p11-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p11-2">
+<p>Colonel Lloyd says that he tK is that of an original investigator,</p>
+<p>C.soma Kiiriisi remained at Tit; and the finit of almost unparalleled</p>
+<p>till November 1837. .Tounial of detonninatinn and patienoo,” says</p>
+<p>Asiatic Society of Bengal, vol x, H. A. [Skt.] in the preface to his</p>
+<p>part 2. '•&lt; Tibetan-Jinglish Dictionary.”&#160;<a class="footnote-backref" href="#fnref:p11-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>S r t o « of Tib’cta., literature as jet unltuetvu to. ncli stores oi leariied world.</p>
+<p>On th e^24 ^.'rM ori)r Archibald Campbell, d^d all he could to mrtl u t views ’ Bub on the 6th of April he was attacked / r l r V monk whether Ohristian or Bum-hisUc</p>
+<p>r,_ ,„b a i “ consisted of four boxes effects,</p>
+<p>I blue clothes which he alw I t r I d r w h iiM r A te d , a io« .dirts and one coot</p>
+<p>,. ’ TJig food was confined to tea, of wludi C d aui W . boiled rico, of .h ich Iro ato very U ^ i.. ., or spirits, or used tobacco or other stimulauis.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>For special 'nforniation about</p>
+<p>gnages, Literature, and Religion of Tibet and Tiljetiin Buddhism the</p>
+<p>ffepiti and Tibet,” l&lt;ondon, 1S74; following wor'k.sraa.y be oonBulted:—</p>
+<p>General A. Cunningham's “ LadAk ’’ Kmil Solilagintweit'a “ Buddhism in</p>
+<p>1854,; A. A. Ueorgi’a “ .Mphahttum Tibet,” Loudon, 1853 ; O. F. Kbp-</p>
+<p>Tibetanum,” Rom, 1762; Colonel •ai’s “ Die Religion des Buddha,”</p>
+<p>Y u le’s “ Cathay ; ” the “ Travels in Berlin, 1857-59, the second volume,</p>
+<p>the Himalayan,” by W. IRoorcroft m titled“ Die lamaischo Hierarchic</p>
+<p>and C. Trebeok, London, 1S41; Isaac in d K iroh e;” the “ Souvenirs d’vm</p>
+<p>Jacob Schmidt’s “ Forschungen im Voyage dans la Tartaric, le Tibet,</p>
+<p>Gebieto der alteren religibsen, pollet la Chine, pendant les anmies</p>
+<p>tischen und literarisohen Biid’ungs- 1844* t84S) 1846,</p>
+<p>Baris,</p>
+<p>1853.</p>
+<p>&amp;‘6schichte der Vdlker Mittel-A.siens, by the French missionaries [Skt.]</p>
+<p>vorzuglich der Mongolen imd Ti- Huc and Gabet, and “ Le Chris-</p>
+<p>beter,” St. Peb-rsburg, 1824, his [Skt.] en Chine, en Tfirtarie, et</p>
+<p>translation from the Ti'yctan of the en Thibet,” by the same authors;&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-2">
+<p>D.sanglun, der Weise imd</p>
+<p>der P. E. Foucaux’s “ Rgya Tch W Rol</p>
+<p>Thor,” St. Petersburg, 1S43, ami Pa, or Odvellopement dea Jeux,</p>
+<p>his “ Index des Kanjur,” St, Peters- Traduit sur la sersioii Tibetaine du</p>
+<p>burg,</p>
+<p>18.45 i</p>
+<p>Thomson’s Bhalihp’our, ct revu sur I’origiiial&#160;<a class="footnote-backref" href="#fnref:p16-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-3">
+<p>VVest(;rn Himalaya and</p>
+<p>Tibet,” .nauskrit</p>
+<p>(Lalitavistara),”</p>
+<p>Paris,</p>
+<p>London, 1S52; L. Torrens’s “ Travels rS4S,contairdng an immense amount</p>
+<p>in L.adilk, &amp;c.,” London, 1862; S of valuable inform.ation in the In-</p>
+<p>Turner’s “ Account of an Embassy tnxiuction .and the Kotes : Eughno</p>
+<p>to the Court of the Teahoo Lam.a in ■araouf’a “ Introduction k I’Histoire</p>
+<p>Tibet,” London, 1800; 0. T. V im o’s du Buddhisme Indien,” Paris, 1844,&#160;<a class="footnote-backref" href="#fnref:p16-3" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-4">
+<p>Travels in Kashmir, Ladak &amp;o„” and “ .Lo Lotus de la Bonne Loi,”</p>
+<p>London, 1842 ; Col. Priev.ai.'ik'/'s 'vi Baris, 1S52; the “ Narratives of&#160;<a class="footnote-backref" href="#fnref:p16-4" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-5">
+<p>Mongolia, &amp;c.,” transUted by"E the Mission of George Bogle to</p>
+<p>I). Morgan,</p>
+<p>London. 1.876</p>
+<p>the i ibet, and of the Jom iiey of Thomas</p>
+<p>French and German translations of vpinuing</p>
+<p>to Lh.asa, edited with</p>
+<p>Vasilief's Russian work or Biul- Xote.s, an</p>
+<p>Introduction, &amp;c., by</p>
+<p>dhism ; Anton Sohiefner’s “ Tibe- Cicruents R, Markham,” London,</p>
+<p>tanische Studien,” and a</p>
+<p>great [Skt.] 1876, tlio Introduction containing a</p>
+<p>number of .articles in periodioaD ffi great deal of interesting information</p>
+<p>the titles of which are given in the</p>
+<p>explorers ; Brian</p>
+<p>list by E. Schiagintweit, from wiiioh Hodgson’s “ Essays on the lain-</p>
+<p>most of the foregoing references are&#160;<a class="footnote-backref" href="#fnref:p16-5" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Essay towards a dliotionary, Ti-</p>
+<p>Tibdtaine,’’ Paris, 1858; Ool. betan andKngUsh,” Calcutta, 1834;</p>
+<p>W, Lewin’a “ Manual of Tibotau I„ J. Sohinidt’s “ Grammatik der</p>
+<p>Calcutta, 1879; and what is m Tibotanisclio Sju-aohe,” St. Peters-</p>
+<p>the standard work on Cie Bubje burg,</p>
+<p>1S39, and his “ Tibetiseh</p>
+<p>H. A. da.s.'jhke’a “ Tibetan-hiug’ doutsches Wbrtcrbuoh,” St, Peters-</p>
+<p>Dictionary,’’ London, 1881.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>An account of the different wiaheG has been given bv Benfey, ■''lasses of stories which turn npoii “ Panchataiitra,” i. 496-499.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>the Beauty of the fairy-tale did for the Beast.</p>
+<p>It inav e worth noticing that the con.-'h-shell which Kuia sounds ith such force that the ears of his enemies are shattered id they are either kdled or put to flight, finds a Eussian</p>
+<p>employed by the brigand Solovei ■ -Nightingale, whom Ilya of Alurom overcomes.</p>
+<p>In the lUmas, or Eussian metrical romance,s, he often fitrures • la when he sounds his whistle his e^smies fall to the ■ound, nearly or quite dead. __.No. 3, which chronicles some of the wise judmnents of ..mg Adanianiukha, comprises two different stories— the rst narrating the ingenuity with which the king satisfied e demands of a number of coraplahumts without injuring - le man who had involuntarily given rise to their com-</p>
+<p>Kathd Sa.-it Sagara.</p>
+<p>See Mr. Taw.</p>
+<p>vol. i. p. 355he b irk of S rin g^ k-a al ' k l&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>Book xii. chap. 72, vol. ii. p.</p>
+<p>lished in the “ Bililiotheoa Imli I So of Mr. C. if. Tawncy’a moHt</p>
+<p>by the Asiatic Society of JBoni'a valuable tram latiori, now Ireing pub-&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>Set) Rhys Davids’s “ Buddhifit&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>This story is to be f Birth-Stories,” pp. xiv, x lv i; and</p>
+<p>divers places, the Tuiinud i '■ Gesta Roinanoruin,” No, 45.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>“ Chijis from n Gennaii Work-</p>
+<p>tiiiil German work.r published in.</p>
+<p>Hurig.ary, 1 am indebted tt; Mr. K.' unop,’’ i. 27S.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-2">
+<p>“ Die UngarjacheSprachwiBsen-</p>
+<p>D. tSutler, of the British Museum, schaft,” Dileraritdie Jkrichtc avs whoan acquaintance with Hungaria L'nrmrn.</p>
+<p>Budapest, 1877.</p>
+<p>Bd. i.,</p>
+<p>literature has led to his tx-iiig eleete heft i., pp. 54-97. ’ I’or this and</p>
+<p>an honorary ineiot&gt;er of the Hr other refertnco.r to Iluiigariaii works garian Acade-my of Sciences.&#160;<a class="footnote-backref" href="#fnref:p27-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>Asiatic Besearches-,’ sufficient to esta-»iish the fact that the principal portion of it was a translation from the same Sanskrit originals which had been discovered iji Nepal by Mr. Hodgson.”</p>
+<p>The Sanskrit works which Mr. Hodgson so generously presented to the Asiatic Society of Paris were soon turned to good account.</p>
+<p>Erorn them M. Eugfine Burnouf drew the materials for his celebrated “ Introduction h ITIistoire du Buddhisrne Indien.”</p>
+<p>But of the Tibetan sacred writ-&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>“ Chip3,” i. 193-&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-3">
+<p>JMeris A’amijour contrairement ^&#160;<a class="footnote-backref" href="#fnref:p32-3" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-4">
+<p>.’.I. Ldon i'f.cr has adopted the</p>
+<p>mea principea (Vorthc'graphe, paroc form Kandjour 'u h’a traualation of</p>
+<p>quo Kandjour &lt;&gt;st^ uiie formo qui Csoma Kdroai’a “ Aualy.sis” {An-</p>
+<p>imite la proiioudation et n’est point ttalet lilt MitsM Guimet, torn. 2);</p>
+<p>du lout le cauiuo du mot tibdtain.’’ but he says ii» a footnote to p. 143,&#160;<a class="footnote-backref" href="#fnref:p32-4" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>Written [Skt.] the italicised letters not being .sounded.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>Csorna Kordsi’ft analysis of tha aly.sis, with the oxplar ■.turns it con- KbeUn aaoreii books has oocn transtains, togothor with an index and a lated by M. la'on .peer, and was ■“ T.able Alphabetique des Ouvragn.s publislifd in l88l under tlio title of du .Kandjour,'’ and several appe.n-&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Analyse dll Kaiirljoiir ft du Tanddixes.</p>
+<p>The fourth V'diime of the jour,” in the second volume of the&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-3">
+<p>Aimale.s du Musiie Quiniet ” is to&#160;<a class="footnote-backref" href="#fnref:p36-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-4">
+<p>Ann.alee Uii Muado Ciiimet,” the consist of “ K.xtraits du Kan.dj''mr,'’ BuniptnoHS W'ork diip to tiie niunifltranslated by M. Leon Peer, cence n C M. G-uiniot. M. .Pi.or has&#160;<a class="footnote-backref" href="#fnref:p36-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-5">
+<p>In a very interesting paper appended to his translation a most printed in the ‘‘ Bulletin Historico- ■isuful “ ViKiabulaire do I’Analyse I’hilologique do I’Acaddmie do S.aint ■}u Kandjour,” giving all the names rdtei'bourg,” tom. iv., 1S48, pp. 321- .Vhioh occur in C.imna Kiirbsi’s An-&#160;<a class="footnote-backref" href="#fnref:p36-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-1">
+<p>Itoijr ff Uie miUitfn uLoin Tol^^" Nci jS, " T V Cloror Wife." ,» riiut 'jp ill chiMii »nJ jiiit&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p40-2">
+<p>Sen (laUrn.ili *'Xrof&lt;«Huil</p>
+<p>a* « follc-tulo in MjlhotojDr,’* it j i j. Uivii dtoku'ji " liului.’i KaIi}'&#160;<a class="footnote-backref" href="#fnref:p40-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>The Master Thief” (Grimm, No. 192).</p>
+<p>But Mahav dha’s contrivances for making the dog talk and for kei&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>A good acount of the story is</p>
+<p>in the “ Bulletin” of the 8t Petrapvon by Sir Georp Cox in hia</p>
+<p>burg Atxuiemy of Sciences, tom. xiv. I Mythology of the Aryan Nations,” fp. 299-311;.</p>
+<p>PopuWves de rkgrpte</p>
+<p>.“ l/ehereimgcmotgoniandische</p>
+<p>Ancienne.” I ’aris.iSSa. rp .xxiviitassungeu der bhampsinit Sage,” xli.&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>Sikellarios, “ Cypriaques,” iii„</p>
+<p>the West Highlands.” ^ No. iS, on</p>
+<p>Oimtpd bv M Emile Le-</p>
+<p>which see the exliaustivo notes by&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-2">
+<p>‘ R e L d l de Contes</p>
+<p>Reinhold Kohler in “ Orient and Soulrires grecs.” Paris, i88t. Pp.</p>
+<p>Occident,’’ li, 303. popuJ-aires giecn</p>
+<p>&lt;1 For a full acooimt of “ swau- ^"rf&lt; Katlwf Sarit Rteara,” book x. maidens” and the medimv.al romance nliaTi Ixiii</p>
+<p>The story occurs in of “The Knight of toe Swan, see vo^ 'm^ part '7 of ul. Tawney’s Baring Goulds “ Curious Myth.s of S n sla tir Ckcnlta, i88r.</p>
+<p>the M.iddle Ages.”&#160;<a class="footnote-backref" href="#fnref:p43-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-3">
+<p>J. P. Campbell’s “ Tales from&#160;<a class="footnote-backref" href="#fnref:p43-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>Mr. Tawnov’a translation, i, 742.&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>E. Logr.-ind, “ Contes Toinilairea</p>
+<p>only, not V&gt;y domicile, for it was Grecs,” Earia, l88i, pp. 228-230.</p>
+<p>found at Smyrna The stoiT'ia European by laii(juago&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>IVlr. Tawney’a translation,!. 265.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>“ Wald- unU Feldkulte, ’ 2 vols.</p>
+<p>Bei'liu, 1875-77.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-1">
+<p>^ Tho Wbliugraphy of th« GriselJa oolunina long, in Kraoh and Gruber’a story is given at length by Dr.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>Allgemeine Encyklopadie,” soo- Iteinhold Kohler, in an article fifteen tion i., vol. xci.</p>
+<p>Leipzig, 1S71.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>it:, hia last birth before attaining Bucldhahood.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>KathS Sarit Siigara, vol. i. p. 444, of Mr. Tawcey's translation.&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>^ “ Hindoo Talcs, or the Adven-</p>
+<p>Dasaknmaraeharitam,</p>
+<p>by P. W. tures of Ten Princes.</p>
+<p>Freely trans-</p>
+<p>Jacob,” pp. 261-266. latecl from the</p>
+<p>fiauskrit of the&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>Vol. ii. ]J. loi of Mr. Ta-vney'3 translation.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>For an account of this liter.ature, se« Mr. Rliys Davids’s “ Buddhist Birth-Stories,” p. xxix.&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="tibetan-tales.html" class="md-footer__link md-footer__link--next" aria-label="Next: TIBETAN TALES">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+TIBETAN TALES
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

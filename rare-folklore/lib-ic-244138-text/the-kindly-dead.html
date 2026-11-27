@@ -1,0 +1,797 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-244138-text/the-kindly-dead.html">
+<link rel="prev" href="the-godlings-of-disease.html">
+<link rel="next" href="worship-of-heroes.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. The Kindly Dead - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-the-kindly-dead" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. The Kindly Dead
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Religions Folklore of Northern India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="religion-folklore-of-northern-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Religion & Folklore of Northern India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="editor-s-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Editor's Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="author-s-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Author's Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-godlings-of-nature.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Godlings of Nature
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-village-godlings.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Village Godlings
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="worship-and-sacrifice-to-the-godlings.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Worship and Sacrifice to the Godlings
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-godlings-of-disease.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Godlings of Disease
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. The Kindly Dead
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-kindly-dead.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. The Kindly Dead
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-kindly-dead" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 The Kindly Dead
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="worship-of-heroes.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Worship of Heroes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="special-hero-cults.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Special Hero Cults
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="malevolent-dead-and-demons.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Malevolent Dead, and Demons
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conciliation-and-repression-of-the-ghost.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Conciliation and Repression of the Ghost
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fertility-and-agricultural-rites.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Fertility and Agricultural Rites
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evil-eye.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Evil Eye
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="luck-and-ill-luck-omens-divination.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Luck and Ill Luck; Omens; Divination
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-worship-of-material-objects.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Worship of Material Objects
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fire.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Fire
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="animal-worship.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Animal Worship
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="serpent-worship.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Serpent Worship
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tree-and-plant-worship.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Tree and Plant Worship
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-black-art-witchcraft.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Black Art: Witchcraft
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-kindly-dead" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 The Kindly Dead
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-the-kindly-dead">Chapter 5: The Kindly Dead<a class="headerlink" href="#chapter-5-the-kindly-dead" title="Permanent link">&para;</a></h1>
+<h2 id="51-the-kindly-dead">5.1 The Kindly Dead<a class="headerlink" href="#51-the-kindly-dead" title="Permanent link">&para;</a></h2>
+<p>shut it up, and a rite must be performed to prevent its return. Kharwars, a tribe of the same class, make offerings to the dead in the month of Sawan (July-August), consisting of chickens and cakes laid near the hearth, while the house-master calls out, ‘ Whatever ghosts of the holy dead may be in my family, may they accept the offering and keep our field and house free from trouble! ’</p>
+<p>But this tribe is becoming rapidly Hinduized, and employ a Brahman to repeat texts while the house-master presents the offering, and they are now beginning to do the orthodox service at the Pitripaksha, or fortnight of the dead, in the dark fortnight of the month Bhadon (August-September). Even the degraded Doms in the plains have a death-service, bathe after the funeral, purify themselves by touching iron, a stone, or a piece of cow-dung, make an offering of rice and wine to the Manes, and on the tenth day slaughter a pig, cook and eat the meat, and drink raw spirits till they are all drunk.1 frh e custom of tendance ..oLthe.spirits of ths.,dead achftJbaai* recently died is extended, as we shall see later on, to the reverence, of the eminent departed, or some form of hero cult.</p>
+<p>But in the lower culture of Northern India the theories current about the state of the dead are so vague that they cannot: be formulated. Gonds, for instance, seem to have no conception of a spiritland, of a Heaven or Hell, and they seem to have believed that the spirits of the dead wander about their old home and are able to influence the lives and fortunes of their successors. But, possibly under Hindu teaching, they admit the fact of reincarnation, sometimes in children born in the family, some­ times as animals.</p>
+<p>But, like the Khasis and other Mon-Khmer tribes, they set up memorial stones in honour of men of eminence, and families who have migrated often return to the parent village and erect their monuments.2 Observation of the likeness of persons of one generation to those who preceded them naturally suggests that ancestors are reborn in their descendants.</p>
+<p>The practice of burying dead children under the threshold of the house, in the hope that they may be reborn in some woman of the family, is based on this<sup id="fnref:p148-1"><a class="footnote-ref" href="#fn:p148-1">1</a></sup><sup id="fnref:p148-2"><a class="footnote-ref" href="#fn:p148-2">2</a></sup> ZZfchcory.</p>
+<p>Bishnois in the Panjab bury dead infants in this way in the hope of facilitating the return of their souls to their mothers, and others think that if a mother who loves her infant drops her milk on the ground the soul of the child will return to be born again, or it. is supposed that if jackals or dogs dig up the body of an infant and drag it in the direction of its former home, it means that the child will return to its mother, but that if they take it in some other direction it will be reincar­ nated in some other family.1 Some other Panjab castes lay a dead girl baby under a tree, arid examine the place next morning to see if a wild beast has dragged the body towards its mother’s house.</p>
+<p>If this should happen the mother thinks it is a bad omen and means that she will give birth to another girl, but if it is dragged away from the house she is glad and says, ‘ The brother will come.’ 2 Such ideas of reincarnation prevail in the Central Provinces, but there is much variance of belief, some asserting that the dead in a glorified state inhabit some sort of a village on this earth.3 Some Kandhs are said to believe that the reception of the soul of an infant into the family is completed . only when it is- named on the seventh day after its birth, and that if it dies before that time it is excluded from the circle of future female births in the family of . which there is one less chance.</p>
+<p>As male children are specially desired this belief is said to be a powerful incentive to female infanticide, but the theory has not- been braced among the tribes in the Central Provinces.4</p>
+<p>The fact of reincarnation is sometimes attested by physical marks. Gonds make a mark on a corpse with soot or vermilion, and if subsequently such a mark is found on a new­ born child it is held that the dead man’s spirit has been reborn in it.8 The fact is also confirmed by an act of magic.</p>
+<p>Gopals suspend a lamp from a thread, place the upper stone of a corn-mill standing on the lower, call out the names of a series of .ancestors, and if either stone moves at a certain name they con­ ceive that he has been reborn, while Taonlas drop grains of rice coloured with turmeric into water, repeat the names of ancestors, ' and when a grain floats at the recital of a name they think that<sup id="fnref:p149-1"><a class="footnote-ref" href="#fn:p149-1">3</a></sup><sup id="fnref:p149-2"><a class="footnote-ref" href="#fn:p149-2">4</a></sup><sup id="fnref:p149-3"><a class="footnote-ref" href="#fn:p149-3">5</a></sup><sup id="fnref:p149-4"><a class="footnote-ref" href="#fn:p149-4">6</a></sup><sup id="fnref:p149-5"><a class="footnote-ref" href="#fn:p149-5">7</a></sup></p>
+<p>tor has become reincarnate.1 *</p>
+<p>Dhanwars in the Central Provinces always ascertain from a wise man whether the soul of any dead relation has been bom again in the child, and as it is thought that there may be a change of sex in transmigration, male children are sometimes named after women relations and female after men.“</p>
+<p>One of the best tests of reincarnation is that practised at the selection of a new Grand Lama, when the infants selected ‘ are confronted with a duplicate collection of rosaries, dorjes, &amp;c., and that one particular child who recog­ nizes the properties of the deceased Lama is believed to be the real re-embodiment3</p>
+<p>According to a popular legend, the Emperor Akbar was in a former life a Brahman named Mukunda, who carried out a course of austerities in order to induce Siva to make him an emperor. Siva refused to grant his prayer, but advised him to commit suicide at Prayag or Allahabad as a punishment for his overweening ambition.</p>
+<p>Mukunda agreed on condition that he might remember in a future birth the events of his present life.</p>
+<p>Siva agreed and Mukunda was allowed to record his memoirs on a copper plate and bury it at the sacred river Jumna. Years after he was reborn in the womb of Hamida, mother of Akbar, who, when he ascended the throne, went to Prayag and dug up the plate, with the tongs, gourd, deerskin, and other pioperties which Mukunda as an ascetic used.4 Bengal, when a woman gives birth to several still-born children in succession, it is believed that the same child reappears on each occasion ; to frustrate the designs of the evil spirit possess­ ing the child, its nose or part of its ear is cut off, and the body is cast on a dunghill.5 The theory that the name is part of the personality suggests its connexion with reincarnation, and early writers lay down that a child should be named after his grandfather, great­ grandfather, or great-great-grandfather.</p>
+<p>In the lists of Indian kings there are many cases where a grandson is thus named, but at the present day it is generally held essential to avoid<sup id="fnref:p150-1"><a class="footnote-ref" href="#fn:p150-1">8</a></sup><sup id="fnref:p150-2"><a class="footnote-ref" href="#fn:p150-2">9</a></sup><sup id="fnref:p150-3"><a class="footnote-ref" href="#fn:p150-3">10</a></sup><sup id="fnref:p150-4"><a class="footnote-ref" href="#fn:p150-4">11</a></sup></p>
+<p>resembling that of an ancestor, living or dead.1 Amoilg Rajputs it sometimes happens that the birth-name begins with the same consonant or syllable as the appellation of some emperor or elderly relative, whom the social code forbids the child’s mother to address by name; in this case a second name is given which the mother can use without a breach of family etiquette.2</p>
+<p>In Travancore, however, the eldest male child is called by the name of his paternal grandfather, and the first daughter by that of her paternal grandmother, as is the case among Tamil Brahmans.3 On this question of naming Sir James Frazer believes that ‘ it is probable that in cases where a belief in the reincarnation of ancestors is either not expressly attested or has long ceased to form part of the popular creed, many of the solemnities which attend the naming of children may have sprung originally from the widespread notion that the souls of the dead come to life again in their namesakes ’.4</p>
+<p>The general cult of ancestors develops into that of persons renowned for their piety and virtue, or distinguished in some other way. In this class come the Sadhu,1 the perfected ’, some­ times identified with the Yogi or Jogi, holy men who by their austerities have gained Yoga or communion with the Divine.5 Such a saint having performed during his lifetime his own Sraddha, there is no danger if the death-rites be omitted that he may become an evil spirit, but the anniversary of his death may be commemorated by a service at his grave.</p>
+<p>This place, known as Samadh, ‘ profound meditation is a platform beneath which the holy man lies in a state resembling a trance. The tomb is marked with the impression of his sacred foot­ prints, between which, in the case of Yaishnavas, a lotus flower, conch-shell, whorl or mace may be found depicted, or in the case of Sarvar it may be marked by a Linga, and a niche for holding a lamp may be provided.® The seat or bed of the saint is also venerated and kept unused.</p>
+<p>As the Sadhu is supposed to be in a condition of trance, the corpse is buried, not cremated. Rows of such tombs may be seen near Maths or hermitages of<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">12</a></sup><sup id="fnref:p151-2"><a class="footnote-ref" href="#fn:p151-2">13</a></sup><sup id="fnref:p151-3"><a class="footnote-ref" href="#fn:p151-3">14</a></sup><sup id="fnref:p151-4"><a class="footnote-ref" href="#fn:p151-4">15</a></sup><sup id="fnref:p151-5"><a class="footnote-ref" href="#fn:p151-5">16</a></sup></p>
+<p>Some are of more than local importance, and include those of worthies, like that of Kabir, the poet, at Maghar in the United Provinces, who was half Hindu, half Musalman, and is revered by followers of both religions; that of Dadu, founder of the Dadupanthi sect, a cotton-cleaner by profession, at Sambhar, where his relics are shown ; of the great Brahman saint, Dnyanesvar, at Alandi in the Poona D istrict; of Zinda or Jinda and Kalyana in the Panjab, and countless others.1 Many tombs of Musalman saints are venerated both by Hindus and followers of Islam.2 Many religious leaders or founders of sects have become deified.</p>
+<p>The Jain Tirthankaras, saints who have obtained Nirvana, are revered though they neither interest themselves in, nor influence, human affairs.3</p>
+<p>Nanak, the Sikh Guru, and Gurdatta, son of Guru Hargovind, are revered at their tombs or cenotaphs.4</p>
+<p>Rajputs venerate Deogi, who gave to Rana Sanga the charm which ensured his victory, and a peacock’s feather with which he raised the dead to life.5 Dnyandeva, the gifted Maratlia Brahman poet, has been deified under the title of Dnyanesvar, and a tomb and temple have been raised in his honour at Alandi in Poona District, as an incarnation of Vishnu, his two brothers of Siva, and his sister of the goddess Brahmi.6 The next link between ancestor worship and hero cults is that of the Sati or Suttee, ' the virtuous wife ’, who, until the practice was prohibited by Lord William Bentinck in 1829, used to immolate herself with her dead husband.</p>
+<p>Occasional instances of Sati are still reported, and it is certain that any weakening of British rule would lead to a recrudescence of the practice. The primary motive of the rite is to provide female attendants for the spirit of the husband in the next world, a custom which used till recently to appear spasmodically in the lower culture. The slave-holding White Karens of Burma used to bury alive slaves with their masters.</p>
+<p>A small hole was left in the grave through which the victim could breathe, and food was supplied to him for eleven days, after which if he could rise unaided from the grave he became a free man ; Danus, if a dead man had<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">17</a></sup><sup id="fnref:p152-2"><a class="footnote-ref" href="#fn:p152-2">18</a></sup><sup id="fnref:p152-3"><a class="footnote-ref" href="#fn:p152-3">19</a></sup><sup id="fnref:p152-4"><a class="footnote-ref" href="#fn:p152-4">20</a></sup><sup id="fnref:p152-5"><a class="footnote-ref" href="#fn:p152-5">21</a></sup> a Lushai, custom on the death of a chief to send out a party to kill people, in order that their heads might adorn his monument, and their ghosts wait upon his spirit in the next world.2 Other motives also contributed to the immolation of the Hindu widow: the desire of her husband’s family to avoid the claims of a childless widow on his estate; to prevent the poisoning of husbands ; the dread that the widow might be haunted by her husband’s ghost.3 To judge from Indo-Germanic parallels, the custom was usual among families of the warrior class, and though it appears from a reference in the Atharvaveda that the widow burned herself or was burned by the relatives of her husband, it is not men­ tioned in the Rigveda, which seems to recognize the remarriage of the widow to the brother of her dead husband. The custom would therefore seem to have been in abeyance during the Vedic age, but it was revived on the rise of Brahmanism, when it was based on the misinterpretation of a Vedic text.4 In later times the sacrifice was believed to purify the family of the father, mother, and husband of the widow, and if her husband died in a foreign land she was recommended to take his slippers or some other article of his dress, to bind them on her breast, and after purification to ascend the pyre.5</p>
+<p>The practice was common among Rajputs, as well as the terrible rite of Johar, when on the capture of a fortress the women burned them­ selves in the hope of escaping dishonour.6</p>
+<p>Akbar prohibited Sati, and on one occasion he personally interfered to prevent the death of a Rajput princess, when her sacrifice was demanded by the custom of the family.7 Amar Das, the Sikh Guru, also prohibited it, and the Nambutiri, the most orthodox Brahmans of Madras, do not permit it or the shaving of the widow’s head.8</p>
+<p>Jang Bahadur, the Nepaline statesman, used his influence in vain to prevent it, and on his death in 1877 several women were burned with his corpse.9<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">22</a></sup><sup id="fnref:p153-2"><a class="footnote-ref" href="#fn:p153-2">23</a></sup><sup id="fnref:p153-3"><a class="footnote-ref" href="#fn:p153-3">24</a></sup><sup id="fnref:p153-4"><a class="footnote-ref" href="#fn:p153-4">25</a></sup><sup id="fnref:p153-5"><a class="footnote-ref" href="#fn:p153-5">26</a></sup><sup id="fnref:p153-6"><a class="footnote-ref" href="#fn:p153-6">27</a></sup><sup id="fnref:p153-7"><a class="footnote-ref" href="#fn:p153-7">28</a></sup> ^ 75^was the custom that the Sati on her way to the pyre should mark the chief gateway of a temple or fort with the impress of her hand steeped in vermilion, or she impressed on a stone these marks which were afterwards made permanent by chisel­ ling and were worshipped by her relations; marks of the kind were in quite recent times visible on gateways in Rajputana.1 The methods of conducting the rite varied.</p>
+<p>In Northern India she usually sat beside her husband’s corpse in a straw' hut erected on the pyre which she set alight with a torch, and in Nepal she lay beside the corpse surrounded with inflammable materials, or if her courage failed she was forced into the flames by men who pressed her down with long poles ; in other places, particularly in Southern India, fire was kindled in a pit into which she leaped.2</p>
+<p>A blessing given by a Sati on her way to death was highly valued, her curses brought ruin on those against whom they were directed, and in Mewar the most solemn of all oaths is that on a Sati.3 A t many places in Northern India, particularly on the banks of rivers or tanks, little masonry shrines dedicated to a |&gt;ati may be seen, and they often take the place of, or include, those in honour of the Pitri or sainted dead.</p>
+<p>The shrine is often, decorated with a rude carving in stone representing the husband and his faithful wife, one of her arms resting affectionately on his neck, or if he died in battle she stands beside him and his charger.4</p>
+<p>But the peasant is not careful about the object of his devotion, and one of the pillars of the Revenue Survey has been found doing duty as the shrine of some nameless Sati. Women come here and pray for boy babies or for the health of husbands and children, and when they thank the Sati for the favours they place on her shrine some cornstalks in the form of the lucky Swastika.</p>
+<p>Perhaps the finest examples of such movements are the memorials of uncertain date of the Mandi Rajas, bearing inscriptions recording the date of each Raja’s death, and of the number of queens, concubines, and slave girls who were burned on his pyre.5 Even more grim than these are<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">29</a></sup><sup id="fnref:p154-2"><a class="footnote-ref" href="#fn:p154-2">30</a></sup><sup id="fnref:p154-3"><a class="footnote-ref" href="#fn:p154-3">31</a></sup><sup id="fnref:p154-4"><a class="footnote-ref" href="#fn:p154-4">32</a></sup><sup id="fnref:p154-5"><a class="footnote-ref" href="#fn:p154-5">33</a></sup> "-■&gt;...,. the graveyards in which such memorials, venerated by the Rajput, stand; ‘ each sacred spot termed “ the place of great sacrifice ” , is the haunted ground of legendary lore.</p>
+<p>Amongst the altars on which have burned the beauteous and the brave, the harpy (Dakini) takes up her abode, and stalks forth to devour the hearts of her victims. The Rajput never enters these places of silence but to perform stated rites, or anniversary offer­ ings of flowers and water to the Manes (pitri-deva) of his ancestors.’ 1 • Other instances of self-dedication to the dead besides that of the widow may be mentioned.</p>
+<p>The immolation of a mother with her dead children seems how almost peculiar to the Panjab, but it is referred to in one of So. tadeva’s tales, in which a woman burns herself with her two dead children, but in answer to her husband’s prayers Durga restores them all to life.2 the Nasik District a tale is told of two Kunbi brothers who happened to see a woman approaching their field.</p>
+<p>Each of them asserted that it was his wife, but she was in fact their sister.</p>
+<p>They were so shame-stricken that they lighted a fire and jumped, into it, and to complete the sacrifice their sister burned herself.® There are many cases of men sacrificing them­ selves after the death of a beloved lord and master.</p>
+<p>When the great Raja Harsha of Kanauj died his servants, friends, and ministers threw themselves over precipices.4 The Arab geogra­ phers tell of an Indian king who, when he ascends the throne, has rice cooked and served to his bodyguard : 1 all those who eat the rice are obliged, when the king dies or is slain, to burn themselves to the very last man on the very day of the king’s decease ’.5</p>
+<p>In the same category is the custom, common among Tamils and Nayars of Southern India, of his subjects devoting themselves to death with their lord.6 Somadeva, in telling a tale of the death and cremation of a king, says that 1 the commander-in-chief could not bear the thought that the king’s death had been brought about in this way, so he entered<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">34</a></sup><sup id="fnref:p155-2"><a class="footnote-ref" href="#fn:p155-2">35</a></sup><sup id="fnref:p155-3"><a class="footnote-ref" href="#fn:p155-3">36</a></sup> v&gt;^»€^fire; for the actions of devoted followers are inexplicable^?^^ According to Procopius it was the custom of the Ephthalites or White Huns that when a patron died his clients were placed in full health and strength in his tomb.2</p>
+<p>The close connexion of the Sati with the whole group of the sainted dead, men and women, is shown by the representation of the chthonic snake on her memorials, rising out of the masonry to receive the adoration of the descendants and typify* ing the ancestral spirits.</p>
+<p>Once upon a time in the . Narbada valley three women became Sati, and as they were burning two great snakes ascended the pyre and were burned with them. The people were satisfied that these were two wives of the dead man in a previous birth, and when the Sraddha was performed the rite was done for six souls instead of four.3</p>
+<p>In the most degraded form of the Sati rite the Kaurs, a Bengal forest tribe, ■ honoured a deified Sati by sacrificing a fowl annually and a goat every third year, this mode of placating their tribal godlings suiting ill with the simple offering of fruit, grain, or flowers which Hindus make.4 Persons who have died in battle, or have lost their lives in some unusual way, by accident or violence, are likely to become dangerous Bhuts and vex their descendants. The most eminent of these are often deified and worshipped by way of propitia­ tion.</p>
+<p>The killing of a Brahman in particular is a deadly sin, and a tale is told of a Rajput prince who when hunting killed a Brahman by accident, and went to Chandod on the Narbada to do penance.</p>
+<p>As he slept under a banyan tree he saw the Brahman passing by.</p>
+<p>Recognizing the man he gave him all he had and then burned himself on the river bank.</p>
+<p>His soul was wafted straight to heaven, and now any one who bathes there on the day the Rajput died is cleansed from all sin, even that of killing a Brahman.5 Many Brahmans who were killed by accident or design have been deified.</p>
+<p>In Bengal a childless Rajput once consulted a Brahman, who directed him to stand next morning at a certain cross-road and behead the first man he met. To his horror, he first man he saw was his Brahman friend.</p>
+<p>He would have<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">37</a></sup><sup id="fnref:p156-2"><a class="footnote-ref" href="#fn:p156-2">38</a></sup><sup id="fnref:p156-3"><a class="footnote-ref" href="#fn:p156-3">39</a></sup><sup id="fnref:p156-4"><a class="footnote-ref" href="#fn:p156-4">40</a></sup></p>
+<p>n back, but the Brahman warned him not to hesitate to follow his advice, merely stipulating that he should be installed as family god of the murderer.</p>
+<p>So the Rajput killed him and ever since he has been worshipped as a Brahm or Brahman ghost by the members of this Rajput’s clan.1</p>
+<p>One of the most important, of these deified Brahmans is Harsu Panre or Harsu Baba, whose cultus is now spreading rapidly from Bengal into Northern India.</p>
+<p>He was a Brahman, family priest of a Raja, one of whose wives was jealous of the Brahman’s influence over her husband. She hinted to the Raja that his chaplain was planning to depose him, so the Raja caused his house to be demolished and resumed the rent-free lands which had been conferred on him.</p>
+<p>The enraged Brahman sat in Dharna, that is to say, he starved himself to death at the ‘palace gate.</p>
+<p>When his friends took the corpse to Benares for cremation they found Harsu standing on the Burning-Ghat, and he told them that he had become a Brahm or malignant Brahman ghost.</p>
+<p>He blessed the Raja’s daughter who had treated him kindly, but the Raja’s palace was destroyed, and only the gateway at which the Brahman died remains to recall the tragedy.</p>
+<p>The present Raja’s family keep a room reserved for him in the new palace, where pilgrims from far and near come to worship him with offerings of Brahmanical foods and sweetmeats.</p>
+<p>If any one gains his desires through his inter­ cession he presents a golden cow and a silver waistbelt, and feeds Brahmans in his name.</p>
+<p>His speciality is the exorcizing of evil spirits which cause disease, and as they are held to be of low caste, they cannot withstand the power of the sainted Brahman.2 Ratan Panre, another holy Brahman, is worshipped by the Kalhans sept of Rajputs of the Gonda District in Oudh.</p>
+<p>The last of their Rajas abducted the daughter of the Brahman, who starved himself to death, and as he died cursed the Raja and announced that as his eyes had fallen in through hunger such should be the fate of his descendants, except the family of the junior Rani who had urged him to break his fast, and they would all be blind.</p>
+<p>His ghost invoked the spirit of the Sarju river which flows near the fort, but she refused to revenge<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">41</a></sup><sup id="fnref:p157-2"><a class="footnote-ref" href="#fn:p157-2">42</a></sup></p>
+<p>and referred him to the Ganges, but she sent him back to the Sarju, who agreed to help him on condition that he got the Raja into his power by inducing him to accept a present. he gave a sacred cord to the Raja’s family priest, and asked him to invest his enemy with it. When the Raja examined the cord he asked whence it came, and when he learned the truth, flung it avyay in horror.</p>
+<p>But the mischief was done, and that night a great wave rose from the river, on which sat the wraith of Ratan Panre, and swept away the Raja’s family and his palace. Only a deep lake now marks the spot, and the sudden changes of rivers flowing through alluvial soil suggested the legend.1 On the same lines is the tale of the Raja of the Playobans clan of Rajputs in the Ghazipur District. Six centuries ago he seduced a Brahman girl, Maheni, a relative of his chaplain. She burned herself to death and as she died cursed the Hayobans sept. So much trouble beset them that they were forced to abandon the place.</p>
+<p>Her cenotaph is worshipped to this day, but no member of the guilty clan will dare to visit their ancient home, as no one will eat or drink near the cenotaph of Harsu Panre, because it is accursed on account of a Brahman murder.2 Nearly a century ago a Brahman in Oudh who had been ejected from his lands, gathered a pile of cow-dung in one of the fields and lay on it till his flesh was eaten by worms.</p>
+<p>Since that day his fields are a waste of jungle grass in a sheet of rich cultivation, and neither Hindu nor Musalman dares to plough them.3 A story of the same type is told in Rajputana. Udai Singh, Raja of Marwar, fell in love with the daughter of a Brahman, a worshipper of Ayamuta, the terrible Sakta form of the Mother goddess. To save her honour, the Brahman dug the Tapi Baori or ‘ well of fire’, slew his daughter, and offered in the flames her flesh to the goddess.</p>
+<p>Pie cursed the Raja that he should die within three watches, three days and three years, and it was so.</p>
+<p>The Brahman’s ghost again appeared to prevent an intrigue of jaswant Singh, great-grandson of Udai Singh. Jaswant lost his senses, and recovered only through the devotion of Nahar Khan, one of his officers.</p>
+<p>Some holy man exorcized the evil spirit which possessed the Raja, and caused it to enter a vessel of water, which they waved round Nahar Khan’s head,<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">43</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">44</a></sup><sup id="fnref:p158-3"><a class="footnote-ref" href="#fn:p158-3">45</a></sup> "''^'^dweupon the spirit seized him.</p>
+<p>As he died, Nahar Khan bound his descendants by a mighty oath that they should renounce the hereditary office of premier of Marwar, and since then it has been held by another sept.1</p>
+<p>One of the Rajas of Almora in the lower Himalaya had two sons, one of whom fell into evil ways, and when he was disin­ herited his younger brother, Gyan Chand, succeeded.</p>
+<p>Many years after the eider brother appeared in the guise of a religious mendicant, and Gyan Chand procured a gardener to slay him and his pregnant Brahman mistress.</p>
+<p>The dead man became a Bhut or evil spirit, and is now worshipped as Bholanath, ‘ innocent lord ’, a title of Siva, of whom by and by he will become a manifestation.</p>
+<p>His mistress and her unborn child also became Bhuts and are particularly dangerous to gardeners. A small iron trident, the emblem of Siva, represents him, and it is placed in the corners of the peasants’ huts to guard them against any sudden calamity,2</p>
+<p>In the same locality Ganganath, son of another Raja, quarrelled with his family and became a mendicant.</p>
+<p>He carried on an intrigue with the wife of an astrologer, who murdered the man, woman, and her unborn child.</p>
+<p>All three spirits became so troublesome that it was necessary to appease them by erecting shrines in their honour, and now when any one is aggrieved by a powerful enemy he appeals to Ganganath, who promptly avenges him.</p>
+<p>He sometimes possesses one of his worshippers, and through him promises suppliants all they desire on condition that they make offerings to his ghost, his paramour, and her child.3 Rajputs are sometimes deified in the same way.</p>
+<p>Bhairavanand, a Rajput in Oudh, fell into a well and his two brothers refused to save him because it had been foretold that their rule would last so long as he remained at the bottom of the well. Members of his sept still make annual pilgrimage to the platform raised to commemorate him.4</p>
+<p>One of the Rajput heroines is the beautiful Rani of Ganor, who, when captured in her fort by a Musalman, to save her honour invited him to a banquet. She invested him with a poisoned robe of honour and plunged<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">46</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">47</a></sup><sup id="fnref:p159-3"><a class="footnote-ref" href="#fn:p159-3">48</a></sup> ittm the river from the battlement of her fort. She is worshipped as a local godling, and as the flesh of her conqueror was burnt from his bones, it is only natural that a visit to his tomb cures tertian ague.1 Another form of deification is that of eminent writers.2 Veda-Vyasa, the arranger of the Vedas, and perhaps another of the same name who compiled the Mahabharata,3 has a shrine at Ramnagar, opposite Benares, in the ill-omened land of Magadha,4 5 where he established a Tlrath or place of pilgrimage.6</p>
+<p>Vyasa is regarded as patron of the twice-born classes, and Brahmans came from far to his shrine at Pandharpur in the Sholapur District to worship his image.®</p>
+<p>Tukaram, the celebrated Maratha poet, is said to have been carried to the heaven of Vishnu in the god’s own car, and is now deified.7 A still more remarkable case is that of Valmfki or Balmik, the author of the Ramayana, who has shrines in many places, and by a curious feat of hagiology, Aheriyas and Baheliyas, hunting castes in the United Provinces, claim descent from him.</p>
+<p>Lai Beg, the sweepers’ godling, has been identified with him, and both these worthies are included in the strange quintet of godlings known as the Panchonpir, or five saints.8 The Rishi Parasara, again, to whom some of the Rigveda hymns are attributed, who recovered the Vishnu Purana, taught it, and wrote other books, receives divine honours.</p>
+<p>His career was chequered, for he was son of Saktri who was beaten by Raja Kalmashapada because he would not make room for him on a narrow path, whereupon the angry saint cursed the Raja to become a man-eating Rakshasa demon, and in revenge the monster devoured Saktri. In revenge his son Parasara instituted a sacrifice to destroy the other Rakshasas, but the sages induced him to abandon the purpose, and he scattered his holy fire on the northern slopes of the Himalaya, where it still blazes forth at the phases of the moon, consuming Rakshasas, forests, and<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">49</a></sup><sup id="fnref:p160-2"><a class="footnote-ref" href="#fn:p160-2">50</a></sup><sup id="fnref:p160-3"><a class="footnote-ref" href="#fn:p160-3">51</a></sup><sup id="fnref:p160-4"><a class="footnote-ref" href="#fn:p160-4">52</a></sup><sup id="fnref:p160-5"><a class="footnote-ref" href="#fn:p160-5">53</a></sup><sup id="fnref:p160-6"><a class="footnote-ref" href="#fn:p160-6">54</a></sup><sup id="fnref:p160-7"><a class="footnote-ref" href="#fn:p160-7">55</a></sup><sup id="fnref:p160-8"><a class="footnote-ref" href="#fn:p160-8">56</a></sup> X^g^gtSuntains.1 Dattatrcya, the traditional author of the-Tantras or works dealing with the literature of the Saktas, worshippers of the female energy, regarded by Vaishnavas as an incarnation of Vishnu, and by Saivas as an authority on the Yoga philo­ sophy, has shrines in the lower Himalaya anjJ in Southern India.2 The great deified Rajput saints are the Rishis Visvamitra and Vasishtha, who officiated when the Agnikula or fire-born Rajputs were created from the fire-pit to aid ?he Brahmans against the heretics.3</p>
+<p>Another class includes caste, sectarial, or tribal worthies. Jhambaji, founder of the Bishnoi sect, was an incarnation of Vishnu, and performed notable miracles; Ghasidas, the leader of the Satnamis in the Central Provinces, was also a miracleworker, and his disciples drink as nectar the water in which his feet were washed.4</p>
+<p>Kayasths, the writer caste, worship Chitragupta, the recorder who attends the court of Yama, and produces the record of each man’s life at the Last Day.5 Many worthies of this class are revered by Musaimans, like Pir Ali Rangrez, patron of dyers, and Hazrat Daud, or King David, by the Lohars or blacksmiths, because it was he who taught the art of making mail armour,6 In the Central Provinces carters have a godling of their own, Ongham Pat, who greases their cart-wheels and lives in a hollow at the foot of dangerous passes, where the drivers dedicate a little oil to him in the hope that they may accomplish the ascent in safety.7 The deified heroes of the forest tribes occupying the Vindhyan-Kaimur ranges form a separate group. The chief of these is Raja Lakhan, who may be identified with Lakhanadeva, son of the heroic Raja Jaichand of Kanauj, who was killed in A. D. 1194 in battle with the Musalman invaders under the leadership of Muhammad Ghori.8</p>
+<p>There is an inscribed pillar erected to his memory at Bhuili in the Mirzapur District, where he is best known, but it is strange that he, a champion of<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">57</a></sup><sup id="fnref:p161-2"><a class="footnote-ref" href="#fn:p161-2">58</a></sup><sup id="fnref:p161-3"><a class="footnote-ref" href="#fn:p161-3">59</a></sup><sup id="fnref:p161-4"><a class="footnote-ref" href="#fn:p161-4">60</a></sup><sup id="fnref:p161-5"><a class="footnote-ref" href="#fn:p161-5">61</a></sup><sup id="fnref:p161-6"><a class="footnote-ref" href="#fn:p161-6">62</a></sup><sup id="fnref:p161-7"><a class="footnote-ref" href="#fn:p161-7">63</a></sup> V'S2^2hindu royal house, should have been deified by the jungle tribes, while his own people seem to do him little honour.</p>
+<p>His sister Bela, one of the fatal women, like Draupadi in the Mahabharata, figures in the tale of the war in which Jaichand was</p>
+<p><em>Scan pages 148–161 of the <a href="https://www.indianculture.gov.in/rare-books/title=Religions_Folklore_of_Northern_India/nid=244138">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p148-1">
+<p>Kisley, T. C, i. 248.&#160;<a class="footnote-backref" href="#fnref:p148-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p148-2">
+<p>Russell, T. C. iii. 92 f„ 96.&#160;<a class="footnote-backref" href="#fnref:p148-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-1">
+<p>HarikishanKaul, C. R. i. 299.&#160;<a class="footnote-backref" href="#fnref:p149-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-2">
+<p>P. N, Q. i. 31.&#160;<a class="footnote-backref" href="#fnref:p149-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-3">
+<p>Martin, C. R. i. 160,&#160;<a class="footnote-backref" href="#fnref:p149-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-4">
+<p>Thurston, T. C.-iii. 387 ; Martin, op. tit:&#160;<a class="footnote-backref" href="#fnref:p149-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p149-5">
+<p>Russell, T . C. iii. 94.&#160;<a class="footnote-backref" href="#fnref:p149-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-1">
+<p>Ibid. iii. 148, iv. 541.&#160;<a class="footnote-backref" href="#fnref:p150-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-2">
+<p>Russell, T . C. ii. 500.</p>
+<p>Waddell, B . '1 . 247: cf. I-razor, G. B . * The Magic Art ’, i. 410 ft"&#160;<a class="footnote-backref" href="#fnref:p150-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-3">
+<p>N. I. N. Q. v. 197.&#160;<a class="footnote-backref" href="#fnref:p150-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p150-4">
+<p>Wise, 52 : compare the custom of amputating the finger-joint of a child whose elder brothers or sisters have died, probably to induce the spirits to spare the child : Frazer, F . L. 0 . T. iii, 241 f.&#160;<a class="footnote-backref" href="#fnref:p150-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>E , R. E . ix. 132, 165 ; Harikishan Kaul, C. R. i. 304 : cf. Ja’far Sharif,&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-2">
+<p>f. s K. D. Erskine, iii. a. 98.&#160;<a class="footnote-backref" href="#fnref:p151-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-3">
+<p>N. Subhramanya Ayyar, C, R . i. 283.&#160;<a class="footnote-backref" href="#fnref:p151-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-4">
+<p>G. B. ‘ Taboo and the Perils of the S o u l 372.&#160;<a class="footnote-backref" href="#fnref:p151-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-5">
+<p>E . R. E, xii. 831 ff.</p>
+<p>s B . G. ix, part i, 360 ; Stevenson, Rites, 200 f.&#160;<a class="footnote-backref" href="#fnref:p151-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-1">
+<p>H. H. Wilson, i. 103 IT.; 1. G. I . Index, s.v. Toman ; Rose, Gloss, i. 391 f.&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-2">
+<p>Ja’far Sharif, 140 ff.&#160;<a class="footnote-backref" href="#fnref:p152-2" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-3">
+<p>E . R . E . vii. 466.&#160;<a class="footnote-backref" href="#fnref:p152-3" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-4">
+<p>j. D. Cunningham, 42, 61.</p>
+<p>s Tod, lit, 1817 f.&#160;<a class="footnote-backref" href="#fnref:p152-4" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-5">
+<p>B . G. xiii, part i, 193 note; xviii, part iii, 102 ff.&#160;<a class="footnote-backref" href="#fnref:p152-5" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>S c o t t - H a r d i m a n , i , p a r t i , 5 5 3 , 564.</p>
+<p>s S h a k e s p e a r , 6 0.&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-2">
+<p>Tylor, P. C. i. 458 ff. ; Lyall, Asiatic Studies, i. 74, ii. 247.&#160;<a class="footnote-backref" href="#fnref:p153-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-3">
+<p>Macdonell-Keith, i. 4 8 8 f. ; E . Ii. E . viii. 4 5 3.&#160;<a class="footnote-backref" href="#fnref:p153-3" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-4">
+<p>See Ward, ii, 298 ff.; Sleeman, Rambles, 18 ff. • Balfour, Cyclopaedia, iii. 781 ff.; DInesh Chandra Sen, 973 ff.&#160;<a class="footnote-backref" href="#fnref:p153-4" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-5">
+<p>Smith, Akbar, 226, 382. , 6 Tod, Index, s.v. Sati, Johar.&#160;<a class="footnote-backref" href="#fnref:p153-5" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-6">
+<p>Macauliffe, ii. 228 ; Thurston, T . C. iv. 189.&#160;<a class="footnote-backref" href="#fnref:p153-6" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-7">
+<p>Oldfield, i. 251 f.&#160;<a class="footnote-backref" href="#fnref:p153-7" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>Tod, i, Introd. xxxviii&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-2">
+<p>&amp;, G. xviii, part iii, 209 ; Barbosa, i. 213 ; Sleeman, Rambles, 19 ; -Taver­ nier, ii. 209 ff.&#160;<a class="footnote-backref" href="#fnref:p154-2" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-3">
+<p>Tod, ii. S67, 1060, iii, 1477, 1657; B .G . viii. 637.&#160;<a class="footnote-backref" href="#fnref:p154-3" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-4">
+<p>Ibbetsoa, 115.&#160;<a class="footnote-backref" href="#fnref:p154-4" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-5">
+<p>Rose, Gloss, i. 196 f.&#160;<a class="footnote-backref" href="#fnref:p154-5" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>Tod, i. 88 f. a Somadeva, i. 522 f. ; P. N . Q. iv. 44 f .; N . I. N. Q. ii. 199 ; Temple, Legends, iii. 83 ; Rose, Gloss, i. 201. a B . G. xvi. 642 note.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-2">
+<p>Bana, 161.</p>
+<p>s Elliot, Hist, i, 9.&#160;<a class="footnote-backref" href="#fnref:p155-2" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-3">
+<p>Kanakasathai, 139;</p>
+<p>Rice, Mysore and Coorg, 45, 171, 187;</p>
+<p>Yule, Hobson-Jobson, 19 S.&#160;<a class="footnote-backref" href="#fnref:p155-3" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>Somadeva, ii. 32r.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-2">
+<p>J. R. A , S. xix, 201, xx. 148 f.&#160;<a class="footnote-backref" href="#fnref:p156-2" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-3">
+<p>Sleeffian, Rambles, 29,</p>
+<p>u Dalton, 138.&#160;<a class="footnote-backref" href="#fnref:p156-3" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-4">
+<p>B . G. vi. 161.&#160;<a class="footnote-backref" href="#fnref:p156-4" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-1">
+<p>Gait, C. R. i. 199.&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-2">
+<p>A . S. R. xvii. 160 ft'. ; N. 1 . N, Q. ii. 38, iii. 38; Gait, op. cit. i. 199.&#160;<a class="footnote-backref" href="#fnref:p157-2" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>Qudh Gan. i. 540 f.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>W. Oldham, i, 55 f.&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-3">
+<p>Baillie, C. R. i. 214.&#160;<a class="footnote-backref" href="#fnref:p158-3" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>Tod, ii. 966 f.</p>
+<p>a Atkinson, ii. 817 f.&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>Ibid. ii. 819 f.&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-3">
+<p>Oudh Gaz. i. 285.&#160;<a class="footnote-backref" href="#fnref:p159-3" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>Tod, ii. 7271&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-2">
+<p>Cf. Barth, 229.&#160;<a class="footnote-backref" href="#fnref:p160-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-3">
+<p>The Vishnu Purana (trans. Wilson, 272 f.) names twenty-eight Vyasas who arranged the Vedas.&#160;<a class="footnote-backref" href="#fnref:p160-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-4">
+<p>See p. 59, above.&#160;<a class="footnote-backref" href="#fnref:p160-4" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-5">
+<p>M. Sherring, 173 ; Greaves, 94.&#160;<a class="footnote-backref" href="#fnref:p160-5" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-6">
+<p>B . G. xx. 455.&#160;<a class="footnote-backref" href="#fnref:p160-6" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-7">
+<p>E . It. E. xii. 467 ; Grant Duff, i, Introd. lxvii f., 14 and note,&#160;<a class="footnote-backref" href="#fnref:p160-7" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-8">
+<p>P . N . Q. i. 1 : Harikishan Kaul, C. B . i. 131 if. ; Indian Antiquary, xi. 290 ; Crooke, T . C. i. 46, 104 ; Temple, Legends, i. 529 if.</p>
+<p>287J&#160;<a class="footnote-backref" href="#fnref:p160-8" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>Atkinson, ii. 805; Dowson, 230 f. ; Macdonell-Keith, i. 493;</p>
+<p>Vishnu Parana, 4.&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-2">
+<p>J . R. A . S. 1909, 633 f. ; Atkinson, ii, 805 ; B . G. xi. 302 f„ xv, part ii, 296 ; Balaji Sitaratn Kothari, 86 if,&#160;<a class="footnote-backref" href="#fnref:p161-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-3">
+<p>Tod, i, Introd. xxxiii; J. R. A. S. 1913, 885 if&#160;<a class="footnote-backref" href="#fnref:p161-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-4">
+<p>Crooke, T .C . ii. [ 20 ft.; Rose, Gloss.' ii. G off.; Russell, T .C . i 308 »■ 337 ff.&#160;<a class="footnote-backref" href="#fnref:p161-4" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-5">
+<p>Crooke, T. C. ii. 312.&#160;<a class="footnote-backref" href="#fnref:p161-5" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-6">
+<p>Koran, Ixv. 80’ »■ K. E, iii. 314.&#160;<a class="footnote-backref" href="#fnref:p161-6" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-7">
+<p>Smith, Oxford Hist. 195.&#160;<a class="footnote-backref" href="#fnref:p161-7" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-godlings-of-disease.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. The Godlings of Disease">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. The Godlings of Disease
+</div>
+</div>
+</a>
+<a href="worship-of-heroes.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. Worship of Heroes">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. Worship of Heroes
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

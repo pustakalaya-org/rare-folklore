@@ -1,0 +1,740 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-173698-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="part-one.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Myths And Legends Of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="myths-and-legends-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+MYTHS AND LEGENDS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-churning-of-the-ocean.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CHURNING OF THE OCEAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-churning-of-indra.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CHURNING OF INDRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-wonderful-cow.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. A WONDERFUL COW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-who-was-made-a-brahmin.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE KING WHO WAS MADE A BRAHMIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-outcaste-who-was-raised-to-the-skies.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE OUTCASTE WHO WAS RAISED TO THE SKIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-man-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. A MAN SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-holy-man-drinks-up-the-ocean.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. A HOLY MAN DRINKS UP THE OCEAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sagaras-sixty-thousand-sons.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SAGARA’S SIXTY THOUSAND SONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ganges-descends-from-heaven.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE GANGES DESCENDS FROM HEAVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flood.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE FLOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-man-who-was-made-a-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE MAN WHO WAS MADE A GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-boy-who-was-changed-into-a-star.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE BOY WHO WAS CHANGED INTO A STAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-who-became-a-lizard.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE KING WHO BECAME A LIZARD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-marriage-of-earth-and-heaven.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MARRIAGE OF EARTH AND HEAVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meeting-of-the-ages.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE MEETING OF THE AGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-god-shiva.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE GREAT GOD SHIVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-god-indra-kills-a-brahmin.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE GOD INDRA KILLS A BRAHMIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pride-goes-before-a-fall.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. PRIDE GOES BEFORE A FALL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnus-incarnation-as-the-man-lion.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. VISHNU’S INCARNATION AS THE MAN-LION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnus-incarnation-as-rama.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. VISHNU’S INCARNATION AS RAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ramas-loyalty-to-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. RAMA’S LOYALTY TO TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-and-sita.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. RAMA AND SITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ramas-ascent-to-heaven.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. RAMA’S ASCENT TO HEAVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnus-incarnation-as-krishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. VISHNU’S INCARNATION AS KRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krishna-on-the-battlefield.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. KRISHNA ON THE BATTLEFIELD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-power-of-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE POWER OF SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-of-krishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE DEATH OF KRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnus-incarnation-as-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. VISHNU’S INCARNATION AS BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sin-of-speaking-to-a-heretic.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE SIN OF SPEAKING TO A HERETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. PART TWO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shakuntala.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. SHAKUNTALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="love-conquers-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LOVE CONQUERS DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-nala-and-damayanti.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE STORY OF NALA AND DAMAYANTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fowler-and-the-pigeons.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE FOWLER AND THE PIGEONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-indian-job-and-his-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. AN INDIAN JOB AND HIS WIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-sisters-married-to-one-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. FIFTY SISTERS MARRIED TO ONE MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bird-catcher.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THE BIRD-CATCHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-and-the-pigeon.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE KING AND THE PIGEON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fear-of-life-and-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE FEAR OF LIFE AND DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-old-and-the-new.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE OLD AND THE NEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-friend-of-all-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE FRIEND OF ALL THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-and-thou.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. I AND THOU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="striving-after-unity.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. STRIVING AFTER UNITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-happens-after-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. WHAT HAPPENS AFTER DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-to-please-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. HOW TO PLEASE GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-true-heaven.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. THE TRUE HEAVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-journey.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. THE GREAT JOURNEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>INTRODUCTION. The literature of Hinduism is primarily contained m the two great epics oi India, the Rdmayana and the Mahdbhdrata, and m the Piirdnas. That statement does not Ignore the fact that the roots of the tree of Hinduism are to be found m a still eailier literature, m the Hymns of the Vedas i the ritual of the Brahmanas and the philosophic speculations of the Uj)am&#36;hads'^ But it has too often been the case that those who sought to understand Indian's religions have been detained so long studying the foundations, that they have never got the length of examining the building itself And it is the building itself which the succeeding pages seek to explam, not by means of analysis and exposition, but by setting foith in a series of stories taken from the literature itself, what men and women thought and said and did The literature which is here employed is itself very ancient. It is true that the hymns of the Rig-Veda probably belong to a date not later than 1600 b.c. But both the epics, the Rdmdyana and the MaMbharata, though neither of them may have been completed in their present form before the jSfth century A.n,, certainly began to be composed nearly a thousand years earlier, and some of the legends they contain are earlier still. In a book such as this no purpose would be served by seeking to bndge the gulf which divides the teaching of the Vedas from the epics and the Purdnas. In the</p>
+<p>^ Seo Note A on The Sacred Books of India/* notes some attempt is made to show how the germs of certam legends and the sources of certam theories and practices are to be found in the earher literature ^ Nor must it be forgotten that the more ancient portions of the epics are as old as some of the Upamshads. But while that IS so, the student of both periods recognises that in passmg from the Vedas to the epics he is passmg to a new world, where new gods rule and where new ideas have taken root and flourish This IS specially manifest with regard to the gods. ‘‘ There are thirty-three gods,” says the R%g-Veda , and the Shatapaikct BrdJimam, which is some centuries later than the Rig-Veda, says . ‘‘ There are thirty-three gods, and Prajapati is the thirty-fourth.” But m one of the oldest legends which the epics contam, while the thirty-three gods still receive lip-service, three new gods have already emerged to whom the whole future of Hmduism belongs These are Brahma the creator, who is the successor of Prajapati, and Vishnu and Shiva, who were destmcd to push even Brahma aside in the estimate of later worshippers. It IS true that Vishnu was one of the thirty-three gods, and so also was Shiva under the older name of Rudra, but their functions and attributes are entirely different. Along with Brahma the creator, they go to form the Hmdu triad, m which Vishnu plays the part of the preserver, and Shiva of the destroyer god And as we proceed, we shall find that these three are reckoned as manifestations of Brahm the universal Spirit As he reads the earher legends the reader may be disposed to doubt that statement. Brahma, m particular, seems to play an important part. He appears constantly as the court of appeal to whom gods and men hasten m legends, “A Man Sacrifice” and **Tlie Plood,” are given at unusual length in the BriXhmanaa, To show the contrast, they have been placed in the text alongside the same legends taken from the epics.</p>
+<p>IKTRODUOnON their difficulties and sorrows. This god is manifestly endowed with great powers, for do we not find him indulging in his fatal propensity of granting the most impossible and embarrassing boons. That is true. But it IS still more true that, once these boons have been granted, it IS to Vishnu the other celestials and Brahma himself are finally compelled to turn. And Vishnu never fails them It IS Vishnu who assumes the form of a boar, and raises the earth out of the waters m which it has been submerged It is Vishnu who changes himself into a tortoise to enable the gods and demons to carry to a successful issue the churning of the ocean And it is Vishnu who descends to the earth m the person of Eama and slays the demon whom Brahma’s thoughtless promises have endowed with invincible strength. Indeed there are recorded no less than mne incarnations of Vishnu m his capacity of the preserver god, and each of them is represented as an act of the first importance. It 18 the same with Shiva. The Bamaywm has not much to say about that god This poem is so peculiarly devoted to Vishnu that it presumably wishes to say as little as it can about a divinity who was to prove such a serious rival to its own special deity. But m the impartial pages of the Mahoblmata, though Vishnu for a large portion of the epic seems to be reckoned as the greater god, Shiva also is spoken of in language which claims for him a rank equally lofty. Indeed it is m the MahabharcUa that we find the begmnmgs of those later panegyrics which are to be found so frequently in the sectarian PwSnas, where it is declared in turn that each of these two deities IS the great and only god, and that he includes within himself all the attributes and powers belonging to every member of the Hmdu pantheon, even identifying him with the Supreme Spirit, the soul of the universe, the eternal Brahm.</p>
+<p>INTEOUtJOTION</p>
+<p>But to return for a moment to the lesser deities Their freq^uent mention m the epics and the Puranas would seem to militate against the idea that theix power has waned This objection is specially true of India He stiU ranks as kmg of heaven , he takes a prominent place m the myths and legends which are recorded , from time to time he goes on enands of importance to sages and others , and he often leads the hosts of heaven against those who mvade their rights. But the very fact that he and the other Vedic gods so often sustam defeat and have to be delivered by Vishnu, proves that their garlands aie withered and that Brahma, Vishnu and Shiva are the gods with whom the Hindu has learned to reckon And as has been said, Brahma also is past his best The very fact that he is called the grandfather seems to show that his day is done. He has retired from active service. No doubt he created the worlds, and men and gods look to him as the source from which they derived their existence But the time has come when more powerful beings must be conciliated or adored, and it is for that reason that Vishnu the preserver and Shiva the destroyer became the special objects of men’s worship.</p>
+<p>It IS only in the later portions of the epics that their authors link the three gods together as creator, preserver and destroyer, m what some writers are pleased to call the Hmdu Trinity. In the Puranas, however, which arc in parts at least several centuries later, we find this phraseology m frequent use. In the Vishnu Purana, for example, which, as its name imphes, is devoted to the worship of the preserver god, the three arc regularly united. But they are united with a purpose, and this purpose is to show that Vishnu is the eternal Spirit, who as Brahma creates the worlds, as himself preserves them, and as Shiva destroys them. But the identification of these three great gods with the Supreme Spirit does not content the author of tilie Fwcma The pantheism, which manifested itself m the later Vedas and which was pronounced in the Vpamshads, and is, of course, not absent from the epics, declares that lesser gods and demons, animals and men, indeed the whole universe from Brahma to a tree, are all parts of Vishnu Of these pantheistic ideas the reader will get a variety of illustrations taken both from the Mdhabharata and the Pwanas, especially m the second part of this book But it IS worth while observing, and observing with some emphasis, that not even m a philosophic poem like the BhagavadgUa, which has been inserted m the sixth book of the Mahabhdrata, can we find a thorough-gomg pantheism To use Mr. Hopkins’ phrase, it is at best a polytheistic pantheism That is to say, the existence of none of the gods IS ever denied They are as real as men are, as real as demons and animals are It is true that none of them are immortal, but they hve for a very long time. A day of Brahma is equal to more than four thousand million years, and Brahma is to live for a himdred years, each of which years is to be composed of such lengthy and supernatural days This is a real life, and so too with the other gods They hve for one of Brahma’s days, that is, for the duration of a universe. With the destruction of the universe their life comes to an end, and when the work of creation is resumed they are reborn, it may be as gods, it may be as men. Thrae is one being only who never dies, and that is the eternal Brahm, with whom the followers of Shiva and Vishnu identify their own particular god ; and though the object of the BhagavadgUa, is to show that the worship of Kriahna the incarnation of Vishnu alone secures the highest perfection and dehvera those devoted to him from the burden of rebirth, it quite as clearly recognises that those who worship the gods, go to the gods and enjoy m the celestial regions the celestial pleasures which these divine beings are able to bestow (ix 20). If this fact were kept more firmly m mind, there would be less time spent argmng about the amount of theism which is to be found m the sacred books of India There have been many approaches thereto. In the fervour of their devotion to their own particular god, many pious souls have for the moment forgotten everything and everybody except the object of their worship But when the glow of their ardour has somewhat cooled, the old thoughts reassert themselves and the ancient gods are restored. Few poets have written more beautifully than Tulsidas He lived in the time of Shakespeare There have been few who have manifested a deeper love for the god they adored than Tulsidas shows for Rama the incarnation of Vishnu. ‘‘ Rama/’ he says, “ is the holy God of supreme wisdom and bliss, the bridge over the ocean of existence, the Lord of the universe,’’ and he cries out in touching words, ** They who never ask for anything but simply love you, m their hearts abide for ever, for that is your very home ” But the Rama of whom and to whom this is said is revealed to us m another passage of the same book and in the same section of the book as a worshipper of Shiva, and not only so, but Rama teUs a penitent sage to repeat Shiva’s hundred names, and his soul will be relieved He gives as a reason for this advice the statement that there is no one so dear to him as Shiva, He on whom Shiva will not show mercy shall never know true love to me. He who loves not Shiva’s lotus feet can never dream of pleasing Rama.” As for the lesser gods, Tulsidas speaks with a frankness which is never manifest in either the epics or the Pv/rdnas But he never doubts their real existence, and in the many legends which he relates, allows himself to return to an unabashed and primitive polytheism. One often wonders why the development of Indian thought should have been so fatally arrested. And</p>
+<p>IKTRODUOnON probably the explanation of that problem will be found in the fact that the Hindu has always clung to a behef m transmigration and its associated doctrine of ha/rma The individual soul never dies. It passes from body to body, from form to form, and each life that it hves is controlled by the deeds that it performed in a former birth These accumulated deeds are the karma which account for what any one is m his present existence. The soul may rise or fall in the scale of being The low caste man may rise if his deeds have been of a high quality He may eventually become a Brahmm, though the epic says that millions of years must pass before such a lofty state can be achieved. In course of time he may hope to become a god, but on the other hand he may descend to a lower depth than even that of an outcaste He may be born as a beast, as a demon or as a tree In early Vedic times this temble belief had no place in Indian thought, and men believed that when they died they went to live happily with the gods . and the Hmdu still believes that as a reward for his sacrifices and piety he will be admitted to heaven. But even m heaven he knows that he will not hve for ever When his merit is exhausted he must return to earth, once more to resume the weary round of birth and death. The epics speak of the soul having to live through countless ages. The modern Hmdu has somewhat reduced the number of these cycles, but even he acknowledges that the burden of each soul is not less than eight million four hundred thousand births. How to escape from that burden is therefore his not unnatural cry, and as these pages will reveal, the religious man has sought for and devised a variety of methods by which to save his soul. The most ancient method, and one which still holds the field for the more prosaic worshipper, was to offer sacrifices to the gods, to practise penance and asceticism, to become the father of a son who would rescue his ancestors from hell, and to</p>
+<p>INTRODTJCTION XVI fulfil the duties of the caste to which he belonged. These and other similar rules constitute the way of works {karma marga), and were calculated to raise the worshipper to the skies, securing for him the happiness of heaven That he would have eventually to return to earth, the worshipper knew very well, and he was often content to think so. But as time went on the weariness of life settled on his soul and he found rehef m two directions One of these was by the way of love and devotion to a particular deity, and this was the bhakti marga. We see it in the story of the youth who was changed into a star. We see it in its grosser form in the devotion of the milkmaids to Kjishna, and we see it m its highest form m the devotion of those who looked to Rama as their eternal friend and helper. There was an element of pantheism even m this very personal devotion, but it never satisfied those of a more philosophic disposition, with the result that a third way was evolved : the way of knowledge {gySna marga). The advocate of devotion, no doubt, was convinced that the deity he loved would receive him for ever; but the advocate of Imowledge had as his ideal the belief that it was only by his method, when by virtue of this knowledge the soul was able to say “ there is no other than Vishnu ; he is I, he IS thou ; he is all ; this universe is his form,” that it would secure absorption m the universal Spirit. The legend entitled “ The True Heaven ”</p>
+<p>gives clear expression to that belief • Mudgala was offered heaven and refused to go. He had no desire for the society of the gods. He would accept nothing which did not promise that he would never require to be reborn. That condition we are told is mrvam. From several of the legends we can see that for a long time this new teaching was looked upon with suspicion and disapproval, and men declared that it was no better than extinction While those who lived by sacrifice and penance, who put their trust in works and hoped for a happy hereafter, were not filled with enthusiasm at the thought that, as far as their future was concerned, they could only be compared to nvers whose waters are merged in the sea. That these three ways were followed m the days of the epics and Pnrdnas is very manifest from a study of those books, and it is equally true to say that they are followed at the present hour. The majority continue to travel along the way of works. The sacrifice of animals has largely ceased except among the worshippers of Shiva and some of the more debased deities But pilgrimages, penance and gifts, the worship of the gods and the spirits of the dead, with adheicuce to the duties of one’s caste, are still reckoned as the way which will lead at least to a higher state and help to reduce the number of rebirths The way of devotion has not failed, however, to retain its adherents, and though the followers of Krishna and f^hiva have not unnaturally wandered into devious and unclean paths, those devoted to Kama have often maintained a lofty form of piety which has not failed to show fruit in their lives. But it is equally true that there are others who beheve that they have discovered a more excellent way, and though they bow their heads in the house of Kimmon and conform to the customs of their race and caste, they would accept the teaching of the Laiws of Mmu as the expression of their own thoughts. “ The Self alone is the multitude of the gods ; the universe rests on the Self. ... He who thus recognises the Self through the Self ill all created beings, becomes equal mind^ towards all, and enters Brahm, the highest state ” (xii. 119, 126). If the reader asks in what farther directions the Hindu has changed or modified his creed since the epics and the PurSnea were written, attention may be called to the following points : Asoeticum is of a much milder type. Quite apart from the impossibility of seekmg to emulate the mynads of years through which the holy men of ancient days continued to practise their austerities, we find that it is the exception and not the rule for devotees to live m retirement. The forests, which, if we are to believe the ancient books, were once full of men and women devoted to the study of the Vedas and the ascetic life, are now empty. And it is only at the great festivals that the Yogi and his confreres — and they are comparatively few m number — draw crowds of wondering spectators to watch them as they hang suspended head downwards from a tree, or sit between the five fires exposed to the broibng heat of the midday sun. But asceticism as manifested m fasts and vigils is still recognised as a virtue calculated to obtain the object of one’s desires. The elaborate sacrifices, too, are a thing of the past. The horse in certam parts of the country still receives at certam periods of the year a modified amount of worship; but though the behef may still be accepted m theory because it is to be found m their inspired writings, no one would suggest that the sacrifice of that animal removes aU sm. The buSalo, perhaps as a substitute for the cow whose sanctity is as great as ever, is still sometimes offered up as a victim ; while the daily slaughter of goats, especially in connection with the worship of Shiva and his consort at the Duxga festival and elsewhere, is one of the most objectionable features in the Hinduism of the present day. That the gods were always worshipped by means of idols and other emblems is manifest from the epics and PurSma, but it is equally plam that that form of worship was not specially obtrusive. Such is not now the case. The whole country is crowded with temples and idols. The revolting and obscene sjnnboi of Shiva meets tiie eye in every street, while there is no more popular picture exposed for sale than that of this deity’s Wife, wearing a necklace of human skulls and drmkmg blood. As for the celestials, so often spoken of as the thirty-three, they have gone on mcreasmg by multiples of that figure and now stand at three hundred and thirty millions of gods and godlmgs. ‘ The Brahnoin has not faded to keep his place at the head of the social system, and by his exceptional ability he continues to wield an influence out of all relation to his numbers. But his claim to be reckoned as equal or even superior to the gods, if it ever was acknowledged, 18 certainly ignored. On the other hand, the members of the fouith caste, and m particular the fifty million outcastes, one-fifth of the Hindu population, have suffered grievously in the interval From several legends we can see how the Chandala, that is, the ofisprmg of a Brahmin woman and a Shtidra, was held m great contempt It was always reckoned as particularly obnoxious for a woman to associate with a man of lower caste But in the days of the epics, members of the higher castes could marry wives from those beneath them and their children were sometimes considered to share their father’s rank All such ideas are now condemned, and the children of mixed marriages are outside the pale. That the hardening process had already begun, even m the Rdmayana^ is manifest when we compare two stories told in the life of Rama. Rama’s father, when huntmg in the forest, happened to wound an ascetic who was the child of a mixed marriage. The monarch was heartbroken and begged the holy man’s forgiveness, which he graciously gave. But the pomt of the narrative is this . that a celestial car came for and carried off the ascetic to heaven. In strange contrast to this story we have another, manifestly of later date, that tells of how, when it was discovered that a Shudra was practising asceticism, Rama went to his hermitage and out off the presumptuous man’s head The explanation for such drastic treatment, of course, was that asceticism was only permissible to members of the first three castes, and no doubt that ts the teaching of the epics and the Pumnas taken as a whole But it is a teaching which, m those days at least, was not always observed It is a teaching, however, which is enforced to-day, and nothing has done so much to hamper India’s progress as the treatment which is meted out to the depressed classes Prevented by social pressure from sending their children to the government schools which they help to maintain, forbidden to enter the temples of the gods they are supposed to worship, or to make use of the wells frequented by people of the higher castes, debarred €ven in some places from travelling along certain streets because not only their contact but their shadow defiles these are the descendants of the outcaste tribal chieftain whom Rama the incarnation of Vishnu folded to his breast Our use of the Portuguese word caste obscures the fact that the Sanskrit equivalent mrna means colour, and that in consequence the people of India have continued to insist on a colour bar, the most rigorous and cruel that the world has ever known , and it would seem here also that the increasingly severe attitude adopted towards the low caste and the outcaste is due to the increasing hold which the doctrine of transmigration has taken upon the Indian people Caste and transmigration, at least when associated with a belief in ha/tma^ are inextricably mmgled. If we behove that a man has been bom as an outcaste because of some evil that he did in a former life — and the evil may have been of an entirely ceremonial kind — ^we are tempted to think that we are assisting the eternal Im when we tighten the chains that bind him. And if, on the other hand, a high caste man<sup id="fnref:p22-1"><a class="footnote-ref" href="#fn:p22-1">1</a></sup> of a previous existence which he cannot recollect, he is not unwilling to assist heredity in seeing to it that his reward shall be complete. With regard to the treatment of women the readers of the five legends beginning with Shahuntald will be disposed to think that it has not improved with the passmg of the centuries. And their opinion is m many respects justified. It IS true that we are told over and over agam that a woman’s husband is her highest god, and that her chief object m life is to serve him But the story of Rama and Slid goes to show to what heights a woman could attam more than two thousand years ago in India. Sita is the best drawn character m the Rdmdyana She is a much finer character than her husband, better even than her brother-in-law Lakshmana She is twice most unjustly condemned, and her strong and noble nature is best revealed when, in response to the cruel suspicions of her husband and his subjects, she faces the test of the bummg fire and seeks refuge in the earth which opens to receive her. There is no cloistered virtue in Sita’s life. She is far removed from the evils of the purda system and the degradations of polygamy. She lived a free life m the forest, the single wife of a husband who, despite his later foolishness, loved her and held her m reverence. The man who drew the character of Sita had no low opinion of women. One would even venture to suggest that, when he makes Bama and the people of Ayodhya treat her so badly, he is showing us, not the fickleness of women but the ingratitude of man. But when we read these legends which set forth women at their best, and present, as the writer thinks, very beautiful pictures of married love, we must remember that there is another side to all this. To prevent misunderstanding, some illustrations of that other side are given in the notes. Accordmg to the L&lt;m&#36; of Manu, women are devoid of all natural</p>
+<p>INTBODtTOTION affection, fickle in temper and essentially evil minded. Love of dress, love of ease and sleep are tke appointed lot of the female sex. In the MaJiSbhdTcUciy too, there are many passages equally strong. No woman, we are told, is fit for independence She is only pure so long as she is not tempted. Destruction, death and hell, the poison of the snake, the sharpness of the razor, the vehemence of fire*, are all combined m the person of a woman Once in her toils no man can escape They were created for no other purpose than to deceive men. Happily we can well believe that the love of a man for his wife often rose superior to these lugubrious utterances, but so long as polygamy is practised and women are kept m seclusion, we must beheve that the sentiments just quoted are more or less operative In the preparation of this book it has been necessary to give the larger place to mjths and legends dealing with goi and rishis, and for the simple reason that it is with gods and T%sh%s that the sources from which our stories are drawn chiefly deal. But there are also tales of another kmd, and they are to be foimd m the second part of the book These stones have to do primarily with men and women, and not with gods and supernatural men. They tell us of their thoughts and fears, their joys and sorrows, their speculations about this life and the hereafter. They show us what was taught about meekness and temperance, about kindness to man and beast, about patience and self-control They dwell on the dangers of anger and pride ; on the beauty of truth and purity ; and much of all this, though often somewhat negative m tone and too ready to dwell on virtues of a passive kmd, is teaching that has seldom been surpassed outside the pages of the New Testament. There is other teaching of the same order in the volumes from which these legends have been taken, but as far as it was possible all that is best has found xxui</p>
+<p>INTROBUOTION a place m this selection. And this has been done for two reasons. The Indian, even the weU-educated Indian, is only too often ignorant of his own treasures They he hidden in a mass of puerile and sometimes repulsive rubbish, while the practice of treating everything as equally inspired leads him, as it has led people of other countries, to reckon the jewel and the paste, the false and the true, as of equal worth But the second reason has to do with Western students of Hinduism. Too many of the books written about India have dwelt at length on her philosophies and her religions, on her sectarian rivalries, on her fasts and festivals, and m their eagerness to discuss these things they have failed to consider as they should the life itself which is bemg lived, the opinions and actions common to men and women of good will. India has always been remarkable for the appositeness and worth of her NUi, sMolcas or moral maxims, and we are indebted to writers like Muir and Momer Wilbams for making us acquainted with them. But when the outsider wonders how a people, bound hand and foot, as we reckon, to an unprofitable polytheism, can be so attractive in their daily lives, governed by principles of action which never seemed to influence their gods, he will find the explanation in the &amp;ct that the Hindu has lived a double life. When he returns to his home from the temple of Krishna, the god who played tricks on Indra and sported with the milkmaids, or from bowing before the phallic emblem of Shiva the blessed god of curst attire,’’ the Hindu has no intention, in most cases at least, of following the example of gods who, with the exception of Bama, are possessed of lower moral qualities than his own. In fact, some of his holy books have already warned him of the danger of doing so. Revere the actions of Krishna,” says one of them, but do not give your mind to the domg of them/^ Whatever the gods may do,</p>
+<p>INTKODtJCTION xxtv whatever some of the specially distinguished ns'h%s may have done, the householder knows that such deeds are not for him. He may give you a most illogical and unsatisfactory explanation and say, as he does say m one of their commonest proverbs, SamartM ho dosh nali%n ha% (The powerful can do what they please and it is not reputed sin) But happily with man it is different His moral mstmcts have told him that there is something better than that He may not have risen to the conception of a God who is both righteous and pure Those who care to criticise would probably assert that his pantheism, no less than his polytheism, renders that impossible But (iod fulfils Himself m many ways, and India has heard God speaking to her soul, with the result that there has been expressed for her in livmg parable and legend that wonderful variety of moral teaching which has helped to make her people what they are</p>
+<p><em>Scan pages 11–26 of the <a href="https://archive.org/details/in.ernet.dli.2015.173698">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p22-1">
+<p>believes that his superior position is due to the fact that he is being rewarded for the good deeds and the good life&#160;<a class="footnote-backref" href="#fnref:p22-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="part-one.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PART ONE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PART ONE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,784 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2723515-text/vpalavarna.html">
+<link rel="prev" href="mahakasyapa-and-bhadra.html">
+<link rel="next" href="krisa-cautami.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. VPALAVARNA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-vpalavarna" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. VPALAVARNA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tibetan Tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tibetan-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+TIBETAN TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king-mandhatar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KING MANDHATAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kusajataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KUSAJATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adarshimukha.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ADARSHIMUKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-clever-thief.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CLEVER THIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sudhana-avadana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SUDHANA AVADANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-jivaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PRINCE JIVAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaushadha-and-visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAHAUSHADHA AND VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahakasyapa-and-bhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAKASYAPA AND BHADRA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. VPALAVARNA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="vpalavarna.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. VPALAVARNA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-vpalavarna" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 VPALAVARNA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="krisa-cautami.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KRISA CAUTAMI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="svsroni.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SVSRONI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="over-reached-actor.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. OVER REACHED ACTOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dumb-cripple.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE DUMB CRIPPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rsiyasringa.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. RSIYASRINGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VISVANTARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-punishment-of-jivarice.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE PUNISHMENT OF JIVARICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magician-s-pvpil.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE MAGICIAN'S PVPIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-five-lovers.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE FIVE LOVERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="virtuous-animals.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. VIRTUOUS ANIMALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hen-the-mouse-and-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE HEN, THE MOUSE, AND THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oxen-as-witnesses.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. OXEN AS WITNESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stubborn-and-the-willing-oxen.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE STUBBORN AND THE WILLING OXEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-as-calumniator.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE JACKAL AS CALUMNIATOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-otters-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE TWO OTTERS AND THE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blue-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE BLUE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-guilty-dogs.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE GUILTY DOGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="credulity-punished.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. CREDULITY PUNISHED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-revengeful-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE REVENGEFUL CROW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-united-pheasants.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE UNITED PHEASANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="three-tales-about-artists.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THREE TALES ABOUT ARTISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-vpalavarna" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 VPALAVARNA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-vpalavarna">Chapter 10: VPALAVARNA<a class="headerlink" href="#chapter-10-vpalavarna" title="Permanent link">&para;</a></h1>
+<h2 id="101-vpalavarna">10.1 VPALAVARNA<a class="headerlink" href="#101-vpalavarna" title="Permanent link">&para;</a></h2>
+<p>When the mother came forth from the chamber, the maid told her that Utpalavarna had ordered her to be called.</p>
+<p>When the maid got back, she found that her mistress liad given birth to a daughter, and she was asked what had detained her.</p>
+<p>Tlio maid replied, “ May your mother and your husband remain w e ll! ”</p>
+<p>Being asked what she meant by that, the maid related what had taken place.</p>
+<p>Utpalavarna imagined that the maid calum­ niated her hiisbaiid and her mother; but the maid said that, as she was not believed, she would make the matter majiifest to h er; so when the mother and her son-in-law were alone together, the maid called in Utpalavarna. When Utpalavarna saw those two together she thought, “ Has this wretched woman .seen no other man in Taksha^ila, that she keeps company with her son-in-law ?</p>
+<p>And has this wretched man seen no other woman in Taksha^ila, that he keeps company with his mother-in-law ? ”</p>
+<p>Full of wrath, she cried aloud to her husband, “ Wretched man, henceforth do what you please with her! ”</p>
+<p>With these words she flung her new-born daughter to her husband. The babe glanced off from the father’s body and fell on the threshold, whereby its head was Avouuded.</p>
+<p>But Utpalavarna veiled herself and left the house.</p>
+<p>Seeing a caravan starting for Mathura, she joined it. The caravan-leader, becoming ardently enamoured of her on account of her beauty, asked her to whom she be­ longed.</p>
+<p>She replied that she btdoiiged to him who gave her food and clothing.</p>
+<p>So he took her to wife, and when they at length came to Mathura, he left her there.</p>
+<p>When he had sold his goods, and had returned to Takshalilil with the inouey, the other merchants ex­ changed hospitable invitations and entertained one another.</p>
+<p>As the caravan-leader offered no such , enter­ tainment, the merchants asked him why he did not do</p>
+<p>He replied, “ Ye who have your housewives with you are indeed able to entertain, but as I have no one ■vvho could undertake the trouble for me, I do not ku'Kp' how I can entertain.”</p>
+<p>The merchants were of opinion that, under these circumstances, he ought to look out for a damsel.</p>
+<p>He replied, “ If I can find a daiusel like my wile, I will marry her.”</p>
+<p>They begged him to describe his wife’s appearance.</p>
+<p>He did so, and they perceived that he had a jewel of a wife, but they said that they would bestir themselves to discover one like her.</p>
+<p>Terceiving that Utpalavan.ia’s own daughter answered to that description, they asked for the maide.n s hand on behalf of the caravan-loader.</p>
+<p>Her relatives said, “ Honoui'ed sirs, we are ready to give her j but in case he discovered anything to find fault with in her after you have received her froru us, he might send her back and go away.”</p>
+<p>The merchants gave an assurance that this would not be tire case, and then the ^ 1 was made over to them, and the caravan-leader married her.</p>
+<p>Having disposed of his goods, he set off with the proceeds for Mathura.</p>
+<p>Coming to a certain rock not far from the city, he left his goods there, together with the girl, saying that he was obliged to go for a short time to Mathura.</p>
+<p>There Utpalavania greeted him and asked after Ins welfare.</p>
+<p>He began to complain that he had been robbed was delighted that he himself had arrived in safety, and said that the god of wealth would assist him later</p>
+<p>After some time he said, “ 0 fair one, I must go to look for the goods of which I have been robbed.”</p>
+<p>She gave ber con.^ent</p>
+<p>Scarcely had he gone when one of the friends of his youth arrived and asked Utpalavarna where he had gone.</p>
+<p>She told him that he had gone to look for the goods which liad been stolen from him. Thereupon ho informed her that her husband had never completed a journey with such freedom from loss as on this occasion, and that he had deceived her.</p>
+<p>Moreover, he related to her how her husband had brought with him ^ isf^ ^ akshafiilfl a Gandliara ^ woman whose feet she was not worthy to wash.</p>
+<p>When the friend had affirmed the tmtli of his assertions she remained sitting in silence.</p>
+<p>When the caravan-leader came back she passed over the slight and asked him if he had recovered his goods. He replied that he had.</p>
+<p>Then she said, “ 0 master, you have deceive&lt;l me.</p>
+<p>Your goods have not boon stolen. I have heard that you have brought with jmu a Gandhiira woman from Taksha^Uii.</p>
+<p>Bring her here.</p>
+<p>For soon come to an end the means of him who resides in two places.”</p>
+<p>“ 0 lair one,” he replied, “ that is true, indeed; but have not you heard chat in the house of a man wiio has two wives the soup is often cold, and therefore, cannot be relished, and that in that house ai-o found strife, discord, and bickeruig ? ”</p>
+<p>“ 0 master,” she said, “ pay no heed to that.</p>
+<p>It shall not be so.</p>
+<p>Only bring her here.</p>
+<p>If she is like a younger sister, 1 will look on her as a sister.</p>
+<p>If she is like a daughter, as a daughter will I regard her.</p>
+<p>The caravan-leader complied with her request and fetched the girl, and on her appearance Utpalavarna conceived affection for her.</p>
+<p>One day, when sh.' was dressing the girl’s hair, she perceived a scar on her head, and asked her what had caused it.</p>
+<p>“ I know nothing about it,” replied tlic girl, " except that my grandmother has told me that my mother once tossed me to my father in a fit of passion, and I fell upon the threshold, and that was how the scar was pro­ duced.”</p>
+<p>" What is your grandmother’s name ? ”</p>
+<p>“ So and so.”</p>
+<p>" And your mother’s ? ”<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">1</a></sup><sup id="fnref:p269-2"><a class="footnote-ref" href="#fn:p269-2">2</a></sup></p>
+<p>Then ULpalavarna thought, “ As there I was moth^ and joint-wife, and here my daxighter is joint-wife, I must anyhow depart.”</p>
+<p>siie veiled her head and went away from the house.</p>
+<p>Seeing that a caravan was starting for Vai^ali she attached herself to it, entered into intimate relations with the niercliants, and arrived at A ai^ali together with them.</p>
+<p>When the courtesans residing in Vai^fill asked why the merchants from ilathura had nothing to do with them, one of theh number said, ” Is it not because they have brought with them a Oandhara woman of such beauty that we are not worthy to wash her feet ? ” Then they all assembled and Itetook themselves to Utpalavama and invited her, as her vocation was the same as tbeii‘3, to enter among them.</p>
+<p>Ut[«ilavarna laid aside her head-dress and straightway went unto them.</p>
+<p>As they sat one day at the drinking-board they discoursed about the various inerchuut.-» whom they had relieved of divers sums.</p>
+<p>Xow there lived in Vai^all a young grocer named Auishtaprapta, whom none of them had as yet been able to allure.</p>
+<p>They said, “ 'Who­ ever amongst us succeeds in alluring the young grocer, her will we style a capable woman.”</p>
+<p>Uipalavarnii a.sked whether in case she succeeded in alluring him, they would recognise her as their mistress.</p>
+<p>They replied that they would; iu return for which she promised that if she failed she would pay sixty Karshapanas,</p>
+<p>Having hired an aiiartment near the grocer’s dwfelling, she gave her maid instructions to buy perfumes from him (;very day.</p>
+<p>In case he asked her for whotn site bought them, she was to reply that a young man of good family ],ad come to Utpalivarnri''- house, and that it wa.s for him that they were intendeil.</p>
+<p>The maid acted iu accordiance with these instcuctions.</p>
+<p>After a time, Utpalavan.ia told lier maid t&lt;» procure from the same young man, bitter, acid, and tart drugs.</p>
+<p>If he asked for whom they were ^^5jLiJi^nfled, she was to say that the young man of good family was ill. and that she had lx)uglit the drugs for him. If he asked whose money it was that was paid, she was to say that Utpalavarna paid it.</p>
+<p>The maid did as she ordered.</p>
+<p>When the grocer saw that Utpalavarna, was providing for the invalid out of her own mean.s, he con­ ceived a liking for her, and told her maid to let her know that he wished to pay her a visit.</p>
+<p>She executed the commis.sion, but Utpalavarna told her to say to him that the young man of good family was not yet cured.</p>
+<p>As the grocer repeatedly inquired on W'hat day he might come, Utpalavarna perceived that he hail conceived a strong passion for her, and she resolved to cajrry out an elaborate piece of deceit.</p>
+<p>She made a man’s figure of grass, and had it taken to the cemetery and there burnt. Then she went, wailing and with dirhevelled locks, close by the shop of that grocer, where he was able to see her. According to the words of Bhagavant, women enchain men in eight ways; by dancing, singing, playing, laughing, weeping, and by their appearance, their touch, and their questions.</p>
+<p>Excited by strong passion, the grocer said to the maid, “ 0 maiden, now will I go.”</p>
+<p>The maid asked her mistress, who replied, “ (lo, maiden, and say to him, ‘ The young man of good family died to-day, and the motirning is not yet over.</p>
+<p>How then can you pay me a vi.sit ? ” ’</p>
+<p>When the maid had executed her commission, the young man’s longing to see Utpalavarna increased.</p>
+<p>Then she sent to tell him he was not to visit her in her house. But she made an appointment with him at a spot in the park.</p>
+<p>The grocer went to the park, taking with him quantities of food, drink, i-airaent, and garlands.</p>
+<p>After he had eaten ami drunk for a while with Utpalavarna, and was no longer master of his senses, being overcome by the power of wine, she determined that she would let him be seen by the public.</p>
+<p>So she set a wreath on head, threw liar arms round his neck, and convoycCJ-l^ home.</p>
+<p>When tJie courtesans saw this, they wore astonished and said,</p>
+<p>“ Tliis</p>
+<p>Gaudiiara woman has splendidly bei^uUed the young grocer,” and they named her their mistress.</p>
+<p>After having for some time led a life of pleasure in the company of the other courtesans, she became in the family way.</p>
+<p>blow there were two gate-keepers at Vai^iili, one for the east gate, the other for the west gate. they were on very friendly terms with each other, and they wished this state of tilings to be continued as much as possible, even after their death, they agreed that their children should bo united in marriage.</p>
+<p>'When at the end of nine months Utpalavarna had given birth to a son, she reflected that women who hud young children were avoided by men.</p>
+<p>So she said to her maid, “ Go, maiden, take this child and a lamp, and deposit them both at a certain spot hj' the roadside, and then wait till some one takes up the child.”</p>
+<p>The maid took the child, and laid it down at a spot near the abode of the eastern warder.</p>
+<p>Then she placed the lamp beside tlu; child, and remained on the watch.</p>
+<p>When the eastern warder saw the lamp, he sus|&gt;ectod what had Uaken place, and betook himself to the spot.</p>
+<p>Seeing the child, he took it up in liis arms, and carried it to his wife, saying, ‘‘ Good wife, there is a son for you."</p>
+<p>Thereat she was greatly pleased. When the morning came, and found sounds of rejoicing still continuing, the neighbours asked one another why there was such rejoicing in the ciistern warder’s house. Some said that a child had been born therein, others asked where the child could have come from, seeing that his wife had certainly not been in the family way.</p>
+<p>When the w estern warder Iseard of it, he reflected that, it a daughter should he born to him, the eastern warder’s sou would become his daughter’s husband; so ho sent a present of raiment and ornaments.</p>
+<p>As for the boy, he "^nirove apace, and M’heii he was grown up he entered an association.</p>
+<p>Some time after the hirtlj of her son, Ltpalavarna again became in the family way, and at the end of nine months bore a daughter, with whom she dealt just as she ]ad done with the boy.</p>
+<p>Her maid abandoned the child by the roadside near the western warder’s house, and he look it to liis wife, who received it joyfully.</p>
+<p>And the eastern warder, seeing in the girl the future wife of his son, sent her raiment and ornaments.<sup id="fnref:p273-1"><a class="footnote-ref" href="#fn:p273-1">3</a></sup> xJsj^.wjJ/ being assured to him, was no longer alarmed, and made Ufcpalavarna his wdfe.</p>
+<p>His father afterwards said to the western warder, •' 0 friend, give your daughter to my son as his wife.”</p>
+<p>The other replied, “ What does your son want with another wife, seeing that lie is already mairied.”</p>
+<p>The eastern warder answered, “ Inasmuch as we have already agreed thereto, give your daughter to him.</p>
+<p>As T have sufficient means, I will set the house of my son’s wife on an excellent footing.”</p>
+<p>So the w'estern warder, in accordance with the agreement, gave his daughter to the eastern warder’s son as his wife.</p>
+<p>About that time Ayushmant Maudgalyayana ^ came to the eastern warder’s house. And when he saw the warder’s daughter-in-law, he cried, “ 0 daughter, your fellow-wife is your mother.</p>
+<p>Your husband is your brother.</p>
+<p>But he not over troubled, and entertain no thoughts about hell.”</p>
+<p>When TJdpalavarna had lived some time with her husband, there was born unto her a son.</p>
+<p>The daughter [of the western warder] used to set the babe in sport, before the door of the house.</p>
+<p>There came along the road a Biahman who, after looking at her, asked her in verse, how the boy was related to her.</p>
+<p>She answered him, also in verse—</p>
+<p>“ 0 Brahman, he is my brother, the son of my brother, my son [i.e., step-son], and my brother-in-law.</p>
+<p>His father is my father [i.e.,. step-father], my brother, and noM' ray husband.”</p>
+<p>Overhearing this, XJt^ialavarna asked the maidservant what those two were saying.</p>
+<p>The maid replied, “ What<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">4</a></sup><sup id="fnref:p274-2"><a class="footnote-ref" href="#fn:p274-2">5</a></sup></p>
+<p>been mother and fellow-wife, and Jier daughter had been her fellow-wife, and that her son was now lier Imsband, wherefore, she must at any mte depart. she veiled her head, and left the house.</p>
+<p>As a caravan was just setting out for liajagriha, sheattached herself to it, and travelled along with it to liajagriha, where'she lived as before as a courtesan.</p>
+<p>An association of five hundred youths, who were going to a park one day, invited the Gandliara woman to go there with them, on the payment of five hundred karsliapanas.</p>
+<p>There they ate and drank and enjoyed themselves with her.</p>
+<p>Now Ayushmant Maudgalyayana knew that the time for Utpalavarna to be converted was at hand, and he wandered up and down at a little distance from those young men.</p>
+<p>Then said the young men, “ This worthy Maudgalyayana is freed from the bonds of sin, but we are sunk in the slough of passion.”</p>
+<p>“ In Vai^ali,” said Utpalavarna, “ I beguiled the young grocer AnishtapriLpta.”</p>
+<p>“ W ill you beguile this man also ? ” asked the youths.</p>
+<p>She asked how much they would pay her in case she beguiled him.</p>
+<p>They promised her five hundred karshfipanas.</p>
+<p>And in return she bound herself to become the concubine of one of the members of the association if she failed.</p>
+<p>A ll this was agreed to.</p>
+<p>Then Utpalavarna be­ took herself to the spot where Mahamandgalyayana was, and employed all kinds of feminine tricks and artifices. Eut Mahamandgalyayana’s senses remained uiiheguiled. 'I'hen she reflected that a woman’s touch is of the nature of poison, so she determined to embrace him, and thereby to bring him into her power.</p>
+<p>But when she tried to do so, M'ahamaudgalyayana soared aloft with outstretched wings like a flamingo-king.</p>
+<p>And by the words which he spoke was Utpalavarna so affected that she besought him to instruct her in the doctrine.</p>
+<p>He did so, and she recognised the four truths.</p>
+<p>KRIS A GAUTAMI} A RICH householder of Varanasi namrd Gantama, who travelled with goods to Taksha^ild, contracted a friend­ ship there with another householder, and the two men made an agreement that their children should marry each other.</p>
+<p>To Gautama was born a daughter, who received the name of Kritia. Gautami.</p>
+<p>After .she had been taught to read, she had to apply herself to learning such work as women do.</p>
+<p>Now lier f.ither had been in the habit of associating with courtesans, so he ejitmsted hi.s daughter’s instruction to a woman of that class.</p>
+<p>The daughter began to study with her.</p>
+<p>After she had done so for some time she said, “ As 1 have acquired what was to be learnt, I will go away.”</p>
+<p>But the woman objected that she must first complete her studies properly; it was too soon for her to go away yet.</p>
+<p>The girl replied that she had already studied enough, and that she would go away.</p>
+<p>Then the woman took a paint-box and said that she would give herself a broken head if the girl was determined to go away.</p>
+<p>The girl begged her not to do that, and promised to remain.</p>
+<p>Tlien said the woman, ‘‘ .KriM, you believed that yoti had learnt everything, and yet you did not<sup id="fnref:p276-1"><a class="footnote-ref" href="#fn:p276-1">6</a></sup> 1 x ^ 33^ / this.</p>
+<p>Who would give herself a hrokeu head for the sake of a stranger child ?</p>
+<p>You know nothing then.”</p>
+<p>After the girl had tarried with her somewhat longer, she wanted to go away again.</p>
+<p>The .vornan declared that if that happened she would jump into the well.</p>
+<p>The girl besought her not to do that, and promised to stay. The woman said, “ Kri&amp;i, you believed that you had learnt everything, and you did not even know so much as this, that no one jumps into a well for the sake of a strange child.</p>
+<p>As you did not know that, you must stop here.”</p>
+<p>After the girl had stayed there some time longer, she again wanted to go away.</p>
+<p>The woman said that she need not wait long.</p>
+<p>She was going to bring in some milk, she said.</p>
+<p>The girl could drink it and then go away. The woman brought the milk, and in the girl’s presence mixed oil and honey with it.</p>
+<p>Then she drank some of it, and having done so, rendered it loathsome, and told the I girl to drink it.</p>
+<p>The girl refused to do so, whereupon the woman took to crying.</p>
+<p>When the neighbours heard this, they came together and asked her why she was crying.</p>
+<p>When the woman had explained the matter’, the neighbours asked the girl rvhy she would not drink the milk which had been prepared for her.</p>
+<p>The girl replied that she could not swallow what was loathsome.</p>
+<p>Tliereupon the woman smote her breast repeatedly and said, “ Wherefore should I give her what is loathsome to drink?” The neighbours seriously set to work to make the girl drink.</p>
+<p>But when she was going to drink, the woman seized her by the hand, slapped her face with the palm of her hand, and said, “ O Krisa, you believed that you had learnt all that was to be learnt.</p>
+<p>If that had been the case, you would certainly never have let that be given you to drink which you knew w’as loathsome.</p>
+<p>Consequently you know nothing,”</p>
+<p>Having thus spoken, she drove the girl away. After some time a merchant and five hundred traders carao to Madhyade^a with merchandise.</p>
+<p>In the presence of these tradera the merchant constantly spoke against women.</p>
+<p>Those traders had previously consorted with the courtesans of that place.</p>
+<p>Jhit the courtesans now found that they and their leader only scoffed at women, and visited no courtesan’s house. So they held counsel together, saying that whereas the traders who formerly came from Taksha^ila used to have converse with them, they were now entirely devoid of all passion.</p>
+<p>And so no man con­ sorted with the women.</p>
+<p>Some of the courtesans said that they had heard that the merchant,. who knew how to repress passion, blamed women severely, and that the traders, who were devoted to him, had therefore discon- ' filmed all conveme with them.</p>
+<p>One of their number, an &lt;'ld woman, asked, “ If I, by means of ray daughter, effect a change in him, will ye make me your superior ?</p>
+<p>And, in case she did not succeed, she promised to pay a penalty of five hundred kiirshapanas.</p>
+<p>Tliereupon the old woman hired a house in the tieighboiirhood of the traders, and provided it with a great quantity of domestic implements.</p>
+<p>The merchant’s servants used to go there and borrow some of those implements.</p>
+<p>She said to them; “ Who are ye, young men ? ”</p>
+<p>They replied : “ We serve the merchant from Taksha- Sila.”</p>
+<p>She said: “ 0 youths, my son also is,a merchant, and he has travelled into another land with merchandise. As I au})pose that his servants, like yourselves, ore borrowing implements from other people, yo arc at liberty to use all the utensils which are in this house, just a.s if they were your own.’’</p>
+<p>So the servants made daily use of those uten-sils, and when the merchant had asked them whence they obtained them, and they had repeated to him the old woman’s words, a friendly feeling wtis excited within him, and he</p>
+<p><em>Scan pages 267–278 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tibetan_Tales:_Derived_from_Indian_Sources/nid=2723515">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p269-1">
+<p>Utpalavarna.”&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-2">
+<p>Takshalili was " a city ot the Gandhoi-aa, the TafAa of I’toleiny in the raujab,”&#160;<a class="footnote-backref" href="#fnref:p269-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p273-1">
+<p>iie girl throve apace, and wdien she grew up also entered an association. those two are saying is the truth and no lie.”&#160;<a class="footnote-backref" href="#fnref:p273-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>What then, is the truth ?” asked Tltpalavarna,.&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-2">
+<p>Your .son,” replied the maid, “ whom I exposed at the east gate is now your husband.</p>
+<p>Your daughter, whom I exposed at the west gate, is now your fellow-wife.” Thereupon Utpalavarna reflected that formerly she</p>
+<p>j Maudj'alyay.'wiU ■“ was the name of a pupil of Sftkya-muui."&#160;<a class="footnote-backref" href="#fnref:p274-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p276-1">
+<p>Kfthifjruf, *!.,pp. 122-130. Tho</p>
+<p>OftpUin Ilogern from the Barmege principal theme of tWg tal« occurg in</p>
+<p>under the title of “ Btiddhiigoglift's the 25th chapter of the Drutyilun,</p>
+<p>I*ar»ble«" (London, 1S70, pp. 98, l)Ut the Bhikehupl Utpalavarpli j«</p>
+<p>Ac.), and hag alfordml a subject for the heroine of the story.</p>
+<p>Kriia</p>
+<p>coniparisone with ^ertain points in fJautami (Kisaf;”hainl among the</p>
+<p>tSreek tales to Prof. Rohde («t!0</p>
+<p>Zrittc,hrijt /Ur (hit (Jifntiatvdvmcn, Southern Buddhists) has been made known by the work translated by</p>
+<p>1876, Feb., p. 118).— 3.&#160;<a class="footnote-backref" href="#fnref:p276-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="mahakasyapa-and-bhadra.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. MAHAKASYAPA AND BHADRA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. MAHAKASYAPA AND BHADRA
+</div>
+</div>
+</a>
+<a href="krisa-cautami.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. KRISA CAUTAMI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. KRISA CAUTAMI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
