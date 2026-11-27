@@ -1,0 +1,639 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-b2488473x-text/xxviii-the-bidhata-outwitted.html">
+<link rel="prev" href="xxvii-the-king-vikramaditya-and-the-god-sani.html">
+<link rel="next" href="xxix-the-crane-and-the-crow-as-ministers-of-lion.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>28. XXVIII. THE BIDHATA OUTWITTED - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#281-xxviii-the-bidhata-outwitted" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+28. XXVIII. THE BIDHATA OUTWITTED
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian folklore (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-how-darraf-khan-became-a-hindu.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. I. HOW DARRAF KHAN BECAME A HINDU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-hermit-who-failed-in-his-duties.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II. THE HERMIT WHO FAILED IN HIS DUTIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-a-doomed-convict.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. III. A DOOMED CONVICT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-ganddharva-sen-margaya.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IV. “GANDDHARVA SEN MARGAYA?!”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-faith.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. V. FAITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-the-brahman-and-his-idols.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI. THE BRAHMAN, AND HIS IDOLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-the-fishwifes-stone-weight.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VII. THE FISHWIFE’S STONE WEIGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-narads-discomfiture.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VIII. NARAD’S DISCOMFITURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-the-king-vikramaditya-and-the-two-human-skulls.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. IX. THE KING VIKRAMADITYA AND THE TWO HUMAN SKULLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x-what-it-is-to-be-a-nokar.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. X. WHAT IT IS TO BE A NOKAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-the-four-merchants-and-their-cat.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. XI. THE FOUR MERCHANTS, AND THEIR CAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xii-how-a-lover-was-saved.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. XII. HOW A LOVER WAS SAVED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiii-magheya-doms-of-bihar.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XIII. MAGHEYA DOMS OF BIHAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-a-plague-story.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. XIV. A PLAGUE STORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xv-the-kayastha-and-his-parrot-feather.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. XV. THE KAYASTHA AND HIS PARROT FEATHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xvi-there-is-many-a-slip-between-the-cup-and-the-lip.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. XVI. THERE IS MANY A SLIP BETWEEN THE CUP AND THE LIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xvii-how-to-die.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. XVII. HOW TO DIE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xviii-the-dervish-and-his-recipe.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. XVIII. THE DERVISH AND HIS RECIPE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xix-the-wounded-padsha.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. XIX. THE WOUNDED PADSHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xx-the-two-rival-chieftains.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. XX. THE TWO RIVAL CHIEFTAINS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxi-the-pandit-and-the-goldsmith.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. XXI. THE PANDIT AND THE GOLDSMITH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxii-the-signet-ring.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. XXII. THE SIGNET RING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxiii-the-fate.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. XXIII. THE FATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxiv-the-barber-and-the-ghost.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. XXIV. THE BARBER AND THE GHOST
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxv-narayan-outwitted.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. XXV. NARAYAN OUTWITTED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxvi-the-king-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. XXVI. THE KING AND THE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxvii-the-king-vikramaditya-and-the-god-sani.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. XXVII. THE KING VIKRAMADITYA AND THE GOD SANI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+28. XXVIII. THE BIDHATA OUTWITTED
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="xxviii-the-bidhata-outwitted.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+28. XXVIII. THE BIDHATA OUTWITTED
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#281-xxviii-the-bidhata-outwitted" class="md-nav__link">
+<span class="md-ellipsis">
+28.1 XXVIII. THE BIDHATA OUTWITTED
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="xxix-the-crane-and-the-crow-as-ministers-of-lion.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. XXIX. THE CRANE AND THE CROW AS MINISTERS OF LION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxx-the-two-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. XXX. THE TWO FRIENDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxxi-a-king-is-not-the-creature-of-mere-chance.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. XXXI. A KING IS NOT THE CREATURE OF MERE CHANCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#281-xxviii-the-bidhata-outwitted" class="md-nav__link">
+<span class="md-ellipsis">
+28.1 XXVIII. THE BIDHATA OUTWITTED
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-28-xxviii-the-bidhata-outwitted">Chapter 28: XXVIII. THE BIDHATA OUTWITTED<a class="headerlink" href="#chapter-28-xxviii-the-bidhata-outwitted" title="Permanent link">&para;</a></h1>
+<h2 id="281-xxviii-the-bidhata-outwitted">28.1 XXVIII. THE BIDHATA OUTWITTED<a class="headerlink" href="#281-xxviii-the-bidhata-outwitted" title="Permanent link">&para;</a></h2>
+<p>general rejoicing all over the kingdom of Magad, as a boy was born unto king;</p>
+<p>Tamashas making merry went and Nautches, the thoroughfares and public squares almost all</p>
+<p>The old minister alone of the town and its suburbs.</p>
+<p>was anxious did not join in these festivities to know future destiny of the royal babe.</p>
+<p>On the at last, hit upon a plan to effect his purpose.</p>
+<p>the Bidhata would night birth, sixth after come to inscribe the future destiny of the infant minister thought of availing skull, faithful its information opportunity get himself of the</p>
+<p>The expected night approached from Bidhata direct.</p>
+<p>with his legs stretched out on the thre.sand sat in which the queen lay confined, room of the hold and waited the arrival of the Writer of destinies.</p>
+<p>was plunged when world midnight were palace solemn stillness and the people of the</p>
+<p>Bidhata or Bidhata Purusha is a diety of the Hindu mythology, newborn babe and inscribe his duty is to ascertain the destiny of its forehead on the sixth night of the birth. U in hieroglyphics on in white was clothed figure all asleep, fast tall room. seen stealthily approaching the lying-in the door kept by the minister and asked came near him how he dared cross his path, and to move away.</p>
+<p>knowing him</p>
+<p>Bidhata minister</p>
+<p>I can’t, unless and until, replied: "Dev</p>
+<p>! Excuse me, you have promised to tell me what you would write on the boy’s forehead.”</p>
+<p>god impossible,”</p>
+<p>retorted angrily, “clear out, or sit there at your risk.”</p>
+<p>have enjoyed life for sixty long years,”</p>
+<p>mutt-</p>
+<p>“ and now can ered well minister, afford you spare so wish.</p>
+<p>not rest will move an inch.’’</p>
+<p>resolute and desperate, and</p>
+<p>Seeing minister being afraid people should of the palace lest awake Bidhdtd agreed, and was allowed to go few minutes the god came out and told</p>
+<p>After the minister that the birth of the babe being moment, it would lose its parents at the age of evil and the kingdom would change hands and fifteen that the boy would have to live upon hunting stags. So saying, he vanished.</p>
+<p>The minister went away in a melancholy mood.</p>
+<p>He, however, kept the secret to himself and watched the progress of time.</p>
+<p>age</p>
+<p>Just of fifteen prince lost his father and his mother and the kingdom fell into the hands of a rival king, who turned the boy out.</p>
+<p>prince, now was thus thrown orphan, adrift in the wide world alone and helpless. had no means to keep his body and soul together, he repaired and lived upon jungle hunting stags.</p>
+<p>minister who had been watching the prince all along now came his rescue, with plan duly</p>
+<p>He disclosed devised to outwit the Bidhata.</p>
+<p>every thing to the prince that he had heard from Bidhata concerning his destiny but him assured that there was still some chance of reversing the god’s decree, would if he strictly follow his instructions. prince readily consented.</p>
+<p>minister asked him not any more for stags, but into forest to wait for them at outskirts town not losing if he failed and starved for one or two heart,</p>
+<p>With this days.</p>
+<p>instruction promising left, return within a fortnight</p>
+<p>On the next morning the prince went out of the bow town with and arrows and his stood its</p>
+<p>He watched from morn wait frontier for deer.</p>
+<p>game ing till evening, but unfortunately no turned home returned disappointed and had to next starve that night.</p>
+<p>day’s adventure was</p>
+<p>He was soreas unsuccessful and he starved again.</p>
+<p>and disgusted not understand what the old did meant counccllor hard</p>
+<p>However, this ordeal.</p>
+<p>obeyed his orders and on the next day went out hunting as usual.</p>
+<p>day met</p>
+<p>This deer, killed and sold it at the market and lived the amount it fetched.</p>
+<p>day every bagged deer</p>
+<p>Thenceforward during the rest of the fortnight, without going into of the fortnight, the expiry</p>
+<p>After forest. minister returned to see the prince, who told him all about the hardships and privations he had undergone minister now subsequent and of his success.</p>
+<p>hut for stags, but him leave asked not his wait at the door, and he left with a promise to see him again after a fortnight. The prince did as he was bid.</p>
+<p>at the door for three days But turned stag had and prince to starve all this successively was harder but time, time.</p>
+<p>this trial</p>
+<p>At last, on the fourth day a stag patiently bore and if God-sent and he ran up to his door as killed</p>
+<p>Now it and lived on got deer sold its price.</p>
+<p>day door every his for rest fortcame night, after which the minister again see asked the prince this time to shut himself him. up in his hut and wait for stags withindoors, and left with a promise to return after a fortnight usual. The prince carried out the</p>
+<p>But minister’s bidding.</p>
+<p>No stag appeared the trial this time was very hard. for about a week and the prince had to fast all was time and almost the point of death.</p>
+<p>one morning his hut door was forced however, last,</p>
+<p>The prince open and deer rushed big into much bow and shot with handled difficulty his A fortnight passed thus and the prince got stag daily within his hut.</p>
+<p>The Bidhata fell into an awful</p>
+<p>He had now fix. to supply stags daily into the prince’s hut, and he became sorely disgusted with the unpleasant task. One night appeared unto the old minister and said "I have been well paid for my foolishness in reveal-</p>
+<p>How what wrote ing the prince’s forehead. long would you want me supyly stags into</p>
+<p>Spare me hut prince’s the trouble for goodness’ sake.”</p>
+<p>saw very same and minister started figure standing before him whom met some he had ago door deceased years queen’s bowed</p>
+<p>“Dev!</p>
+<p>Your and chamber.</p>
+<p>replied;</p>
+<p>now have mercy on the decree</p>
+<p>Pray, fulfilled. prince and restore him his father’s Gadi.</p>
+<p>you and</p>
+<p>Bidhata relented said:</p>
+<p>“I’ll, and see the usurper of the kingdom with prince and leave the rest to me,” and he disappeared.</p>
+<p>morning minister taking</p>
+<p>Early next went him off to the usurper with prince straight and who forthwith vacated the throne to the prince left for his own kingdom.</p>
+<p>now was installed his father’s prince throne and the faithful councellor got old seat his his new master. once more by the side of</p>
+<p><em>Scan pages 126–130 of the <a href="https://archive.org/details/b2488473x">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="xxvii-the-king-vikramaditya-and-the-god-sani.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 27. XXVII. THE KING VIKRAMADITYA AND THE GOD SANI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+27. XXVII. THE KING VIKRAMADITYA AND THE GOD SANI
+</div>
+</div>
+</a>
+<a href="xxix-the-crane-and-the-crow-as-ministers-of-lion.html" class="md-footer__link md-footer__link--next" aria-label="Next: 29. XXIX. THE CRANE AND THE CROW AS MINISTERS OF LION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+29. XXIX. THE CRANE AND THE CROW AS MINISTERS OF LION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1571 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-cu31924021976661-text/notes.html">
+<link rel="prev" href="pat-and-the-flyer.html">
+<link rel="next" href="notes-to-the-sea-gull.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Notes - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Notes
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian legends (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-legends.html" class="md-nav__link">
+<span class="md-ellipsis">
+Indian Legends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mississippi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Mississippi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-feast-of-the-virgins.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Feast of the Virgins
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="winona.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Winona
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-legend-of-the-falls.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Legend of the Falls
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sea-gull.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Sea-Gull
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-memory-of-pauline.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. To the Memory of Pauline
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beyond.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Beyond
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-old-english-oak.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. An Old English Oak
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="change.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Change
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chickadee.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Chickadee
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fame.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Fame
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="minnetonka.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Minnetonka
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="men.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Men
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="betzko.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Betzko
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="wesselenyi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Wesselenyi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dust-to-dust.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Dust to Dust
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lines-on-the-death-of-captain-coates.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Lines on the Death of Captain Coates
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fido.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Fido
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="heloise.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Heloise
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charity.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Charity
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="byron-and-the-angel.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Byron and the Angel
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="christmas-eve.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Christmas Eve
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="buttercup.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Buttercup
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="columbus.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Columbus
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mother-england.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Mother England
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="one-hundred-years-ago.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. One Hundred Years Ago
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="my-baby-dog.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. My "Baby" Dog
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="under-the-somber-pine.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. Under the Somber Pine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hope.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. Hope
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="my-father-land.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. My Father-Land
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="my-heart-s-on-the-rhine.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. My Heart's on the Rhine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-minstrel.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. The Minstrel
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="o-let-me-dream-the-dreams-of-long-ago.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. O Let Me Dream the Dreams of Long Ago
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="out-of-the-depths.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. Out of the Depths
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="night-thoughts.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. Night Thoughts
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Poetry
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sailor-boy.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. Sailor-Boy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="thanksgiving.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. Thanksgiving
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="spring.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. Spring
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-reign-of-reason.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. The Reign of Reason
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="daniel.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Daniel
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pioneer.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. The Pioneer
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mauley.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. Mauley
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-mollie.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. To Mollie
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-sylvia.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. To Sylvia
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="twenty-years-ago.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. Twenty Years Ago
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="love-will-find.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. Love Will Find
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="war-poems.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. War Poems
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="do-they-think-of-us.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. Do They Think of Us?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-reading-president-lincoln-s-letter.html" class="md-nav__link">
+<span class="md-ellipsis">
+50. On Reading President Lincoln's Letter
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="new-years-addressjanuary-1866.html" class="md-nav__link">
+<span class="md-ellipsis">
+51. New-Years Address—January 1866
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="humorous-poems.html" class="md-nav__link">
+<span class="md-ellipsis">
+52. Humorous Poems
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-devil-and-the-monk.html" class="md-nav__link">
+<span class="md-ellipsis">
+53. The Devil and the Monk
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-draft.html" class="md-nav__link">
+<span class="md-ellipsis">
+54. The Draft
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tariff-on-tin.html" class="md-nav__link">
+<span class="md-ellipsis">
+55. The Tariff on Tin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-donnybrook-fair.html" class="md-nav__link">
+<span class="md-ellipsis">
+56. The Donnybrook Fair
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="war-with-japan.html" class="md-nav__link">
+<span class="md-ellipsis">
+57. War with Japan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="irrigation.html" class="md-nav__link">
+<span class="md-ellipsis">
+58. Irrigation
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-we-licked-the-pi-utes.html" class="md-nav__link">
+<span class="md-ellipsis">
+59. How We Licked the Pi-Utes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pat-and-the-flyer.html" class="md-nav__link">
+<span class="md-ellipsis">
+60. Pat and the Flyer
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Notes
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-to-the-sea-gull.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes to the Sea-Gull
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="errata.html" class="md-nav__link">
+<span class="md-ellipsis">
+Errata
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes">Notes<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h1>
+<h2 id="notes_1">Notes<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h2>
+<p>1 Called in the Dakota tongue " Hok-s6e-win-nd-pee Wo-hdn-pee"— The Feast (and Dance) of The Virgins. 2 One of the favorite and most exciting games of the Dakotas</p>
+<p>A smooth place on the prairie, or in winter, on a frozen ball-playing.</p>
+<p>Each player has a sort of bat, called " Tdis chosen. lake or river, kie-cha-psi-cha," about thirty-two inches long, with a hoop at the lower end four or five inches in diameter, interlaced with thongs of</p>
+<p>With these bats they catch deer-skin, forming a of pocket.</p>
+<p>sort and throw the ball.</p>
+<p>Stakes are set as bounds at a considerable dis-</p>
+<p>Two parties are then formed tance from the center on either side.</p>
+<p>The ball (Tdpa) and each chooses a leader or chief.</p>
+<p>is then thrown up half way between the bounds, and the game begins, the contest-</p>
+<p>When one ants contending with their bats for the ball as falls.</p>
+<p>it fairly into the pocket of his bat he swings succeeds in getting it as far as he can toward the bound to which his aloft and throws party is working, taking care to send it if possible where some of his own side</p>
+<p>Thus the ball is thrown and contended will take it up.</p>
+<p>it beyond the bounds till one party succeeds of the in casting for</p>
+<p>A hundred players on a side are sometimes engaged opposite party.</p>
+<p>Betting on the result often runs high. in this exciting game.</p>
+<p>Mocblankets, robes and guns are hung knives, hatchets, pipes, casins,</p>
+<p>Not unfrequently horses are staked on the issue on the prize-pole.</p>
+<p>Old men and mothers are among the and sometimes even women.</p>
+<p>sons, and young wives and praising swift-footed spectators, their their husbands and maidens</p>
+<p>This are there stimulate lovers.</p>
+<p>378</p>
+<p>379 game is not confined to the warriors, but is also a favorite amusement of the Dakota maidens, who generally play for prizes offered by the</p>
+<p>Hist. Minn., pp. 74-5;</p>
+<p>Riggs' Tdkoo chief or warriors.</p>
+<p>(See</p>
+<p>Neill's Wakdn, pp. 44-5, and Mrs. Eastman's Dacotah, p. 55.</p>
+<p>Wah-zei-yah—the 3 Pronounced god the</p>
+<p>North,</p>
+<p>Winter. A fabled spirit who dwells in the frozen North, in a great teepee of</p>
+<p>From his mouth and nostrils he blows the cold blasts ice and snow.</p>
+<p>Wi-cds-ta—the</p>
+<p>He and or god of the of winter.</p>
+<p>I-td-ka-ga spirit South (literally the "South Man") are inveterate enemies, and always on the war-path against each other.</p>
+<p>In winter Wa-zi-ya advances southward and drives I-td-ka-ga Wi-cds-ta before him to the Summer-</p>
+<p>But of the South having renewed in spring the god Islands.</p>
+<p>his in the "Happy Hunting Grounds," youth and strength is able to drive Wa-zi-ya back again to his icy wigwam in the North.</p>
+<p>Some Dakotas say that the numerous granite boulders scattered over the prairies of Minnesota and the Dakotas were hurled in battle by Wa-zi-ya from his home in the North at I-td-ka-ga Wi-cds-ta.</p>
+<p>The Wa-zi-</p>
+<p>" Ka-be-bon-ik-ka"— ya of the Dakotas is substantially the same as the "Winter-maker" of the Ojibways. 4 Mendota— (meeting of the waters) at the confluence of the Misis Mdd-id—</p>
+<p>The true Dakota word sissippi and Minnesota rivers. applied to the mouth of a river flowing into another, also to the out-let of a lake.</p>
+<p>literally—a 5 Pronounced</p>
+<p>Wee-wdh-stay;</p>
+<p>beautiful virgin woman. 6 Cetdn-wa-kd-wa-mdni—"He who shoots pigeon-hawks walking" —was the full Dakota name of the grandfather of the celebrated</p>
+<p>{Ta-d-ya-ie-dii-ta—His Red People) who led his war- "Little Crow"</p>
+<p>The Chipperiors in the terrible outbreak in Minnesota in 1862-3.</p>
+<p>raven—from</p>
+<p>Kd-kd-ge—crow ways grandfather his the called and hence the French traders and courriers war-badge, a crow-skin; du bois called him "Petit Corbeau"—Little Crow.</p>
+<p>This sobriquet, his son, Wakinyan Tdnkaof which he was proud, descended to and from Big Thunder Big Thunder, who succeeded him as chief; 380 to his son Ta-d-ya-te-dii-ta, who became chief on the death of Wakin-</p>
+<p>These several "Little Crows" were successively Chiefs yan Tdnka. of the Light-foot, or Kapdza band of Dakotas.</p>
+<p>Kapdza, the principal village of this band, was originally located on the east bank of</p>
+<p>Col. Minn. Hist. the Mississippi near the site of the city of St. Paul.</p>
+<p>in later years moved to the west bank.</p>
+<p>It was Soc,</p>
+<p>1864, The gi-andfather whom call Wakdwa, died the death of</p>
+<p>I, for short, a brave in battle against the Ojibways (commonly called Chippeways) —the</p>
+<p>Wakinyan Tdnka—Big of the Dakotas.</p>
+<p>hereditary enenies Thunder, was killed by the accidental discharge of his own gun.</p>
+<p>They were both buried with their kindred near the "Wakan Teepee," the sacred Cave— (Carver's Cave).</p>
+<p>Ta-d-ya~te-dii-ta, the last of the Little Crows, was killed July 3, 1863, during the outbreak, near Hutchinson, Minnesota, by the Lampsons—father and son, and his bones were duly "done up" for the Historical Society of Minnesota.</p>
+<p>See Heard's Hist. Sioux War, and</p>
+<p>Hist. Minnesota, Third Edition.</p>
+<p>Neill's Little Crow's sixteen-year-old son, Wa-wi-na-pe—(One who appears —^like the spirit of his forefather) was with him at the time he was</p>
+<p>Wa-wi-na-pe was at the same time severely wounded in one killed.</p>
+<p>after much hardship and arm, but escaped, and suffering, was last captured at Mini Wakan (Devil's Lake, in North Dakota).</p>
+<p>From him personally I obtained much information in regard to Little Crow's participation in the " Sioux War," and minutely the speech that Little Crow made to his braves when he finally consented to lead them on</p>
+<p>A literal translation of that speech the war-path against the whites. will be found further on in this note. Wa-wi-na-pe stood by the side of his father when the speech was</p>
+<p>At my request like his father he had a wonderful memory. made; he repeated the speech to me (in Dakota) on three separate occasions, and each time in exactly the same words with the same emphasis. The translation of that speech is as near literal as is possible to make</p>
+<p>I was assisted in making the translation by Rev. Stephen R. Riggs. I knew Ta-d-ya-te-dii-ta, and from his own lips, in 1859-60 obtained much in regard interesting information to the history, traditions,</p>
+<p>(His Red People) Ta-6-ya-te-du-ta called</p>
+<p>Little Crow</p>
+<p>From an ambrolype presented lo the author by the chiej.</p>
+<p>381 of whom he was customs, superstitions and habits of the Dakotas,</p>
+<p>He was a remarkable Indian—a philosthe recognized Head-Chief. opher and a brave and generous man.</p>
+<p>"Untutored savage" that he was, he was a prince among his own people, and the peer in natural ability of the ablest white men in the Northwest in his time.</p>
+<p>He had largely adopted the dress and habits of civilized man, and he urged to abandon his people their savage ways, build houses, cultivate fields and learn to like the white clearly foresaw live people.</p>
+<p>He well the ultimate extinction his people as a distinct race. knew and realized the numbers and power of the whites, then rapidly of the Dakotas, and the taking possession of the hunting-grounds</p>
+<p>He said to me folly of armed opposition on the part of his people.</p>
+<p>"No more Dakotas by and by;</p>
+<p>all white men. once:</p>
+<p>Indians more buffaloes by and by;</p>
+<p>But his braves were all cows, all oxen."</p>
+<p>They smarted under years of wrong and robbery, to which, restless.</p>
+<p>the most stinging often added by the traders indeed, insults were officials among them. and</p>
+<p>If the true, unvarnished history of the cause and inception of the "Sioux Outbreak"</p>
+<p>in Minnesota is ever written and published, it will bring the blush of shame to the cheeks of every honest man who reads</p>
+<p>Little Crow was at his judgment and repeated Against protests, forced into the war on the after the depredations had begun, last, whites by his hot-headed and uncontrollable "young men." Goaded to desperation, a party of Little Crow's young "bucks,"</p>
+<p>1862, began their depredations and spilled white blood in August, chief's camp near the agency, they at Acton.</p>
+<p>Returning their told their fellow braves what they had done.</p>
+<p>The hot-headed young warriors immediately demanded of Little Crow that he put on the</p>
+<p>The chief se- "war-paint" and lead them against the white men. verely rebuked the "young men" who had committed the murders, teepee and blackened of mourning),</p>
+<p>(a sign retired his his face covered his head in sorrow.</p>
+<p>his tent and cut strips with their His braves surrounded it into to depose him from the chiefship unless</p>
+<p>They threatened knives. 382 he immediately put on the "war-paint" and led them against the</p>
+<p>They knew that the Civil War was then whites.</p>
+<p>in progress, that the white men were fighting among themselves, and they declared that now was the time to regain their lost hunting-grounds;</p>
+<p>that now was the time to avenge the thievery and insults of the Agents who had for years systematically cheated them out of the greater for which they had been induced part of their promised annuities, that now was the time to avenge the deto part with their lands;</p>
+<p>of their wives and daughters by the bauchery dissolute hangers-on who, as employees of the Indian Agents and licensed traders, had for years hovered around them like buzzards around the carcasses of slaughtered buffaloes. But Little Crow was unmoved by the appeals and threats of his is said that once for a moment he uncovered his head; warriors. that his face was haggard and great beads of sweat stood out on his</p>
+<p>But at last one his enraged braves, bolder than the forehead. rest, cried out: " Ta-d-ya-te-dH-ta is a coward!" Instantly Little Crow sprang from his teepee, snatched the eagle feathers from the head of his insulter and flung them, on the ground. Then, stretching himself to his full height, his eyes flashing fire, and in a voice tremulous with rage, he exclaimed:</p>
+<p>When " Ta-d-ya-te-dii-ta is not a coward, and he is not a fool!</p>
+<p>When did he leave his braves did he run away from his enemies ?</p>
+<p>When behind him on the war-path and turn back to his teepees? he ran away from your enemies, he walked behind on your trail with his face to the Ojibways and covered your backs as a she-bear covers</p>
+<p>Look her without his warcubs!</p>
+<p>Ta-d-ya-te-dii-ta scalps?</p>
+<p>Behold of your the enemies hanging feathers!</p>
+<p>scalp-locks there</p>
+<p>Do they on his lodge-poles!</p>
+<p>call him a coward?</p>
+<p>Ta-d-ya-te-dii-ta is not a coward, and he</p>
+<p>Braves, you are is not a fool.</p>
+<p>like little children; you know not what you are doing. "You are</p>
+<p>"You are full of the white man's devil-water"</p>
+<p>(rum). like dogs in the Hot Moon when they run mad and snap at their own</p>
+<p>383</p>
+<p>We are only shadows.</p>
+<p>little herds of buffaloes the scattered;</p>
+<p>left</p>
+<p>See!—the great herds that once covered the prairies are no more. white men are like the locusts when they fly so thick that the whole kill one—two—ten;</p>
+<p>You may as many sky is a snow-storm.</p>
+<p>yes, as the leaves in the forest yonder, and their brothers will not miss</p>
+<p>Kill one—two—ten, and ten times ten will come to kill you. them.</p>
+<p>all day long and white men with guns in their Count your fingers hands will come faster than you can count.</p>
+<p>themselves—away fight among</p>
+<p>Do you "Yes;</p>
+<p>they hear off.</p>
+<p>it would take you two moons to the thunder of their big guns? run down to where they are fighting, and all the way your path would be among white soldiers as thick as tamaracks in the swamps of the they fight among themselves, but if you strike at Ojibways.</p>
+<p>Yes; them they will all turn on you and devour you and your women and fall on the trees and little children just as the locusts in their time</p>
+<p>You are</p>
+<p>You cannot see devour all the leaves in one day.</p>
+<p>fools.</p>
+<p>You cannot the face of your your eyes are of smoke.</p>
+<p>chief;</p>
+<p>full</p>
+<p>Braves, you hear his your ears are voice;</p>
+<p>of roaring waters.</p>
+<p>full are little children—you are fools.</p>
+<p>You will die like the rabbits when the hungry wolves hunt them in* the Hard Moon (January).</p>
+<p>Ta-6ya-te-cM-ta is not a coward:</p>
+<p>he will die with you."</p>
+<p>The of a Dakota first-born daughter</p>
+<p>Hdrps-te-ndh.</p>
+<p>called Winona;</p>
+<p>Hdrpen;</p>
+<p>the</p>
+<p>Hdrpstind;</p>
+<p>the the second, third, fourth,'</p>
+<p>The Wdska;</p>
+<p>Chaskd</p>
+<p>Wehdrka.</p>
+<p>son the first-born called fifth, the second, Hdrpam;</p>
+<p>Hapeda;</p>
+<p>the fourth, Chdtun;</p>
+<p>the third, the</p>
+<p>They retain these names till others are given them</p>
+<p>Hdrka. fifth,</p>
+<p>The females often retain on account of some action, peculiarity, etc. their child-names through life. 8 Wak-pah-sdh was the hereditary name of a long and illustrious</p>
+<p>Wabashaw</p>
+<p>The line of Dakota chiefs.</p>
+<p>is a corrupt pronunciation.</p>
+<p>is from Wd-ha-pa, the name is a contraction of Wd-pa-hd-sa, which standard or pole used in the Dakota dances and upon which feathers tied, and not from Wd-pa—leaf, as has been of various colors are the Standard—and</p>
+<p>Therefore Wdpasa means generally supposed. 384 as many not</p>
+<p>"Leaf-Shaker,"</p>
+<p>have</p>
+<p>The the writers principal</p>
+<p>Ke-6-sa,—where village of these hereditary chiefs was</p>
+<p>Ke-Hk-sa,</p>
+<p>Ke-Hk-sa signifies—The village now stands the fair city of Winona.</p>
+<p>so called because this band broke the law or custom of law-breakers of the Dakotas against marrying blood relatives of any degree.</p>
+<p>information from get</p>
+<p>Rev.</p>
+<p>Stephen author this</p>
+<p>Riggs, of the Dakota Grammar and Dictionary,</p>
+<p>" Takoo Wakan,"</p>
+<p>Wapasa etc. grandfather of the last chief of that name, and a contemporary of Cetan-Wa-kd-wa-mdni, was a noted chief, and a friend of the British in the war of the Revolution.</p>
+<p>Neill's Hist. Minn., pp. 225-9. 9 E-hd, E-td—Exclamations of surprise and delight. 10 Mah-gdh—The wild-goose.</p>
+<p>TeS-pee—A lodge or wigwam, often contracted to "tee."</p>
+<p>Mahr-pei-yah-do6-tah—literally. 12 Pronounced</p>
+<p>Cloud</p>
+<p>Red. 13 Pronounced Wdhnmdei—The War Eagle.</p>
+<p>Each feather worn by a warrior represents an enemy slain or captured—-man, woman but the Dakotas, before they became desperate under the or child; cruel warfare of their enemies, usually spared the lives of their capkilled women tives, and never or infants, except in rare instances under the lex talionis.</p>
+<p>Hist. Minn., p.</p>
+<p>Neill's</p>
+<ol>
+<li>14 Mah-td—The polar bear</li>
+</ol>
+<p>The Dakotas say ursus maritimus. that in olden times white bears were often found about Rainy Lake and the Lake of the Woods in winter, and sometimes as far south as the mouth</p>
+<p>They say one was once of the Minnesota.</p>
+<p>killed at White Bear Lake (but a few miles from St. Paul and Minneapolis), and they therefore named the lake Mede Matd—White Bear Lake, literally—Lake White Bear. 15 The Hd-he (Ho-hay)</p>
+<p>are the Assiniboins or "Stone-roasters." Their home was the region of the Assiniboin River in Manitoba. They speak the Dakota tongue, and originally were a band of that nation. Tradition says a Dakota "Helen" was the cause of the separation and a bloody feud that lasted for many years.</p>
+<p>The HdhSs are called "Stone-roasters," because, until recently at least, they used wa-ta-pe kettles and vessels made of birch bark in which they cooked their</p>
+<p>385</p>
+<p>They vessels by stones and boiled water food.</p>
+<p>these heating putting them in the water.</p>
+<p>The wa-ta-pe kettle is made of the fib-</p>
+<p>When rous roots of the white cedar interlaced and tightly woven.</p>
+<p>is soaked it becomes the vessel water-tight.</p>
+<p>[SnelUng's]</p>
+<p>Tales the North-west,</p>
+<p>Mackenzie's</p>
+<p>Travels.</p>
+<p>He is a giant,</p>
+<p>Hey-6-ka is one of the principal Dakota deities. but can change himself into a buffalo, a bear, a fish or a bird. is called the Anti-natural God or Spirit.</p>
+<p>In summer he shivers with he cries when he laughs and he cold, in winter he suffers from heat; laughs when he cries, is the reverse of nature in all things.</p>
+<p>etc. Heydka is universally feared and reverenced by the Dakotas, but so severe is the ordeal that the Heydka Wacipee (the dance to Heydka) is now rarely celebrated.</p>
+<p>is said that the "Medicine-men" use a secret preparation which enables them to handle fire and dip their hands in boiling water without injury and thereby gain great eclat</p>
+<p>The chiefs and the leading warriors usually from the uninitiated.</p>
+<p>of "Medicine-men"</p>
+<p>or "Sons</p>
+<p>Unktebelong to the secret order hee"—the Spirit of the Waters.</p>
+<p>Han-ye-tu-wee—literally.</p>
+<p>the moon 17 The Dakota name for is the twin brother of An-pe-tu-wee—the Day Sun, Night-Sun. See note 70. 18 The Dakotas believe that the stars are the spirits of their departed friends.</p>
+<p>Tee—Contracted or wigwam, and means from lodge teepee, the same. 20 For all their sacred feasts the Dakotas kindle a new fire called is done with flint and steel, or by rubbing "The Virgin Fire."</p>
+<p>This together pieces of wood</p>
+<p>It must be done till friction produces fire. by a virgin, nor must any woman, except a virgin, ever touch the is "Wakdn"—</p>
+<p>White cedar "sacred armor"</p>
+<p>of a Dakota warrior.</p>
+<p>Riggs' Tahkoo Wakdn, p. 84.</p>
+<p>See note 50. sacred.</p>
+<p>All Northern Indians consider the East a mysterious and sacred</p>
+<p>The Dakota name for the East is Weeland whence comes the sun.</p>
+<p>Waub-6-nongyo-hei-yan-pa—the</p>
+<p>The</p>
+<p>Ojibways sunrise.</p>
+<p>call 386 the white land or land of light, and they have many myths, legends and traditions relating thereto.</p>
+<p>Barbarous peoples of all times have regarded the East with superstitious reverence simply because the sun rises in that quarter. 22 See Mrs.</p>
+<p>Eastman's Dacotdh,</p>
+<p>225-8, describing the feast to Heydka. 23 This stone from which the Dakotas have made their pipes for is esteemed wakdn—sacred.</p>
+<p>They it I-ydn-ska, probably ages, call from iya, to speak, and ska, white, truthful, peaceful,—hence, peace-pipe, herald of peace, pledge of truth, etc.</p>
+<p>In the cabinet at Albany, is a very ancient pipe of this material which the Iro- N. Y., there quois obtained from the Dakotas.</p>
+<p>Charlevoix speaks of this pipe-</p>
+<p>History of New France.</p>
+<p>LeSueur refers to the Yankstone in his the Dakotas at the Red-Stone Quarry. tons as the village of</p>
+<p>See: Neill's Hist. Minn., p. 514. 24 "Ho" is an exclamation of approval—yea, yes, bravo.</p>
+<p>is the honorable way of taking a wife among the Da- 25 Buying</p>
+<p>The proposed husband usually gives a horse or its value in kotas. other articles to the father or natural guardian of the woman selected —sometimes against her will.</p>
+<p>See note 75. 26 The Dakotas believe that the Aurora Borealis is an evil omen and the threatening of an evil spirit (perhaps Waziya, the Wintergod—some say a witch, or a very ugly old woman). When the lights&gt; appear danger threatens, and the warriors shoot at, and often slay,, the evil spirit, but it rises from the dead again. 27 Se-sd-kah—the Robin. 28 The spirit of Anpetu-sdpa that haunts the Falls of St. Anthony with her dead babe</p>
+<p>See the Legend in her arms.</p>
+<p>in Neill's</p>
+<p>Hist.. Minn., or my Legend of the</p>
+<p>Falls. 29 Mee codnk-shee—my daughter.</p>
+<p>30 The Dakotas call the meteor, "Wak&amp;n-denda" (sacred fire) and Wak&amp;n-wdhlpa (sacred gift).</p>
+<p>Meteors are messages from the Land of Spirits warning of impending danger.</p>
+<p>is a curious fact that the "sacred stone" of the Mohammedans, in the Kaaba at Mecca,</p>
+<p>3S7 a meteoric stone, and obtains its sacred character from the fact that it fell from the sky.</p>
+<p>Kah-nd-te-dahn,—the little, mysterious dweller in the woods.</p>
+<p>Mrs. Eastman's Daco- This spirit lives in the forest, in hollow trees.</p>
+<p>"The Dakota god of the woods—an unknown tah, Pre. Rem. xxxi. animal said to resemble a man, which the Dakotas worship perhaps,</p>
+<p>Tit—Canotidan. the monkey."</p>
+<p>Rtggs' Dakota Die. 32 The Dakotas believe that thutider is produced by the flapping call Wakinyan—the of an immense bird which they of the wings</p>
+<p>Near the source of the Minnesota River Thunder-bird.</p>
+<p>is a place called "Thunder-Tracks" where the foot-prints of a "Thunder-bird"</p>
+<p>rocks</p>
+<p>Mrs.</p>
+<p>Eastman's are seen the twenty-five miles apart.</p>
+<p>There are many Thunder-birds.</p>
+<p>The father of all Dacotah,</p>
+<p>Tanka"—or</p>
+<p>"Wakinyan</p>
+<p>"Big Thunder," the</p>
+<p>Thunder-birds has his teepee on a lofty mountain in the far West.</p>
+<p>His teepee has four openings, at each of which is a sentinel;</p>
+<p>at the east, a butterfly;</p>
+<p>at the south, a red deer; the west, a bear;</p>
+<p>at the north, a caribou. He has a bitter enmity against</p>
+<p>Unktehee (god of waters) and often trees, rocks, and shoots his fiery arrows at him, and hits the earth, wild-rice, the bow and arrow,</p>
+<p>Wakinyan created sometimes men.</p>
+<p>is a great war-spirit, and Wanmthe tomahawk and the spear.</p>
+<p>A Thunder-bird</p>
+<p>(say the Dais his messenger. die (the war-eagle)</p>
+<p>killed near Kapdza by the son of Cetan-Wakawakotas) was once of "Wakinyan Tanka"— mdni and he thereupon took the name "Big Thunder." 33 Pronounced Tah-tdhn-kah—Bison or Buffalo.</p>
+<p>Ehd—Behold! 34 Endh—An exclamation of wonder.</p>
+<p>see there!! 35 The Crees are the Knisteneaux of Alexander Mackenzie.</p>
+<p>See</p>
+<p>Travels (London, his account of them, Mackenzie's p. xci to</p>
+<p>1801), cvii.</p>
+<p>The only names the Dakotas have for Lake 36 Lake</p>
+<p>Superior. Superior are Medi Tdnka or Tanka MedS—Great Lake, and Me-neyd-ta—literally,</p>
+<p>At-the-Water. 37 April—Literally, the moon when the geese lay eggs.</p>
+<p>See note 7 1 3S8 called by the Dakotas Wakdn</p>
+<p>St. Paul was 38 Carver's Cave at Teepee—sacred lodge.</p>
+<p>In the days that are no more they lighted their council-fires in this cave and buried their dead near</p>
+<p>See</p>
+<p>Hist. Minn.,</p>
+<p>Capt. Carver in</p>
+<p>Travels, London, Neill's</p>
+<p>207.</p>
+<p>his et seq., describes this cave as follows:</p>
+<p>"It is a remark- 1778, p.</p>
+<p>The Indians term able cave of an amazing depth.</p>
+<p>it Wakonteebe,</p>
+<p>The entrance into the Dwelling of the Great that</p>
+<p>Spirit. about ten feet wide, the height of it five feet, the arch within is near</p>
+<p>The bottom of it confifteen feet high and about thirty feet broad.</p>
+<p>About twenty feet from the entrance begins sists of fine clear sand. a lake, the water of which is transparent, and extends to an unsearchfor the darkness of the cave prevents all attempts to able distance; acquire a knowledge of</p>
+<p>I threw a small pebble toward the it with my utmost strength.</p>
+<p>I could hear that terior parts it was of so small a size fell into the water, and notwithstanding caused an astonishing and horrible noise that reverberated through</p>
+<p>I found in this cave many Indian hieroall those gloomy regions.</p>
+<p>for time had nearly covered glyphics which appeared very ancient, them with moss so that it was with</p>
+<p>I could trace them.</p>
+<p>difficulty They were cut in a rude manner upon the inside of the walls, which were composed of a stone so extremely soft that it might be easily a stone everywhere to be found near the penetrated with a knife:</p>
+<p>accessible by ascending a</p>
+<p>This cave only narrow, Mississippi.</p>
+<p>At a steep passage that lies near the brink of the river.</p>
+<p>little distance from this dreary cavern is the burying-place of several bands</p>
+<p>Many years ago the roof of the Naudowessie</p>
+<p>(Dakota)</p>
+<p>Indians."</p>
+<p>is now used as a fell in but the cave has been partly restored and beer cellar. 39 Wah-kdhn-dee—The lightning. 40 The Bloody River—the Red River was so-called on account of the numerous Indian battles that have been fought on its banks. The Ojibways say that its waters were colored red by the blood of many warriors slain on its banks in the fierce wars between themselves and the Dakotas.</p>
+<p>389 41 Tah—The</p>
+<p>Moose.</p>
+<p>This root-word all ruminating the for animals:</p>
+<p>Ta-tdka, mountain antelope</p>
+<p>Ta-tdnka, buffalo</p>
+<p>Ta-hinca, the red</p>
+<p>Ta-mddka, the buck-deer deer white</p>
+<p>Ta-hinca-skd, deer (sheep) 42 Hogdhn—Fish.</p>
+<p>Red Hogan, the trout.</p>
+<p>Tipsdnna is a wild prairie-turnip used</p>
+<p>(often called tipsinna), for food by the Dakotas.</p>
+<p>It grows on high, dry land, and increases from year to year.</p>
+<p>It is eaten both cooked and raw. 44 Rio Tajo (or Tagus), a river of Spain and Portugal.</p>
+<p>" Bees of Trebizond—</p>
+<p>Which from the sunniest flowers that glad</p>
+<p>With their pure smile the gardens round.</p>
+<p>Draw venom forth that drives men mad."</p>
+<p>— Thomas Moore. 46 Skee-skah—The Wood-duck. 47 The Crocus.</p>
+<p>I have seen the in Minnesota spangled prairies with these beautiful flowers in various colors before the ground was free from frost.</p>
+<p>The Dakotas call them "frost-flowers." 48 The "Sacred Ring" around the Feast of the Virgins is formed by armed warriors sitting, and none but a virgin must enter this</p>
+<p>The warrior who knows is bound on honor, and by old and ring. sacred custom, to expose and publicly denounce any tarnished maiden who dares to enter this ring, and his word cannot be questioned even by the chief.</p>
+<p>See Mrs. Eastman's Dacotah, p.</p>
+<p>Pride.—This annual shrub, which abounds on many</p>
+<p>Prairie's of the sandy prairies in Minnesota, is sometimes called "tea-plant,"</p>
+<p>if it has any botanic "sage-plant," and "red-root willow."</p>
+<p>I doubt</p>
+<p>Its long plumes of purple and gold are truly the "pride of name. the prairies." 50 The Dakotas consider white cedar "Wakdn"</p>
+<p>They</p>
+<p>(sacred). use sprigs of it at their feasts, and often bum it to destroy the power</p>
+<p>Mrs. Eastman's Dacotah, p. 210. of evil spirits.</p>
+<p>is supposed to be invisible,</p>
+<p>Tdhkoo-skahng-skahng.</p>
+<p>This deity is an avenger and a searcher of hearts. yet everywhere present; 390</p>
+<p>He was the chief spirit of the Dakotas (Neill's Hist. Minn., p. 57). before the missionaries imported "Wakdn-Tdnka''</p>
+<p>(Great Spirit).</p>
+<p>" were-wolves " 52 The Dakotas believe as did our firmly Saxon ancesters, and for similar reasons—the howl of the wolf being often imitated as a decoy or signal by their enemies the Ojibways. 53 Shee-shd-kah—The Robin.</p>
+<p>" Virgin Star," and 54 The Dakotas call the Evening Star the believe it to be the spirit of the virgin wronged at the feast.</p>
+<p>This lake was discovered by DuLuth, and by him</p>
+<p>Mille Lacs. named Lac Buade in honor of Governor Frontenac of Canada, whose it is MdS Wakdnfamily name was Buade.</p>
+<p>The Dakota name for</p>
+<p>Wakpa Wakan is the Dakota name of Spirit Lake;</p>
+<p>(Spirit River)</p>
+<p>As the Dakotas called all spirituous the river that flows out of liquors Wakan, an ignoramus from "Way-down East" dubbed Rum the name</p>
+<p>River and sticks. 56 The Ojibways imitate the hoot of the owl and the howl of the wolf to perfection, and often use these cries as signals to each other in war and the chase. 57 The Dakotas called the Ojibways the "Snakes of the Forest" on account of their lying in ambush for their enemies. 58 Strawberries. 59 See-yo—The prairie-hen—prairie chicken. 60 Mahgdh—The</p>
+<p>Fox-pups.</p>
+<p>could never wild-goose.</p>
+<p>see the propriety of calling the young of foxes kits or kittens.</p>
+<p>The fox belongs to the canis or dog family, and not to the felis or cat family. proper to call the young of dogs and wolves pups, it is equally proper call the young of foxes. to so 61 When a Dakota is sick he thinks the spirit of an enemy or some animal has entered into his body, and the principal business of the</p>
+<p>Wicdsta Wakdn—is "medicine-man"</p>
+<p>out the</p>
+<p>"unclean cast incantations and with charms.</p>
+<p>See</p>
+<p>Minn., spirit,"</p>
+<p>Neill's</p>
+<p>Hist.</p>
+<p>The Jews entertained a similar belief in the days of Jesus pp. 66-8. of Nazareth. 62 Wah-zee-yah's star—The North-star.</p>
+<p>See note 3.</p>
+<p>391 63 The forefathers and</p>
+<p>Dakotas, our like other barbarians, all believe in witches and witchcraft. 64 The Medd is a wild potato;</p>
+<p>it resembles the sweet-potato top and taste.</p>
+<p>It grows in bottom-lands, and is much prized by the Dakotas</p>
+<p>The</p>
+<p>"Dakota food.</p>
+<p>Friend,"</p>
+<p>December, for for</p>
+<ol>
+<li>(Minn. Hist. Col.)</li>
+</ol>
+<p>Wakdn-denda—Sacred 65 The nieteor fire. 66 Me-td-win—My bride. 68 The Via Lactea or Milky Way.</p>
+<p>The Dakotas call it Wandgee Tach-dnku—The pathway of the spirits;</p>
+<p>and believe that over this path the spirits of the dead pass to the Spirit-land.</p>
+<p>See Riggs' Tahkoo Wah-kan, p.</p>
+<p>101.</p>
+<p>There are many</p>
+<p>Oonk-tdy-he.</p>
+<p>UnktShees, children of the Great Unktehee, who created the earth and man, and who formerly dwelt</p>
+<p>The in a vast cavern under the</p>
+<p>St. Anthony.</p>
+<p>Unktehee</p>
+<p>Falls</p>
+<p>From sometimes reveals himself in the form of a huge buffalo-bull. him proceed</p>
+<p>The</p>
+<p>Great</p>
+<p>Unktehee created the invisible influences.</p>
+<p>"Assembling grand conclave the aquatic earth.</p>
+<p>tribes all ordered them to bring up dirt from beneath the waters, and pro-</p>
+<p>The beaver and claimed death to the disobedient.</p>
+<p>otter forfeited</p>
+<p>At last the muskrat went beneath the waters, and, after their lives. a long time, appeared at the surface, nearly exhausted, with some</p>
+<p>From this</p>
+<p>Unktehee fashioned the earth into a large circular dirt.</p>
+<p>The earth being finished he took a deity, one of his own offplain. spring, and, grinding him to powder, sprinkled it upon the earth, and this produced many worms.</p>
+<p>The worms were then collected and</p>
+<p>They matured infants and these were then again.</p>
+<p>into scattered collected and scattered and became full-grown Dakotas.</p>
+<p>The bones the Dakotas are the bones of the mastodon, think,</p>
+<p>UnktShees, and they preserve them with the greatest care in the medicine-bag."</p>
+<p>Unktehees and the Thunder-birds</p>
+<p>The</p>
+<p>Hist. Minn., Neill's</p>
+<p>There are various accounts of the creation are perpetually at war.</p>
+<p>Unktehee, men</p>
+<p>Some say that at the bidding of the Great of man.</p>
+<p>full grown from the caverns of the earth.</p>
+<p>See Riggs'</p>
+<p>Tahsprang 392</p>
+<p>The koo Wahkan, and Mrs.</p>
+<p>Eastman's</p>
+<p>Dacotah.</p>
+<p>Unktihee</p>
+<p>Great and the Great Thunder-bird had a terrible battle in the bowels of the earth to determine which should be the ruler of the world.</p>
+<p>See description in Winona.</p>
+<p>Ahng-pdy-too-wee—The 70 Pronounced</p>
+<p>Sun;</p>
+<p>Daythe literally thus distinguishing him from</p>
+<p>Han-ye-tuwee (Hahng-yay-too- Sun,</p>
+<p>They are twin brotherj-; but Anp6wee) the Night Sun (the moon).</p>
+<p>is the more powerful.</p>
+<p>Han-y6-tuwee receives his power from tuwee</p>
+<p>He watches over the earth while the his brother and obeys him.</p>
+<p>The Dakotas believe the sun is the father of life. sun sleeps.</p>
+<p>Unlike the most of their other gods, he is beneficent and kind;</p>
+<p>yet they worshiped him (in the sun-dance) in the most dreadful manner.</p>
+<p>See</p>
+<p>The moon</p>
+<p>Tdhkoo Wakan,</p>
+<p>81-2, and</p>
+<p>Okeepa. Riggs'</p>
+<p>Catlin's and in the great Sunis worshiped as the representative of the sun; dance, which is usually held in the full of the moon, when the moon</p>
+<p>Anpetuwee issues rises the dancers turn their eyes on her (or him). every morning from the lodge</p>
+<p>Han-ndn-na and</p>
+<p>(the Morning) begins his journey over the sky to his lodge in the land of shadows. Sometimes he walks over on the Bridge</p>
+<p>(or path)</p>
+<p>of the Spirits—</p>
+<p>Ta-chdn-ku,—and sometimes he Wandge sails over the sea of the but somehow, and the Dakotas do not exskies in his shining canoe; plain how, he gets back again to the lodge of Hanndnna in time to take a nap and eat his breakfast before starting anew on his journey. The Dakotas swear by the sun, "As AnpStuwee hears me, this is true !"</p>
+<p>call him Father and pray to him—"Wakdn! They da"—"Sacred</p>
+<p>At6, on-she-md-</p>
+<p>Spirit,—Father, have mercy on me."</p>
+<p>the Sun is the father, so they believe the Earth is the mother, of life.</p>
+<p>Truly there is much philosophy in the Dakota mythology.</p>
+<p>The Algonkins</p>
+<p>" Me-suk-kum-mik-o-kwa"—^the the great-grandmother earth call</p>
+<p>Narrative of John Tanner, p. of all.</p>
+<ol>
+<li>71 The Dakotas reckon their months by moons.</li>
+</ol>
+<p>They name their moons</p>
+<p>They correspond very nearly from natural circumstances. with our months, as follows</p>
+<p>Wee-ti-rhee—The Hard Moon;</p>
+<p>i.e.—the cold moon. January</p>
+<p>393</p>
+<p>Wee-cd-ta-wee—The Coon Moon— (the moon when the February coons come out of their hollow trees)</p>
+<p>Istd-wee-ca-ya-zang-wee—the March sore-eyes moon</p>
+<p>(from snow blindness)</p>
+<p>Magd-oka-da-wee—the moon when the geese lay eggs; April also called Wokdda-wee—egg-moon;</p>
+<p>and sometimes Watd-papee-wee, the canoe-moon, or moon when the streams become free from ice. May W6-zu-pee-wee—the planting moon. June WaziZ-ste-ca-sa-wee—the strawberry moon.</p>
+<p>Wa-siUn-pa-wee—the moon when the geese shed their feathers, July also called Ckang-pd-sapa-wee—Choke-Cherry moon, and sometimes —Mna-rchd-rcha-wee—"The moon the red-blooming lilies,"</p>
+<p>literally, the red-lily moon.</p>
+<p>Wasii-ton-wee—the ripe moon, August i.e., Harvest Moon.</p>
+<p>Psin-na-ki-tu-wee—the</p>
+<p>(When September rice moon.</p>
+<p>the ripe wild rice ripe.) October Wd-zu-pee-wee or Wee-wa-zu-pee—the moon when wild is gathered and laid up for winter. rice</p>
+<p>Ta-kee-yu-hrd-wee—the deer-rutting moon. November</p>
+<p>Ta-he-cha-psung-wee—the moon when deer shed their December horns.</p>
+<p>Oonk-to-mee—is a "bad the form of a monstrous spirit"</p>
+<p>He inhabits fens and marshes and lies in wait for his black spider.</p>
+<p>At night he often lights a torch (evidently the ignis fatuus or prey. Jack-o'lantern) and swings it on the marshes to decoy the unwary into his toils.</p>
+<p>called Toon-kan— 73 The Dakotas have their stone-idol, or god,</p>
+<p>This god dwells in stone or rocks and is, they say, the or Inyan. oldest god of all—he is grandfather of all living things.</p>
+<p>I think, however, that the stone is merely the symbol of the everlasting, all-perinvisible Ta-ku Wa-kan—the essence of all life,—pervading vading,</p>
+<p>Riggs, who</p>
+<p>The nature, animate and inanimate.</p>
+<p>Rev. all forty years was a student</p>
+<p>Dakota customs, superstitions, for</p>
+<p>Tdhkoo Wahkan,</p>
+<p>"The seq.</p>
+<p>religious faith of says, etc., 394 the Dakota is not in his gods as such.</p>
+<p>It is in an intangible, mysterious something of which they are only the embodiment, and that in such measure and degree as may accord with the individual fancy</p>
+<p>Each one will worship some of these divinities, and of the worshiper. neglect or despise others, but the great object of all their worship, chosen medium, whatever</p>
+<p>Ta-koo Wa-kan, which is the is the its</p>
+<p>No one term can express the full meansupernatural and mysterious.</p>
+<p>of the Dakota's Wakan.</p>
+<p>It comprehends all mystery, ing secret</p>
+<p>Awe and reverence are its due, and it is as unpower and divinity.</p>
+<p>All life is Wakan; limited in manifestation as is in idea.</p>
+<p>so also is everything which exhibits power, whether in action, as the winds and drifting clouds;</p>
+<p>or in passive endurance, as the boulder by the</p>
+<p>For even the commonest sticks and stones have a spiritual wayside. essence which must be reverenced as a manifestation of the all-pervading, mysterious power that fills the universe." 74 Wazi-kute—^Wah-ze-koo-tay;</p>
+<p>literally—Pine-shooter,—he that</p>
+<p>When Father Hennepin was at Mille Lacs shoots among the pines.</p>
+<p>was head the band</p>
+<p>1679, Wazi-kutS the chief</p>
+<p>(Itdncan)</p>
+<p>Hennepin writes the name Ouasicoud^, and translates Isantees. —the "Pierced</p>
+<p>234, Minn.</p>
+<p>Hennepin,</p>
+<p>Pine."</p>
+<p>See</p>
+<p>Shea's</p>
+<p>Hist.</p>
+<p>p. 316. Coll., vol. 75 When a Dakota brave wishes to "propose" to a "tawny maid," he visits her teepee at night after she has retired, or rather, laid down</p>
+<p>He lights a splinter of wood and holds in her robe to sleep.</p>
+<p>it to</p>
+<p>If she blows out the light, he her face.</p>
+<p>is accepted;</p>
+<p>if she covers</p>
+<p>The rejection howher head and leaves it burning he is rejected.</p>
+<p>Even is not considered final it has been ever thrice repeated.</p>
+<p>till then the maiden is often bought of her parents or guardian, and forced to become the wife of the rejected suitor.</p>
+<p>If she accepts the still the suitor must buy her of her parents with suitable proposal, gifts. 76 The Dakotas called the Falls of St. Anthony the Ha- Ha—the</p>
+<p>The Mississippi River they called Ha- Ha loud laughing, or roaring. Wd-kpa—River</p>
+<p>The Ojibway name of the for the</p>
+<p>Falls.</p>
+<p>Falls</p>
+<p>395</p>
+<p>Anthony</p>
+<p>Ka-kd-bik-Mng.</p>
+<p>Minnehaha combination</p>
+<p>Mini—water and Ha- Ha, two Dakota words but is not</p>
+<p>Falls; the name by which the Dakotas</p>
+<p>Some designated that cataract.</p>
+<p>I-hd-ha—pronounced E-rhah-rhah they say authorities called</p>
+<p>S. W. Pond, whose long residence as a mis-</p>
+<p>Rev. lightly laughing. sionary among the Dakotas this immediate vicinity makes him an authority that can hardly be questioned, says they called the Falls</p>
+<p>" Mini-i-hrpa-ya-dan ," and of Minnehaha it had no other name</p>
+<p>"It means Dakota.</p>
+<p>Falls and nothing else."</p>
+<p>Letter to the</p>
+<p>Little author. 77 The game of the Plum-stones is one of the favorite games of</p>
+<p>Hennepin was the the Dakotas.</p>
+<p>this game, first to describe in his Description de</p>
+<p>1683, and he it very</p>
+<p>Louisiane, describes</p>
+<p>Paris,</p>
+<p>The Dakotas</p>
+<p>See Shea's translation accurately.</p>
+<p>301.</p>
+<p>call this</p>
+<p>Koo-tay-pe—shooting game</p>
+<p>Kan-soo</p>
+<p>Each plum-stones.</p>
+<p>stone painted black on one side and red on the other;</p>
+<p>on one side they grave certain figures which make the stones Wakan.</p>
+<p>They are placed in a dish and thrown up like dice.</p>
+<p>Indeed, the game is virtually a game</p>
+<p>Hennepin says:</p>
+<p>"There are some so given dice.</p>
+<p>this</p>
+<p>Those who game that they will gamble away even their great coat. conduct the game cry at the top of their voices when they rattle the platter, and they strike their shoulders so hard as to leave them all black with the blows." 78 Wa-tanka—contraction of Wa-kan Tanka—Great</p>
+<p>The</p>
+<p>Spirit.</p>
+<p>Wakan-peta—fire spirit)—till no Wakan Dakotas had</p>
+<p>Tanka white men imported them.</p>
+<p>There being no name for the Supreme Being in the Dakota tongue (except Tdkii Skdn-skdn.—See note 51)</p>
+<p>all their gods and spirits being Wakan—the missionaries named and God in Dakota.-—"Wakan Tanka"—which means Big Spirit, or The Big</p>
+<p>Mysterious. 79 The called Lake</p>
+<p>Dakotas</p>
+<p>Calhoun,</p>
+<p>Minn.</p>
+<p>Minneapolis, Mde-mdd-za—Loon</p>
+<p>Re-ya-ta-mde—the</p>
+<p>They</p>
+<p>Lake.</p>
+<p>called also</p>
+<p>Mdi-Hnma—</p>
+<p>They called Lake Harriet lake back from the river. the other lake—or (perhaps) MdS-uma—Hazel-nut Lake.</p>
+<p>The lake 396 nearest Calhoun on the north—Lake of the Isles—they called Wi-ta</p>
+<p>Lake Minnetonka they called Me-ne-a-tdn-ka— Mde—Island-Lake. Broad Water. 80 The animal called by the French voyageurs the cabri (the kid) is found only on the prairies.</p>
+<p>is of the goat kind, smaller than a deer and so swift that neither horse nor dog can overtake it.</p>
+<p>(Snel-</p>
+<p>" Tales of the</p>
+<p>Northwest,"</p>
+<p>p. 286, note is the gazelle, ling's called by the Dakotas Ta-tdka-dan—little anteor prairie antelope,</p>
+<p>Pish-tah-te-koosh of the Algonkin tribes, "reckoned is the lope. the fleetest animal the country about the prairie</p>
+<p>Assiniboin." Captivity and Adventures of John Tanner, p. 301.</p>
+<p>(literally, men supernatural) 81 The Wicdstdpi Wakdnpi are the</p>
+<p>They call themselves "Medicine-men" or Magicians of the Dakotas. the sons or disciples of</p>
+<p>In their rites, ceremonies, tricks</p>
+<p>TJnktihee. and pretensions they closely resemble the</p>
+<p>Idee and Curetes</p>
+<p>Dactyli, of the ancient Greeks and Romans, the Magi of the Persians and the Druids</p>
+<p>Their pretended intercourse with</p>
+<p>Britain.</p>
+<p>spirits, their of magic and divination, and powers are substantially their rites the same, and point unmistakably to a common origin.</p>
+<p>The Dakota "Medicine-Man" can do the "rope trick"</p>
+<p>of the Hindoo magician teepee used for the Wakan Wacipee—or Sacred</p>
+<p>The to perfection. Dance—is</p>
+<p>Teepee—the Sacred Teepee.</p>
+<p>called the Wakan</p>
+<p>Carvers Cave at St. Paul was also called Wakan Teepee because the Medicine-men or magicians often held their dances and feasts in</p>
+<p>For a full account</p>
+<p>Tahkoo Wahkan, Chapter of the</p>
+<p>Ta-sha-ke—^literally, see Riggs'</p>
+<p>etc., rites,</p>
+<p>"Deer-hoofs"—is a</p>
+<p>The rattle made by hanging the hard segments of deer-hoofs to a wooden rod a foot long about an inch in diameter at the handle end, and tapering to a point</p>
+<p>The clashing of these horny bits makes a sharp, at the other.</p>
+<p>shrill sound something like distant sleighbells.</p>
+<p>In their incantations over the sick they sometimes use the gourd-shell rattle.</p>
+<p>The Chdn-che-ga—is a drum or "Wooden Kettle."</p>
+<p>The hoop of the drum is from a foot to eighteen inches in diameter, and from three</p>
+<p>The skin covering to ten inches deep.</p>
+<p>is stretched over one end, making a drum with one end only.</p>
+<p>The magical drum-sticks are</p>
+<p>397 ornamented with down, and heads of birds or animals are carved on</p>
+<p>This makes them Wakan. them.</p>
+<p>is of two varieties—one made The flute called Cho-tanka (big pith)</p>
+<p>is punched out.</p>
+<p>The second variety of sumac, the pith of which made of the long bone of the wing or thigh of the swan or crane. They first the bubbling chotanka from the tremulous note call the it gives when blown with all the holes stopped.</p>
+<p>Riggs' Tdhkoo Wahkan, p. 476, et seq. E-nS-pee—vapor-bath, is used as a purification preparatory to the</p>
+<p>"A number</p>
+<p>The vapor-bath is taken this way: sacred feasts.</p>
+<p>less, are taken, and their larger size of hoop-poles or of poles, the ends being set in the ground in a flexible tops are bent circle, the over and tied in the center.</p>
+<p>This frame-work is then covered with robes and blankets, a small hole being left on one side for an entrance.</p>
+<p>is built, and round stones about the size of a Before the door a fire</p>
+<p>When hot they are rolled within^ and man's head, are heated- in the door being closed steam is made by pouring water on them.</p>
+<p>The steam-tight dome, within devotee, stripped the this skin, sits</p>
+<p>Somesweating profusely at every pore, until he is nearly suffocated. times a number engage in it together and unite their prayers and</p>
+<p>Tdhkoo Wakan,</p>
+<p>Father Hennepin was subjected songs." to the vapor-bath at Mille Lacs by Chief Aqui-pa-que-tin, over two describing the method, Hennepin hundred years ago.</p>
+<p>After says: "When he had made me sweat thus three times in a week, felt as full and</p>
+<p>Hennepin,</p>
+<p>For a very strong ever."</p>
+<p>Shea's</p>
+<p>228.</p>
+<p>Dakotas, and the Medicine-men accurate account the their</p>
+<p>Hist. Minnesota.</p>
+<p>etc., see Chap.</p>
+<p>Neill's rites,</p>
+<p>0-zu-ha—or Medicine-sack must be made 82 The of the sacred skin of the otter, the coon, the weasel, the squirrel, the loon, a certain</p>
+<p>It must contain four kinds of kind of fish or the skins of serpents.</p>
+<p>(or magic) representing birds, beasts, herbs and trees, viz. medicine The down of the female swan colored red, the roots of certain grasses,</p>
+<p>" From bark from the roots of cedar trees, and hair of the buffalo.</p>
+<p>influence so powerful that no this combination proceeds a Waka.n</p>
+<p>Wonderful indeed must human can unassisted, resist being, 398 be the magic power of these Dakota Druids to lead such a man as the Rev. S. R. Riggs to say of them: "By great shrewdness, untiring industry, and more or less of actual demoniacal possession, they convince great numbers of their fellows, and in the process are convinced their sacred character and</p>
+<p>Tdhkoo Wakdn, themselves office."</p>
+<p>88-9.</p>
+<p>Gdh-ma-na-tek-wahk—the river of many falls—is the Ojibway name of the river commonly called Kaministiguia, near the mouth</p>
+<p>The view on Thunder-Bay of which is situated Fort William. one grandest</p>
+<p>Thunder-Cap, with of the</p>
+<p>America.^ sleeping its</p>
+<p>Ka-be-bon-ikkcu—the stone-giant, looms up into the heavens.</p>
+<p>Here Ojibway's god of storms—flaps his huge wings and makes the Thun-</p>
+<p>From this mountain he sends forth the rain, the snow, the hail, der.</p>
+<p>A vast giant, turned to stone by his the lightning and the tempest.</p>
+<p>The island called by the Ojibways magic, lies asleep at his feet. the Mak-i-nak</p>
+<p>(the turtle) from its tortoise-like shape, lifts its huge</p>
+<p>Some "down-east Yankee" form in the distance.</p>
+<p>"Piecalled island," from its fancied resemblance to a pumpkin pie, and the name, all bad names,</p>
+<p>McKay's Mountain on the mainland, a like sticks. perpendicular rock more than a thousand high, upheaved by feet the throes of some vast volcano, and numerous other bold and pre-cipitous headlands, and rock-built islands, around which roll the sapphire-blue waters of the fathomless bay, present some of the most magnificent views to be found on either continent. 84 The Mission of the Holy Ghost—at La Pointe, on the isle Waugabd-me— (winding view)</p>
+<p>beautiful bay the</p>
+<p>Cha-quam-egon was founded by the Jesuits about the year 1660.</p>
+<p>Father Renfe Menard was probably the</p>
+<p>After he was lost first priest at this point.</p>
+<p>Father Glaude AUouez permanently in the wilderness.</p>
+<p>established</p>
+<p>The famous Father Marquette, who took Althe mission in</p>
+<p>1665.</p>
+<p>1669, writing to his superior, thus describes louez's place, Sept.</p>
+<p>"The Nadouessi are the Iroquois of this country, bethe Dakotas: yond La Pointe, but less faithless, and never attack till attacked.</p>
+<p>Their language is entirely different from the Huron and Algonquin.</p>
+<p>They have many villages but are widely scattered.</p>
+<p>They have very ex-</p>
+<p>399</p>
+<p>They</p>
+<p>They traordinary customs.</p>
+<p>principally use the calumet. do not speak at great feasts, and when a stranger arrives give him as we would a child. to eat of a wooden fork,</p>
+<p>All the lake tribes make war on them, but with small success.</p>
+<p>They have false oats little canoes, and keep their word rice), use (wild</p>
+<p>Neill's strictly." Hist. Minn., p. 111.</p>
+<p>or Manni-bozo—the Good 85 Michdbo the</p>
+<p>Algonkins.</p>
+<p>Spirit In autumn, in the moon of the falling leaf, ere he composes himself to his winter's sleep, he fills his great pipe and takes a god-like smoke. The balmy clouds from his pipe hills and woodland, float over the filling the air with the haze of "Indian Summer."</p>
+<p>Brinton's Myths of the New World, p. 163.</p>
+<p>Kah-thdh-gah—literally, 86 Pronounced and of waves place the</p>
+<p>This was the principal village of the Isantee band of Dakotas foam. two hundred years ago, and was located at the Falls of St. Anthony,</p>
+<p>Ha-ha,—pronounced Rhah-rhah,—the which the Dakotas called the</p>
+<p>The Dakotas believed that the</p>
+<p>Falls were at loud-laughing waters.</p>
+<p>Here dwelt the Great</p>
+<p>Unktehee, the creator the center of the earth. of the earth and man;</p>
+<p>and from this place a path led to the Spirit-</p>
+<p>DuLuth undoubtedly visited Kath^ga in the year land.</p>
+<ol>
+<li>his "Memoir"</li>
+</ol>
+<p>(Archives of the Ministry of the Marine)</p>
+<p>addressed</p>
+<p>"On the 2nd of July,</p>
+<p>1685, he says:</p>
+<p>I had the to Seignelay,</p>
+<p>1679, honor to plant his Majesty's arms in the great village of the Nadouecioux called Izatys, where never had a Frenchman been, etc."</p>
+<p>Izatys is here used not as the name of the village, but as the name of the band—the</p>
+<p>Nadouecioux was a name given the Dakotas</p>
+<p>Isantees. generally by the early French traders and the Ojibways.</p>
+<p>See Shea's Hennepin's Description of Louisiana, pp. 203 and 375.</p>
+<p>The villages</p>
+<p>They were hardly more of the Dakotas were not permanent towns. than camping grounds, occupied at intervals and for longer or shorter the convenience of the hunters;</p>
+<p>yet there were as suited periods,</p>
+<p>St. Anthony,</p>
+<p>Kapoza</p>
+<p>Mille</p>
+<p>Lacs, the</p>
+<p>Falls certain like places, (near St. Paul), Remnica (where the city of Red Wing now stands), and Keuxa (or Keoza) on the site of the city of Winona, so frequently 400 occupied by several of the bands as to be considered their chief vilrespectively. lages</p>
+<p>Neill, usually very accurate and painstaking, has fallen into an error in his prefatory notes to the last edition of his valuable His-</p>
+<p>Speaking of DuLuth, he says: tory of Minnesota. "He appears to have entered Minnesota by way of the Pigeon or St. Louis River, and to have explored where no Frenchman had been, and on July</p>
+<p>1679, was at Kathio" {Kathdga) "perhaps on Red Lake or Lake of the Woods, which was called 'the great village one hundred and twenty the Wadouessioux,'</p>
+<p>leagues from the</p>
+<p>Houetepons who were Songaskicons and the Mille Lac dwellers in region." Now Kathdga (Dr.</p>
+<p>Kathio) was located at the Falls of St.</p>
+<p>Neill's Anthony on the Mississippi as the whole current of Dakota traditions clearly shows and DuLuth's dispatches clearly indicate.</p>
+<p>the Songaskicons and</p>
+<p>Houetepons were not and never were sides,</p>
+<p>Mille Lac region."</p>
+<p>The Songaskicons "dwellers in the</p>
+<p>(Sissetons) were at that time located on the Des Moines river</p>
+<p>{in Iowa), and</p>
+<p>The the Houetabons (Ouadebatons) at and around Big Stone Lake. Isantees occupied the region lying between the mouth of the Minnesota River, Spirit Lake (Mille Lacs) and the head of Lake Superior</p>
+<p>Kathdga—^where the city of Minneapolis with their principal village</p>
+<p>These facts account for the " one hundred and twenty now stands.</p>
+<p>distances were roughly reckoned by the early French leagues" explorers.</p>
+<p>1678, Daniel Greysolon DuLuth, a native of Lyons, September</p>
+<p>"The left Quebec to explore the country of the Dakotas. France, next year (1679) on the 2nd day of July, he caused the king's arms of the Nadouessioux to be planted in the great</p>
+<p>(Dakotas)</p>
+<p>village</p>
+<p>"where no Frenchman had called Kathio"</p>
+<p>{Kathaga)</p>
+<p>ever been, also at the Songaskicons and Houetabons, one hundred and twenty</p>
+<p>On this tour he visited leagues distant from the former. Mille Lacs, which he called Lake Buade, the family name of Fronteof Canada."</p>
+<p>governor</p>
+<p>History of Minnesota, nac,</p>
+<p>Neill's</p>
+<p>122.</p>
+<p>401 is correct, except the name of the village This</p>
+<p>Kathio, which is a misprint or perhaps an error of a copyist.</p>
+<p>It should be</p>
+<p>Kathdga. DuLuth was again at the Falls of St. Anthony in 1680 and returned</p>
+<p>Mississippi, Rum River and to Lake Superior via the</p>
+<p>Lacs,</p>
+<p>Mille according to his own dispatches. Franquelin's "Carte de la Louisiane" printed at Paris A.D.</p>
+<p>1684, from information derived from DuLuth, who visited France in 1682-3, and conferred with the minister of the Colonies and the minister of Marine—shows the inaccuracy, as to points of compass at least, early French this map, Lake Buade</p>
+<p>According the explorers.</p>
+<p>of Lake Superior and Lake Pepin (Mille Lacs)</p>
+<p>lies north-west lies due west of DuLuth was afterward appointed to the command of Fort Fron-</p>
+<p>The tenac, and died there in 1710.</p>
+<p>official dispatch from the Govexplorer, brief and expressive—"Capetaine DuLuth est mort: ernor of Canada to the French Government is, as regards the great il etait un homme honndte." To Daniel Greysolon DuLuth, and not to Father Hennepin, whom he rescued from his captors at Mille Lacs, belongs the credit of the first exploration of Minnesota by white men.</p>
+<p>Hennepin was and Father self-conceited self-convicted liar. Daniel Greysolon DuLuth "was an honest man."</p>
+<p>after leaving La</p>
+<p>Salle, was captured by Father Hennepin, the Dakotas on the Mississippi River, not far from the mouth of the Wisconsin in 1678, and was taken by the Isantees via the Mississippi and St. Croix Rivers to Mille Lacs (Lake Buade—Spirit Lake) where he was the prisoner-guest of chief Akee-pa-kee-tin, until he was released by DuLuth in 1679, and taken down the Rum River and the Mississippi to the Falls of St. Anthony and further south in quest of La Salle.—H. L. G. Kay-dshk is the Ojibway name of the sea-gull. Gitchee—great, lake,—Lake</p>
+<p>Gumee—sea</p>
+<p>Superior;</p>
+<p>also</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0397.jpg" alt="Page 397 of the scan: a picture, a plate or a page with little text." loading="lazy" width="581" height="906">
+<figcaption><strong>Scan page 397.</strong> Page 397 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0398.jpg" alt="Page 398 of the scan: a picture, a plate or a page with little text." loading="lazy" width="581" height="906">
+<figcaption><strong>Scan page 398.</strong> Page 398 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 394–419 of the <a href="https://archive.org/details/cu31924021976661">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="pat-and-the-flyer.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 60. Pat and the Flyer">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+60. Pat and the Flyer
+</div>
+</div>
+</a>
+<a href="notes-to-the-sea-gull.html" class="md-footer__link md-footer__link--next" aria-label="Next: Notes to the Sea-Gull">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Notes to the Sea-Gull
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,635 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-bwb-t5-apq-645-text/the-heros-tasks.html">
+<link rel="prev" href="the-quails-friends.html">
+<link rel="next" href="the-jackals-spell.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>21. THE HERO’S TASKS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#211-the-heros-tasks" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+21. THE HERO’S TASKS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Jataka Tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+ILLUSTRATIONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-crab-and-the-elephant.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE CRAB AND THE ELEPHANT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkeys-and-the-ogre.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE MONKEYS AND THE OGRE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-robbers-and-the-treasure.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE ROBBERS AND THE TREASURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rash-magician.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE RASH MAGICIAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-owl-as-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE OWL AS KING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-peacocks-wooing.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE PEACOCK’S WOOING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-little-gildmaster.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE LITTLE GILDMASTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fowler-and-the-quails.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE FOWLER AND THE QUAILS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-haughty-slave.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE HAUGHTY SLAVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-converted-miser.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE CONVERTED MISER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stupid-monkeys.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE STUPID MONKEYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grateful-animals.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE GRATEFUL ANIMALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grateful-mouse.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE GRATEFUL MOUSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-valiant-dwarf.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE VALIANT DWARF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stolen-ploughshares.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE STOLEN PLOUGHSHARES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-foolhardy-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE FOOLHARDY JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-incomparable-archer.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE INCOMPARABLE ARCHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-woodpecker-the-tortoise-and-the-antelope.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE WOODPECKER, THE TORTOISE AND THE ANTELOPE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flight-of-the-beasts.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE FLIGHT OF THE BEASTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-quails-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE QUAIL’S FRIENDS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+21. THE HERO’S TASKS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-heros-tasks.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+21. THE HERO’S TASKS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211-the-heros-tasks" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 THE HERO’S TASKS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-jackals-spell.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE JACKAL’S SPELL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hares-self-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE HARE’S SELF-SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-kings-life-saved-by-spells.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. A KING’S LIFE SAVED BY SPELLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkeys-heroic-self-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE MONKEY’S HEROIC SELF-SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lost-charm.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE LOST CHARM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hawks-and-their-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE HAWKS AND THEIR FRIENDS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-white-elephant-with-the-six-colored-tusks.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE WHITE ELEPHANT WITH THE SIX-COLORED TUSKS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-elephant-trainers-luck.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE ELEPHANT TRAINER’S LUCK
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211-the-heros-tasks" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 THE HERO’S TASKS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-21-the-heros-tasks">Chapter 21: THE HERO’S TASKS<a class="headerlink" href="#chapter-21-the-heros-tasks" title="Permanent link">&para;</a></h1>
+<h2 id="211-the-heros-tasks">21.1 THE HERO’S TASKS<a class="headerlink" href="#211-the-heros-tasks" title="Permanent link">&para;</a></h2>
+<p>NCE upon a time there reigned at Be- () nares a king named Yasapani, the</p>
+<p>Glorious.</p>
+<p>His chief captain was named Kalaka. The Bodhisatta was his family priest, and had the name of Dhammaddhaja, or the Banner of the Faith.</p>
+<p>King Yasapani was a good king, but Kalaka took bribes for the judging of causes for the people.</p>
+<p>Kalaka was a backbiter also, and cheated the people who came to his court for just judgments.</p>
+<p>‘These things were known to the Bodhisatta, but not to the king.</p>
+<p>Now on a certain day, a man who had just lost his suit through Kalaka’s unfairness, departed from the court, weeping bitterly, and stretching out his arms.</p>
+<p>As he went his way, he met the Bodhisatta, who was coming to pay his service to the king.</p>
+<p>The man, seeing him, fell at his feet, telling him how he had been worsted in his cause. “Although,” he said, “‘such as you, my lord, instruct the king in the things of</p>
+<p>150 this world and the next, the commander-in-chief takes bribes to cheat poor men like myself. There is no justice to be had in the court any longer.”</p>
+<p>The Bodhisatta pittied him. “Come, my good fellow,” he told him, “I will judge your cause for you.”</p>
+<p>And he proceeded to the courthouse, where a great company was gathered together. The Bodhisatta here heard the case all over again, and perceiving that justice lay on the side cf the man who had asked his aid, he gave an opposite judgment from Kalaka’s verdict, and all the spectators applauded.</p>
+<p>The sound of their applauding was so great, that the king himself heard it in his palace, and asked what the commotion meant.</p>
+<p>“My lord king,” said his attendants, “a cause that had been wrongly judged, has been judged aright by the good Bodhisatta; that is why you hear this shout of applause.”</p>
+<p>The king was pleased, and sent for the Bodhisatta.</p>
+<p>“They tell me,” he began, “that you have judged a cause.”</p>
+<p>“Yes, great king, I have judged that which Kalaka did not judge aright.”</p>
+<p>“Be you judge from this day,” said the king; “it will be a joy for my ears, and a prosperity for the world.”</p>
+<p>At first the Bodhisatta was unwilling, but the king begged him: “In mercy to all creatures, sit you in judgment! After he had pleaded thus, the Bodhisatta consented.</p>
+<p>Naturally Kalaka was very angry at what had happened.</p>
+<p>Now that he no longer judged causes, he received no more bribes, which did not please him at all. He therefore began to speak evil, falsely, to the king concerning the Bodhisatta, saying, “O mighty king, the wise Dhammaddhaja covets your kingdom.”</p>
+<p>The king however, refused to believe that this was so, and forbade Kalaka to repeat his accusations.</p>
+<p>“If you do not believe me, sire,” Kalaka returned, “look out of your window when Dham- » maddhaja next comes to sit in judgment.</p>
+<p>You will see that he has got the whole city in his hands.”</p>
+<p>The next time, then, that the Bodhisatta came to give judgment, the king looked out of his palace window, and beheld the great crowd of people that followed into the judgment hall, and stood about outside. “Kalaka is right,” thought</p>
+<p>“There is his retinue.” He became alarmed, and sought counsel of his chief captain, saying, “What shall we do?’</p>
+<p>“My lord, he must be put to death.”</p>
+<p>“How can we put him to death,” asked the king, “without having found him out in some great wickedness?’</p>
+<p>“There is a way,” said other.</p>
+<p>“What way?”</p>
+<p>“Tell him to do what is impossible, and if he cannot, put him to death for that.”</p>
+<p>“But what is impossible for him?”</p>
+<p>The chief captain thought a moment. lord king,” said he, “it takes two years, or twice two, for a garden with good soil to bear fruit, being planted and tended. Send for Dhammaddhaja and tell him, ‘We want a garden to disport ourselves in tomorrow. Make us a garden.’ This he will not be able to do; and we will slay him for that fault.”</p>
+<p>The king sent for the Bodhisatta, and addressed him thus: “Wise sir, we are tired of our old garden; now we crave a new one. We shall wish to walk in it tomorrow.</p>
+<p>Make us . therefore a new garden!</p>
+<p>If you cannot make it, you must die.”</p>
+<p>The Bodhisatta reasoned: “It must be that Kalaka has set the king against me, because he gets no more bribes.” Then, aloud to the king, he added, “If I can, O mighty king, I will see to</p>
+<p>And he went home.</p>
+<p>After a good meal he lay upon his bed thinking. And as he pondered, troubled, Sakka, the king of the gods, appeared to him asking, “Wise sir, what think you on so anxiously?”</p>
+<p>“Who are you?” the Bodhisatta asked, surprised.</p>
+<p>“I am Sakka.”</p>
+<p>“O Sakka, the king bids me make a gardenin a single night—that is what I am thinking upon.”</p>
+<p>“Wise sir, do not trouble: I will make you a garden like the groves of Nandana and Cittalata! In what place shall I make it?”</p>
+<p>“In such and such a place,” the Bodhisatta directed. Sakka made the garden, and returned to the city of the gods.</p>
+<p>The next day the Bodhisatta beheld the garden there, in very truth and sought the king’s presence.</p>
+<p>“O king, the garden is ready.”</p>
+<p>The king came to the place, and beheld a garden, surrounded with a fence of eighteen cubits, vermilion tinted, having many gates.</p>
+<p>There were ponds in the garden, and it was very beautiful with all manner of trees laden with flowers and fruit.</p>
+<p>“The sage has done my bidding,” said the iig to Kalaka.</p>
+<p>“Now what are we going to do?’ \~ “O mighty king,”</p>
+<p>replied the wily chief captain, “is he not dangerous, as I told you? If he can make a garden in one night, can he not also seize upon your kingdom?”</p>
+<p>“Well, but what are we to do?”</p>
+<p>“We will make him perform another impossible thing.”</p>
+<p>“What is that?’ asked the king.</p>
+<p>“We will bid him make a lake possessed of the seven precious jewels.”</p>
+<p>The king agreed, and sent for the Bodhisatta once more.</p>
+<p>“Teacher,” said he, “you have made a park. Make me now a lake to match it, with the seven precious jewels. If you cannot make it, you shall not live.”</p>
+<p>“Very good, great king,” answered the Bodhisatta, “I will make it if I can.”</p>
+<p>Then he appealed once more to Sakka, king of the gods, and Sakka made for him a lake of great splendor, having a hundred landing places, a thousand inlets, and covered over with lotus plants of five different colors, like the lake in Nandana.</p>
+<p>The next day the Bodhisatta beheld this also, and told the king: “See, the lake is made!’ And the king saw it, and asked of Kalaka what was to be done.</p>
+<p>“Bid him, my lord, make a house to suit it,” advised the chief captain.</p>
+<p>“Make a house, Teacher,” said the king to the Bodhisatta, “all of ivory, to suit with the park and the lake: if you do not make it you must die.”</p>
+<p>Then Sakka made the house, likewise, and the Bodhisatta beheld it the next day, and informed the king. When the king had seen it he asked Kalaka again what was to be done; and Kalaka told him to have the Bodhisatta make him a jewel fit to go with the wonderful house.</p>
+<p>The king therefore said to the Bodhisatta, “Wise sir, make a jewel to suit with this ivory house; I will go about looking at it by the light of the jewel. If you cannot make one, you must die.”</p>
+<p>But Sakka made a marvelous jewel for the Bodhisatta, the like of which had never been seen before on earth, and the Bodhisatta gave it to the king.</p>
+<p>This time the king did not ask Kalaka what he should do, for he was sure now that the Bodhisatta was both honest and loyal. He therefore made a sign to his'attendants.</p>
+<p>And in an instant the court, priests, laymen, and all, rose up and cried out upon Kalaka—“Fie, bribe-swallowing thief and scoundrel! You couldn’t get any more bribes from us, so you would try to murder a wise and innocent man by speaking ill of him!”</p>
+<p>They seized the frightened Kalaka, tied him hand and foot, and bundled him out of the palace. Catching up whatever they could get hold of on the way,—-stones and staves—they broke the lying captain’s head, and did him to death. Then dragging him by the heels, they cast him upon a dunghill.</p>
+<p>And. from thenceforward, the king ruled in rightousness, and trusted the Bodhisatta for a loyal servant and true friend.</p>
+<p><em>Scan pages 168–176 of the <a href="https://archive.org/details/bwb_T5-APQ-645">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-quails-friends.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 20. THE QUAIL’S FRIENDS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+20. THE QUAIL’S FRIENDS
+</div>
+</div>
+</a>
+<a href="the-jackals-spell.html" class="md-footer__link md-footer__link--next" aria-label="Next: 22. THE JACKAL’S SPELL">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+22. THE JACKAL’S SPELL
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
