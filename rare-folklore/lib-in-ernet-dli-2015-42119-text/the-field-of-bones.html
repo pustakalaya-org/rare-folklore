@@ -1,0 +1,829 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-42119-text/the-field-of-bones.html">
+<link rel="prev" href="the-ghost-who-was-afraid-of-being-ragged.html">
+<link rel="next" href="the-bad-wife.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>22. THE FIELD OF BONES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#221-the-field-of-bones" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+22. THE FIELD OF BONES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Folk-tales Of Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folk-tales-of-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FOLK-TALES OF BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lifes-secret.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. LIFE’S SECRET
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="phakir-chand.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. PHAKIR CHAND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-indigent-brahman.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE INDIGENT BRAHMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-the-rakshasas.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE STORY OF THE RAKSHASAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-swet-basanta.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE STORY OF SWET-BASANTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-evil-eye-of-sani.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE EVIL EYE OF SANI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="loy-whom-seven-mothers-suckled.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LOY WHOM SEVEN MOTHERS SUCKLED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-prince-sobur.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE STORY OF PRINCE SOBUR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-opium.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE ORIGIN OF OPIUM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="strike-but-hear.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. STRIKE BUT HEAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adventures-of-two-thieves-and-of-their.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE ADVENTURES OF TWO THIEVES AND OF THEIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ghost-brahman.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE GHOST-BRAHMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-man-who-wished-to-be-perfect.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MAN WHO WISHED TO BE PERFECT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-ghostly-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. A GHOSTLY WIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-a-brahmadattya.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE STORY OF A BRAHMADATTYA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-a-hiraman.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE STORY OF A HIRAMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-origin-of-rubies.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE ORIGIN OF RUBIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-match-making-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE MATCH-MAKING JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-boy-with-the-moon-on-his-forehead.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE BOY WITH THE MOON ON HIS FOREHEAD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ghost-who-was-afraid-of-being-ragged.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE GHOST WHO WAS AFRAID OF BEING RAGGED
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+22. THE FIELD OF BONES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-field-of-bones.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+22. THE FIELD OF BONES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221-the-field-of-bones" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 THE FIELD OF BONES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-bad-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE BAD WIFE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#221-the-field-of-bones" class="md-nav__link">
+<span class="md-ellipsis">
+22.1 THE FIELD OF BONES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-22-the-field-of-bones">Chapter 22: THE FIELD OF BONES<a class="headerlink" href="#chapter-22-the-field-of-bones" title="Permanent link">&para;</a></h1>
+<h2 id="221-the-field-of-bones">22.1 THE FIELD OF BONES<a class="headerlink" href="#221-the-field-of-bones" title="Permanent link">&para;</a></h2>
+<p>Once on a time a king who there liad a son.</p>
+<p>lived The young prince had the son the friends, three prime minister, the son of the prefect of the polic e, and the son of the richest merchant of the city.</p>
+<p>These four friends had great love for one another.</p>
+<p>Once on a time bethought themselves they seeing distant i.'uids. They accordingly set out cme day, each riding on a oncj</p>
+<p>They rode on and on, till about noon they came horse. to the outskirts of what seemed be a forest.</p>
+<p>dcjnsc* There they while, tying the rested trees their</p>
+<p>When began which had browse. horses, they tliemselvcs, they again mounted refreshed their horses</p>
+<p>At sunset they saw in the and resumed their journey. depths near which the forest temple;, distlic;y mounted, wishing to lodge there that nlglit.</p>
+<p>Inside ih? temple was a sannyasi} apparently absorbed there meditation, as he did not notice the four friends. When</p>
+<p>R«Iit,a*.)U8 devotee.</p>
+<p>[XXL 2fl2 forest, a light was seen inside the darkness covered the to pass the night on</p>
+<p>The four friends resolved temple.</p>
+<p>was temple;</p>
+<p>and the the forest balcony the with many beasts, they deemed wild safe infested that each of them should watch one prahara of the night, while the rest should to the lot of sleep.</p>
+<p>fell to watch during the merchant’s son the first praliara, that is to say, from six iu the evening to nine o’clock at</p>
+<p>Towards the end his watch merchant's the nijjlit.</p>
+<p>Tlie hermit took up a bone s(;n saw a wonderful sight.</p>
+<p>his hand, and it some wajrds which repeated over with</p>
+<p>The moment the luen hant’s son distinctly heard.</p>
+<p>the w'ords were uttered, a clattering sound w'as heard in the temple, and saw the the merchant’s son precincts many hones moving from different parts of the forest, 'riic bones themselves collected inside the temple, at hermit, and the foot lay there heap.</p>
+<p>the soon as this took place, the watch of the merchant’s son came to an end</p>
+<p>; and, rousing the son of the prefect lie laid iiimself down to sleep. the polire, prefect’s son, when he began his watch, saw the Tlie hermit silting cn.'ss-legged, wrapped in meditation, near a neap of bones, the history of which he, of course, did know.</p>
+<p>For a</p>
+<p>The time nothing happened. not long dead stillness of the night was broken only by the howl of the hyaena Jind the wolf, and the growl of the tiger. When his time wiis nearly up he saw a wonderful sight.</p>
+<p>Eighth part of twouty-lour hour*, that ia, three hours. The hermit the heap of bones looked at lying before uttered some words which him, and the prefect’s son distinctly heard. No sooner had the words been uttered than a noise was heard among bones, “and behold the bones rame shaking, and together, bone the its bone;”</p>
+<p>and bones which weto the lying erewliile in a heap now form took of a skeleton. together tho would Struck with wonder, son have tlic</p>
+<p>])rofect’s</p>
+<p>He thendbre watched longer, but his time was over. laid himself down to sleep, after rousing the minister’s son, to whom, however, he told nothing of what he had told him anything seen, as the merchant’s son had not of what he had seen. The rubbed eyes, ami son got minister’s his began watching.</p>
+<p>was the dead hour of midnight, spirits of every name and when ghosts, hobgoblins, and description, go roaming over the wide world, and when animate and in deep both creation, inanijiiate, all</p>
+<p>Even the howl of the wolf and the liyama and repose. the growl of the tiger minister s son ceased.</p>
+<p>’Uhe liad looked towards the temple, and saw tlui hermit sittireg WTapt up in meditation; and near him lying something which seemed the skeleton of some animal.</p>
+<p>to be towards forest and looked the dense the darkness all around, and his hair stood on end through terror.</p>
+<p>of fear and trembling this state nearly three sj»ent hours, when an uncommon sight in the temple attracted hermit, looking his notice.</p>
+<p>at the skeleton before</p>
+<p>[loa 264 uttered some words which the him, minister’s son</p>
+<p>As soon as the words were uttered, distinctly heard.</p>
+<p>flesh came up upon the bones, " lo, the sinews and the</p>
+<p>; ” but there was no and the skin covered them above</p>
+<p>Astonished the breath in the skeleton.</p>
+<p>sight, the minister’s son wunhl have sat up longer, but his time lie tlHjrefore laid himself down to sleep, after was up.</p>
+<p>tlnj king’s son, to whom, however, he said having roused not] ling of what he liad seen and henrd.</p>
+<p>sou, when he began The his watch, saw the king’s sitting, completely absorbed in devotion, near a herruit hgure which looked like some animal, but he was not a the animal surprised see lying apparently little lifekiss, without showing any of the symptoms life, d’be prince spent his hours agreeably eiiough, espe( ially as he had had a long sleep, and as he felt none of that depifssion which the dead hour of midnight sheds</p>
+<p>; and ho amused himself with marking how the spirits becoming daikness were thinner and the siiades</p>
+<p>But just moment.</p>
+<p>every a red paler noticed in the east, he heard a sound from streak the inside</p>
+<p>Ho turned his eyes towards the hermit.</p>
+<p>The temji’e.</p>
+<p>looking towards hermit, the inanimate figure the animal lying befun^ him, nth-red some words which the</p>
+<p>The. moment the words prince distinctly la ard.</p>
+<p>were breath came spoken, the animal into lived, stood up upon its feet ; ” and quickly rushed out of the</p>
+<p>That moment the crows cawed temple into the forest.</p>
+<p>prince came watch of the to an end the his three companions were roused after a short time they anti mounted their horses, and resumed their journey, each one thinking of the strange sight seen in the temple. They rode on and on through the dense and interminable forest, and hardly spoke to one another, till about mid-day they halted under a tree near a pool for they had refreshment.</p>
+<p>After themselves refreshed eating some and with the drinking fniits forest water from the the pool, prince said three his companions, “ Friends, ..did you not see something in the tell you</p>
+<p>I saw, but ernple of the devotee ?</p>
+<p>what first let me hear what you</p>
+<p>Let the merchant's all saw. son first tell us what he saw as he had the first watch and the others will follow in order." Merchants son.— I’ll tell you what</p>
+<p>I saw the</p>
+<p>I saw.</p>
+<p>rept^at some take up a bone his hand, and hermit</p>
+<p>The moment remember. words which well those words were uttered, a clattering sound was heard in the precincts of the temple, and I saw many bones running</p>
+<p>The bones the temple from directions. into diffen'iit collected themselves together inside the ternj)lc at the feet of the hermit, and in a heap.</p>
+<p>I would lay there the end, but my have gladly remained longer see time was up, and</p>
+<p>I had to rouse ray friend, the son of the prefect of the police.</p>
+<p>son.—Friends,</p>
+<p>The what this saw.</p>
+<p>Prefect*8 hermit looked at the heap of bones before him, lying</p>
+<p>[xxu and uttered some words which well remember.</p>
+<p>been uttered than sooner had words heard the noise among the bones, and, strange to say, the bones fellow, and jumped up, each bone joined itself to its</p>
+<p>At that moment the heap became a perfect skeleton.</p>
+<p>rouse my my watch came to an and had end, respected friend the minister’s son. Minuter s son.—Well, when I began my watch I saw lying near the skeleton hermit.</p>
+<p>After three the said</p>
+<p>I was mortal hours, during which in great fear, I saw the hermit lift his eyes towards the skeleton and utter soir.o words which</p>
+<p>I well remember.</p>
+<p>soon as the words were uttered the skeleton was covered with flesh it did not show any symptom of and hair, but life, as it dust then my watch ended, and I had lay motionless, to rouse my royal friend the prince.</p>
+<p>King s son.— Friends, from what you you ’’selves saw, you can guess whet</p>
+<p>1 saw saw.</p>
+<p>hermit turn the towards the skin and hair, and aktdeton covered with some</p>
+<p>The words which remember. repeat well moment woids were the the uttered, skeleton stood up tui its feet, and fine and lusty deer, and loi^kcd whil“ I was admiring its beauty, it skipped out of the temple, and</p>
+<p>That moment ran the into forest.</p>
+<p>thf crows cawed.</p>
+<p>Ihe four hearing one another s iriends, after story, congratulated themselves on the possession super-natural power, and they did not doubt but that if they XXI.I</p>
+<p>207 pronounced the words which they had heard the hermit utterance would he the followed by the same utter,</p>
+<p>But they resolved to verify their power by an results. actual experiment</p>
+<p>Near the the they foot tree found a bone lying on the ground, and they accordingly</p>
+<p>The to experiment upon merchant’s son resolved took up the bone, and repeated over the formula lie hermit</p>
+<p>Wonderful had heard from the relate, hundred bones immediately came rushing from different a heap directions, and lay the of the tree.</p>
+<p>foot The son of the prefect of the police then looking uj)on the heap of bones, repeated the formula wliicli he had hermit, and was heard from there forthwith the shaking among bones;</p>
+<p>the several bones joined the together, and themselves formed themselves into skeleton, and it was the skeleton of a (piadruped.</p>
+<p>Tlie ministers son then drew near the skeleton, and, looking intently upon it, pronounced over formula which it the</p>
+<p>The skeleton immehad from the heard hermit.</p>
+<p>and diately was covered with skin, and, hair, flesh, animal proved the horrible itself relate,</p>
+<p>The were royal tiger of the friends largest four size.</p>
+<p>were, by with</p>
+<p>If the son consternation.</p>
+<p>king's filled heard from of the formula he had the the repetition hermit, to make the beast alive, it might prove fatal to them all.</p>
+<p>The three friends, therefore, tried to dissuade</p>
+<p>But the prince the prince from giving life to the tiger.</p>
+<p>He naturally said, would not comply with the request.</p>
+<p>[XXl. “ The which you have have been viantras learned</p>
+<p>But how</p>
+<p>I know tnie and proved efficacious.</p>
+<p>shall mantra which the have that learned equally</p>
+<p>I must have my mantra verified.</p>
+<p>Nor efficacious ?</p>
+<p>certain that we lives by the lose our shall experi-</p>
+<p>You can climb into its</p>
+<p>H(Te ment.</p>
+<p>is this high tree. topmo.'^t branches, and follow you thither shall also after j&gt;ionouncing the mantra**</p>
+<p>In vain did the three friends dwell upon the extreme danger attending the</p>
+<p>The remained experiment:</p>
+<p>the prince inexorable.</p>
+<p>son, and minister’s the the merchant’s son, prefect’s</p>
+<p>‘ limbi'd up into the topmost branches of the tree, son, the king’s son went up to the middle of the tree. while From tlirro, looking intently upon tiger, he the lifeless the words which he had leannnl from the proiioum'ed hermit, and &lt;|uickly ran up the</p>
+<p>In the twinkling tn‘e.</p>
+<p>ujiright, gave out a of an eye tiger stood terrible the tremendous spring growl, with the four killed all were browsing at a distance, and, horses wliicli little &lt;lragging one of them, rushed towards the densest part</p>
+<p>The friends ensconced the four forest.</p>
+<p>the with branches the were petrified fear ire,e alrno.st tiger; but the danger was at the sight of the terrible now over.</p>
+<p>The tiger went olT at a great distance from them, and from it must bo its growl they jmlged that two liistant from them.</p>
+<p>miles</p>
+<p>After a least little they cjime down from as they now had</p>
+<p>; and the tree<sup id="fnref:p283-1"><a class="footnote-ref" href="#fn:p283-1">1</a></sup> xxt.]</p>
+<p>269 no horses on which to ride, they walked on foot through till, coming the they reached forest, end, the its</p>
+<p>They sat on the sea shore hoping shore of the sea. see some ship sailing by.</p>
+<p>They had not sat long, when fortunately they descried a</p>
+<p>They vessel tlje offing. waved their handkercliiefs, and made of signs sorts all to attract the the people on board notice tiie ship. The the men and the crew captain noticed the</p>
+<p>They came towards the shore, took the men upon shore. board, but added that as they were stiort of provisions not have them a long time on board, but they could first port they came to. would put tlicm ashore at the After four or five days voyage, they saw not far from the shore high buildings and turrets, and supj)osing the place to he a large city, the four friends landed there. The friends, immediately after landing, walked four ahmg the end a long avenue stately treses, which was a bazaar.</p>
+<p>There were hundreds of shops in single human hut being them.</p>
+<p>bazaar, not the There were sweetmeat shops in which there were hea])3 of confectioneries ranged in regular rows, but no human</p>
+<p>There was the hlacksmitl/s shop, beings to sell them.</p>
+<p>bellows and was anvil, there were the there the the other tools of the smithy, but there was no smith there. There were in which there were heaps of faded stalls or women but no men and dried vegetables, sell</p>
+<p>The streets were all deserted, no human beings, them. no cattle were to be seen there.</p>
+<p>There were carts, but</p>
+<p>FOLK TALKS OF HRNOAU 270</p>
+<p>[jxj.</p>
+<p>The</p>
+<p>; there were carriages, but no no bullocks horses. doors and windows of the houses of the city on both human were but the open, streets sides all</p>
+<p>It seemed to be a deserted being was visible in them.</p>
+<p>dead — and seemed the city city.</p>
+<p>The the dead taken out and buried.</p>
+<p>four friends all were astonished—they were frightened at the sight.</p>
+<p>on, they approached a they went magnificent pile buildings, which seemed to be of a the palace king.</p>
+<p>They They went to the^ate and to the porter’s lodge.</p>
+<p>spears, and weapons other swords, sussaAv shields,</p>
+<p>They entered pended in the lodge, but no porters.</p>
+<p>the premises, but sa^v no guards, no human</p>
+<p>They beings. went the stables, saw trouglis, grain, and the grass</p>
+<p>They went about but lying profusion, horses.</p>
+<p>corridors—still no the long inside palace, prussed the human being was visible.</p>
+<p>They went tbrox^gh six long courts—still human</p>
+<p>They being.</p>
+<p>entered the court, and there and seventh then, for the time, first living human</p>
+<p>They saw coming did they see beings. towards them four princes.ses of matchless beauty. Each of these four princesses caught hold of the arm of each</p>
+<p>; and each princess called each man of the four friend.^ whom she had caught hold of her husband.</p>
+<p>The princes.ses mid that they had been long waiting for the four</p>
+<p>The friends, and expressed great joy at their arrival.</p>
+<p>took the innermost princesses four friends into the ajiartments, and gave them a sumptuous</p>
+<p>Tliere feast.</p>
+<p>271 were no servants attending them, the princesses themand them bringing the provisions selves setting</p>
+<p>At the outset before the four friends.</p>
+<p>the four princesses told the four friends that no questions were to be asked about the depopulation of the city.</p>
+<p>After this, each princess went into her private apartment along with her newly-found liu.sband.</p>
+<p>Shortly after the prince and had j)rivate apartment, the princess retired into their</p>
+<p>On the princess began to shed tears.</p>
+<p>])rince inijuiring sai^l, “ O prince</p>
+<p>T jwty you into the cause, the princess</p>
+<p>You seem, by your bearing, to be the son very much. of a king, and you have, no doubt, the heart of a king’s tell you rny whole story, and the son therefore</p>
+<p>I will story of my three companions who look princesses.</p>
+<p>like I am the daughter of a king, whose is, and palace tins creatures, who are dressed like princesses, those three and who have called your three friends their husbands,</p>
+<p>They came to this city some time ago are Rakshasis. they ate up my father, the king, iny mother, the queen, my brothers, my sisters, of whom</p>
+<p>I had a large number.</p>
+<p>They They ate up king’s ministers and the servants.</p>
+<p>all my ate up gradually the people the all city, horses and elephants, and the cattle of the father’s all</p>
+<p>You must have you came noticed, the city.</p>
+<p>are no human cattle, no palace, that there beings, no</p>
+<p>They have all been eaten up living thing in this city.</p>
+<p>They have spared me alone by those three Rakshasis. —and for a</p>
+<p>Wlien that, I suppose, only time, the fxxi.</p>
+<p>friends from a saw you and your distance, Rakfihasia glad, as they mean all up eat yon they weic very after a short time/' Kings son ,—But if this is the case, how do</p>
+<p>1 know</p>
+<p>Perliaps you you are not a Rakshasi yourself ? that mean to swallow me up by throwing me ofif my guard. Princess,—I'll mention one fact which proves that</p>
+<p>I am</p>
+<p>Rakshavsis, while those three creatures are not. Rakshasis, you know, eat food a hundred times larger in than men</p>
+<p>What the women.</p>
+<p>Rakshasis qiautity at table along with us is not to appease eat sufficient</p>
+<p>They therefore go out at night to distant their hunger.</p>
+<p>of men cattle, as there are none lands in search and</p>
+<p>If you your to watch ask friends see this city. whether wives remain beds, their night all tlieii find they go out and stay away a good part they will of the night, whereas you will find me the whole night</p>
+<p>But please with you.</p>
+<p>do not sec that the Rakshasis get the sliglitest inkling of all this;</p>
+<p>for if they hear of it, they will kill me in the first instance, and afterwards swallow you nil up. The rujxt day the king’s son together the called minister 8 and son, the prefects the merchant's son, and held son, consultation, enjoining the strictest told them what be bad heard from secrecy on all.</p>
+<p>Tie the princes-s, and requested them to lie awake in their beds to watch whether their pretended princesses went</p>
+<p>One presumptive argument out night not.</p>
+<p>t)je j)riucess was favour of the assertion of that all the pretended princesses were fast as'.ee}&gt; during the whole of the day in consequence of their nightly wanderings, whereas the female friend of the king's sou did not sleep at all during the day. The three fi iends a&lt; &lt;tonlingly to be asieeqj and their beds at night pretending lay in all the symptoms of der]) s]ee[&gt;. manifesting hhieli one observed that Ids female lihuid at a. certain hour, thinking ])er mate to be in derp sh'ep, the room, stayed li ft away the whole nigdit, and to lier bod only at returned dawn.</p>
+<p>the</p>
+<p>&lt;Iay each femaJo following friend</p>
+<p>])urii)g</p>
+<p>* whole day, and woke up slept out neatly iCily</p>
+<p>For two nights days the the afternoon.</p>
+<p>«and tJireo</p>
+<p>The remained friends observed king's son also this. awake but night pretending the aslee{», prince.ss was not observed for a single ntament to h‘ave nor was the room, she observed in the sieop day. From these, circurnstanees the fritotd.s of the king's son were bt^gan susjtect their jiartnors really th;d. Puiksltasis as the princess said tljey were. By way of confirmation the prin&lt;ess also told the king's son, that the Rakshasis, after eating the flesh men and animals, threw' the bones tow'ards the noith of immense city, where there was an the collection</p>
+<p>The king's son and his them.</p>
+<p>friends went one three day towards that part of the city, and sure enough they of men ana saw immense heaps bones there of the piled up</p>
+<p>From Hnimals this they became into hills.</p>
+<p>[xxi. 271 three women were more more anti convinced that the Rakshasis in deo-J and truth.</p>
+<p>now was how to run away fiom The ({ucstion these of men</p>
+<p>There was one and animals?</p>
+<p>cirdev^nirers greatly m friends, and cumstance favour the four during nearly three Rakshasis that was, that the slept</p>
+<p>; they had the greater part tin* whole day therefore the day for the nnaturing of their ddie princess</p>
+<p>])lans. advi.'od (hem to go sea-shore, and watcdi to'anls the</p>
+<p>The four accordthat friends shi])s saihal \:inv to go sea-shore looking used the ships. ingly tor princess, who ae(‘oni]»anied by alwnvs 'Jdiey wtu'e the</p>
+<p>])?(‘omiti(&gt;n of cairying with her a bundle look that'</p>
+<p>most valuahh^ pearls and precious jtwvels stones, lier tiitjy saw a shi]) passing it happened one &lt;iay that at a</p>
+<p>They made signs which git'ai distance fnim the shore.</p>
+<p>aim notice the crew.</p>
+<p>Tlie attnietf'l the c&lt;a])tain ship came land, and the four friends and towarls the alter much</p>
+<p>The were, entreaty, takiui ])rince.ss prinet'ss exhortiMl the crew to row wdth all their might, jiroinised them a handsome reward; for which she for she knew that the</p>
+<p>Rak.'^ha.sis would aw’ake in the afternoon, and immediately come the ship; and they after would assuieilly (aiteh hold of the vessel and destroy all and crew the juissengers stood short eighty miles from laud, for the</p>
+<p>Rakshasis the powxT ha/1 distending their bodies to the length of ten</p>
+<p>Yojanas</p>
+<p>^ A yojaiia i&gt; n(*i.rly eiyht I'he four friends and the princess cheered on the cre^i^, and the oarsmen rowed with niijjjht; and tin* their favoured the wind, ship, over the shot</p>
+<p>(h^cp like</p>
+<p>It was near sun-down when lightning.</p>
+<p>a terrible yell</p>
+<p>The Rakshasis was heard on the shore.</p>
+<p>had wakened from their sleep, and not findiog either tlui four friends or the prince.ss, naturally thought they had got hold ship and wtoe escaping, ran along d’liey tli(*n'fon'. the shore with lightning heeing the ship ra])idity, and afar off they disUmded oodios</p>
+<p>Ihit fortunai(‘ly llieir the vessel wa.s more than &lt;dg]ity mil(s olT hmd, though</p>
+<p>Iritle more ind&lt;‘(;d, the ship was so daiigerously only a tlu', heads of the Rak.shasis with near that their widely-</p>
+<p>Tho words distended jaws almost touched stern, its which the Rakshasis uttered in the hearing of the ciew passengers were—“O and sister, so you are going eat them all yourself dlu;</p>
+<p>minister’s soig alone.'’</p>
+<p>tire prefect’s son, and merchant’s son, had along the all the pndeiided the that Fns[)icion</p>
+<p>])rineess,</p>
+<p>])rince’s might</p>
+<p>R.akshasi that partner, after also all suspicion was now confirmed by what they beard the</p>
+<p>Those words, however, produced three Rakshasis say.</p>
+<p>the mind from no effect of the king’s son,</p>
+<p>Ids acquaintance with</p>
+<p>})rinci;ss he could not intimate the possibly take her to he a R.akshasi. The captain told the four friends and jirincess that &amp;s he was bound for distant regions in search of gola along with him take them mines, be not could</p>
+<p>[txu 276 therefore, proposed that on the next day he should put near some they were them ashore port, especially</p>
+<p>On the now safe from the clutches of the</p>
+<p>Hakshasis.</p>
+<p>was time; following day no for a long port visible however, they came near a port towards the evening, friends and the princess were where landed.</p>
+<p>the four who had walking some the After distance, princess, never been aecustorned take long walks, complained fatigin^ and hunger; they all sat under a therefore tree, and the king’s son sent the merchant’s son to buy some sweetmeats bazaar which they heard was the</p>
+<p>The not far off.</p>
+<p>merchant’s not return, as he son did his mind was fully persuaded that the king’s son’s partner was as real a Kaksliasi as the three others from whose clutches he</p>
+<p>Seeing the delay of escaped.</p>
+<p>liad merchant’s son sent the the the king’s son, prefect’s after him;</p>
+<p>but neither he being son did letuni, lie was convinced the pretended also that princess</p>
+<p>The minister’s son was next sent; blithe Kak.^hasi.</p>
+<p>The also joined the two.</p>
+<p>king’s then, otlicr son, himself went to the shop of the sweetmeat seller where friends, who made him be met his remain with three them by main force, earnestly declaring that the woman was no but</p>
+<p>Rakshasi the princess like other real</p>
+<p>Thus princess was deserted by the the three.</p>
+<p>four their own friends who returned country, full of the adventures they had met with. In the meantime princess walked the to the bazaar</p>
+<p>277 and found shelter for a few days in the house of a poor woman, after which she set out for the city of the four the name and whereabouts of which friends, city she had learnt from the king’s son.</p>
+<p>arriving the city, she sold some of her costly ornaments, pearls jxnd stones, and precious hired house stately her for</p>
+<p>She residence with a suitable establishment.</p>
+<p>caused herself to be proclaimed ixs a lieaveii-born dice-player, and challenges I all the players city to j)lay, the the of the game being conditions that if she it she lost would the winner a lakh ^ of rupees, and give if she won him who lost the lakh from it she should get</p>
+<p>She game.</p>
+<p>got authority from king also of the tlui in her own</p>
+<p>*me who house any country imprison stipulated sum</p>
+<p>The could not pay her the of money.</p>
+<p>son, and merchant's the the nduister’s son, prefect’s son, who upon looked themselves miraculous all lier many players, played with the</p>
+<p>}&gt;riucess, paid the sums they owed unable to pay but being her ail</p>
+<p>At last the her, were imprisoned lier house.</p>
+<p>king’.s</p>
+<p>The princess purposely play with son offered to ber.</p>
+<p>the first game, which emboldened allowed him to win play many of which he was the him times, in all to pay the many lakhs owing</p>
+<p>; and being unable loser the prince was about dragged the into her, him who dungeon, when the she was.</p>
+<p>princess told The merchant’s son, the prefect’s son, and the minister f</p>
+<p>^ Ten pouD^* Hterliri'</p>
+<p>[xxi. 178</p>
+<p>; and son, were brought out the joy of of their cells</p>
+<p>The king and the the four friends knew no hounds.</p>
+<p>their daughter-in-law with open arms, queen received and with demonstrations of great festivity. ICvery one in the palace was glad except the princess. She her could not that her parents, brothers forget and sisters had been devoured by</p>
+<p>Eakshasis, and the bones of her fathers that their bones, along with the subjects, stood in mountain heaps on the north side of</p>
+<p>The prince had her that he and his the capital.</p>
+<p>told friends had the power three giving bones.</p>
+<p>life They could then reconstruct the frames of her parents and other relatives; but the difficulty lay in this—how</p>
+<p>Could not the hermit, who the thiee Rakshasis. to kill also how taught them give life, not teach to take away life ?</p>
+<p>likelihood he</p>
+<p>Reasoning in could.</p>
+<p>all</p>
+<p>Jri manner, friends and went the four the this princess temple hermit forest, prayed of the the trie him to give them life from a the of destroying secret</p>
+<p>The hermit became distance by a charm.</p>
+<p>propitious,</p>
+<p>A deer was passing by at the and granted the boon.</p>
+<p>The hermit took moment.</p>
+<p>handful water, some words peated over the king's son which</p>
+<p>The heard, and threw upon the distinctly deer. deet in a moment.</p>
+<p>other words died repeated deer jumped and over the deal animal, the ran away the into forest,</p>
+<p>Anned with charm, this killing the king’s son.</p>
+<p>plantain tree princess and the togetker with the blessing father-in law’s capital.</p>
+<p>the^*^ his death, the</p>
+<p>Rakshasis the city of three</p>
+<p>The the'rn with open jaws. towards king’s son spiffeS charined water upon them, and they died in an instant.</p>
+<p>The mtir- They all then went heaps of bones.</p>
+<p>the chant’s son brought proper bones of the together the them son the const ruete-d into bodies, prefect’s</p>
+<p>&lt;*iothed them with sinews, skeletons, the minister’s son gave them and skin, and king’s son the flesh, life.</p>
+<p>princess was entranced the sight the Tlie and relatives, and her animation of her parents other eyes were a few days of joy.</p>
+<p>After filled with tears which they spent great they the festivity, left went their own country, and revivified city, lived many years in groat happiness.</p>
+<p>Hen* ruy story riuleth,</p>
+<p>The iNiitiya-tiioru witluT* th,</p>
+<p>THE BALD WIFE. A CERTAIN man had two wives, the younger of whom</p>
+<p>The younger wife had he loved more than the elder.</p>
+<p><em>Scan pages 276–294 of the <a href="https://archive.org/details/in.ernet.dli.2015.42119">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p283-1">
+<p>Charm OT iucantatioa.&#160;<a class="footnote-backref" href="#fnref:p283-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-ghost-who-was-afraid-of-being-ragged.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 21. THE GHOST WHO WAS AFRAID OF BEING RAGGED">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+21. THE GHOST WHO WAS AFRAID OF BEING RAGGED
+</div>
+</div>
+</a>
+<a href="the-bad-wife.html" class="md-footer__link md-footer__link--next" aria-label="Next: 23. THE BAD WIFE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+23. THE BAD WIFE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
