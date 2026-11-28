@@ -1,0 +1,582 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-layofalha0000unse-text/introduction.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="list-of-characters.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Introduction - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Introduction
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The lay of Alha (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lay-of-alha.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Lay of Alha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Introduction
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="list-of-characters.html" class="md-nav__link">
+<span class="md-ellipsis">
+List of Characters
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-i-the-wooing-of-king-prithi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Canto I. The Wooing of King Prithi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ii-the-nine-lakh-chain.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Canto II. The Nine-Lakh Chain
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iii-the-maro-feud.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Canto III. The Maro Feud
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-iv-the-marriage-of-alha.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Canto IV. The Marriage of Alha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-v-the-marriage-of-malkhan.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Canto V. The Marriage of Malkhan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vi-the-marriage-of-brahma.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Canto VI. The Marriage of Brahma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-vii-the-marriage-of-udan.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Canto VII. The Marriage of Udan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-viii-the-return-of-chandra-bel.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Canto VIII. The Return of Chandra Bel
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-ix-the-carrying-off-of-indal.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Canto IX. The Carrying Off of Indal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-x-alha-s-banishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Canto X. Alha's Banishment
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xi-the-marriage-of-lakhan.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Canto XI. The Marriage of Lakhan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xii-the-ganjar-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Canto XII. The Ganjar War
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiii-the-sirsa-war.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Canto XIII. The Sirsa War
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xiv-the-battle-of-kiratsagar.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Canto XIV. The Battle of Kiratsagar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xv-the-return-of-alha.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Canto XV. The Return of Alha
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xvi-the-battle-of-the-betwa.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Canto XVI. The Battle of the Betwa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xvii-the-carrying-off-of-udan.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Canto XVII. The Carrying Off of Udan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xviii-the-home-bringing-of-bela-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Canto XVIII. The Home-Bringing of Bela. I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xix-the-home-bringing-of-bela-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Canto XIX. The Home-Bringing of Bela. II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xx-bela-s-vengeance.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Canto XX. Bela's Vengeance
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxi-the-battle-of-the-sandal-grove.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. Canto XXI. The Battle of the Sandal-Grove
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxii-the-sandal-pillars.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. Canto XXII. The Sandal Pillars
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="canto-xxiii-bela-sati.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. Canto XXIII. Bela Sati
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix-the-iron-pillar.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix. The Iron Pillar
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">Introduction<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">Introduction<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>Every reader of that fascinating classic, Tod’s ‘ Rajasthan will remember how much its author depended on the bardic chroniclers of Rajputana for his materials. In old times each Rajput monarch kept his court bard, who recorded the deeds of his master and celebrated the virtues of his ancestors. The most famous of the epics so composed is the ‘ Prithiraj Rasau ’ of Chand Bardal, who died beside his master, Prithiraj the Chauhan of Delhi, in the ‘Great Battle’ of a.d. 1192, when India fell under Muslim domination. It comprises a hundred thousand stanzas in sixty-nine books, and Tod1 accurately describes it as a universal history of the period in which its author wrote. It, and many other similar works, were composed by educated men, familiar with the traditional rules of composi¬ tion and of poetics. Such chronicles were carefully preserved in manuscript and exist in that form to the present day.</p>
+<p>The work of which an account is given in the following pages is of a somewhat different character. No old manuscripts of it have ever been discovered. Parmal, whom it celebrates, disappeared from history in ignominy, and Mahoba, his capital, ceased to exist as a royal town only eleven years after the death of Chand and Prithiraj. The very name of its author is unknown except for a tradition of little value that it was composed by Jagnaik, sister’s son of Parmal. Nevertheless, it is, without doubt, the most popular poem of its kind in Hindostan. It is the property, not of educated men, but of illiterate minstrels who are found scattered over northern India from Delhi to Bihar. These ‘ Alha Ganewalas ’, as they are called, make it their profession to recite the Alh-khand, or ‘Lay of Alha’, handed down to them from generation to<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">1</a></sup> generation by their predecessors. Under such circumstances the text varies from place to place, and the language has changed as time elapsed. It now presents the singular appearance of a poem composed in the twelfth century, yet containing such English words as ‘ pistol ’, ‘ bomb ’, and ‘ Sappers and Miners ’. It had never been reduced to writing till Mr. (afterwards Sir Charles) Elliott, when in Farrukhabad in the late sixties of the last century, found some three or four minstrels, and employed one of them to compile a complete set of the entire cycle from their joint memories. Farrukhabad is close to Kanauj, one of the places with which the heroes of the cycle were closely connected, and so the text, as we have it, may be called the Kanaujl recension of the poem. This is the only complete version of the cycle of which I am aware. The popularity of the Kanauji edition, which has been several times reprinted, has induced other publishers to produce sections of the poem from the mouths of other reciters, and I myself have published portions collected by me in Bihar1 and by Mr. Vincent Smith2 in Bundelkhand. Mr. Elliott drew the attention of Mr. W. Waterfield, of the Bengal Civil Service, then Accountant- General of the North-West Provinces, to the cycle which he had had compiled, and that gentleman undertook the task of translating the whole into English ballad metre. A portion of this translation appeared in instalments in vols. lxi to lxiii (1875-6) of the Calcutta Review, under the name of ‘The Nine-Lakh Chain or the Maro Feud’, but that periodical was read by few people whose home was not in India, and it followed that Mr. Waterfield’s spirited version did not acquire more than a local reputation. The style adopted by him, that of the English Border ballads, is excellently suited to the subject, and the occasional use of antique words and phraseology gives just the right idea of the rough and somewhat antique Bundell Hindi dialect of the original.<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">2</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">3</a></sup> Mr. Waterfield retired from the Indian Civil Service in 1881, and died in the year 1907. ‘ The Nine-Lakh Chain ’ was the only portion of the poem which had up to then appeared in print, but some years ago I was fortunate enough to get into touch with members of his family, and his son, Mr. Philip Waterfield, very kindly placed at my disposal his father’s papers dealing with the whole cycle. Among them I found a good deal more of the verse-translation, viz. the whole of the first, fourth, and thirteenth cantos, and portions of the eighth and of the fifteenth. It will be convenient here to give, in Mr. Waterfield’s own words, his account of the poem, and of his methods of translation :—</p>
+<p>‘ The original Alh-khand was, no doubt, as appears from its name, a single book of Chand’s great Hindi epic of the twelfth century upon the exploits of his master, King Prithi of Delhi. Whether it was the same with the Mahoba-khand, or whether these form the groundwork of the two parts of the</p>
+<p>Kanauj collection, I must leave to the students of the ancient poem to determine. Those who are learned in Hindi must decide also how much of the old poem has been handed down to the modern minstrels, each of whom, probably, has gradually modernized the language and introduced his own improvements. The comparison would be interesting, and might help to throw light on the question how much of the original Homer survived through his rhapsodists to the days of Pisistratus; but the Greek language and metre were far more conducive to permanency of diction than the Hindi, which is a simple grammar and a loose measure and rhyme more like that of the Spanish ballads: while the manners of Greece probably underwent no such violent changes as those which have in these ballads not only planted Muham¬ madan barons, mercenaries and devotees along with the</p>
+<p>Hindu before the days of Muslim invasion, and filled the battle scenes with cannon, rocket, and pistol, side by side with arrow and spear, but even have, evidently within the present century, added regimental officers, and sappers and miners to the other constituents of the armies. The differing versions of our English ballads preserved from the recitations of the minstrels of distant parts of the country offer a truer com¬ parison ; but in their case we have no original standard for reference; and I shall not be surprised if little is to be found here of Chand’s poem except the story, and even that with much variety and addition of incident.</p>
+<p>The cycle of ballads which is collectively known as the Alh-khand, has only been printed within the last two years, and was reduced to writing for the first time from the version current at Kanauj under the instructions of Mr. C. A. Elliott, B.C.S., to whom I am indebted not merely for my introduc¬ tion to the poems, but for a native translation in his posses¬ sion, and some valuable notes and illustrations of his own, as well as for advice and assistance in my own share of the work. In fact the present portion of my version was written before I had had an opportunity of seeing the original, and what little acquaintance I ever possessed with the vernacular and folk-lore of India was acquired in the provinces of Lower Bengal.</p>
+<p>It will be seen that I offer this contribution not to the antiquarian or philologer, but to the student of folk-lore. It cannot but be interesting to know something of the tales which, next to versions of the great Sanskrit epics, and perhaps I should add the adventures and transmigrations of the famous King Vikramaditya, are the favourite subject of recitation at all Hindu gatherings throughout the middle and lower Doab and Bundelkhand. The memory of the heroes, Alha and Udan, is yet preserved at their native Mahoba, where a clan of Banaphars still claims them as ancestors, and where the ruins of their pleasure-house are still to be seen towering on one of the hills above the beauti¬ ful Madan Sagar Lake (and, indeed, most of the antiquities are attributed to them by the less instructed peasantry). This is even more the case in the seat of the other school of Alh singers, Kanauj, the land of their exile, where I sus¬ pect the hereditary jealousy of Delhi is still cherished, and King PrithI depreciated and his rivals exalted in pro¬ portion. I do not profess, therefore, to give a perfectly literal transla¬ tion, though, I believe, my version is quite near enough to show the spirit of the original. Indeed, I think my variations are chiefly omissions of catalogues of weapons and the like, reduction of the lists of casualties reckoned by lacs to rather more possible numbers, and compression of the accounts of battles. After all I am afraid there is a great deal of monotony in these last, but I suppose it is scarcely avoidable in the description of a series of combats; even those in Homer have a strong mutual resemblance. It will be remembered, too, that the ballads, though bound up together, are recited by the minstrels on separate occasions, and no doubt come with all the interest of novelty to the unsophisticated audience.’ In the above Mr. Waterfield suggested that the original of this cycle is to be found in the Mahoba-khand of Chand’s Epic, the ‘ Prithlraj Rasau ’. Since then the latter work has been published, and I have been able to compare the two, and can state that it is certain that they are quite independent works. Chand’s poem deals with the story from the point of view of Delhi, and the Alh-khand from the point of view of Kanauj and Mahoba. Chand’s story can be put in a few words—Parmal of Mahoba enrages Prithlraj of Delhi, by cutting up a number of his wounded troops returning from a raid on Sameta. Alha and Udan being away from Mahoba, Prithlraj attacks Malkhan at Sirsa, kills him, and defeats his army. There is then a two months’ truce, during which Parmal recalls Alha and Udan. The war is resumed, Udan is killed, Alha disappears, Parmal flees, and Mahoba is captured. Except that the battle of Sirsa and the death of Malkhan occur in both stories, it therefore altogether disagrees with the version of the Alh-khand. In the latter, it is true, Alha and Udan return from Kanauj, but in other respects the tale of the fall of Mahoba is quite different. This will be evident from the following summary of the contents of our present poem :—</p>
+<p>It is concerned with the fortunes and rivalries of three famous Indian principalities of the twelfth century a.d.—Delhi, ruled by Prithlraj the Chauhan; Kanauj, ruled by Jaychand the Rathor1; and Mahoba, ruled by Parmal the Chandel. Chauhan, Rathdr, and Chandel are all names of Rajput clans.<sup id="fnref:p17-1"><a class="footnote-ref" href="#fn:p17-1">4</a></sup> Of these three, Jaychand of Kanauj was by far the most power¬ ful. Musalman historians tell us that his kingdom extended so far east as Benares, and we shall see that the present poem makes him overlord also of Bihar, Assam, Bengal, and Orissa. He claimed suzerainty over the greater part of Rajputana, and Parmal of Mahoba was one of his numerous vassals.</p>
+<p>Prithlraj, the first and last Chauhan king of Delhi, is still celebrated in India for his gallant deeds and warlike adventures. He not only refused to accept Jaychand’s suzerainty, but claimed himself to be a rival suzerain. There was hence great jealousy between Kanauj and Delhi, which culminated when Jaychand called in his vassal kings to attend a great assemblage at Kanauj, in order that his daughter Sanjogin might choose one of them for her husband. Prithlraj was one of those summoned, but would not attend, and, instead, forcibly carried off Sanjogin, a not unwilling captive, in the face of Jaychand’s armies. This abduction forms the subject of the first canto of our poem. The result was continued war between Delhi and Kanauj, which lasted for several years, and ended, as we shall see, in the destruction of both kingdoms, and in the subjugation of India to Muslim domination. Kanauj, as shown in the map facing the title-page, was situated on the Ganges, and Delhi some two hundred miles to the north-west, on the Jumna. About 120 miles south of Kanauj, across the rivers Jumna and Betwa, in Bundelkhand, lay the city of Mahoba. Its territory was separated from that of Kanauj by these rivers, and was originally in the hands of the Parihar Rajputs till they were conquered by the Chandels in the middle of the eighth century. The Parihars remained subject to the Chandel king, their chiefs being allowed to hold subordinate fiefs. Parmal, or Paramardi, the last Chandel king, succeeded to the Mahoba throne about the year 1185, and at that time the fief of Urai, beyond the Betwa, was held by Mahil Parihar, whose sister, Malhna, Parmal married. Mahil, though openly on friendly terms with Parmal, being indeed his and Malhna’s trusted adviser, never forgot the grudge which he, as Parihar, owed against the Chandel dynasty. He was an unscrupulous traitor, and whenever opportunity offered, he secretly plotted with Parmal’s enemies to compass his ruin. Parmal, as said above, acknowledged Jaychand’s suzerainty. Indeed, if we are to accept the statement of our poem, he seems to have been a kind of viceroy on Jaychand’s behalf, and to have been empowered to act for him in his absence. He is represented in the poem as an effeminate coward, the real ruler of his kingdom being his wife Malhna, too ready to accept the advice of her treacherous brother, but upheld in authority by certain Banaphar chieftains. There are many legends as to the origin of these Banaphars. According to the poem the founders of the clan in Mahoba were four chieftains of Baksar (Buxar) in Bihar, named Dasraj, Bachraj, Rahmal, and Todar, who happened to be in that city when it was attacked by Karingha, prince of Maro. They stoutly defended the gate and defeated Karingha. Parmal then took them into his service. They married, and Dasraj begat Alha and Udan, and Bachraj Malkhan and Sulkhan. There is some mystery about the birth of these boys. One story says that their mothers were respectively Debt or Diwal De, and Birmha, daughters of Raja Dalpat of Gwalior. Another, and more romantic, version is that these wives were of cowherd (AAir) origin. It was said that Dasraj and Bachraj were one day out hunting, when they came upon a fight between two wild buffalo-bulls. Seeing that their way was obstructed, two Ahir girls stepped up, and each taking a bull by the horns thrust it aside. Considering that such strapping wenches would breed mighty sons, Dasraj and Bachraj there and then married them. Whether this story was true or not, it was widely spread, and with it the belief that the Banaphar youths were not of pure Rajput origin, a cause of much of the fighting described in the poem. What¬ ever may have been the origin of these two wives, they were on most affectionate terms with Queen Malhna, who treated them as sisters. The four boys, with a son each of Rahmal and Todar, grew up in the palace as companions of Brahma, Parmal’s son, and the whole seven treated each other as brothers. All this is described in Canto II. In Canto III we learn that some years afterwards, before the birth of Udan and Sulkhan, Karingha, to avenge his defeat by the Banaphars at the gate of Mahoba, makes a sudden raid on them in their home at Daspurwa near that city. He murders Dasraj |ind Bachraj in their sleep, and carries off some of their most valued possessions, the most noteworthy of which was a nine-lakh chain, or necklace worth nine hundred thousand rupees. When Udan is but twelve years old he hears the story for the first time, and he and the other Banaphar boys determine to take revenge. With Parmal’s aid they collect an army, attack Marb, kill Karingha, his father Jambay, and all his family, and devastate the country, bringing back in triumph to Mahoba all the property that had been carried off. This campaign establishes the reputation of the Banaphars as heroic warriors. Cantos IV to VII describe the marriages of Alha, Malkhan, Brahma, and Udan respectively. The two following cantos are episodes, the first dealing with a misunderstanding and consequent war, due to the instigation of Mahil, following an invitation to Parmal’s married daughter to visit her parents’ home. In the second episode, we are told how Indal, Alha’s son, is changed by a sorceress princess into a parrot and carried off to Bukhara, and how he is rescued and married to his captor. This concludes the first part of the poem. With the tenth canto, we are told of Alha’s banishment. Prithlraj has his quarrel going on with Jaychand, and at Mahil’s instigation, sends word to Jaychand’s vassal Parmal, claiming suzerainty over him, and demanding tribute. The cowardly Parmal is ready to comply, but Alha and Udan object so strongly that at last, stung by their reproaches, he banishes them from his kingdom. They take refuge with Jaychand of Kanauj, who, after some hesitation on the ground that they have been banished by his vassal, receives them into his service. I he eleventh canto celebrates the Banaphars’ exploits in their new sphere of action. Here they conduct and win the war waged by Jaychand against the Raja of Bundl, in con¬ nexion with the marriage of Lakhan, Jaychand’s nephew and heir, to that Raja’s daughter. In the following canto Udan and Lakhan are dispatched by Jaychand to collect tribute from the recalcitrant kings of Bihar, Assam, Bengal, and Orissa. Udan successfully accomplishes this task, but the main result is that he and Lakhan become sworn brothers.</p>
+<p>In the meantime Prithlraj has not forgotten his claim against Mahoba. Parmal, long before this, had established Malkhan in a fief at Sirsa, an important strategic point on the direct road from Delhi to Mahoba. Mahil informs Prithlraj that, owing to Alha’s and Udan’s banishment, Mahoba is now without champions and that if he can capture Sirsa, the way to it will be open. Prithlraj accordingly sets forth. Sirsa, left unsupported by Parmal, is taken, and Malkhan is killed after a most gallant defence. Prithlraj marches against Mahoba. News of this reaches Udan, who with Lakhan steals away from Kanauj, and raises the siege. All this is described in Cantos XIII and XIV. In the fifteenth and sixteenth cantos Udan and Lakhan have returned to Kanauj, and Prithlraj has brought a new army to besiege Mahoba. The city is on the point of falling and Malhna writes to Alha entreating him to return and save them. He has been driven from Mahfiba with every accom¬ paniment of ignominy, and at first he refuses, but at length, stung by his mother’s reproaches, he sets out with Udan and Lakhan and strong forces lent by Jaychand to defend his vassal. They defeat Prithlraj decisively in the Battle of the Betwa, and he retreats to Delhi. Mahbba is thus relieved, and the second part of the poem is concluded. Here is inserted Canto XVIII, an episode having nothing to do with the main story. It tells how Udan, like Indal, is changed by a sorceress into a parrot, and how he is released. The canto is wrongly placed, and should have appeared at an</p>
+<p>2652 earlier stage of the narrative, for Malkhan here appears alive and taking an active part in the fighting. The third and last part of the poem consists of Cantos XVIII to XXIII, and narrates the final catastrophe and the circum¬ stances that led up to it. In Canto VI, we have been told of the marriage of Brahma, Parmal's son and heir, to Bela, the daughter of Prithiraj of Delhi. This was long before the attack on Sirsa, and Delhi and Mah5ba were then, at least nominally, at peace. When the marriage was concluded, Prithiraj had claimed that, according to the custom of his house, his daughter should remain with her parents for a year before she is sent to her husband’s home, and this was agreed to. The year has now long elapsed, and the Mahoba court determines to call upon Prithiraj to redeem his promise and to send Bela to her husband. It is a noteworthy fact, which appears over and over again in Rajput bardic tales, that once a girl is married—no matter where she happens to be—if a quarrel takes place between her husband and her father’s people, she invariably sides with her husband. In this way, though Bela lives in Delhi in Prithiraj’s palace, during all this time she sympathizes with Mahoba, and actively intrigues on its behalf. When it is determined to ask Prithiraj for her, Udan'volunteers to be the messenger, but Brahma insists on going himself, and starts for Delhi at the head of his army. Prithiraj refuses to give her up, and attacks Brahma’s army, but is defeated. At Mahil’s instigation he takes to treachery, and under pretence of dispatching Bela he sends his general, Chaunra, dressed as a woman, who with the help of Tahar, Prithiraj’s son and Bela’s brother, and others, attempts to assassinate Brahma and sorely wounds him. The news reaches Mahdba, and Udan and Lakhan with a large army start out to avenge him. They gain access to Bela’s palace by a stratagem and with her full consent carry her off. After fierce fighting they bring her to the camp where she finds Brahma dying of his wounds. She vows vengeance against her brother Tahar, who had been the leading spirit in the assassination,' and after visiting Mahoba and being formally recognized as the wife of the heir apparent, she dresses herself in Brahma’s armour, rides out on his horse at the head of an army, and in single combat defeats Tahar and beheads him. She carries back the head and presents it in a charger to Brahma, who now declares that he can die happy, and straightway breathes his last. Bela determines to become Satl on her husband’s pyre, but it must be made of sandal wood from the sandal-grove near Delhi, which is owned by Prithiraj. Udan and Lakhan set out, cut down the grove, and in the face of great opposition, bring it to camp. The wood is, however, too fresh and will not burn, so, at Bela’s urgent request, they go again, force their way into Delhi, and cut and carry away the sandal pillars of Prithlraj’s own throne-room. The funeral pyre is arranged. Brahma’s body is laid upon it, and Bela ascends it. At her request, Udan is aoout to set it alight, when Prithiraj appears at the head of a large army. He declares that.he cannot allow Udan—a Banaphar of doubtful caste—to light the pyre, and demands that this should be done by a member of Parmal’s own family. Udan refuses, and the armies join battle in what is the Armageddon of Mahbba. While it progresses, fire bursts from Bela’s hair and sets the pyre alight, and she is consumed with Brahma’s body. The fight is terrific. Thousands of soldiers on both sides are slain. The remaining sons of Prithiraj and all his best generals are killed, and so are Udan, Lakhan, and, except Alha and his son Indal, all the great champions of Mahoba. Not one of Mahoba’s soldiers escapes, and Prithiraj retreats to Delhi with the meagre remnants of his army.</p>
+<p>The news reaches Mahoba, where all the wives of the knights of the army find themselves widows. Headed by Sunwa, Alha’s wife, and Phulwa, Udan’s widow, they hasten,<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">5</a></sup> weeping, to the battlefield and search among the piled corpses each for her husband. Sunwa finds Indal, her son, alive, and in the agitation of the moment asks him where Alha is, mentioning him by name in the presence of her son, a thing which is forbidden by one of the strongest Rajput taboos. Alha hears this, and bids her farewell for ever. Accompanied by Indal, he sets out for the mysterious Kajari-ban, the ‘ Land of Darkness ’, and, immortal, he is still there waiting for the moment when he is to issue forth to avenge the woes of Mahoba. Sunwa, Phulwa, and all the widows then throw themselves into the fiery pit which forms the remains of Brahma’s funeral pyre and are consumed to ashes. In Mahoba no one remains but Malhna and her husband, the craven Parmal. Malhna takes the wondrous Philosopher’s Stone, the treasure of the house, and casts it into the city lake, to abide there for ever. Parmal, refusing to be comforted, starves himself to death, and so Mahoba disappears from history. Thus ends this saga of Rajput chivalry. Besides Prithlraj, the only prominent character who escapes unharmed is, by an Ate worthy of a Greek tragedy, the traitor Mahil. It is a noble story, replete with incident and with characters well contrasted. The rustic bards have succeeded in bringing before us alive and in the flesh Alha, the Indian ideal of a sagacious general, dhiravira, slow to anger, but terrible and invincible when roused; the gallant and impetuous Udanlover ardent yet chaste, foe implacable yet chivalrous—whom, in spite of his wayward temper, it is impossible not to love; the brave faithful Malkhan; and Lakhan, that truest of knights, worthy of a seat with the noblest heroes at the Arthurian table. The women, too, excite our admiration, even when, as in the case of Bela, their vengeance appals us. There is the queenly Malhna, fated to yield her trust to her traitorous brother, but still the mainstay of Mahoba, and bravely coming to the forefront of its defence in place of her unworthy husband. Her fate is not mentioned in the poem, but it is impossible to suppose that it was other than that of any brave Rajput wife when her husband dies. Well can we picture her un¬ faltering step as she approaches the funeral pyre of him, whom, in spite of his weakness, she loved. Debi, too, the heroic mother of Alha and Udan, appears ever spurring them on to new deeds of chivalry, and careful lest their knightly scutcheons should be fouled with ingratitude even to the king who, though he once cherished them, had banished them in disgrace. Finally there is the piteous tale of Udan and the fair Bijaisin, not mentioned in the preceding abstract, but told by Mr. Waterfield in the third canto. The pathetic story of her death and of her burial by Udan in the deep waters of the Narmada is one that cannot be read without emotion. Even the unworthy characters are not less clearly portrayed. What contrast can be greater than that between the weak, hesitating Parmal, and the crafty treacherous Mahil—both of them cowards, and yet how different! Chaunra, on the other hand, a Brahman unscrupulous and treacherous, twice guilty of cowardly assassination, is a valiant warrior, who fears not death for himself, and who receives it with a welcome when he finds it on the field of battle. The cycle has its weak points. Like others of its class all over the world, it abounds in repetitions. There are stock descriptions of single combats and of general battles, which are repeated over and over again as occasion occurs, with only a change in the names of the combatants. The first or second time they are read they are interesting enough, and not with¬ out poetic charm, but when they are met again and again, the reader must confess to a feeling of weariness. For this reason, as Mr. Waterfield has given more than one such account in full in his translations, I have omitted all reference to them in my abstracts of the other portions, and have left them to be supplied by memory.</p>
+<p>The reader must be warned not to expect too much consis¬ tency in the various cantos of this cycle. T. he bards’ ideas of geography are most elastic, and few of the places mentioned by them can now be identified. The singers themselves do not help, for their traditions, when they have any, are of little value. We must also allow for exaggeration. The poem describes armies of hundreds of thousands, and slaughters thousands and thousands without hesitation. Assuming that the battles described did occur, we may safely conclude that they were much smaller affairs than as we find them described. Attention must also be drawn to the very remarkable marriage customs depicted. These will be found of great interest to all students of the subject. There seems to have been a regular routine, of which a full account is given in Mr. Waterfield’s version of Canto IV, and which can be found repeated with very slight variation in the succeeding cantos. The procedure was as follows. A king has a marriageable daughter, and sends round a letter of invitation to all princes with marriage¬ able sons, the terms of which are practically a challenge to let him take her who dare. The more powerful the sender of the letter, the fewer people there are ready to accept the invitation. At last it is accepted by some hero. The usual rites are performed at his home, and then he sets out with his marriage procession, which consists of a large army strengthened by contingents supplied by friends and relatives. When the army arrives at the frontier of the bride’s father, a herald is sent to acquaint him with the fact. The herald is received with con¬ tumely and has to fight his way out of the city and back to the camp against overwhelming odds. The bride’s father refuses to give his daughter, and there is a pitched battle in which thousands of troops are represented as being engaged on each side. If the bride’s party are worsted, they resort to treachery, as for instance, when they pretend to give in, and send poisoned food to the bridegroom’s camp. In our poems this stratagem is always detected, and the bearers of the food are dismissed with a beating. But there is nothing to lead us to suppose that in other cases the stratagem may have succeeded, and the whole bridegroom’s party put to death. When this fails other stratagems are tried. Attempts are made to get the bridegroom alone or accompanied only by a few near relations all unarmed, and then they are set upon by armed men and have to fight for their lives with what weapons they can improvise. At length the bride’s father admits defeat, and the bridegroom and a few of his friends are invited into the fort for the wedding ceremony, during which the bride and bridegroom make the orthodox seven circuits of the marriage post and arbour. Here again, Vnthe presence of the bride, they are attacked by her relations, and, when these fail, by concealed armed men. If the attack is successful, those of the bridegroom’s party (including the bridegroom himself) who survive are taken away and cast into prison. If the attack fails, the seven circuits are completed, but the arbour and post having been wrecked in the melee, a spear is substituted for the post, and the roof of a new arbour is made by joining shields together. The marriage ceremony having been completed, the bridegroom is invited into the female apartments to eat the wedding breakfast with the bride. Here again an attack is made upon him, in which he is now protected by his wife, and if he survives it, all further opposi¬ tion is given up and he goes off, taking his bride with him or not, as may be arranged.</p>
+<p>It must be observed that, as described above, the battles are not sham fights. They are real bloody combats, in which hundreds of men on both sides are slain. That such fighting was a pundonor before a Rajput wedding is plain from the fact that on two occasions1 Udan refuses to countenance any marriage which is not accompanied by bloodshed. The most extraordinary thing about the whole affair is that once the marriage is completed, the contending parties become quite friendly again, and, on the next occasion of a marriage, they are ready to take out their armies and go to each others’ assistance. We can admit that the accounts given by the bards are grossly exaggerated. But the story would not be told if at least the main facts did not resemble a true state of affairs or what is<sup id="fnref:p27-1"><a class="footnote-ref" href="#fn:p27-1">6</a></sup> traditionally accepted as having once been such. No body of auditors would listen to story after story in great detail of their own country and their own kith and kin if they were not told what had at least a groundwork of truth. So far as I can ascertain, there is no trace of such customs as those described above to be found in Rajputana at the present day, but I think that the poem does contain memories of customs which were in full use in ancient times. Here I must leave the matter in the hands of anthropologists to explain the origin and meaning of this curious picture of marriage and of warfare.</p>
+<p>In the following pages I have reproduced Mr. Waterfield’s translation exactly as given by him. The only alterations which I have made have been the correction of evident misprints in the sections which appeared in the ‘ Calcutta Review ’. The other sections were made by him in later years, and apparently at fairly long intervals. During this time he did not always adhere to the same system of spelling of Indian words. I have taken his latest spellings as the model, and have endeavoured to follow them uniformly throughout. In other respects his translation is so accurate and follows the original so closely that I have not thought it necessary to alter a single word. In the case of one or two slips which seemed important, I have drawn attention to each in a foot-note, to which I have added my initials. In order to preserve the sequence of the story I have myself prepared abstracts in prose of all those portions not translated by him, and in doing so have freely utilized some • accounts of the contents of the first ten cantos and of the thirteenth canto, which had been prepared by Sir Charles Elliott, and which I found in Mr. Waterfield’s papers. These I have carefully compared with the original, and have freely altered where it seemed advisable, as they were certainly not prepared tor publication. The remainder of the abstracts I have made myself, and must thus accept responsibility for the whole. The present version of the Alh Khand, therefore, consists of five cantos translated, and two partially translated by Mr. Waterfield; seven abstracts based on Sir Charles Elliott’s papers: and nine abstracts prepared entirely by me. Everything not by Mr. Waterfield is printed in smaller type. I hope that this arrangement will serve to elucidate Mr. Waterfield’s admirable version, and will at the same time draw attention to the merits of the bardic literature of Rajputana. A few words may be added as to the pronunciation of Indian names occurring in the Saga. English readers may pronounce all vowels as in Italian. In the prose passages, when a vowel is long it is so marked. All other vowels are to be pronounced short. In the parts in English verse, vowels should be pro¬ nounced long or short as suggested by the metre. The letter n has the nasal sound of the n in the French word bon. No attention need be paid to the dots under the consonants d, r, and /. These have been inserted for the benefit of persons familiar with Indian languages, and indicate shades of pronun¬ ciation not employed in this country.</p>
+<p>GEORGE A. GRIERSON.</p>
+<p>APPEARING IN THE CYCLE With the published version of the ‘ Nine-Lakh Chain ’ Mr. Waterfield gave a list of the characters appearing in those cantos. In substitution for this, I here give a similar list for the whole cycle.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0030.jpg" alt="Page 30 of the scan: a picture, a plate or a page with little text." loading="lazy" width="561" height="928">
+<figcaption><strong>Scan page 30.</strong> Page 30 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 13–30 of the <a href="https://archive.org/details/layofalha0000unse">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p13-1">
+<p>Ed. Crooke, vol. i, p. 297.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>‘ Indian Antiquary’, vol. xiv, pp. 209, 255.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>‘ Linguistic Survey of India’, vol. ix, i, pp. 502 ff.&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p17-1">
+<p>Once for all, I am giving what the poem says, and not the facts which are necessarily historically true. Jaychand appears really to have been a Gaharwar.&#160;<a class="footnote-backref" href="#fnref:p17-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>He was a stickler for the rules of Rajput chivalry, and so he would not disguise himself as a woman ; but he accompanied Chaunra, who was not a Rajput, and dealt the fatal blow.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p27-1">
+<p>Canto III, iv, verses 57-8; Canto IX, i&gt;. 214.&#160;<a class="footnote-backref" href="#fnref:p27-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Preface">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Preface
+</div>
+</div>
+</a>
+<a href="list-of-characters.html" class="md-footer__link md-footer__link--next" aria-label="Next: List of Characters">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+List of Characters
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
