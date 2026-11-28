@@ -1,0 +1,1392 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-tibetantalesderi00schi-text/sudhana-avadana.html">
+<link rel="prev" href="the-clever-thief.html">
+<link rel="next" href="prince-jivaka.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. SUDHANA AVADANA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-sudhana-avadana" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. SUDHANA AVADANA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tibetan tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tibetan-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+TIBETAN TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king-mandhatar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KING MANDHATAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kusa-jataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KUSA JATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="adarsamukha.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. ADARSAMUKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-clever-thief.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CLEVER THIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. SUDHANA AVADANA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sudhana-avadana.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. SUDHANA AVADANA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-sudhana-avadana" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 SUDHANA AVADANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="prince-jivaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PRINCE JIVAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaushadha-and-visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAHAUSHADHA AND VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahakasyapa-and-bhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAKASYAPA AND BHADRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="utpala-varna.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. UTPALA VARNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krisa-gautami.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KRISA GAUTAMI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="susroni.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SUSRONI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-over-reached-actor.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE OVER-REACHED ACTOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dumb-cripple.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE DUMB CRIPPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rshyasringa.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. RSHYASRINGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VISVANTARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fulfilled-prophecy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE FULFILLED PROPHECY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE TWO BROTHERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-punishment-of-a-varice.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE PUNISHMENT OF A VARICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magiciahs-pupil.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE MAGICIAHS PUPIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-a-womah-liequjtes-love.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HOW A WOMAH liEQUJTES LOVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flight-of-the-beasts.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE FLIGHT OF THE BEASTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-five-lovers.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE FIVE LOVERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-virtuous-animals.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE VIRTUOUS ANIMALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ichneumon-the-mouse-and-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE ICHNEUMON, THE MOUSE, AND THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ungrateful.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE UNGRATEFUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tricked-elephant.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE TRICKED ELEPHANT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wolf-and-the-sheeps.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE WOLF AND THE SHEEPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oxen-as-ivitnessesa.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. OXEN AS IVITNESSESA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stubborn-and-the-willing-oxeno.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE STUBBORN AND THE WILLING OXENO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ass-as-a-singer.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE ASS AS A SINGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-as-calumniator.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE JACKAL AS CALUMNIATOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-otters-and-the-jackala.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE TWO OTTERS AND THE JACKALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-saves-the-liona.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE JACKAL SAVES THE LIONA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blue-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE BLUE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-hakged-by-the-ox.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE JACKAL HAKGED BY THE OX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-in-the-elephant-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE JACKAL IN THE ELEPHANT'S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gvilty-dogs.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THE GVILTY DOGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hypocritical-cata.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE HYPOCRITICAL CATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gazelle-and-the-hunter.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE GAZELLE AND THE HUNTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkeys-saved-from-deathd.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE MONKEYS SAVED FROM DEATHD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incredulity-punished.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. INCREDULITY PUNISHED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wise-and-the-foolish-monkey.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE WISE AND THE FOOLISH MONKEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkeys-and-the-moom.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. THE MONKEYS AND THE MOOm
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-peacock-as-bridegroom.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. THE PEACOCK AS BRIDEGROOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ceo-iv-with-the-golden-cap.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. THE CEO IV WITH THE GOLDEN CAP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-revengeful-crowu.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. THE REVENGEFUL CROWU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-united-pheasants.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. THE UNITED PHEASANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="three-tales-about-artists.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. THREE TALES ABOUT ARTISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-sudhana-avadana" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 SUDHANA AVADANA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-sudhana-avadana">Chapter 5: SUDHANA AVADANA<a class="headerlink" href="#chapter-5-sudhana-avadana" title="Permanent link">&para;</a></h1>
+<h2 id="51-sudhana-avadana">5.1 SUDHANA AVADANA<a class="headerlink" href="#51-sudhana-avadana" title="Permanent link">&para;</a></h2>
+<p>In olden times there were two kings in Panchala, one in</p>
+<p>The king of North the north and the other in the south. Panchala, whose name was Dhana, like a law-observing monarch, ruled according law</p>
+<p>Hastinapura, a city which was endowed with wealth, health, fruitfulness, and greatness of extent and population, and which was from and uproar, robbery, free disquiet, disorder, which disease had quite come end, and which was to an fully provided with rice, sugar-cane, bullocks, and buffaloes. Moreover in this city there was a great lake, full of blue, red, and white lotuses, and rendered pleasant and beautiful by ducks and geese</p>
+<p>As the Naga of various kinds. Jaiimachitra,^ who dwelt lake, sent down from this time to time a torrent of rain, the land was very fruitful; and as food and the realm overflowed with drink, the intent upon sacrifices, and inhabitants, reverence, gifts, bestowed sustenance upon the Sramanas and Brahmans, and the poor and needy.</p>
+<p>of South Panchala, who paid no respect to<sup id="fnref:p114-1"><a class="footnote-ref" href="#fn:p114-1">1</a></sup></p>
+<p>of his realm constantly in feanhy kept the inhabitants arrests, and bonds, penalties, blows, wounds, executions, inaccessibility, and and by intolerance, malice every</p>
+<p>As he was overweening and did not rule according kind.</p>
+<p>fall from time to time, to law, the deity did not let rain fear and on which account men, full despair, deserted the country in troops, and betook themselves to the realm of the king of North Panchala.</p>
+<p>Some time after this, when the king of South Panchala had gone to the chase and had to inspect his set forth and domains, he remarked the towns that villages all were deserted, and the parks and the temples of the gods into decay and</p>
+<p>Having observed had fallen ruin.</p>
+<p>this,</p>
+<p>“ Honoured sirs, what ministers, said his reason of these towns and villages being deserted, and the parks and the temples of the gods having fallen into gone ? ” decay and ruin ?</p>
+<p>and whither have the people The ministers replied, “ They have gone into the realm Dhana, the king of North Panchala,”</p>
+<p>“ On what) account ? ”</p>
+<p>“Will your majesty accord impunity of speech?” “ Speak, for I accord you impunity.”</p>
+<p>“ Your majesty, Thereupon they the king said, North Panchala with the in accordance rules law, his land great, rich, healthy, fruitful, densely peopled, free from disquiet, discord, disorder, uproar, and robbery;</p>
+<p>diseases have quite disappeared there, it overflows with rice, sugar-cane, oxen, and buffaloes</p>
+<p>; and its people, intent upon bestowing gifts, sacrifices, and reverence, offer sustenance to the Sramanas and Brahmans, and the poor and needy. But as you, your majesty, are choleric, passionate, anti ill-natured, and have kept inhabitants of the realm fear by means of penalties, blows, wounds, constantly in executions, arrests, and bonds, and by intolerance, inaccessibility, and malice every therefore have kind, fear and despair, gone into the land of people, full of king of North</p>
+<p>The king of South Panchala</p>
+<p>Panchala.”</p>
+<p>“ 0 sirs, what would be a good way of making those said, and towns and inhabit return these villages?” ]ieople The ministers replied, “ If your majesty, ruling after the of North fashion of the king</p>
+<p>Panchala, will protect the land with gentle, benignant, and merciful mind, the people return and inhabit these towns and villages,” will soon The king of South Panchala said, “ Sirs, since this is so, 1 will protect the land with gentle, benignant, and mercimind, ruling fashion of the king of North ful after</p>
+<p>; hut do ye take such measures that the people Panchala may come back again and inhabit these towns and villages.” “ Your majesty, thete is yet another cause for the state is a Naga</p>
+<p>Hastinapura.</p>
+<p>In that city there of things named Janmachitra, who dwells in a great lake filled with blue, red, and white lotuses of all kinds, and adorned with</p>
+<p>As he sends down a ducks and geese of divers species. torrent of rain from time to time, the harvest is always abundant and the is extremely fertile, and the land soil abounds in meat and drink.”</p>
+<p>The king said, “ Is there no means of summoning that Naga hither?”</p>
+<p>“ Your majesty, as he can be conjured hither by men who spells, let them perform in charms and are Versed the deed.”</p>
+<p>Thereupon king fastened golden basket to end of a standard, and otdered proclamation to be made throucrhout the whole kingdom that he would give that the Naga golden basket to any one AVko could conjure Janmachiti-a out of North Panchala into South Panchala, and would also heap upon him a profusion of great honsetpent-charmer appeared before</p>
+<p>After a time ours. the ministers, and said that if the golden basket was given to him he would capture and bring in the Naga Janma-</p>
+<p>The ministers ordered the basket to be brought, chitra. and the serpent-charmer said, “ I will leave this basket in it to me</p>
+<p>Let him give the hands of a trustworthy man.</p>
+<p>When when I bring the Naga Janmachitra.”</p>
+<p>this had been promised him, the serpent-charmer placed the golden of a trustworthy man and betook the hands basket</p>
+<p>Being well versed in liirnself to the city of Hastinapura. signs, he after carefully observing the lake all perceived, round, that the Naga Janmachitra must have his dwell-</p>
+<p>So he went to fetch offerings ing-place in a certain spot. and utensils, and said to the ministers, “ Give me offerings and utensils, and within seven days I will capture and bring in the Naga.” Now the Naga had seen the serpent-charmer, and had</p>
+<p>“ This man has come to carry me off, and said to himself, at the end of seven days I am carried off, I shall suffer great distress on account of being severed from my parents.</p>
+<p>To whom shall I pray for protection ?” What shall I do ? Now there lived in the neighbourhood of the lake two hunters, Masuraka and</p>
+<p>Phalaka.</p>
+<p>Living near the lake, they supported themselves by killing not only land anihares, stags, boars, and forth which mals, such as the came to that lake to drink, but also the fish, tortoises, and so forth which lived</p>
+<p>Of these two hunters in the water. Masuraka died, but Phalaka remained alive.</p>
+<p>As the Naga Janmachitra came to the conclusion that there was no one except the hunter Phalaka to whom he could fly for refuge, he went, after assuming the form of a man, to the hunter Phalaka, and if King Dhana’s to him&gt; said friend, fruitful, and populous, and realm healthy, is vast, rich, overflows with rice, sugar-cane, oxen, and buffaloes (as was said above), do you know through whose power this has</p>
+<p>The hunter answered, “Well do I know come to pass ?”</p>
+<p>this takes place because that king that rules in accordlaWj and ance with land with protects his gentle,</p>
+<p>“ Does</p>
+<p>The Naga benignant, and merciful mind.”</p>
+<p>said, only, or from some other arise from that cause all this<sup id="fnref:p117-1"><a class="footnote-ref" href="#fn:p117-1">2</a></sup></p>
+<p>replete with food and drink.”</p>
+<p>Janmachitra and said, this Naga were to be taken away from this land by service, and any one, he would no longer be able to be of he would be very wretched on account of being separated</p>
+<p>What would the king and the inhabifrom his parents.</p>
+<p>if he were to be off? what tants of the land do carried would you do ? ” “ We should perish.” “ Do you know who this Naga is “ I am he, and a serpent-charmer from South Panchala wishes to carry me off.</p>
+<p>He has gone back to fetch offer-</p>
+<p>He will ings and utensils, and will return in seven days.</p>
+<p>of Khadira-wood ^ into the shore of the then drive pegs four corners, will hang up various threads of lake its</p>
+<p>During that time different colours, and will recite spells. you must remain hidden somewhere near.</p>
+<p>But when, as is performing a ceremony of this kind, the waters of seethe and overflow, and</p>
+<p>I come the lake begin to forth from them, then you must bend your bow against the to him and run up quickly and serpent-charmer, say, ‘ Reverse the</p>
+<p>If you do not do shall sever spell. your head from your body and send it to the bottom of</p>
+<p>But if he dies without reversing lake.’</p>
+<p>spell, shall remain bound by then, even death, after his its said, “ As all my</p>
+<p>The hunter</p>
+<p>I would force long.”</p>
+<p>life this of my own accord, were have done it merely for the sake of doing you a service, how much the more shall be ready to protect you, inasmuch shall be doing a service to the whole kingdom.</p>
+<p>Say no more.”</p>
+<p>The Naga took up then his abode in a lonely spot. When seven days had passed, the hunter hid himself near serpent-charmer came and began that place. prepare the offerings and utensils, driving in the pegs of<sup id="fnref:p118-1"><a class="footnote-ref" href="#fn:p118-1">3</a></sup> Khadira-wood attaching four various corners,</p>
+<p>When the divers colours, and reciting spells. threads of water began to seethe, the hunter sped an arrow from his bow, and then drew his sword from its sheath and cried, “Will you carry off the Naga who dwells in our land by</p>
+<p>If you do not, I will means of spells ?</p>
+<p>Keverse your spell. sever your head from your body and send it to the bottom</p>
+<p>The serpent-charmer, experiencing pain and of the lake.” grief induced by anguish and death, reversed the fear</p>
+<p>When spell, whereupon the hunter instantly killed him. the Naga was thus freed from the power of the spell, he came forth from the lake, embraced the hunter, and thus addressed him, “ You are my mother, you are my father.</p>
+<p>this wise am that trusted in you, spared the pain of being separated from my</p>
+<p>Come, let us parents.</p>
+<p>led him their abode, regaled him them.”</p>
+<p>and with meats drinks divers kinds, presented hirri with jewels, and then said to his parents, “ This man has become my refuge, my friend, and my kinsman.</p>
+<p>Through his means I have been saved from separation from you.”</p>
+<p>let him have he wished for, and parents also all presented him with precious things all kinds.</p>
+<p>These he took away with him, and then came forth from the lake. Not far from the lake was a hermitage, rich in flowers, and fruits, and birds which uttered varied notes.</p>
+<p>Therein mercy, and Eishi abode, gentleness, kindness full this Eishi the hunter was towards living creatures. wont to go daily, in the morning, at midday, and in the</p>
+<p>To him he gave of what had account evening.</p>
+<p>full between him</p>
+<p>Naga and taken place</p>
+<p>Janmachitra.</p>
+<p>“ What need have you The Eishi said to him, of jewels</p>
+<p>That habitation contains the Amogha-chain ^ and gold ?</p>
+<p>You must that which ask holds for fast).</p>
+<p>that.”</p>
+<p>Amogha-chain within that arose desire for hunter’s mind, he followed the advice</p>
+<p>Eishi, and of the again betook himself to the abode of the Nagas.</p>
+<p>There</p>
+<p>^ In Sanskrit, Amoghapasa.—S. lie saw the Amostha-chain at the entrance of the Nanas’</p>
+<p>it was chain which he abode, and perceiving that</p>
+<p>The Naga abode. wanted, entered into</p>
+<p>Janand</p>
+<p>Nagas were machitra other and delighted,</p>
+<p>But said, “Jewels</p>
+<p>I want they gave him jewels.</p>
+<p>give me the Amogha-chain.”</p>
+<p>Janmachitra not;</p>
+<p>rather</p>
+<p>“ What need have you</p>
+<p>To us is most replied,</p>
+<p>When</p>
+<p>Garuda plagues needful.</p>
+<p>this chain that we are indebted for safety.”</p>
+<p>The hunter said, “ As ye are but seldom threatened with danger from the not very necessary Garuda, therefore you.</p>
+<p>for But I am constantly in want of</p>
+<p>Therefore give conferred and the if ye are mindful of the benefit</p>
+<p>The Naga Janmachitra said, “As performed.” service this man has done me a great will give him service, asked my</p>
+<p>I have father and mother.”</p>
+<p>chain, after After asking his parents, he give him the chain.</p>
+<p>Thereupon the hunter, as if he had recovered himself, returned home from the Naga’s abode with the Amogha-chain, full of happiness and joy. King Dhana and his wife had neither son nor daughter. It happened once that he sat, resting his cheek upon his hand, absorbed by the thought that, since he had neither his family would be son nor daughter, extinct after his treasures heaped up within house would death, the his pass into other hands, and another king would rule over</p>
+<p>As he sat there thus all that had been his.</p>
+<p>absorbed in</p>
+<p>Sramanas and</p>
+<p>Brahmans, meditation, his friends, asked him why companions, and was kinsmen,</p>
+<p>When had whole downcast.</p>
+<p>explained fully</p>
+<p>“ Be pleased matter to them, they to pray said,</p>
+<p>Then will</p>
+<p>As he had be born unto you.”</p>
+<p>a son gods. no son, but to have one, he prayed to Siva and desired Varuna, to Kuvera and Vasudeva, and forth, also various other gods, to the gods the parks, the gods gods gods crossways, of the forest, gods who ways, accept ever-three oblations, accompanying gods, and the gods like-minded and iden-</p>
+<p>It is generally said that sons and tical in date of birth.</p>
+<p>are born in consequence of such prayers, not daughters sons, for instance, may be born a thousand otherwise prince when world-ruling such have been prayers offered. Praying in such a manner, Dhana obtained a hearing, and a Bodisat of the Bhadrakalpa entered into the womb</p>
+<p>Some women who are endowed with of his good spouse.</p>
+<p>characteristics, one of which insight possess five peculiar is that they know whether their child will be a boy or a side, and if a boy, it clings to the right girl.</p>
+<p>the queen</p>
+<p>Full joy, spake her girl, left. husband, “ 0 lord, as the living being which has entered within me clings to the right side, and will certainly be a boy, therefore rejoice.” The king joyfully drew himself up^ and stretched out said, “ I shall behold the son whom I his right arm, and</p>
+<p>As he will soon be born unto have long been desiring. me, he will carry on my work, extend still more widely as my what and heir more widely has been acquired,</p>
+<p>And when we propagate have shall race.</p>
+<p>died, whether we many few and have presented gifts acquired much will follow after us in merit, it little that place in which we shall both be born again, and our recompense will ripen through union.”</p>
+<p>As he knew that con-</p>
+<p>Thus did he joyfully exclaim. ception had taken place, he took care, in order that the mother’s womb might be allowed existence develop thoroughly, that there should be in his palace during the cold weather preservatives against cold, during the hot weather</p>
+<p>According preservatives against heat. to the directions of the physician, he provided food which was not too bitter, too sour, too salt, too sweet, too hot, acid— food which was without or too bitterness, sour-</p>
+<p>With saltness, sweetness, ness, heat, or strings acidity.</p>
+<p>kinds and with other ornaments he various pearls</p>
+<p>Apsaras body unto adorned his wife, like</p>
+<p>; and he made</p>
+<p>Nandana wandering grove seats stools and to prevent her from falling and seats, stools, on the ground, and he ordered care to be taken that she should not hear the slightest unpleasant noise. When eight or nine months had gone by, a boy was born of noble form and lovely aspect, fair and gleamingcolour, with a head like unto gold in like a canopy, long brow arms, great width, interlacing eyebrows, high-arched nose, and provided with the full complement</p>
+<p>When the joy-drum was beaten of limbs and joints.</p>
+<p>birth, the king heard it, and asked what that meant. His wives of good cheer, your majesty</p>
+<p>; unto said,</p>
+<p>Thereupon the king ordered all stones, thee a son is born.” gravel, and cast forth from rubble to be city, the and swept with sprinkled sandal-water, streets standards and banners to be set up, extremely fragrant incense to be provided, flowers to be strewed, as though had been various dreams, delighted gifts bestowed upon the</p>
+<p>Brahmans, the</p>
+<p>Sramanas, the poor and and freedom needy, tq be given priall</p>
+<p>After thrice seven soners.</p>
+<p>days, twenty-first</p>
+<p>When the quesday, he</p>
+<p>. appointed a great birth-feast.</p>
+<p>raised as to what name should be given to the tion was this boy ministers boy, son said, King Dhana, he must be named Sudhana;” and so the name of Sudhana was given</p>
+<p>The boy Sudhana to him. was handed eight nurses, two to carry him, two over to suckle him, two cleanse him, and two to play with</p>
+<p>As these eight nurses fed him and brought him up him.</p>
+<p>both sweet and milk, curdled, on butter, both fresh and clarified, on butter-foam,^ and on the best of other things, he shot up rapidly like a lotus in a tank.</p>
+<p>By the time he was grown up he was acquainted with reading and writing, expert at the eight testings and distinguish-</p>
+<p>^ Butterschaum, perhaps a kind of clotted cream. ings, and his manners; and he was adroit in skilled in arts, like a king who, coming of the Kshatriya five caste and wearing the crown, zealously exercises over men power and might, and, he rules over orb, ought this of knowledge and to be versed in the various divisions action, as was above mentioned.</p>
+<p>His father bestowed upon him three wives—a first wife, last wife—and a middle wife, and use built for his winter,, spring, and summer; three separate palaces, for like manner he provided him with parks of three and in kinds, for winter, spring, and summer.</p>
+<p>There the young Sudhana, when he went alone, without any retinue, into the upper storey of the palace, diverted and enjoyed himself to the sound of musical instruments.</p>
+<p>happened once that hunter</p>
+<p>Phalaka, roamed to and game, search arrived fro after this mountain he certain mountain, and foot</p>
+<p>Eishi’s hermitage, rich in flowers and perceived a fruit. Around divers kinds, and there was it fluttered birds of it a lake provided with red and white lotuses, and near</p>
+<p>As he was about with geese and various kinds of ducks. to roam over this place of seclusion, he saw a Eishi with long hair on his head and body, and with long nails and a</p>
+<p>On seeing long beard, sitting in a grass hut under a tree. him he touched the Eishi’s feet with his head, joined the said, “ Venerable one, how long palms of his hands, and have you been in this place ? ” “ Forty years.” “ While you have remained here, have you seen heard anything strange or wonderful ? ”</p>
+<p>The Eishi, calm of mood, deliberately replied, “ Friend, do you see that lake ? ”</p>
+<p>“Venerable one, I see it,”</p>
+<p>“ That is the Brahmasabha filled with blue, red, pool, and white lotuses, haunted by swarms different kinds birds, extremely rich in waters resembling silver, snow,</p>
+<p>To this pool in the midst of the and hoarfrost in colour.</p>
+<p>flowers, there comes on the fifteenth day of most fragrant of Druma, the month Manohara the daughter the king</p>
+<p>Surrounded by five hundred Kinnarls, of the</p>
+<p>Kinnarls.</p>
+<p>after having washed and comes order bathe, she</p>
+<p>During the time bath they anointed her head.</p>
+<p>sing, and make music sweet resound, such dance,</p>
+<p>Even I myself, enchants even of the the beasts forest. when I have heard these sounds, experience pleasure and maiden, 0 for seven whole</p>
+<p>This delight days.</p>
+<p>friend, I have seen.” The hunter Phalaka said to himself, “As I have obtained the Amogha-chain from the Naga, I will it around cast</p>
+<p>Kinnarl Manohara.</p>
+<p>came, accordingly, after time, on the fifteenth of the month, bringing the Amogha-chain with him, concealed himself a thicket not far from the lake, among fruits, flowers, and foliage, and kept</p>
+<p>When Manohara, surrounded by five hundred watch. Kinnarls, with befitting equipments, went into the Brahmasabha lake to bathe, the hunter Phalaka straightway cast the Amogha-chain, and caught the Kinnarl Manohara. Held by the chain, she began to bound and to run the water and</p>
+<p>Hearing to utter shrieks terror.</p>
+<p>these, the Kinnarl band</p>
+<p>Looking upon</p>
+<p>Manohara, broke the Kinnarls saw that she was taken prisoner, and they fled away terrified. The hunter gazed at Manohara, who was of an exquisitely proportioned figure and of a lovely countenance, and having gazed at her, he was about to draw near and lay hands</p>
+<p>“ Man of low station, touch me upon her</p>
+<p>; but she said,</p>
+<p>I am not destined to marry you.</p>
+<p>As I am worthy not.</p>
+<p>a king of goodly form, you must not lay hands upon</p>
+<p>The hunter said, “ If I do not lay hands upon you you will flee away.”</p>
+<p>She replied, “ I will not flee away. If you will not trust me, take this head-jewel, by means of</p>
+<p>“ Who can</p>
+<p>The hunter which I fly heavenwards.”</p>
+<p>said,</p>
+<p>She gave him the head-jewel and that ? ” tell said, shall always be in the power of him whose hand holds this</p>
+<p>The hunter took the jewel, and led her away with jewel.” him, just as if she had been secured by bonds. About this time the youth Sudhana went forth to the hunter saw the youth</p>
+<p>Sudhana, chase one day. who was handsome in form and of pleasant aspect</p>
+<p>; and himself, “ As having seen him he said is Prince this Sudhana, and as he is of goodly form and pleasant aspect, and as he, when he has looked upon this maiden, will take her to wife, I will of my own accord offer her to him as a her, just as if she had been secured</p>
+<p>So he led present.” by bonds, to Prince Sudhana, and said, after touching his this gem of a wife</p>
+<p>“ I offer unto you as a present feet,</p>
+<p>Prince Sudhana looked pleased accept the gift.” upon the Kinnari Manohara.</p>
+<p>She was of goodly form and pleasing countenance, with a complexion of remarkable brilliance and with all good properties, adorned with the the woman, more than the beautiful eighteen signs children of men the breasts wide apart, and arched like the tortoise Hiranyakumbha, firm, plump, extremely round</p>
+<p>; the eyes light blue, with small red veins and and elastic of elongated form, like young lotuses the arch of the nose long and high like coral, gems, pearls, in form lips like the Bimba fruit</p>
+<p>; the chin ample and firm</p>
+<p>; the cheeks marked by very attractive moles</p>
+<p>; the eyebrows beautifully interlacing, black as a swarm of bees;</p>
+<p>the arms long and rounded like the spotless full moon</p>
+<p>; the belly a little</p>
+<p>; the upper part of the overhanging with three deep folds body a little bent from the down-hanging of the breasts, the under part beautifully formed like a disk</p>
+<p>; the hands like unto the pith of the banana tree legs beautiful from their delicacy and the rounding off of the calves veins scarcely visible and free from all crookedness, so that all the limbs were fair to see, proudly moving to the sound of the richly jewel-studded ornaments of the head, neck, and feet, and the many strings of pearls the hair black and smooth, like unto</p>
+<p>Sachl, the feet adorned with ornagirdle, many merits; wearing a golden of pearls strings hanging down at the belly, the complexion gleaming fair as gold. jSTo sooner had the youth set eyes on her than he was passion— passion the bonds enchained suddenly which, like the pure and spotless moon reflected in water, to be account unstable nature, not easily its grasped, and a sea-monster a billowy torrent, is like not easily to be distinguished, which steps along like the the wind, which flies about swiftly Garuda or the flow of with a lightness resembling that of cotton, which, like a monkey, is always in motion, never resting in any place. When the arrow of passion, which is ever connected with woes and with longing to enjoy the love, without bliss of letting itself be warned off from the abyss of misfortune due to all those woes—when this arrow strikes the heart, shot from the careless bow with a scarcely audible sound arising from the longing after a meeting, then, completely befooled by senses which hang upon the fair one, a man in summer a moth, into like flame. falls, flashes from out of the lightning rain-cloud, did the strike Sudhana when he looked upon dart love her whose countenance was like unto the moon.</p>
+<p>Then Princft Sudhana took lIanohara and brought her to the city of Hastinapura, and to the hunter he gave a splendid city.</p>
+<p>with Manohara Ascending the upper storey the youth Sudhana his time with her spent palace, and and hundredfold pleasure sport force Manohara s youth, beauty, and respect for him, the youth Sudhana was immediately and irresistibly captivated.</p>
+<p>After a time two Brahmans wandered that way, one of whom attached himself other kin&lt;T,</p>
+<p>The Brahman who Sudhana.</p>
+<p>attached himself king was appointed a Purohita^ by the king, who also bestowed much property upon him.</p>
+<p>But only littlg<sup id="fnref:p126-1"><a class="footnote-ref" href="#fn:p126-1">4</a></sup> property was given to him who attached himself to Prince to him, “ 0 youth,</p>
+<p>The prince’s Brahman said Sudhana, what will yon do for me when, after your death, father’s replied, “ As you are made king ? ”</p>
+<p>The youth Sudhana your companion has been appointed my father’s Purohita, you appoint</p>
+<p>Purohita.”</p>
+<p>will also this one man theirs was conversation passed the Brahman who was it came to the another, ears</p>
+<p>He said</p>
+<p>I can manage to himself, “ If the Purohita.</p>
+<p>youth power, that does not acquire sovereign be any question there will no longer to the appointment to the Purohitaship.” It came to pass afterwards mountaineers that the</p>
+<p>The king the king’s realm general sent rebelled. subdue them, but he returned completely overcome and same happened vanquished.</p>
+<p>Just seven other generals whom the king sent out.</p>
+<p>The ministers said the king, “Wherefore, your majesty, do you allow your dwindle away and the power forces foe all who</p>
+<p>Be pleased to order out increase ?</p>
+<p>are capable</p>
+<p>Brahman arms within your bearing realm.” who was the Purohita this was thought time that for bringing about</p>
+<p>Sudhana’s so he death, said</p>
+<p>“ There can be no doubt king, that wise that defeat said, “What am</p>
+<p>The king take will place.”</p>
+<p>Ought to march out myself ? ” then ?</p>
+<p>Purohita said, “Your majesty, why should you go yourself?</p>
+<p>Sudhana has come youth man’s and estate, courage, you him proud strength and can send his out with king will do troops.”</p>
+<p>said, king summoned the youth, and Thereupon the said him, “ 0 youth, march forth with the troops and subdue</p>
+<p>“Your majesty, I will act in accordthe mountaineers.” ance with your commands.” Having spoken, Sudhana thus prepared obey his saw betaking himself father.</p>
+<p>zenana, INIanohara there, and not only forgot his other wives, all but also, as soon as he saw her, forgot the commands laid upon him by the</p>
+<p>Tliereupon the Purohita king.</p>
+<p>said the king, “Your majesty, as there can be no doubt that the youth Sudhana is deeply in love with Manohara, let up, and order the youth, when he be drawn troops out on the march comes forth from zenana, set see Manohara</p>
+<p>The king without going again.”</p>
+<p>said</p>
+<p>“ Honoured sirs, equip to the ministers, host.” ministers obeyed the orders of the king, and equipped the chariots, and infantry, well prohosts, elephants, horses, vided with many kinds of weapons and appurtenances. Then they summoned youth, saying him, youth, as the troops are ready, come forth from thence.”</p>
+<p>“ Your forth when have majesty, will said, seen Manohara.”</p>
+<p>Tlie king said, “ 0 youth, do not go to see her, for that would give rise to delay.”</p>
+<p>I have seen my set out when “ If that will mother.” “ 0 youth, your mother you may see.”</p>
+<p>Sudhana went</p>
+<p>Manohara’s took head-jew*el, his and mother, touched her mother, said, feet, am setting out to subdue the mountaineers, do you keep utmost secrecy, and jewel with not give this</p>
+<p>Manohara and except case death.”</p>
+<p>life words and After saying mother, taking these his the army her, he set forth with to the sound leave advancing some music.</p>
+<p>After gradually for time, at no halted under from tree great distance the Maharaja Vai^ramountaineers.</p>
+<p>Just that time vana was going to a Yaksha meeting, together with many hundreds, many thousands, many hun- Yakshas, many</p>
+<p>As he drove along, and dreds of thousands of Yakshas. was delayed upon the road, he celestial said to himself, yet has my “ Often have driven along this road,</p>
+<p>What never been once delayed.</p>
+<p>can chariot cause of its being delayed now ? ” Perceiving the youth Sudhana, he thought, “ This is a Podisat of the Bhadrakalpa, who has gone forth to war and will be in assist him, and subdue</p>
+<p>I will difficulty.</p>
+<p>being exposed the mountaineers without living creatures</p>
+<p>So he summoned Panchika, the commanderto danger.” in-chief of the Yakshas, and said to him, “ Panchika, come so that the youth Sudhana may subdue</p>
+<p>Contrive here. the mountaineers without a battle being fought or injury</p>
+<p>The Yaksha combeing inflicted upon living creatures.” maiider-in-chief Panchika listened to the orders of Vaisravana, and act in accordance with your will said,</p>
+<p>Then he conjured up the commands.”</p>
+<p>four contingents host, men of palm the stature divine trees, elephants of the mountains, horses large size elephants, and bulky as the palace chariots gods Vimana.</p>
+<p>Together with his mighty host, spreading great alarm by means all kinds of weapons, such maces, swords, mallets, lances, arrows, javelins, disks, battle-axes, and forth, and through clang all of musical instruments, Panchika moved onwards sorts gave way mountaineers, whose towards walls uproar made by consequence of the the elephants, the horses, and the chariots, and of the clangings of all kinds, and of the power of the Yakshas.</p>
+<p>Seeing these hosts, and perceiving that their walls had given way, the mountaineers were greatly astonished, and asked the hosts whence</p>
+<p>They replied, “ Open the gates with all speed. they came. The youth Sudhana is on the march behind us, and we</p>
+<p>If you do not open your gates with his army. are all</p>
+<p>The mountainwill be overthrown.” speed, everything eers said, “We did not rebel against the king.</p>
+<p>Moreover,</p>
+<p>; but we have been reduced to fear the youth is judicious</p>
+<p>Then they opened and anxiety by king’s officials.” the gates, and went forth to meet the youth Sudhana, with banners and standards displayed, with full urns, and all manner of instruments. the sound</p>
+<p>After he had them taken rest, he him, nominated called chiefs.</p>
+<p>Then, having subdued the fixed taxes, and took hostages. mountaineers, the youth Sudhana returned home.</p>
+<p>night King Dhana dreamt this dream.</p>
+<p>That same vulture came flying up, tore open the king’s belly, seized his entrails, and wound them around the whole city.</p>
+<p>And the seven treasures came into the palace.</p>
+<p>Terrified by this skin and dream, with unquiet mind, he creeping rose sat down from couch, and in his sleeping swiftly his chamber, his head leaning on his hand, absorbed in medito whether he was about to lose his sovereign tation as power or whether he was about</p>
+<p>In the morning die.</p>
+<p>Piirohita, who came to the conhe told his dream to the that, as the king had dreamt such a dream, the clusion youth must certainly have subdued the mountaineers, and it was the Purohita’s business to devise some means that king, “ What your destruction, so he to the his said for majesty has seen in this dream</p>
+<p>There is no is not good.</p>
+<p>either you will doubt that lose your sovereignty, or your is, however, a means life will be placed in danger.</p>
+<p>There</p>
+<p>I have found in the mystic lore of averting this evil.</p>
+<p>“ AVhat is the means of averting of the Brahmans.” “Your majesty, let a tank be dug in the park, a man’s in depth, and lined with mortar, and height let when all is smooth, let it be filled with the blood of young</p>
+<p>Then, when you go there bathe, you will enter roes.</p>
+<p>step, and when the tank you have far first go down descended you step will first step, and after you have descended to the second second step you will go on to the third step, and when you have go down descended you third step will to the</p>
+<p>Then must four Brahmans, perfectly versed fourth step.</p>
+<p>the Veda and</p>
+<p>Vedanga, your with lick feet their tongues, and anoint them with the of a non-human fat being</p>
+<p>(i.e., a demon).</p>
+<p>In this wise will all that is sinful in your nature become purified, and you will long retain your this may possibly be said, “ All</p>
+<p>The king sovereignty.”</p>
+<p>The Purohita carried ont, but yet demon-fat is very rare.” said, “ Your majesty, is that a rarity which possible</p>
+<p>“ What that mean ? ”</p>
+<p>king does find said, The Purohita said, “ Your majesty, is Manohara a human said, “ 0 or a non-human being ? "</p>
+<p>The king</p>
+<p>Purohita, speak life depends upon not youth’s for the her.”</p>
+<p>said, “ Your majesty, have you not heard The Purohita that for the sake of the house should one of its inmates be given up, for the sake city should the house be given up, for the sake of the country should the city be given up, for the sake of one’s own self should the country</p>
+<p>If you, 0 be given up ? ^ king, are firm, you can bestow another wife on the discerning youth, and cause Manohara to be put to death.” As the king, out of self-love, did not wish any means to be neglected, he acquiesced and ordered the preparations be made according</p>
+<p>Purohita’s directions, tank to be dug, lined with mortar and glazed, and filled</p>
+<p>When Sudhana’s with the blood roes and forth. wives saw these preparations, cheerfulness and joy sprang</p>
+<p>“ As we also,” they said, “ shall acquire up within them.</p>
+<p>if we this, we exquisite beauty avail ourselves shall of great enjoyment with the youth able partake Sudhana.” As they spoke joyfully to this effect, Manohara saw them, and asked wherefore they were delighted. One of them explained the whole matter to Manohara. Thereupon pain and displeasure sprang up within her, and she betook herself to Sudhana’s mother, and touched her told her the whole story in words provocative of feet, and</p>
+<p>The queen said, “As these things are so, ponder sympathy. over them well, and I will ponder over them also.” When Manohara had reflected and and spoken, also had considered matter, and had decided queen to do, she gave Manohara the headit was right so that jewel and a garment, and said, “ Child, I was to give you this jewel only if your life was in danger.</p>
+<p>In the present circumstances I shall be beyond reproach.”</p>
+<p>^ See Bohtlingk, “Indische Spruche,” 2d edit.. No. 2627.—S. After a time, all things having been prepared for the to the command of the king, he entered bath according blood-filled tank and came forth from it again, and then the Brahmans with licked tongues.</p>
+<p>his feet their When, subsequently to all things had been set this, order for the bath according to the commands of the king, he had tank and emerged and entered blood-filled acrain, then the tongues of the Brahmans licked from it</p>
+<p>After that the supernatural being was brought his feet.</p>
+<p>When Manohara was ordered to draw nearer, forward.</p>
+<p>“ After being she immediately rose heavenwards, saying, seized and bound, after having laughed and played, like a</p>
+<p>When the cow freed from flee away.”</p>
+<p>its bonds, will air, fear came upon king saw her sweeping through the him, and he said to the Purohita, “ How comes it that the Kinnarl Manohara has flown away before our preparations</p>
+<p>“ Your effect ? ” were</p>
+<p>Purohita carried into said, majesty, the end is now attained, and your nature is made free from sin.”</p>
+<p>While Manohara was wending her way through the air herself, “ The directions of the Eishi were the she said to cause of my passing into this condition.</p>
+<p>Had he not given directions I should not have been captured.</p>
+<p>So I these</p>
+<p>On reaching the Eishi’s herwill go to him for awhile.”</p>
+<p>“ Great feet and mitage she touched his</p>
+<p>Eishi, said, consequence of your directions, I have been captured and exposed to the touch of man, and have nearly lost my life. Now then, if the youth Sudhana should happen to come in search of me, give him my ring, and say to him here</p>
+<p>‘ 0 youth, turn back again, for the way is these words full of woe and hard</p>
+<p>But if you cannot turn tread.</p>
+<p>Thus, 0 youth, to show you the way. back, it right does Manohara point it out.</p>
+<p>In the north there are three</p>
+<p>When these are surmounted, there rise black mountains.</p>
+<p>When these three have been surmounted, three more.</p>
+<p>And when these three also there rise three more again. have been surmounted, there remains the prince of mountains, Himavant.</p>
+<p>the mountains north side are its Utkilaka, Jalapatha, Khadiraka, Ekadaraka, Vajraka, Kamaiupin, Kllaka, Airavata, Adhovana, and Pramuchapa. Over these mountains you must make your way.</p>
+<p>Traverse Khadiraka, Ekadaraka, and Utkilaka by the cavern. king of the birds will carry you over Yajraka.</p>
+<p>In such a way will you traverse</p>
+<p>You will overthese mountains. come magic creatures, ram-like and goat-faced, and also a man having the form of the Eakshasa Pingala.</p>
+<p>In the a huge snake, which rolls with cavern force of a</p>
+<p>This snake you must tame by foaming stream.</p>
+<p>force. When you see the black snake half coiling in the cavern, it, bending the bow and shooting the arrow. you must slay When you see two rams butting one another, break a horn off each of them, and you will find the way.</p>
+<p>If you see two iron men with fear-inspiring weapons, and you slay one of them, you will find the way.</p>
+<p>If you see an ironlipped EakshasI opening and shutting her mouth, you must</p>
+<p>Likewise must you spring fling a wedge at her forehead. across the fount with the wild whirlpool, which measures</p>
+<p>Bending your bow, you must slay Yakshas sixty fathoms. and Eakshasas with lion-yellow hair and eyes, difficult to</p>
+<p>Many rivers, also, full of tens resist and hard to approach.</p>
+<p>You will see of thousands of alligators, must you cross. the Crocodile, the Butterfly, the Sad, the Gay, the AVeeper, full of snakes, and another</p>
+<p>Laugher, a river full of</p>
+<p>In the Crocodile is Eakshasi-anger, in the Butterfly reeds.</p>
+<p>Sad are many a demon, in the water-monsters, Gay is a Vidyadhara, in the Weeper is a Kinnarl serving-maid, in the Laugher is a Kinnari, in the snake-filled river are many snakes, in the river rich in reeds is Salmali [the Seemul or silk-cotton</p>
+<p>In the presence of the Crotree]. codile [river] you must stand firm, and be bold in that of</p>
+<p>On reaching the</p>
+<p>Sad, you must bind the the Butterfly.</p>
+<p>With the Gay you will sucjaws of the water-monsters. ceed by the of some Nagas, with the Weeper by help means of courage, with the Laugher by means of silence. The snake- filled river you must pass by means of snakeriver by means and the reed-producing charms, of the charm of sharp weapons beaten together^</p>
+<p>Having crossed rivers, you will come a wild country v^herein all the five hundred Yakshas dwell.</p>
+<p>Opposing these, overcome</p>
+<p>Then will appear the capital of the Kinuarl king. them. To him address yourself.’ ”</p>
+<p>Having spoken these words to</p>
+<p>Eishi, Manohara touched feet with her head and his went away. Great was the joy when the king heard that the youth Sudhana had returned to Hastinapura with the army after</p>
+<p>As soon subduing the mountaineers.</p>
+<p>as the youth had rested, he went to his father, made obeisance, and took his</p>
+<p>The king began before, him.</p>
+<p>speak with great place joy, and said, “ 0 youth, have you been successful ? ” “ Your majesty, through your grace have the mountaineers been overcome, hostages have been taken, and and have appointed.</p>
+<p>Tribute taxes been chiefs also</p>
+<p>Be pleased to have all this taken into the trealevied. sury.”</p>
+<p>son, as you have done The king said, well, I will</p>
+<p>Then the son made obeisance to receive these things.”</p>
+<p>to depart when the king his father, and was about said,<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">5</a></sup><sup id="fnref:p134-2"><a class="footnote-ref" href="#fn:p134-2">6</a></sup><sup id="fnref:p134-3"><a class="footnote-ref" href="#fn:p134-3">7</a></sup> “ Your majesty, as it is a long time since I saw Manohara, I wish to go to her.” “ 0 youth, put for to-day and go off going her morrow.” “ Father, certainly go said the youth, to-day,”</p>
+<p>will this way and</p>
+<p>Whereupon moving restlessly that. king made no reply. When the youth entered his house, and did not see the the women’s was fair one at the door chamber,</p>
+<p>As he down.</p>
+<p>Manohara, did not utterly cast see his mind became disordered, and he ran hither and thither, calling out, “ Manohara</p>
+<p>When the women</p>
+<p>! Manohara had repeated these words to the winds, and he in his guief of heart had many times questioned them, they told him</p>
+<p>Clouded over was his mind with the whole story.</p>
+<p>grief. The women said, “ Why should you be so cast down ? the hand of women are those who are much more beautiful than she was.” When he had learnt how cruelly his father had acted, he went to his mother, touched her feet, and said, here, Manohara who as Manohara not was mother, endowed with every virtue that could he wished for, and endowed Avith admirable beauty, where then has she gone ? Thinking ever so rapidly, I am all confused in mind. account of being separated from her my mind is exceed-</p>
+<p>As Manohara dwells within my mind, pleasing ingly sad. to my mind and my mind’s joy, as through separation from Manohara my body is saddened, what is there that will said, “ 0 son, as make my pain diminish ?”</p>
+<p>His mother intolerable fear came upon Manohara, I let her go away.” “ Mother, how that come pass ? ”</p>
+<p>His mother did gave him a complete account matter.</p>
+<p>said, “ That was a cruel misdeed on my father’s part.” He said, moreover, “ Mother, whither has she gone</p>
+<p>? which way lies</p>
+<p>His mother replied, “ The road which Manothe road ? ” hara has taken is that of the mountains where</p>
+<p>Eishis and lions ever dwell, and which are the abode of the Dharma-</p>
+<p>In his at being separated from intolerable grief raja.” ^ Manohara, the prince renewed sad wailings, his crying, “ As Manohara here, Manohara who was endowed not desired,” and so on down with every virtue that could be</p>
+<p>“ What will make my pain to the words, that there</p>
+<p>Then his mother diminish as there said, son, are v’omen in this hand of wives who are more beautiful is, wherefore are you sad ? ”</p>
+<p>The youth replied, than she “ Mother, how can I be happy if I find her not ? ” Although mother console him, his tried still as he wandered hither remained</p>
+<p>; but and sad thither, looking for Manohara and seeking for information</p>
+<p>“ Where occurred to him. her abode, bright idea</p>
+<p>“ there her,” he again and obtained thought, will make inquiries.”</p>
+<p>So he went to the hunter Phalaka, and asked him where it was that he had got possession</p>
+<p>“ On the</p>
+<p>The hunter Manohara.</p>
+<p>slope such replied,</p>
+<p>Rishi, in whose hermitage and such a mountain dwells a a pool, Brahmasabha by name.</p>
+<p>Going there to there bathe, I captured her according to the</p>
+<p>Eishi’s directions.” Sudhana said to himself, “ I will go to the</p>
+<p>Eishi’s abode,</p>
+<p>Hearing and there obtain information.”</p>
+<p>that the youth was greatljf depressed by his separation from Manohara, the king said, “ 0 youth, wherefore are you so depressed ? I will now a much more beautiful wife.”</p>
+<p>give you prince replied, “ Father, as she is not here, I shall certainly betake me</p>
+<p>The king could not to her tarrying-place.” dissuade him from this, though he repeatedly attempted</p>
+<p>Then the king ordered watchers to do to be set at the gates and outlets from the walls, in order to prevent</p>
+<p>Thereupon the youth could the youth from going forth.</p>
+<p>Five are there who on sleep the whole night not long. their nightly couch all night long, namely, are sleepless the man whose mind is enchained by love for his wife, the wife who loves her husband, the red duck, the robber chieftain, the Bhikshu who studies zealously.</p>
+<p>The youth<sup id="fnref:p136-1"><a class="footnote-ref" href="#fn:p136-1">8</a></sup><sup id="fnref:p136-2"><a class="footnote-ref" href="#fn:p136-2">9</a></sup> said to himself, “ If I go to the gate, the king’s gatekeepers</p>
+<p>As they would punish me, or even deprive me are harsh.</p>
+<p>rather depart by a road which has</p>
+<p>1 would life, forth by night to a spot where</p>
+<p>So he went watchers.” no watcher was, having attached to a standard such blue as men bind around lotus garlands heads.</p>
+<p>Just their</p>
+<p>When he saw the moon, he uttered then the moon rose. this lament separation from Manohara, for his full moon, king of the stars and illuminer of the night, thou who dear to the eye excellent caravan-</p>
+<p>Eohini,^ art leader, hast thou seen the abiding-place of my loved one, the lotus-eyed Manohara ? ” Eemembering the joys he had formerly experienced, he on, and when he saw gazelle,- he addressed walked also, saying, “ 0 gazelle, thou who enjoyest grass, water, and foliage, wander in peace and quiet, for I am no hunter. Hast not thou seen my deer-like, long-eyed, beautifully</p>
+<p>Manohara ? ”</p>
+<p>Going and formed reaching farther, at work spot, he saw bees another in the interior wood adorned with flowers and fruits, and to one of the bee, thou who bees he like unto the said, art blue, mountains, thou who and hollow abidest within canes hast thou seen my Manohara, her upon lotuses, dark bees ? ”</p>
+<p>Going long unto hue, like hair, still said, “ 0 farther he saw a snake, and when he saw it he snake, thou who movest thy tongue as a forest tree its thou who mouth from and emittest thy leaves, eyes of smoke, hast thou seen her who masses is unlike thy passion ? hast thou seen my poison- fire and the fire</p>
+<p>He went on Manohara ? ”</p>
+<p>farther, and he heard a still forest, and seeing it, he Ivokila calling in the said, Kokila, thou who abidest on the magnificent trees of the forest, king of the troops of birds, hast not thou seen her who is endowed with lovely, spotless eyes, like unto ^ Rokini, “ name of the ninth Nakshatra or lunar asterism</p>
+<p>(personified as a daughter of Daksha, and the favourite of the moon, wife called<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">10</a></sup> blue lotuses ? hast not thou seen my Manohara ? ”</p>
+<p>Going on, he saw an Asoka tree widely spreading still farther said, “ Thou who leaves, and when he saw it he forth its art called after happiness,^ and who art the great king of clasp my troubled by</p>
+<p>Manohara, grief for trees,</p>
+<p>Do thou dispel my grief.” hands.</p>
+<p>fashion, with troubled mind, he</p>
+<p>After at length this</p>
+<p>And when he had arrived at the hermitage of the Eishi. meekly paid reverence to the Eishi, he said, “ 0 thou who art exalted through endurance, thou who art clothed in beasts, thou who trees and the skins of wild the bark of feedest on roots and sprouts, the Vilva tree and the Ka-</p>
+<p>Eishi, I pay thee reverence, bowing my pittha tree.^</p>
+<p>Hast thou seen my Manohara ?</p>
+<p>Tell me quickly.” head. Then the Eishi said to the youth Sudhana, “ Welcome And a carpet and making after unfolding preparations for a friendly reception, he continued, “ I have seen her who is endowed with smooth, interlacing eyebrows, who possesses a comely formj a face resembling the full moon,</p>
+<p>Take your seat upon and unto blue eyes like lotuses. the carpet, and partake of these different kinds of roots in my mind and</p>
+<p>There is no doubt that you berries.</p>
+<p>Thus spake she of will obtain happiness in the future. the beautiful eyebrows</p>
+<p>‘ I have learnt that the youth, rendered unhappy by longing, although a dweller in the forest, affected by great sorrow, will come to</p>
+<p>Then you.’</p>
+<p>‘ As the way which leads she gave me this ring and said, to me of woe and hard tread, he can turn full</p>
+<p>But if he cannot bring himself to turn back, then back.</p>
+<p>And direct him on you must she spoke his way.’</p>
+<p>‘ In the north there are three black mountains. follows When these are surmounted, there are three more on the</p>
+<p>; and when these three have been surmounted, other side ^ The word AMa means without sorrow</p>
+<p>\: not feeling or not causing Borrow.”</p>
+<p>“The tree Mlgle Marmelos (commonly called Bel),” and “the elephant or wood-apple tree, Feronia dejphantum.”</p>
+<p>\: and when a£;ain three more these three also there are of mounhave been surmounted, there remains the king</p>
+<p>Here are tains, Himavant.</p>
+<p>certain remedies he ob-</p>
+<p>When it has been</p>
+<p>There is the remedy nectar.^ tained. boiled in melted butter, he who drinks it will feel neither in memory and and hunger nor increase wdll thirst, also a monkey which must be</p>
+<p>There carstrength. ried away spells which must be learnt</p>
+<p>; and</p>
+<p>; there are to be carried away a bow and arrows, a there are also gleaming jewel, a deadly poison and a remedy, three iron</p>
+<p>On the north side of Himavant, king wedges, and a lyre. of mountains, is Mount Utkilaka, and beyond are Mounts</p>
+<p>Ekadaraka, Jalapatha, Khadiraka,</p>
+<p>Vajraka, Karnarupin, Utkilaka, AirWata, Adhovana, and Pramuchaka.</p>
+<p>These mountains you must climb, but to pass Khadiraka, Ekadaraka, and</p>
+<p>Utkilaka you must traverse a cavern, and over Vajraka will the king of the birds convey you. this way will you cross the mountains.</p>
+<p>Magic creatures, ram-like and goat-faced, and a man who has the form of the Eakshasa Pingala, you must overcome.</p>
+<p>In the cavern is a snake which with the strength a foaminsr rolls</p>
+<p>Where stream, and overcome by this you must force. there is a black snake, and you see half of it in the cavern, you must bend your bow and let fly your arrow and kill</p>
+<p>When you see two rams butting one another, break of them a horn and you off each your way.</p>
+<p>will find When men you two holding see iron fear-inspiring weapons, strike down one of them and you will And your</p>
+<p>When you see a Eakshasi with iron lips opening and way. shutting her mouth, fling a wedge at her forehead.</p>
+<p>Then you must leap across the fount with the wild whirlpool,</p>
+<p>You which measures must bend fathoms.</p>
+<p>your sixty bow and slay Yakshas and Eakshasas with lion-yellow hair and resist and hard eyes, difficult to approach. Many alligators, must you filled with rivers, also, cross. There are the</p>
+<p>Crocodile, the</p>
+<p>Butterfly, the Sad, the Gay,</p>
+<p>^ The Sanskrit Sndha, “ the beverage of the gods, nectar, &amp;c.” the Weeper, of snakes, and a the Laugher, river full</p>
+<p>In the</p>
+<p>Crocodile is Rakshasl-anger, river rich in reeds.</p>
+<p>Butterfly is a demon, in the Sad are many waterin the monsters, in the Gay a Vidyadhara, in the Weeper a Kinnarl serving-maid, in the Laugher is a Kinnarl, in the are many snakes, in the snake-filled river river rich</p>
+<p>Crocodile you</p>
+<p>In the presence reeds is Salmali. must stand Arm, and you must he bold in the presence of</p>
+<p>On reaching the Sad, you must bind the</p>
+<p>Butterfly.</p>
+<p>With the Gay you jaws water-monsters.</p>
+<p>will succeed by the help of some</p>
+<p>ISTagas, with the Weeper by means of courage, with the Laugher by means of silence. You river by means snake-filled will cross charm snakes, and against river rich reeds means magic of sharp weapons struck together. When you have the rivers and reached crossed a land must you and overcome bushes, oppose rich five hundred Yakshas who dwell</p>
+<p>There stands there.</p>
+<p>Go and speak with him.’ ” capital of the Kinnarl king. Thereupon the youth Sudhana touched the Eishi’s feet went away and with seek his head, order</p>
+<p>When remedies, spells, and antidotes indicated to him.</p>
+<p>the monkey, he came back with he had obtained all but</p>
+<p>The Eishi gave him a monkey and thenr to</p>
+<p>Eishi.</p>
+<p>“ 0 youth, why do you trouble yourself so much ? said, Wherefore is Manohara so necessary to you.</p>
+<p>Alone, withcompanions, you out your will surely lose life.”</p>
+<p>“ Great Eishi, I shall surely go, and why ? youth replied, heaven-traversing moon Where has a companion ?</p>
+<p>beasts, endowed with strength of The king;</p>
+<p>of the tusks, forest—where fire which burns and are their</p>
+<p>Wherefore should a strength like mine re-companions ?</p>
+<p>What shall not men quire a companion ?</p>
+<p>trust themgreat ocean wave ?</p>
+<p>Shall not one heal the selves to the hand which a snake has bitten ?</p>
+<p>vigorous being the utmost, no blame can be found with the struggles to pains taken, even though they may not be successful.”</p>
+<p>Thereupon the youth Sudhana, provided with the various</p>
+<p>He passed in objects indicated by Manohara, set forth. their turn the rivers, the caverns, and the abysses, assisted by the spells, and antidotes, and he remedies, the came into the neighbourhood of the Kinnarl king, Druma. The youth gazed at the city, which was adorned by a park rich in flowers and fruits of various kinds, the haunt of all birds, provided with tanks, oblong and square sorts</p>
+<p>He saw some Kinlakes, and surrounded by Kinnarls.</p>
+<p>said to them, “ What narls coming to draw water, and he are you going to do with all that water ? ”</p>
+<p>They replied, “ The Kinnari king has a daughter, Manohara.</p>
+<p>she fallen into the hands of human beings, the smell has humanity has to be washed off her.”</p>
+<p>The youth Sudhana said, “Are all these jugs to be emptied over her at once,</p>
+<p>They replied, “ One after another.” or one after another ? ” He thought,</p>
+<p>“ Here is a good opportunity.</p>
+<p>will drop</p>
+<p>He chose the jug of one this ring into one of the jugs.” of the Kinnarls, dropped the ring into it, and said to her, “ Let your jug be the first to begin Manohara’s ablutions.” Whereupon she thought, “Ko doubt he will be wanting somethiim or other.” When this Kinnarl had been the first to empty her jug over Manohara’s head, the ring fell into Manohara’s lap,</p>
+<p>“ Has not a man come hither ? ” who</p>
+<p>She said to her,</p>
+<p>“ Yes.”</p>
+<p>bring him and to some replied, him,</p>
+<p>Accordingly the Kinnarl brought him retired spot.” and took him to a retired spot.</p>
+<p>Then Manohara touched her father’s feet and said, “ Father, if the youth Sudhana, who was my husband, were to come here, what would you</p>
+<p>He replied, “ As he is a man, and I have do with him ? ” no need of him, I would cut him into a hundred pieces and scatter him</p>
+<p>Manohara four sides.”</p>
+<p>all said, “Father, as he is a man, how could he be here?</p>
+<p>It was only my talk.” Afterwards, when wrath</p>
+<p>Kinnarl kino-, Druma, was assuaged, he the youth comes, said, will have you provided with all kinds of ornaments, and with many goods and treasures, and surrounded by Kinnarls, and will give you to him as his wife.”</p>
+<p>Thereupon delight, clothed the youth Sudof great IManohara, full array, and showed him hana divine</p>
+<p>Kinnarl</p>
+<p>When king, Druma.</p>
+<p>king, Druma, saw the the Kinnarl young Sudhana’s stately form and pleasing aspect, his handsome face and brilliant complexion, he was greatly of having him</p>
+<p>As he was astonished.</p>
+<p>desirous his son-in-law, he seven golden order stems, seven set</p>
+<p>Now kettledrums, and seven wild palms, seven boars. the youth Sudhana was a Bodisat, and Bodisats are versed arts and every kind</p>
+<p>Moreover, the all skill. gods take pains to remove all hindrances out of their way. The Bodisat stepped forth, surrounded by many thousands of Kinnaris, amid dance and song, and to the sound of the drums, and kettledrums, cymbals, the rest harps, lutes, of various kinds made by the instruments gods. Before the eyes of the Kinnari king, Druma, he drew nigh to the golden stems, wielding a sword</p>
+<p>-which looked like lotus, and began to cut the stems in of a blue leaf as though</p>
+<p>Wherewere plantain. pieces slicing upon he broke them into fragments like grains of sesame. Moreover he shot an arrow uninjured through the seven palm-trees, the seven kettledrums, and the seven boars, like Sumeru unremoved. and remained standing</p>
+<p>Thereupon the heaven-inhabiting gods and many hundreds of thousands of Kinnaris set up a cry of triumph with noise</p>
+<p>When the Kinnari king, Druma, saw and and shouting. heard all this, he marvelled greatly. After that the king placed Manohara in the middle of a thousand Kinnaris exactly like her, and said to the youth</p>
+<p>“ Come hither, 0 youth, and recognise Mano- Sudhana,</p>
+<p>Then the youth Sudhana, in order that he might re-hara.” cognise her, uttered these verses, “ Thou who art Druma’s also my beloved Manohara daughter, thou art let truth, that thou, 0 come to pass, in consequence this</p>
+<p>Thereupon she iVTanohara, swiftly steppest to the front.”</p>
+<p>and</p>
+<p>Kinnarls immediately stepped forward, said^ “ Your this youth Sudhana excellent majesty, and courage, and deserves manliness, strength, angry no Manohara’s husband, please therefore longer, and to give Manohara to him.”</p>
+<p>the Kinnari king summoned</p>
+<p>Then the Kinnarl host, and the Kinnarl assembly paid great honour to the youth</p>
+<p>Holding Manohara adorned with divine array Sudhana.</p>
+<p>left hand, and a jar of gold-dust with his with his full right hand, the king went up to the youth Sudhana and said, “ 0 youth,</p>
+<p>I give you Manohara as your wife, sur-</p>
+<p>But men rounded by thousand</p>
+<p>Kinnaris.</p>
+<p>are</p>
+<p>Do not on any account nature.</p>
+<p>desert her.” tickle act, 0 in accordance with your</p>
+<p>. words,” said will father,</p>
+<p>. youth Sudhana, and proffered obedience to the Kinking, Druma.</p>
+<p>Then</p>
+<p>Kinnarl palace nari domain he and Manohara, apart from men, revelled and enjoyed themselves to the sound of the musical instruments.</p>
+<p>time, remembering home, and After a being his pressed by the pain arising from his separation from his ])arents, he informed Manohara that he was overcome by the anguish caused by from separation his his parents. Thereupon Manohara gave her father account full</p>
+<p>The king what had taken with place.</p>
+<p>said, cautiously, seeing that men are deceitful.” youth, but act Then the Kinnarl king, Druma, let her go, after bestowing upon her jewels, pearls, gold and so forth in profusion.</p>
+<p>his way wdth</p>
+<p>Sudhana went</p>
+<p>Manohara, speeding air by Kinnarl power, and wards through the at length city of Hasarrived at the city of Hastinapura.</p>
+<p>In the gravel, and rubble had been tinapura, after stones, all swept away, and sandal-wood water had been sprinkled, and floral hangings, standards, and flags had been set up, and exceedingly fragrant incense had been provided, and about, men sorts had been strewn gave flowers all</p>
+<p>Then the youth, accompanied themselves up to rejoicing. by Manohara, surrounded by many thousands of leaders of men, made his entry into the city of Hastinapura. When he had recovered from the fatigue caused by the journey, he took jewels of different kinds and went to his father, and remained standing beside king, and gave him a full account of his journey to and from the Kinnarl</p>
+<p>As King Dhana had become aware that the prince city. possessed remarkable strength, manliness, and courage, he invested him with regal power.</p>
+<p>The youth Sudhana said to himself, “ That I have met with Manohara and obtained the might of kingly power is the special result earlier</p>
+<p>Therefore will I now also bestow gifts and practise deeds. virtuous works.” And during the twelve years he without space of let or hindrance offered sacrifice in the city of Hastinapura.</p>
+<p><em>Scan pages 114–144 of the <a href="https://archive.org/details/tibetantalesderi00schi">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p114-1">
+<p>The king the law, was haughty, choleric, passionate, and ill-natured.</p>
+<p>law, and</p>
+<p>not</p>
+<p>accordance</p>
+<p>with</p>
+<p>did</p>
+<p>rule</p>
+<p>the ^ Kah-gyur,</p>
+<p>eight Brahmans</p>
+<p>ii. 202-209.</p>
+<p>Jaj’atura,</p>
+<p>the - What</p>
+<p>capital of Sibi, to obtain from Vis-</p>
+<p>here</p>
+<p>about</p>
+<p>the</p>
+<p>said Naga is referred to an elephant (=</p>
+<p>vantara</p>
+<p>white elephant which</p>
+<p>the naga), as Professor Minayef reminds</p>
+<p>had</p>
+<p>the power</p>
+<p>producing</p>
+<p>rain,</p>
+<p>See Spence Hardy’s “Manual,”</p>
+<p>recension</p>
+<p>Pali</p>
+<p>the</p>
+<p>The Visvantara</p>
+<p>king</p>
+<p>and Koppen’s</p>
+<p>“Religion</p>
+<p>Jataka.</p>
+<p>des</p>
+<p>116,</p>
+<p>Buddha,” p. 324.—S. Kalinga, in whose realms there was</p>
+<p>to want of a famine due</p>
+<p>rain, sent&#160;<a class="footnote-backref" href="#fnref:p114-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p117-1">
+<p>There</p>
+<p>The</p>
+<p>well ? ”</p>
+<p>hunter cause</p>
+<p>another</p>
+<p>said,</p>
+<p>lives the Naga Janmachitra, cause as well.</p>
+<p>this lake who from time to time sends down a torrent of</p>
+<p>rain, in consequence of which the soil becomes extremely fertile,&#160;<a class="footnote-backref" href="#fnref:p117-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p118-1">
+<p>History</p>
+<p>See</p>
+<p>the</p>
+<p>wedge</p>
+<p>Tiiranatha’s</p>
+<p>insertion</p>
+<p>Khadira-wood.— S. Buddhism</p>
+<p>70, where</p>
+<p>The Khadira is</p>
+<p>in India,” Nagarjuna</p>
+<p>conjures</p>
+<p>the</p>
+<p>goddess</p>
+<p>the Acacia Catechu. Chandika into the Manjusri temple&#160;<a class="footnote-backref" href="#fnref:p118-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p126-1">
+<p>“ A family priest, a king’s domestic chaplain, a priest who conducts all the ceremonials and sacrifices of the family, &amp;c.”&#160;<a class="footnote-backref" href="#fnref:p126-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>Stay, 0 youth, in order to take food with your father.”&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-2">
+<p>This passage</p>
+<p>extremely ob-</p>
+<p>schreiten. Krokodile, Schmetterling,</p>
+<p>ein Betriibter, ein Bunter, ein Wei-</p>
+<p>is evident that Professor scure. Schiefner was puzzled by it, for he</p>
+<p>ein Lachender, Schlangen-</p>
+<p>nender,</p>
+<p>reicher und has on the sheets prepared for the</p>
+<p>rohrreicher Fluss</p>
+<p>translation made</p>
+<p>Krokodil</p>
+<p>Eakshasi - Zorn, present</p>
+<p>consider-</p>
+<p>ist</p>
+<p>in dem</p>
+<p>Schmetterling ein Diimon,</p>
+<p>alterations in his version as it able</p>
+<p>There appears</p>
+<p>Meerungeheuer,” originally appeared.</p>
+<p>Betriibten</p>
+<p>viele</p>
+<p>As altered by Professor Schiefto be good reason for supposing that&#160;<a class="footnote-backref" href="#fnref:p134-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-3">
+<p>Krokodile, the Crocodile and the Butterfly, the</p>
+<p>Schmet-</p>
+<p>ner</p>
+<p>it runs Sad and the Gay, the Weeper and</p>
+<p>eine Betriibte, eine Bunte,</p>
+<p>terling,</p>
+<p>are names</p>
+<p>eine Weinende,</p>
+<p>eine Lachende, ein</p>
+<p>Laugher, the</p>
+<p>rivers, but at present we must be contented</p>
+<p>und</p>
+<p>Schlangenreicher</p>
+<p>rohrreicher with a hypothesis. The German text</p>
+<p>The whole passage has</p>
+<p>Fluss,” &amp;c.</p>
+<p>“Viele</p>
+<p>been submitted to various experts, originally ran</p>
+<p>follows:</p>
+<p>who are inclined to accept the fluvial Fliisse, die mit zehntausend Alligatoren angefullt sind, musst du iiber-</p>
+<p>hypothesis.&#160;<a class="footnote-backref" href="#fnref:p134-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-1">
+<p>Dharma-raja, “&#160;<a class="footnote-backref" href="#fnref:p136-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p136-2">
+<p>king of justice,’ an epithet of Yama.”&#160;<a class="footnote-backref" href="#fnref:p136-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>the Red one,’ &amp;c.” )&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-clever-thief.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. THE CLEVER THIEF">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. THE CLEVER THIEF
+</div>
+</div>
+</a>
+<a href="prince-jivaka.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. PRINCE JIVAKA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. PRINCE JIVAKA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

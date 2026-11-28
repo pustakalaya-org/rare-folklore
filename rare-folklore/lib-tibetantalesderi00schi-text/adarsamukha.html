@@ -1,0 +1,878 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-tibetantalesderi00schi-text/adarsamukha.html">
+<link rel="prev" href="kusa-jataka.html">
+<link rel="next" href="the-clever-thief.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. ADARSAMUKHA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-adarsamukha" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. ADARSAMUKHA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tibetan tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tibetan-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+TIBETAN TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king-mandhatar.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KING MANDHATAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kusa-jataka.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KUSA JATAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. ADARSAMUKHA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="adarsamukha.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. ADARSAMUKHA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-adarsamukha" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 ADARSAMUKHA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-clever-thief.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE CLEVER THIEF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sudhana-avadana.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. SUDHANA AVADANA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-jivaka.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PRINCE JIVAKA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahaushadha-and-visakha.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. MAHAUSHADHA AND VISAKHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahakasyapa-and-bhadra.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. MAHAKASYAPA AND BHADRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="utpala-varna.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. UTPALA VARNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krisa-gautami.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. KRISA GAUTAMI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="susroni.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. SUSRONI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-over-reached-actor.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE OVER-REACHED ACTOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dumb-cripple.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE DUMB CRIPPLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rshyasringa.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. RSHYASRINGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="visvantara.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. VISVANTARA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fulfilled-prophecy.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE FULFILLED PROPHECY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE TWO BROTHERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-punishment-of-a-varice.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE PUNISHMENT OF A VARICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magiciahs-pupil.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE MAGICIAHS PUPIL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-a-womah-liequjtes-love.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. HOW A WOMAH liEQUJTES LOVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flight-of-the-beasts.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE FLIGHT OF THE BEASTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-five-lovers.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE FIVE LOVERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-virtuous-animals.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE VIRTUOUS ANIMALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ichneumon-the-mouse-and-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. THE ICHNEUMON, THE MOUSE, AND THE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ungrateful.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE UNGRATEFUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tricked-elephant.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE TRICKED ELEPHANT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wolf-and-the-sheeps.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE WOLF AND THE SHEEPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="oxen-as-ivitnessesa.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. OXEN AS IVITNESSESA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stubborn-and-the-willing-oxeno.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE STUBBORN AND THE WILLING OXENO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ass-as-a-singer.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE ASS AS A SINGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-as-calumniator.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. THE JACKAL AS CALUMNIATOR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-otters-and-the-jackala.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. THE TWO OTTERS AND THE JACKALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-saves-the-liona.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE JACKAL SAVES THE LIONA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blue-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE BLUE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-hakged-by-the-ox.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE JACKAL HAKGED BY THE OX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-in-the-elephant-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE JACKAL IN THE ELEPHANT'S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gvilty-dogs.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THE GVILTY DOGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hypocritical-cata.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE HYPOCRITICAL CATA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gazelle-and-the-hunter.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE GAZELLE AND THE HUNTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkeys-saved-from-deathd.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE MONKEYS SAVED FROM DEATHD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incredulity-punished.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. INCREDULITY PUNISHED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wise-and-the-foolish-monkey.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. THE WISE AND THE FOOLISH MONKEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkeys-and-the-moom.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. THE MONKEYS AND THE MOOm
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-peacock-as-bridegroom.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. THE PEACOCK AS BRIDEGROOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ceo-iv-with-the-golden-cap.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. THE CEO IV WITH THE GOLDEN CAP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-revengeful-crowu.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. THE REVENGEFUL CROWU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-united-pheasants.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. THE UNITED PHEASANTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="three-tales-about-artists.html" class="md-nav__link">
+<span class="md-ellipsis">
+49. THREE TALES ABOUT ARTISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-adarsamukha" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 ADARSAMUKHA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-adarsamukha">Chapter 3: ADARSAMUKHA<a class="headerlink" href="#chapter-3-adarsamukha" title="Permanent link">&para;</a></h1>
+<h2 id="31-adarsamukha">3.1 ADARSAMUKHA<a class="headerlink" href="#31-adarsamukha" title="Permanent link">&para;</a></h2>
+<p>To King Ananda there were born five sons.</p>
+<p>The youngest mirror, was these, inasmuch face resembled his named Adarsamukha</p>
+<p>All five sons grew or Mirror-face.</p>
+<p>Prince Adarsamukha was very gentle and modest, but the others were rash, rude, and hot-tempered.</p>
+<p>Their father called them together one day on a matter of busi-</p>
+<p>The minds of the elder brothers were incapable of ness.</p>
+<p>points, but</p>
+<p>Prince Adarsadeciding the smallest its mukha answered with intelligence the difficult questions which were proposed to him.</p>
+<p>illness. King Ananda considered as Being attacked by to whom he should invest with the sovereign power.</p>
+<p>of my four invest one elder sons with the power,” he</p>
+<p>“ inasmuch they and thought, are rash, rude, hot-tempered, misfortunes will unduly increase among men but if I invest Prince Adarsamukha with the power, then for having passed over my my kinsmen will reproach me elder sons and given the power to the youngest.</p>
+<p>devise some way should that necessary, therefore, escape.”</p>
+<p>With that intention he decided in his mind on three</p>
+<p>Sukhomlinof’s account of “ The Tale ^ Kah-gyur, book ii. pp. 198-201. We have here a simpler and at the</p>
+<p>Shemyaka’s Judgment”</p>
+<p>in the same time more</p>
+<p>Zapishi of the St. Petersburg Acadconcrete recension emyof Sciences, 1873, vol. xxii. book of chap. xxxi.</p>
+<p>of the Dsanglun, with</p>
+<p>The decision in the second part a continuation which includes chap. xxxix. of that work, with the latter of the continuation is attributed in the Dsanglun, chap, xxxix. to King of which Benfey’s remarks in his in-</p>
+<p>Mdges-pa.— S. troduction to the Panchatantra are to be consulted, as well as 394)</p>
+<p>things, and on a recognition by the women, and precious</p>
+<p>Then he said to be recognised by insight. on six objects</p>
+<p>After my death to his ministers, “ Give ear, 0 chieftains</p>
+<p>Him among' ye are to test each of the princes in turn. them whom fit when they are the jewel-shoes tried under whom the throne remains steadfast when he is set it, on whom the diadem rests unshaken when upon it is head, whom the women recognise, and placed upon his who guesses the six objects to be divined by his insight, namely, the inner treasure, the outer treasure, the inner and outer treasure, the treasure of the tree-top, the treasure of the river shore—him of the hill-top, and the treasure by whom all these conditions are fulfilled shall ye invest with the sovereign power.”</p>
+<p>proverb which</p>
+<p>Then, according says that all which been accumulated dwindles, and has that all</p>
+<p>Now when meet with fall, he high will died.</p>
+<p>to place the jewel-shoes on the feet of the ministers tried</p>
+<p>When he was eldest prince, the shoes did not set fit.</p>
+<p>When the diadem was placed upon the throne, it moved.</p>
+<p>Moreover the women did upon his head, it shook greatly.</p>
+<p>And when he was told the names of not recognise him.</p>
+<p>six objects which were to be divined by his insight,</p>
+<p>The fate of three of lie did not guess them.</p>
+<p>his younger</p>
+<p>But when the jewel-shoes brothers was just the same. were placed upon Prince Adarsamukha’s feet, they fitted</p>
+<p>When he was him set upon the throne, it re-perfectly. mained unmoved. When he was crowned with the diadem, his head looked forth from beneath it proudly.</p>
+<p>Moreover the women</p>
+<p>Then recognised him.</p>
+<p>ministers said, “ Now you must find out the six objects to be divined by insight, namely, the inner treasure, the outer treasure, the inner and outer treasure, the treasure of the tree-top, the treasure of the hill-top, and the treasure of the river shore.” Adarsamukha</p>
+<p>“If the question is which is the replied, treasure which inner that is the is inside the treasure,</p>
+<p>If the question is which threshold.</p>
+<p>is the outer treasure.</p>
+<p>treasure which is outside the is the threshold. that is which the tree-top, that the question is the treasure of treasure which on which the is the at the spot tree planted by the king casts its shadow at midday.</p>
+<p>is which of the hill-top, that is question is the treasure the treasure which is under the stone at the bottom the tank wherein the king used to take delight.</p>
+<p>is which question is the treasure of the river shore, that treasure which at the end the channel by is the which water out flows house.”</p>
+<p>all ministers made Adarsamukha problems were solved, the king, and he became a mighty monarch. In a certain place among the hills there lived a Brahman named Dandin, who borrowed a pair of oxen from a house-</p>
+<p>After ploughing his land, he went with the oxen holder.</p>
+<p>the man was to the householder’s dwelling.</p>
+<p>his dinner, the Brahman Dandin let the oxen go to their stall</p>
+<p>When they went again by another but out door. householder arose from his meal and found that the oxen had disappeared, he seized Dandin and asked where the</p>
+<p>“ Did not I bring them back</p>
+<p>Dandin replied, oxen were.</p>
+<p>“ As you have stolen my to your house oxen, give them back</p>
+<p>Dandin to me,”</p>
+<p>said the other.</p>
+<p>replied, have not</p>
+<p>The other</p>
+<p>“ Iviim Adarsathem.”</p>
+<p>stolen said, mukha to him</p>
+<p>Let us go wise.</p>
+<p>will settle this right from the wrong.”</p>
+<p>us, separating the for affair they both set out on their way. A man from whom a mare had run away called out to</p>
+<p>He asked how he was to stop Dandin to stop man told him so in any way</p>
+<p>Dandin to do could. picked up a stone and flung at the mare’s head, the of which was mare consequence was that killed.</p>
+<p>said, “ As you killed my mare, give me The man have said, “ Why</p>
+<p>Dandin another one.”</p>
+<p>should I give you</p>
+<p>The man<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">1</a></sup></p>
+<p>As lie sprang down from a Dandin tried to run away. wall, he fell on a weaver who was his work below, in</p>
+<p>The weaver’s wife consequence of which the weaver died. laid hands upon Dandin and demanded that he, as he had</p>
+<p>“ Where killed her husband, should restore him to her.</p>
+<p>husband from you your get for said.</p>
+<p>to King Adarsamukha,” “Come, she let us replied; “ he will</p>
+<p>So they went their settle onr business for us.” way.</p>
+<p>half-way they came river, which About to a deep was his mouth.</p>
+<p>Dandin his axe carpenter fording, asked him river was deep or shallow.</p>
+<p>carsaid, “ The his axe drop, letting river deep.” ])enter, axe had Then, water, his fallen into seized</p>
+<p>“ You flung my Dandin and have axe said, into water.” “ No, 1 have not.” “ Come, let us go to King Adarsamukha</p>
+<p>; he will settle our business for us.” lly and by they who were leading Dandin along came it Dandin sat down upon the to a drinking-house. landlady’s new-born babe, which was lying asleep under a</p>
+<p>“ There’s a child lying there</p>
+<p>There’s a child lying dress.</p>
+<p>! ” cried the mother.</p>
+<p>But when she looked at it, the there seized on Dandin and demanded child was dead.</p>
+<p>Slie that he, who had child, should give it back to killed her</p>
+<p>Why should I give replied, “ I did not kill her.</p>
+<p>She said, “Come, let us go to King Adarsayou a child ?”</p>
+<p>So they set out on their way. niukha.” At a certain spot ci’ow which sat on a Avithered tree saw Dandin, and asked him whither he was going. replied, “ I am not going anywhere, but I am being taken by these people.” “Whither?”</p>
+<p>“To King Adarsamukha’s.” “ Then take charge of a commission from me, and say</p>
+<p>‘ At such and such a spot there to King Adarsamukha, a crow stands a tree with dry leaves.</p>
+<p>this tree sits which wants to ask you what is the reason why it remains upon that tree, and takes no delight in other trees which are green and full of sap.’ ” They went farther, and some gazelles saw Dandin and</p>
+<p>He replied, “ I am not asked him whither he was going. going anywhere, but am being taken by these people.”</p>
+<p>“ Whither “ To King Adar^amukha’s.”</p>
+<p>“ Then of a commission from us, and ask take charge reason why we find no pleasure in the king what is the any other than this, though place other places possess meadows and green grass.” They went saw them and farther.</p>
+<p>partridge asked wdiither they were going, and all went on as above up to the words, “ Then take charge of a commission from also, and ask the king why I call like a partridge spot, and at another spot I have one different kind of voice.” Elsewdiere they saw snake, and just same before happened up to the utterance of the words, “ Then of a commission from me take charge also, and ask the of my hole with king why I creep out ease, but creep back into it only with pain.” A snake and an ichneumon, which had quarrelled and were fighting with one another, likewise begged that the king might be asked on what account they, as soon as they saw each other, day by day became angry and began to fight. A young wife also commissioned them to ask wherefore she, so long she her house, longed lived father’s father-in-law, but now, after the house of her since she house, longed after entered her father-in-law’s the house of her father. They went on and came to King Adar^amukha’s</p>
+<p>; then Dandin wished the king long life and victory, and took a at a certain spot, and the also seated themseat others</p>
+<p>After they had paid reverence with their heads selves.</p>
+<p>Dandin, “Wherefore the king asked king’s feet, have you come “ O king, I have been brought hither.” “ On what account ? Dandin related the whole story of why the householder</p>
+<p>Tire king to the househad quarrelled with him.</p>
+<p>said</p>
+<p>“ Did you see the oxen, or did you not see them ? holder, Did Dandin drive your oxen into the stalls ? ” “ Yes, 0 king.” The king said, “ As Dandin gave this man no informa-</p>
+<p>As this man did not tie tion, his tongue shall be cut off. up his oxen, his eyes shall be put out.”</p>
+<p>lost my oxen, in the</p>
+<p>“ First The householder said, place my be put</p>
+<p>Sooner than second eyes are out. that, I prefer not to win my suit against Dandin.”</p>
+<p>king, Dandin owner of the mare has said^ killed my mare.” “ How did he kill it ? ” The man told</p>
+<p>The king the whole story in full.</p>
+<p>said, this man told him he might stop the mare by any means wliatsoever, his tongue shall be cut off ; but Dandin his hand cut off, because he thought shall have it impossible to stop the mare except by throwing a stone at it.”</p>
+<p>“ First my mare The man died, now said himself, my tongue is to be cut off.</p>
+<p>Sooner than that, I prefer not to gain my suit against Dandin.” The weaver’s full, and the king wife told her story in</p>
+<p>“ Then you shall receive this man as your husband.” said, all this man killed my husband, and</p>
+<p>“ First She said, now he is to be my husband.</p>
+<p>Sooner than that, I prefer not to win my suit against Dandin.”</p>
+<p>The king The carpenter fully explained his case.</p>
+<p>said, “ As the carpenter spoke in the middle of the river and let his axe fall, his tongue shall be cut off; but Dandin’s he, although he saw that eyes shall be put out, because the river was deep, asked the carpenter about</p>
+<p>I lost my axe, now my tongue</p>
+<p>“ First Carpenter said, to win my</p>
+<p>Sooner than that, I prefer not to be cut off. suit against Dandin.” The landlady told her story in full, and the king said, sleeping with left her the landlady child dress hand shall be but completely hiding her cut off;</p>
+<p>out, because he sat down Dandin shall have his eyes put on an unfamiliar seat without making any investigation.” The landlady said, “ First my child died!, now my hand</p>
+<p>Sooner than that, I prefer not to' will my is to be cut off. suit against Dandin.”</p>
+<p>The king Dandin presented the crow’s petition.</p>
+<p>said, “ 0 Dandin, say this</p>
+<p>‘ At that spot there is to the crow a treasure, which was hidden away under the withered the head man of the tree by you when you were village.</p>
+<p>to some one or other and then go away, and you Give will fare well.’ ” Dandin executed the commission of the gazelles.</p>
+<p>“ Tell king there gazelles this gazelles, said, tree on that spot from the top of which honey stands the meadows down.</p>
+<p>Thereby and drops grass are</p>
+<p>But as the bees have now been driven rendered sweet. out, do not tarry any longer on spot, otherwise ye will suffer pain beyond measure.’ ”</p>
+<p>Dandin brought forward the request of the partridge. The king said,</p>
+<p>“Tell the partridge this: ‘Where you possess a partridge’s voice, there no treasure is to be found but where you have a different voice, there a treasure to be found.</p>
+<p>Point out this treasure to some one or other, and is not right that you should suffer pain then, beyond measure, betake yourself somewhere else.’ ”</p>
+<p>Dandin mentioned the request the snake and ichneumon, and the king</p>
+<p>“ Tell both of them this said, ‘ When ye were men, ye were born as two brothers.</p>
+<p>One</p>
+<p>“ Let us divide our property.” of the two said,</p>
+<p>But the other, overcome by envy, would not consent to the divi-</p>
+<p>On that account the covetous, was one, being too sion. born again as a snake</p>
+<p>; but the other, inasmuch as he was excessively covetous and clung the property, was bora</p>
+<p>Do ye as an ichneumon.</p>
+<p>then give these treasures the Sramanas or the Brahmans, and then leave that spot. By that means will ye fare well.’ ”</p>
+<p>Dandin brought forward the snake’s request, and the</p>
+<p>‘ When hungry and</p>
+<p>“ Say king to the snake this said, collapse, you can easily creep out of your in a state</p>
+<p>But when you have partaken of copious food, then hole. it is only with pain that you can creep back into the hole. If you can content yourself with so much food as is fit for you, you will fare well.’ ” Dandin mentioned the young request, and the wife’s</p>
+<p>‘ In your father’s</p>
+<p>“ Tell the young wife this king said,</p>
+<p>When you are in your father-inhouse there is a friend.</p>
+<p>; but when you are law’s house, you long after that friend in your father’s house, you long after your husband. it is not right that you should suffer pain beyond measure, give up the one place of residence and take up your abode permanently in the other.’ ” The young wife and the snake did what they were told</p>
+<p>The snake and the ichneumon, as well as the crow, to do. made over their treasures to Dandin.</p>
+<p>The others likewise acted in accordance with the instructions given to them.</p>
+<p><em>Scan pages 99–106 of the <a href="https://archive.org/details/tibetantalesderi00schi">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p101-1">
+<p>Come, mare</p>
+<p>to King</p>
+<p>us go</p>
+<p>replied,</p>
+<p>let Adarsamukha;</p>
+<p>will</p>
+<p>our business</p>
+<p>settle</p>
+<p>for they set off to go to him.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="kusa-jataka.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. KUSA JATAKA">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. KUSA JATAKA
+</div>
+</div>
+</a>
+<a href="the-clever-thief.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. THE CLEVER THIEF">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. THE CLEVER THIEF
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
