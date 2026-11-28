@@ -1,0 +1,920 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-talesofpunjab00stee-text/the-faithful-prince.html">
+<link rel="prev" href="the-rat-s-wedding.html">
+<link rel="next" href="the-bear-s-bad-bargain.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. The Faithful Prince - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-the-faithful-prince" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. The Faithful Prince
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales of the Punjab (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-the-punjab.html" class="md-nav__link">
+<span class="md-ellipsis">
+Tales of the Punjab
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-the-punjab-told-by-the-people.html" class="md-nav__link">
+<span class="md-ellipsis">
+Tales of the Punjab Told by the People
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-little-reader.html" class="md-nav__link">
+<span class="md-ellipsis">
+To the Little Reader
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sir-buzz.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Sir Buzz
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rat-s-wedding.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Rat's Wedding
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. The Faithful Prince
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-faithful-prince.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. The Faithful Prince
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-faithful-prince" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 The Faithful Prince
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-bear-s-bad-bargain.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Bear's Bad Bargain
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-lionheart-and-his-three-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Prince Lionheart and His Three Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lambikin.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Lambikin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bopoluchi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Bopoluchi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="princess-aubergine.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Princess Aubergine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vicky-the-brave-weaver.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Vicky, the Brave Weaver
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-son-of-seven-mothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Son of Seven Mothers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sparrow-and-the-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Sparrow and the Crow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tiger-the-brahman-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Tiger, the Brahman, and the Jackal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-of-the-crocodiles.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The King of the Crocodiles
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="little-anklebone.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Little Anklebone
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-close-alliance.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. The Close Alliance
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. The Two Brothers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-and-the-iguana.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The Jackal and the Iguana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-and-burial-of-poor-hen-sparrow.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Death and Burial of Poor Hen-Sparrow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="princess-pepperina.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Princess Pepperina
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="peasie-and-beansie.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Peasie and Beansie
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-and-the-partridge.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. The Jackal and the Partridge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-snake-woman-and-king-ali-mardan.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. The Snake-Woman and King Ali Mardan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wonderful-ring.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The Wonderful Ring
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-and-the-pea-hen.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. The Jackal and the Pea-Hen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grain-of-corn.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. The Grain of Corn
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-farmer-and-the-money-lender.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. The Farmer and the Money-Lender
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lord-of-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. The Lord of Death
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wrestlers.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Wrestlers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-legend-of-gwashbrari-the-glacier-hearted-queen.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Legend of Gwashbrari, the Glacier-Hearted Queen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-barber-s-clever-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. The Barber's Clever Wife
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-and-the-crocodile.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. The Jackal and the Crocodile
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-was-born.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. How Raja Rasalu Was Born
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-went-out-into-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. How Raja Rasalu Went Out into the World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-s-friends-forsook-him.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. How Raja Rasalu's Friends Forsook Him
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-killed-the-giants.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. How Raja Rasalu Killed the Giants
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-became-a-jogi.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. How Raja Rasalu Became a Jogi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-journeyed-to-the-city-of-king-sarkap.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. How Raja Rasalu Journeyed to the City of King Sarkap
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-swung-the-seventy-fair-maidens-daughters-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. How Raja Rasalu Swung the Seventy Fair Maidens, Daughters of the King
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-played-chaupur-with-king-sarkap.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. How Raja Rasalu Played Chaupur with King Sarkap
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-who-was-fried.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. The King Who Was Fried
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-half-a-son.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Prince Half-a-Son
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mother-and-daughter-who-worshipped-the-sun.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. The Mother and Daughter Who Worshipped the Sun
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ruby-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. The Ruby Prince
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-to-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes to Tales
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="analysis-of-the-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+Analysis of the Tales
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-survey-of-the-incidents-in-modern-indian-folk-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Survey of the Incidents in Modern Indian Folk-Tales
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-faithful-prince" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 The Faithful Prince
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-the-faithful-prince">Chapter 3: The Faithful Prince<a class="headerlink" href="#chapter-3-the-faithful-prince" title="Permanent link">&para;</a></h1>
+<h2 id="31-the-faithful-prince">3.1 The Faithful Prince<a class="headerlink" href="#31-the-faithful-prince" title="Permanent link">&para;</a></h2>
+<p>King ago there lived Si ^^y^MrM^^ who had an only son, by name</p>
+<p>Prince Bahramgor, who was as the noonday sun, splendid and midbeautiful</p>
+<p>Now moon.</p>
+<p>one day night the Prince went a-hunting, and hunted but north, found no game</p>
+<p>; he hunted to the south, yet no quarry he hunted to the east, and still found nothing. arose Then he turned towards the setting sun, when suddenly golden</p>
+<p>Burnished from thicket flashed deer. gold were hoofs and gold body.</p>
+<p>horns, rich its its Dazzled by the wonderful sight, the astonished Prince bade round form beautiretainers circle and and gradually enclose strange creature, ful secure</p>
+<p>' Remember,' said the Prince,</p>
+<p>' I hold him towards whom deer may run responsible for its escape, or capture.'</p>
+<p>drew and</p>
+<p>Closer closer glittering circle horsemen, while in the centre stood the golden deer, fled straight towards until, with marvellous speed, still, and caught</p>
+<p>But he was</p>
+<p>Prince.</p>
+<p>swifter</p>
+<p>' Let me go, oh voice, and cried,</p>
+<p>Prince Bahramgor, will give you countless treasures and</p>
+<p>' Not so</p>
+<p>But the Prince laughed, saying,</p>
+<p>I have gold and jewels galore, but never a golden deer.'</p>
+<p>' Let me</p>
+<p>' and go,' pleaded give deer,</p>
+<p>I will you more than treasures</p>
+<p>' And what may that be ?</p>
+<p>' asked</p>
+<p>Prince, still laughing.</p>
+<p>will give you a ride on my back such as never mortal man rode before,' replied the deer.</p>
+<p>' Done</p>
+<p>' cried the gay Prince, vaulting lightly to</p>
+<p>; and immediately, like a bird from a the deer's back strange rose through thicket, the glittering creature it was lost to sight.</p>
+<p>For seven days and the air till it carried the Prince over seven nights the world, all so that he could see even,-thing like a picture passing day and evening seventh below, touched the earth once more, and instantly vanished. Prince Bahramgor rubbed his eyes in bewilderment, had never been country such strange for</p>
+<p>Ever^'thing seemed new and unfamiliar. before. wandered about for some time looking for the trace footprint, when suddenly from of a house or a ground at his feet popped a wee old man.</p>
+<p>' How come you here ? and what you did are looking for, my son ?</p>
+<p>' quoth he politely.</p>
+<p>So Prince Bahramgor told him how he had ridden thither on a golden deer, which had disappeared, and how he was now quite lost and bewildered strange countr}-.</p>
+<p>alarmed, my the wee not son,' returned old man true you</p>
+<p>Demonsland, but are whose life you saved when</p>
+<p>I was on the earth in the shape of a golden deer.'</p>
+<p>Then the demon Jasdrul took</p>
+<p>Prince Bahr^mgor to his house, and treated him right royally, giving him</p>
+<p>' These are the keys of a hundred keys, and saying, my palaces and gardens.</p>
+<p>Amuse yourself by looking them, and mayhap somewhere you may find treasure worth having.'</p>
+<p>Prince Bahramgor opened every day newa new palace, and garden, and examined in one he found rooms full of gold, and in another jewels, and everything third rich heart fact stuffs, desire, until he came to the hundredth palace, could and was mere that found hovel, full all poisonous stones, snakes, and things, herbs, insects. But the garden in which it stood was by far the most</p>
+<p>It was seven miles this way, and magnificent of all. seven miles that, tall trees and bright flowers, full</p>
+<p>Gay fountains, and lakes, streams, summer-houses.</p>
+<p>about, and birds sang in all day butterflies flitted</p>
+<p>The and wandered enchanted, night.</p>
+<p>Prince, all seven miles this way, and seven that, until he miles was lay down that in a marble tired rest summer-house, where found golden bed, all</p>
+<p>Now while he spread with silken shawls.</p>
+<p>slept, the Fairy Princess Sh^hpasand, who was taking air, happened fairy -fashion, shape pigeon, fly over garden, and catching sight handsome young beautiful, splendid,</p>
+<p>Prince, she sank sheer astonishment beholding earth such a lovely sight, and, resuming her natural shape fairies always do when the ground they touch stooped a kiss.</p>
+<p>He woke up in a hurry, and what was his astonishment most seeing beautiful</p>
+<p>Princess world kneeling gracefully beside him</p>
+<p>' Dearest Prince maiden, clasping her</p>
+<p>' cried</p>
+<p>I have been looking for you everywhere hands,</p>
+<p>Now the very same thing befell Prince Bahramgor that had happened to the Princess Shahpasand—that say, no sooner set eyes on her than he did he in love, and so, of course, they agreed fell desperately to get married without any delay.</p>
+<p>Nevertheless, the thought Prince best consult host, the first demon Jasdrfil, seeing how powerful he was in Demonsdelight, the demon not the young man's land. only gave his consent, but appeared greatly pleased,</p>
+<p>' Now you rubbing his hands and saying, will remain with me and be so happy that you will never, think of returning to your own country any more.'</p>
+<p>Bahramgor and</p>
+<p>Prince</p>
+<p>Fairy</p>
+<p>Princess Shahpasand were married, and lived ever so happily, for ever so long a time.</p>
+<p>At last the thought of the home he had left came back to the Prince, and he began to think longingly of his father the King, his mother the Queen, and of</p>
+<p>Then from thinking his favourite horse and hound. of them he fell to speaking of them to</p>
+<p>Princess, his wife, and from speaking he took to sighing then and sighing and refusing his dinner, until he became</p>
+<p>Now the demon quite pale and used</p>
+<p>Jasdrul thin.</p>
+<p>little echoing room below the sit every night in a chamber, and and what Prince</p>
+<p>Princess's listen were happy they and they said, so sure home on the earth, he sighed too, for he was a kind-hearted demon, and loved his handsome young Prince.</p>
+<p>At last he asked Prince Bahr^mgor what was the cause of his growing so pale and sighing so often the young man he would amiable was that for have committed rather have died of grief than he was longing get host rudeness telling but when he was asked he said piteously, away see my let me go home and good demon father</p>
+<p>Queen, my horse and my</p>
+<p>King, my mother and my</p>
+<p>I am</p>
+<p>Let me weary. hound, very for Princess go, or assuredly shall die the demon last he took refused, but first pity on the Prince, and said, nevertheless you will soon repent and long to be back in Demonshas changed since you the world land left for</p>
+<p>Take this hair with you, and you will have trouble.</p>
+<p>will come and when you need help, burn it, then immediately to your assistance.'</p>
+<p>the demon regretful good-</p>
+<p>Then</p>
+<p>Jasdrul said</p>
+<p>!—Prince</p>
+<p>Hey</p>
+<p>Bahramgor found presto bye, and.</p>
+<p>with himself standing outside native city, beautiful bride beside him.</p>
+<p>good-natured demon had fore-</p>
+<p>But, alas and was</p>
+<p>His changed.</p>
+<p>father everything told, mother both usurper were dead, sat</p>
+<p>Bahramgor's head price on throne, and had put mysterious journey.</p>
+<p>from should he ever return young</p>
+<p>Prince one Luckily recognised much residence had changed during though huntsman, who, Demonsland)</p>
+<p>save old it was master once more, said overjoyed see life was worth give</p>
+<p>Prince servant, he still, being agreed shelter faithful let the young couple live in the garret of his house.</p>
+<p>mother, who</p>
+<p>' will old blind,'</p>
+<p>said, never see you coming and going</p>
+<p>; and as you used help me to be fond of sport, you can hunt, as used to help you.'</p>
+<p>So the splendid Prince Bahramgor and his lovely huntsman's Princess hid in the garret of the house,</p>
+<p>Now one no one knew they were and there.</p>
+<p>fine when had gone day,</p>
+<p>Prince out hunt, the huntsman, Princess Shahpasand took servant the opportunity of washing her beautiful golden hair, which hung ivory neck and down to her round her of sunshine, and when a shower pretty ankles like it she combed it, and set the window she had washed blow in and dry her breeze might ajar that hair.</p>
+<p>this moment the Chief Constable of the</p>
+<p>Just town happened to pass by, and the window hearing looked and saw</p>
+<p>Shahpasand, open, lovely</p>
+<p>He was so overcome with her glittering golden hair. at the sight that he horse right off into fell he had</p>
+<p>His servants, thinking fit, picked gutter. him up and carried him back to his house, where he never ceased raving about with beautiful fairy golden huntsman's</p>
+<p>This hair garret.</p>
+<p>set wondering had everybody whether been witched, and meeting</p>
+<p>King's story ear, sent down some to make soldiers inquiries huntsman's house.</p>
+<p>* No one the huntsman's here lives said cross ugly one old mother, lady, nor beautiful either, ever, go to the garret and look for yourselves.'</p>
+<p>old woman, Princess</p>
+<p>Hearing these words of the Shahpasand bolted and, door, seizing knife, the wooden</p>
+<p>Then, hole cut taking roof.</p>
+<p>that when form of a pigeon, she flew out, burst open door they found no one soldiers the garret.</p>
+<p>The poor Princess was greatly distressed at having beautiful young to leave her</p>
+<p>Prince hurried way, and she flew past blind old crone she ear, 'I go to my father's house in whispered her the Emerald Mountain.'</p>
+<p>In the evening when Prince Bahrimgor returned from hunting, great was his grief at finding the garret empty</p>
+<p>Nor him could crone blind old tell much still, when of what had occurred heard</p>
+<p>' I go to my of the mysterious voice which whispered, father's house the Emerald</p>
+<p>Mountain,' he was at first somewhat</p>
+<p>Afterwards, when he re-comforted. flected that he had idea where the not remotest Emerald Mountain was to be found, he into fell very sad state, and casting himself on the ground he sobbed and sighed he refused his dinn^, and never</p>
+<p>' Oh, my dearest Princess</p>
+<p>! my dearest ceased crying, Princess</p>
+<p>At last he remembered the magic hair, and taking from hiding-place threw into its fire.</p>
+<p>when. Hey had scarcely begun burn presto the demon Jasdrul appeared, and asked him what he wanted.</p>
+<p>' Show me the way the Emerald</p>
+<p>Mountain,' cried the Prince.</p>
+<p>demon</p>
+<p>Then shook head kind-hearted</p>
+<p>' You would never reach sorrowfully, saying, me,—forget alive, guided that has son.</p>
+<p>all passed, and begin a new life.'</p>
+<p>' I have but one life,' answered the faithful Prince, lose my dearest Princess ' and that is gone if I I must die, let me die seeking her.'</p>
+<p>Then the demon JasdrQl was touched by the constancy of the splendid young Prince, and promised to</p>
+<p>So he carried the young aid him as far as possible. man back to Demonsland, and giving him a magic bade him country wand, over travel until came to the demon Nanak Chand's house.</p>
+<p>' You meet with many dangers by the way,'</p>
+<p>will</p>
+<p>* but magic wand keep old said friend, harm your hand day and night, and nothing will</p>
+<p>I can do for you, but Nanak Chand,</p>
+<p>That you.</p>
+<p>is all is my who help you farther on brother, can elder your way.'</p>
+<p>So Prince Bahr^mgor travelled through Demonsmagic wand land, and because held harm came hand day and night, no him.</p>
+<p>at the demon Ninak Chand's last he arrived house, had awakened from sleep, which, just as the dipmon of demons, had according habit lasted for</p>
+<p>Naturally he was desperately hungry, twelve years.</p>
+<p>sight of the Prince, thought what a and on catching he would be for neverthedainty morsel breakfast less, though his mouth watered, the demon restrained appetite when he saw the wand, and asked</p>
+<p>But when the demon Prince politely what he wanted. Nanak Chand had the whole story, he shook heard</p>
+<p>' Yon reach the Emerald will never his head, saying, that has passed, and begin a new life.'</p>
+<p>Then young answered splendid</p>
+<p>Prince have but one and is gone before, that life, lose my dearest Princess let me die</p>
+<p>I must die, seeking her.'</p>
+<p>the demon Nanak</p>
+<p>This answer touched</p>
+<p>Chand,</p>
+<p>Prince a box of powdered and he gave the faithful bade him travel on through Demonsantimony, and he came to the house of the great demon land till is my eldest</p>
+<p>' Safed</p>
+<p>' For,' Safed.</p>
+<p>said brother, if anybody and do what you can want, will. If you the powder on need, rub your are eyes, and whatever you wish near will near, but whatever you wish far will be far.'</p>
+<p>constant</p>
+<p>Prince travelled through all and of Demonsland, dangers difficulties till house, to whom the demon reached</p>
+<p>Safed's he told his story, showing the powder and the magic wand, which had brought him so far in safety.</p>
+<p>demon</p>
+<p>But shook great</p>
+<p>Safed head,</p>
+<p>' You will never reach the Emerald Mountain saying, me,—forget alive, my guided by son.</p>
+<p>that all has passed, and begin a new life.'</p>
+<p>Prince gave the same</p>
+<p>Still faithful answer, lose my ' I have but one life, and gone that let me die seeking dearest Princess</p>
+<p>I must die, her.'</p>
+<p>Then the great demon nodded head approv-</p>
+<p>' You ingly, and lad, and are brave must said, do my best</p>
+<p>Take this yech-c&amp;'p whenever for you. you it on you become put</p>
+<p>Journey will invisible.</p>
+<p>north, and after a while distance far you will see the Emerald</p>
+<p>Then put the</p>
+<p>Mountain. powder on your eyes and wish mountain near, is an enchanted hill, and the farther you climb for</p>
+<p>On the summit lies the Emerald the higher it grows.</p>
+<p>it by means of your enter invisible cap, and find the Princess—if you can.' City</p>
+<p>Prince journeyed joyfully north, he saw distance until far far glittering</p>
+<p>Then Emerald</p>
+<p>Mountain.</p>
+<p>rubbed powder his eyes, and behold what he desired was near, and the Emerald</p>
+<p>City lay before him, looking as had been</p>
+<p>But cut out single jewel. Prince thought of nothing save his dearest</p>
+<p>Princess, and wandered up and down the gleaming city protected by his invisible cap.</p>
+<p>he could not find</p>
+<p>Still</p>
+<p>The fact was, the Princess Shahpasand's father her.</p>
+<p>locked her up inside seven had fear she prisons, for fly away for he doated her, and should again, was escape back she should terror to earth lest</p>
+<p>Prince, of whom she never and her handsome young ceased talking.</p>
+<p>' If your husband comes to you, well and good,'</p>
+<p>' but you shall man, never go back said the old him.'</p>
+<p>wept all day poor</p>
+<p>Princess long inside for how mortal man her seven could ever prisons, reach the Emerald Mountain ?</p>
+<p>Now roaming</p>
+<p>Prince, whilst disconsolately servant woman who every about the city, noticed day at a certain hour entered door with a a certain tray of sweet dishes on her head.</p>
+<p>Being curious, he invisible cap, and when took advantage she opened the door he slipped</p>
+<p>Nothing in behind her. was to be seen but a large door, which, after shutting and locking outer one, servant opened. Again Prince Bahramgor slipped her, and in behind</p>
+<p>And so on he again saw nothing but a huge door.</p>
+<p>till he came to the went through all the seven doors, prison, and there seventh sat the beautiful</p>
+<p>Princess Shahpasand, weeping sight salt tears. her he could from scarcely flinging himself refrain feet, but remembering he was at her that invisible, putting down waited servant after till prisons one by seven tray locking retired, all</p>
+<p>Then he sat down by the Princess and began one. to eat out of the same dish with her.</p>
+<p>She, poor thing, had not the appetite of a sparrow, and scarcely ate anything, so when she saw the condisappearing, she thought she must tents of the dish</p>
+<p>But when dreaming.</p>
+<p>whole had vanished, she became some one was the room convinced</p>
+<p>' Who and with out her, cried eats faintly, same dish with me ?</p>
+<p>Then Prince Bahramgor the j/ec/i-cap from lifted his forehead, so that he was no longer quite invisible, but showed early dawn.</p>
+<p>figure seen like this the Princess wept bitterly, calling him by name, thinking she had seen ghost, but as he lifted the yec/i-ca.p more and more, and, growing from a shadow to real flesh and blood, clasped her in his arms, her tears changed to radiant smiles.</p>
+<p>Great was astonishment of the servant next day when the handsome young found she</p>
+<p>Prince</p>
+<p>She ran to seated beside dearest</p>
+<p>Princess.</p>
+<p>tell the King, who, on hearing the whole story from lips, was very much pleased at the courage daughter's and</p>
+<p>Bahramgor, and constancy</p>
+<p>Prince ordered Princess Sh^hpasand at once</p>
+<p>' For,'</p>
+<p>to be released</p>
+<p>' now her husband has found his way to her, he said, my daughter will not want to go to him.'</p>
+<p>Then he appointed the Prince to be his heir, and</p>
+<p>Bahramgor and</p>
+<p>Prince beautiful faithful</p>
+<p>Emerald bride happily ever afterwards lived kingdom. BEAR'S BAD BARGAIN upon very time, old woodman with very lived old wife tiny hut in a close man, orchard rich boughs close that of a hung over pear-tree right</p>
+<p>Now cottage was yard.</p>
+<p>rich man agreed between</p>
+<p><em>Scan pages 47–58 of the <a href="https://archive.org/details/talesofpunjab00stee">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-rat-s-wedding.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. The Rat&#39;s Wedding">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. The Rat's Wedding
+</div>
+</div>
+</a>
+<a href="the-bear-s-bad-bargain.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. The Bear&#39;s Bad Bargain">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. The Bear's Bad Bargain
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

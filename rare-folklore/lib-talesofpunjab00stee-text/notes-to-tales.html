@@ -1,0 +1,1729 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-talesofpunjab00stee-text/notes-to-tales.html">
+<link rel="prev" href="the-ruby-prince.html">
+<link rel="next" href="analysis-of-the-tales.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Notes to Tales - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-to-tales_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Notes to Tales
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales of the Punjab (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-the-punjab.html" class="md-nav__link">
+<span class="md-ellipsis">
+Tales of the Punjab
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-the-punjab-told-by-the-people.html" class="md-nav__link">
+<span class="md-ellipsis">
+Tales of the Punjab Told by the People
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-little-reader.html" class="md-nav__link">
+<span class="md-ellipsis">
+To the Little Reader
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sir-buzz.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Sir Buzz
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rat-s-wedding.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Rat's Wedding
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-faithful-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Faithful Prince
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bear-s-bad-bargain.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Bear's Bad Bargain
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-lionheart-and-his-three-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Prince Lionheart and His Three Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lambikin.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Lambikin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bopoluchi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Bopoluchi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="princess-aubergine.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Princess Aubergine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vicky-the-brave-weaver.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Vicky, the Brave Weaver
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-son-of-seven-mothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Son of Seven Mothers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sparrow-and-the-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Sparrow and the Crow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tiger-the-brahman-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Tiger, the Brahman, and the Jackal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-of-the-crocodiles.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The King of the Crocodiles
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="little-anklebone.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Little Anklebone
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-close-alliance.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. The Close Alliance
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. The Two Brothers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-and-the-iguana.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The Jackal and the Iguana
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-and-burial-of-poor-hen-sparrow.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Death and Burial of Poor Hen-Sparrow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="princess-pepperina.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Princess Pepperina
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="peasie-and-beansie.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Peasie and Beansie
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-and-the-partridge.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. The Jackal and the Partridge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-snake-woman-and-king-ali-mardan.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. The Snake-Woman and King Ali Mardan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wonderful-ring.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The Wonderful Ring
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-and-the-pea-hen.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. The Jackal and the Pea-Hen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grain-of-corn.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. The Grain of Corn
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-farmer-and-the-money-lender.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. The Farmer and the Money-Lender
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lord-of-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. The Lord of Death
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wrestlers.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Wrestlers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-legend-of-gwashbrari-the-glacier-hearted-queen.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Legend of Gwashbrari, the Glacier-Hearted Queen
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-barber-s-clever-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. The Barber's Clever Wife
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-and-the-crocodile.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. The Jackal and the Crocodile
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-was-born.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. How Raja Rasalu Was Born
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-went-out-into-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. How Raja Rasalu Went Out into the World
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-s-friends-forsook-him.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. How Raja Rasalu's Friends Forsook Him
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-killed-the-giants.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. How Raja Rasalu Killed the Giants
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-became-a-jogi.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. How Raja Rasalu Became a Jogi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-journeyed-to-the-city-of-king-sarkap.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. How Raja Rasalu Journeyed to the City of King Sarkap
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-swung-the-seventy-fair-maidens-daughters-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. How Raja Rasalu Swung the Seventy Fair Maidens, Daughters of the King
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-raja-rasalu-played-chaupur-with-king-sarkap.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. How Raja Rasalu Played Chaupur with King Sarkap
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-who-was-fried.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. The King Who Was Fried
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-half-a-son.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. Prince Half-a-Son
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-mother-and-daughter-who-worshipped-the-sun.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. The Mother and Daughter Who Worshipped the Sun
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ruby-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. The Ruby Prince
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Notes to Tales
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-to-tales.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Notes to Tales
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-to-tales_1" class="md-nav__link">
+<span class="md-ellipsis">
+Notes to Tales
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="analysis-of-the-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+Analysis of the Tales
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-survey-of-the-incidents-in-modern-indian-folk-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Survey of the Incidents in Modern Indian Folk-Tales
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-to-tales_1" class="md-nav__link">
+<span class="md-ellipsis">
+Notes to Tales
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-to-tales">Notes to Tales<a class="headerlink" href="#notes-to-tales" title="Permanent link">&para;</a></h1>
+<h2 id="notes-to-tales_1">Notes to Tales<a class="headerlink" href="#notes-to-tales_1" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 323–350 of the <a href="https://archive.org/details/talesofpunjab00stee">original scan</a>.</em></p>
+<p><sup id="fnref:p323-1"><a class="footnote-ref" href="#fn:p323-1">1</a></sup><sup id="fnref:p323-2"><a class="footnote-ref" href="#fn:p323-2">2</a></sup></p>
+<p>later Hindu mythology he took heaven, giver of rain, etc., but in the celestial beings who form the Court of only second rank as ruler of the Indra {Indar kd akkdrd or Indrdsan Sabhd), synonymous with gaiety of life and licentiousness.<sup id="fnref:p324-1"><a class="footnote-ref" href="#fn:p324-1">3</a></sup><sup id="fnref:p324-2"><a class="footnote-ref" href="#fn:p324-2">4</a></sup><sup id="fnref:p324-3"><a class="footnote-ref" href="#fn:p324-3">5</a></sup><sup id="fnref:p324-4"><a class="footnote-ref" href="#fn:p324-4">6</a></sup> deostdn ; here the deo is a malicious spirit by nature. /asdrai, p. 25.— It is difficult to say who this can be, unless the name be a corruption of Jasrat Raf, through Rawal {rni) = Rao = Ral thus Jasrat Rai = Jasrat Rawal = Jasad Rawal = Jasadrfil.</p>
+<p>If this be the of Rama Chandra, and stands case,</p>
+<p>Da^aratha, for father vicariously a great personage in Hindu is obvious story.</p>
+<p>that giving names to demons or fairies the name of any legendary or fabulous personage of fame will be brought under contribution. Shdhpasand, p. 25.—This is obviously a fancy name, like its prototype Dilaram (Heart's Ease), and means King's Delight.</p>
+<p>The variant Hasan Bano means the Lady of Beauty.</p>
+<p>the Pushto version of is Gulandama = Rosa, a variant probably the story the name original probably of the Flower</p>
+<p>Princess.</p>
+<p>See Plowden's</p>
+<p>Translation of the Kalid-i-Afghdni, p. 209 Chief Constable, p. 28.—See note to Sir Buzz, ante. Efnerald Mountain, p. 29.—Koh-i-Zamurrad</p>
+<p>The original. whole story of Bahramgor is mixed up with the<sup id="fnref:p325-1"><a class="footnote-ref" href="#fn:p325-1">7</a></sup><sup id="fnref:p325-2"><a class="footnote-ref" href="#fn:p325-2">8</a></sup> Persian translation of the Chinese title Tien-tse, Son of Heaven, just as</p>
+<p>Perhaps this Saifdr in the same way = Shah Pur.</p>
+<p>But see note in Ind. Ant. vol.</p>
+<p>xi. p. 288.</p>
+<p>31.— Black sulphuret of antimony, used for pencilling Antimony^ the eyes and beautifying them.</p>
+<p>There are two preparations for darkensurma and</p>
+<p>Kdjal ing eyes lamp-black, but k&amp;jal.</p>
+<p>fine difference between its use and that of surma the former is used is that p. 43.—Here bhtlt, a malignant ghost or vampire, but as his doings in the tale correspond more to those of a deo, demon, than of a</p>
+<p>' demon. bh{it, the word has been translated by</p>
+<p>Pipal, p. 44.—Constantly occurring in folk-tales, is the Ficus religiosa of botanists, and a large fig-tree much valued for its shade.</p>
+<p>It is sacred to Hindus, and never</p>
+<p>One reason perhaps may be that by them.</p>
+<p>cut its wood valueless. its shade is veiy valuable and</p>
+<p>Its leaves are used in divination to find out witches, thieves, liars, etc., and is the chosen sorts—hence its frequent appearhaunt of ghosts and hobgoblins of all ance in folk-lore.</p>
+<p>44. — The word</p>
+<p>Mannikin, used was ordinary expression maddkrd, Panjabi for a dwarf or pigmy.</p>
+<p>47.— Churel, properly the ghost of a woman who</p>
+<p>Ghost, dies</p>
+<p>The these malignant universal, and a childbirth.</p>
+<p>belief spirits source of much terror to natives by night.</p>
+<p>Their personal appearance very ugly and fairly described in the text black, breastless, protruding in stomach and navel, and feet turned back.</p>
+<p>This last is the</p>
+<p>A detailed real test of a churel, even in her beautiful transformation. account of the c/z?&lt;r«/ and her and the methods of exorcism beliefs will be found in the Calcutta Review, No.</p>
+<p>p. 180 cliii.</p>
+<p>51.—A Muhammadan Jinn, p.</p>
+<p>spirit, properly neither man, angel,</p>
+<p>Muhammadan nor but superhuman.</p>
+<p>According devil, correct tradition, there are five classes oijinns worth noting here for information—Jann, Jinn, Shaitan,</p>
+<p>They are</p>
+<p>'Ifrit, and Marid.</p>
+<p>all mentioned in Musalman folk-tales, and but seldom distinguished annotations. In genuine Indian folk-tales, however, the character ascribed to the Jinn, borrowed is Hindu here, has been from</p>
+<p>Rakshasa, which origin, and an ogre in every sense of the European word.</p>
+<p>51. — The of a Stnell vian, expression used always</p>
+<p>The direct Sanskrit descent vernacular m&amp;nushgandh, i.e. man-smell. of the compound is worthy of remark. Starling, p. ^2.—Maind : the Gracula religiosa, a talking bird, much valued, and held sacred.</p>
+<p>It very frequently appears folk-tales, like parrot, probably from domesticated by people being so often means and position for its talking qualities.</p>
+<p>Dona, a cup made of leaves, used by the very poor as Cup, a receptacle for food. Wise woman,</p>
+<p>Kutni and paphe-kutni were the words used,<sup id="fnref:p327-1"><a class="footnote-ref" href="#fn:p327-1">9</a></sup><sup id="fnref:p327-2"><a class="footnote-ref" href="#fn:p327-2">10</a></sup> dolA, a bridal palanquin, and burj, a comnaon word for a balloon.</p>
+<p>THE LAMBIKIN p. 61. —The words used were Lambikin,</p>
+<p>Panjabi, lerd, lekrd, leld, and lelkard, a small or young lamb. LambikMs Songs, pp. 61, 63.—Of the first the words were Panjabi<sup id="fnref:p328-1"><a class="footnote-ref" href="#fn:p328-1">11</a></sup> Bridal scarlet, dress of scarlet and gold for six months, and if rich, for two years.</p>
+<p>71.—The vernacular name Princess Aubergine, p.</p>
+<p>for the story Baingan Bddshdhiddi.</p>
+<p>The Baingan, baigan, begun, or bhdntd<sup id="fnref:p329-1"><a class="footnote-ref" href="#fn:p329-1">12</a></sup><sup id="fnref:p329-2"><a class="footnote-ref" href="#fn:p329-2">13</a></sup> women is ascribed in story to all saints and holy personages of fame.</p>
+<p>94. —The word used was</p>
+<p>Panjab</p>
+<p>Witch, ddyajt. woman with the evil eye (which by the way is not necessarily in</p>
+<p>India possessed by the wicked only, see Panjab Notes and Queries, 1883-84, passim), who knows the ddyan kd 7nantar, or charm for destroying life</p>
+<p>The word various modern by taking out the forms heart.</p>
+<p>its derived from the classical ddkini, the female demon attendant on Kali, the goddess of destruction.</p>
+<p>The Jogi is a Hindu J6gi's wonderful cow, ascetic, but p. 96.</p>
+<p>like for any kind of holy man, as here. the word faqir, j8gi is often used Supernatural powers are very commonly ascribed to them, as well as the</p>
+<p>Classically h&amp; ydgi is the devotee universal attribute of granting sons.</p>
+<p>The living vdth sublime seeking yoga, union of the soul.</p>
+<p>fabulously productive cow Kdmdhain, wonderful cow the modern representing the classical Kdindhenti, the cow of Indra that granted all</p>
+<p>Hence, probably, the dragging in here of Indra for the master desires.</p>
+<p>are both common</p>
+<p>Kdmdhain and Kdtndhenu of the yi%^' of the tale. terms to the present day for cows that give a large quantity of milk.</p>
+<p>96.—No doubt modern</p>
+<p>Eighteen thousand demons, representatives—the specific number given being, as is often the case, merely conventionally—of the guards of Indra, who were in ancient days the Mamts or Winds, and are in modern times</p>
+<p>See note on</p>
+<p>Court. p. 300 ante.</p>
+<p>THE SPARROW AND THE CROW ff.—The form of words in the original</p>
+<p>The Song, p. 102 is important. The following gives the variants and the strict translation</p>
+<p>TA Chhappar Dds,</p>
+<p>Main Kdng Dds,</p>
+<p>Deo paneriyd,</p>
+<p>Dhoveii chucheriyd,</p>
+<p>Khdwen khijeriyd,</p>
+<p>Dekh chiriyd kd chi'lchld.</p>
+<p>Main kdng sapariyd.</p>
+<p>You are Mr. Tank,</p>
+<p>I am Mr. Crow,</p>
+<p>Give me water,</p>
+<p>That I may wash my beak,</p>
+<p>And eat my khichri.</p>
+<p>See the bird's playfulness,</p>
+<p>I am a clean crow. Main Kdiig Dds, Til deo pharwd. Main khodiht ghasarwd, Khildwen bhaiiisarwd, Chowen dMharwd, Pildweh kirnarwd,<sup id="fnref:p331-1"><a class="footnote-ref" href="#fn:p331-1">14</a></sup> bleak February morning, with his scant clothing sticking to his limp and biting wind shivering figure, while blows through him, will well understand the force of the proverb.</p>
+<p>iii.—In the original the King of the Crocodiles, p.</p>
+<p>is Bddshdh title Gharidl.</p>
+<p>iii.—It Lying amid the crops, is commonly said the Panjab that crocodiles do so.</p>
+<p>112.—The word used Demons of crocodiles, for demon here was Jinn, which is remarkable in this connection.</p>
+<p>Mehndt or hind is the Lawsonia alba, used for stain- Henna, p.<sup id="fnref:p332-1"><a class="footnote-ref" href="#fn:p332-1">15</a></sup><sup id="fnref:p332-2"><a class="footnote-ref" href="#fn:p332-2">16</a></sup><sup id="fnref:p332-3"><a class="footnote-ref" href="#fn:p332-3">17</a></sup></p>
+<p>THE CLOSE ALLIANCE</p>
+<p>Khtidd and Allah were the words for Providence Providence, p. 123. or God in this tale, it being a Muhanimadan one.</p>
+<p>124.—Small pieces of meat roasted or Kabdbs, p.</p>
+<p>fried on skewers a favourite Muhammadan dish throughout the with onions and eggs East.</p>
+<p>127.—From time immemorial the His own jackal, p.</p>
+<p>tiger has been to be accompanied by a jackal who shows him his game and supposed</p>
+<p>Hence the gets the leavings as his wages.</p>
+<p>Sanskrit of vydghratitle ndyaka or tiger-leader for the jackal.</p>
+<p>127.—The Kashmiri woman's hair is drawn to the back Pigtail,</p>
+<p>The braids are then gathered together of the head and finely braided. and, beiiig mixed with thread, are worked coarse woollen into a very tassel, which reaches almost down long plait terminated by a thick is highly suggestive of the Chinese pigtail, but the ankles.</p>
+<p>it is far more graceful. Barley meal instead of wheaten cakes, p. I2g.—Jau roti, barley the poor man's food, as opposed rati, wheaten bread, to gikiin bread, the rich man's food.</p>
+<p>Barley bread is apt to produce flatulence.</p>
+<p>130.—The saying is well known and</p>
+<p>With empty stomachs, etc., runs thus</p>
+<p>Kahtn mat fdo khdli pet.</p>
+<p>Hove mdgh yd hove jeth.</p>
+<p>Go nowhere on an empty stomach, it winter or be it summer. Very necessary and salutary advice in a feverish country like India.</p>
+<p>130.—Apparent allusion If any man to the saying eats me, etc., p. rendered in the following verse</p>
+<p>Jo nar totd mdrkar khdve per ke heth,</p>
+<p>Kiuhh sansd matt na dhare, woh hogd rdjd jeth.</p>
+<p>Jo vtaind ko mdr khd, man tneh rakhe dhtr;</p>
+<p>Kuchh chintd man na hare, woh sadd rahegd waztr.</p>
+<p>Who kills a parrot and eats him under a tree.</p>
+<p>Should have no doubt in his mind, he will be a great king.</p>
+<p>Who kills and eats a starling, let him be patient</p>
+<p>Let him not be troubled in his mind, he will be minister for life.</p>
+<p>131.—The word was isddr, which</p>
+<p>Snake-demon, represents Persian izhdahd, izhddr, or izhdar, a large serpent, python.</p>
+<p>or dhaidd gaj, safed hdthi the white elephant.</p>
+<p>elephantheaded God Gane&amp;, and is, or rather was formerly, kept by as such pet, and every Tuesday {Mangalwdr) Rajas as a with fed surfeit to go down on his</p>
+<p>After which he was taught sweet cakes</p>
+<p>{chilris). knees to the Raja and swing his trunk to and fro, and this was taken as</p>
+<p>He was never ridden except sign that he acknowledged royalty.<sup id="fnref:p334-1"><a class="footnote-ref" href="#fn:p334-1">18</a></sup><sup id="fnref:p334-2"><a class="footnote-ref" href="#fn:p334-2">19</a></sup><sup id="fnref:p334-3"><a class="footnote-ref" href="#fn:p334-3">20</a></sup><sup id="fnref:p334-4"><a class="footnote-ref" href="#fn:p334-4">21</a></sup><sup id="fnref:p334-5"><a class="footnote-ref" href="#fn:p334-5">22</a></sup></p>
+<p>Jewels are in my ears, sit here a prince</p>
+<p>146.—In the original they are— The verses,</p>
+<p>Hadt dd terd chauntrd, kot gobar lipat I</p>
+<p>Kdne men tertjAti ; kot gidar baithd hai !</p>
+<p>Thy platform is of bones, plastered with cow-dung Rdni ndchnt Putr dholkt bajdnt Rdjd sargt bajdnt One hen painted, And the other was dyed, And the cock loved her,</p>
+<p>178.—'Ali Mardan Khan belongs to modern King^Ali Marddn, p. history, having been Governor (not King, as the tale has it) of Kashmir, under the Emperor Shah Jahan, about a.d.</p>
+<p>1650, and very famous</p>
+<p>He was one of the most magnificent governors India in many ways. Kashmir ever had, and is now the best-remembered. Stiake- Woman, p. 178.— In the original Lamid, said in Kashmir to be a snake 200 old, and possess the power of becoming a years woman.</p>
+<p>it is called Yahawwd.</p>
+<p>In India, especially in the hill districts, the Lamid tale described as being</p>
+<p>Wdsdeo, a mythical</p>
+<p>Wdsdeo is the same as Vasudeva, a descendant of Vasudeva. serpent. Vasudeva was the earthly father of Krishna and of his elder brother Balarama, so Balarama was a Vasudeva.</p>
+<p>Balarama classics constantly mixed up with Sesha (now Sesh Nag), a king of serpents, and with Vasuki (Basak Nag), also a king of serpents</p>
+<p>; while Ananta, serpent whose legend combines of Vasuki and that infinite, Sesha, is mixed not only with Balarama, but also with Krishna,</p>
+<p>Hence the name Wasdeo for a serpent.</p>
+<p>The Lamia is not only known in India from day, but also in Tibet and Central ancient times present generally, and in Europe from Asia ancient times, and to mediaeval always as a malignant supernatural being.</p>
+<p>For discussions on her, see notes to the above in the Indian Antiquary, vol.</p>
+<p>xi. pp. 230-232, and the entitled 'Lamia</p>
+<p>Also discussion following,</p>
+<p>Ad/xta,'</p>
+<p>232-235. Comparetti's Researches into the Book of Sindibdd, Folklore</p>
+<p>Society's ed. , passim,.</p>
+<p>178.—The celebrated lake Dal Lake, p.</p>
+<p>at Srinagar in Kashmir.</p>
+<p>178. —A common way Emperor</p>
+<p>Handmaideit, of China's explaining the origin of unknown girls in Musalman tales.</p>
+<p>Kashmir is essentially a Musalman country.</p>
+<p>178.— At</p>
+<p>Srinagar, made</p>
+<p>Emperor Shdlimdr gardens, Jahangir, who preceded</p>
+<p>'Ali Mardan Khan by a generation, for Nur</p>
+<p>Moore, Lalla Rookh, transcribes in describing them the well- Mahal. known Persian verses in the Diwan-i-Khas (Hall of Private Audience) at Delhi and elsewhere<sup id="fnref:p337-1"><a class="footnote-ref" href="#fn:p337-1">23</a></sup></p>
+<p>Shih Jahan built the Shalimar gardens at Labor, in imitation of those</p>
+<p>They are on at Srinagar, and afterwards Ranjit Singh restored them. the Amritsar Road.</p>
+<p>179.—A holy lake on of Mount Haramukh,</p>
+<p>Gangdbal, top of Kashmir.</p>
+<p>is one north of the sources 16,905 feet, the Jhelam River, and the scene of an annual fair about 20th August.</p>
+<p>181.—Sweet Khichri, p.</p>
+<p>khichrt consists of rice, sugar, cocoa-nut,<sup id="fnref:p338-1"><a class="footnote-ref" href="#fn:p338-1">24</a></sup> ' Cat, cat, eat mouse, Woodman won't cut tree Tree won't give peas King won't beat woodman Queen won't storm at king Snake won't bite queen<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">25</a></sup><sup id="fnref:p339-2"><a class="footnote-ref" href="#fn:p339-2">26</a></sup><sup id="fnref:p339-3"><a class="footnote-ref" href="#fn:p339-3">27</a></sup><sup id="fnref:p339-4"><a class="footnote-ref" href="#fn:p339-4">28</a></sup><sup id="fnref:p339-5"><a class="footnote-ref" href="#fn:p339-5">29</a></sup><sup id="fnref:p339-6"><a class="footnote-ref" href="#fn:p339-6">30</a></sup><sup id="fnref:p339-7"><a class="footnote-ref" href="#fn:p339-7">31</a></sup><sup id="fnref:p339-8"><a class="footnote-ref" href="#fn:p339-8">32</a></sup><sup id="fnref:p339-9"><a class="footnote-ref" href="#fn:p339-9">33</a></sup><sup id="fnref:p339-10"><a class="footnote-ref" href="#fn:p339-10">34</a></sup><sup id="fnref:p339-11"><a class="footnote-ref" href="#fn:p339-11">35</a></sup><sup id="fnref:p339-12"><a class="footnote-ref" href="#fn:p339-12">36</a></sup><sup id="fnref:p339-13"><a class="footnote-ref" href="#fn:p339-13">37</a></sup><sup id="fnref:p339-14"><a class="footnote-ref" href="#fn:p339-14">38</a></sup><sup id="fnref:p339-15"><a class="footnote-ref" href="#fn:p339-15">39</a></sup><sup id="fnref:p339-16"><a class="footnote-ref" href="#fn:p339-16">40</a></sup><sup id="fnref:p339-17"><a class="footnote-ref" href="#fn:p339-17">41</a></sup><sup id="fnref:p339-18"><a class="footnote-ref" href="#fn:p339-18">42</a></sup><sup id="fnref:p339-19"><a class="footnote-ref" href="#fn:p339-19">43</a></sup><sup id="fnref:p339-20"><a class="footnote-ref" href="#fn:p339-20">44</a></sup></p>
+<p>' Mouse, mouse, will you be eaten?' (So) he went to the mouse, will gnaw the thong.' He went</p>
+<p>' Thong, thong, will you be gnawed ?</p>
+<p>to the thong, will bind the elephant. He went to the elephant,</p>
+<p>' Elephant, elephant, will you be bound ?</p>
+<p>' I will drink up the ocean. He went</p>
+<p>' Ocean, ocean,<sup id="fnref:p340-1"><a class="footnote-ref" href="#fn:p340-1">45</a></sup><sup id="fnref:p340-2"><a class="footnote-ref" href="#fn:p340-2">46</a></sup><sup id="fnref:p340-3"><a class="footnote-ref" href="#fn:p340-3">47</a></sup><sup id="fnref:p340-4"><a class="footnote-ref" href="#fn:p340-4">48</a></sup><sup id="fnref:p340-5"><a class="footnote-ref" href="#fn:p340-5">49</a></sup><sup id="fnref:p340-6"><a class="footnote-ref" href="#fn:p340-6">50</a></sup><sup id="fnref:p340-7"><a class="footnote-ref" href="#fn:p340-7">51</a></sup><sup id="fnref:p340-8"><a class="footnote-ref" href="#fn:p340-8">52</a></sup><sup id="fnref:p340-9"><a class="footnote-ref" href="#fn:p340-9">53</a></sup><sup id="fnref:p340-10"><a class="footnote-ref" href="#fn:p340-10">54</a></sup><sup id="fnref:p340-11"><a class="footnote-ref" href="#fn:p340-11">55</a></sup></p>
+<p>THE WRESTLERS p. 211.—The to be common</p>
+<p>The story seems over</p>
+<p>Wrestlers, all</p>
+<p>In the Indian Antiquary, vol. India.</p>
+<p>is suggested p. 230, that represents some aboriginal account of the creation.</p>
+<p>211.—In the</p>
+<p>Ten thousand pounds weight,</p>
+<p>160 mans, original p. 233.—In the original they are</p>
+<p>Verses,</p>
+<p>Gddar, ghar kyA Idyd ?</p>
+<p>Kyd chiz kamdyd ?</p>
+<p>Ki merd khdtir pdyd.</p>
+<p>Jackal, what hast thou brought home?</p>
+<p>What thing hast thou earned ?</p>
+<p>That I may obtain my wants. The story has a parallel in most Indian collections, and two in Utule stories of 'The Rabbit and the Wolf and Remus, of 'The Terrapin and the Rabbit.'</p>
+<p>HOW RAJA RASALU WAS BORN. Rdjd RasdlA, p. 234.—The chief legendary hero of the Panjab, and probably a Scythian or non-Aryan king of great mark who fought both the Aryans to the east and the invading</p>
+<p>( ? Arabs)</p>
+<p>tribes to the west.</p>
+<p>Salivahana, who Popularly he is the son of the great</p>
+<p>Scythian hero the Saka or Scythian era in 78 a.d.</p>
+<p>Really he, however, established probably lived much later, and his date should be looked at any for</p>
+<p>He most probably represented period between a.d. 300 and a.d. 900.</p>
+<p>Indian kings known the Arab typical historians as flourishing between 697 and 870 a.d. by the synonymous names</p>
+<p>Zentil, Zenbil, Zenbyl, Zambil, Zantil, Ranbal, Ratbyl, Retell, Retpeil, Rantal, Ratpil,</p>
+<p>These</p>
+<p>Ratbal,</p>
+<p>Rasal, Ratteil,</p>
+<p>Ratbil,</p>
+<p>Rutsal,</p>
+<p>Rusal,</p>
+<p>Rasil.</p>
+<p>are all meant the same word, having arisen from uncertiiinty of the for</p>
+<p>The Arabic character and ignorance transcribers.</p>
+<p>particular</p>
+<p>Hajjaj and Muhammad king meant is most the opponent likely Qasim between 697 and 713 a.d.</p>
+<p>The whole subject is involved in the obscurity, and</p>
+<p>Panjab almost greatest story hopelessly been involved pure has often discussed learned folklore.</p>
+<p>See Indian Antiquary, vol.</p>
+<p>xi. pp. 299 ff. 346-349, vol. journals.</p>
+<p>xii,</p>
+<p>; Journal Asiatic Society of Bengal for 1854, p. 303 fl., vol. xiii. p. 155 ff.</p>
+<p>Elliot's History of India, vol. pp. 123-163, etc.</p>
+<p>i. pp.</p>
+<p>168, vol.</p>
+<p>167,</p>
+<p>178, 403-427-</p>
+<p>234.—For of Lonan,</p>
+<p>Indian Londii,</p>
+<p>Antiquary, story see vol.</p>
+<p>p. 290.</p>
+<p>p. 234. —Still shown on the road between</p>
+<p>Thrown into a deep well, Sialkot and Kallowal.</p>
+<p>234. —The</p>
+<p>Gorakhndth, deux mackind Gurii ordinary is now modern supposed to be folk -tales.</p>
+<p>reliever all and possessed of most miraculous powers, especially over troubles, life he seems to have been the Brahmanical opponent 0/ snakes. the mediaeval reformers of the fifteenth century A.D. tion Puran Bhagat must have lived centuries before him.</p>
+<p>p. 235.—Is story Raja Ptiran Bhagat,</p>
+<p>RasalU's elder brother. There are numerous poems written about his story, which is essentially</p>
+<p>The parallel between the tales of Raja Rasalii that of Potiphar's wife. and Puran Bhagat and those of the Southern Aryan conqueror Vikrasaint and maditya and brother</p>
+<p>(in legend)</p>
+<p>elder</p>
+<p>Bhatrihari,<sup id="fnref:p343-1"><a class="footnote-ref" href="#fn:p343-1">56</a></sup> Race,' a Naga, Taka, or Takshak.</p>
+<p>Unspeakable horror, p. 243.—The undefined word dfat, horror, terror, was used throughout.</p>
+<p>Verses, p. 244.—Originals are</p>
+<p>SaM na ph^llan tortdh, nafrd : sadd na Sdwan hoe</p>
+<p>Sadd ttajoban thir rake: sadd najtve koe</p>
+<p>Nasso, bhajo, bh&amp;io! Dekho kot gait!</p>
+<p>Tehri agg dhonkdt, so sir te &amp;n bait I</p>
+<p>Siljhanhdrt siljh gae ; hun laihndi charhdtjde !</p>
+<p>Jithe sdmhi silkh mile, so jhatpat kare upde!</p>
+<p>! look out for some road fly, brethren Fly, Such a fire is burning that it will come and burn our heads<sup id="fnref:p345-1"><a class="footnote-ref" href="#fn:p345-1">57</a></sup> What is thy pretence ?</p>
+<p>Wliose arrow of love hath struck thee ? From how many women hast thou begged ?</p>
+<p>What ahns dost thou beg from me ? Yesterday I got my earring</p>
+<p>I became z.faqtr.</p>
+<p>yesterday I make no pretence, mother</p>
+<p>\: yesterday the arrow struck me. I begged nothing only from thy house do I beg.</p>
+<p>p. 253.—In original—</p>
+<p>Bdre andar pid karangld, na is sds, iia pAs.</p>
+<p>Je MauUd is nilti zindd kare, do bdtdii kare havtdre sdth.</p>
+<p>Laihndion charhi badali, hdthdh pdid zor</p>
+<p>Kehe 'amal kavidio, je jhaldi nahinghor? The corpse has fallen under the hedge, no breath in him, nor any one near.<sup id="fnref:p347-1"><a class="footnote-ref" href="#fn:p347-1">58</a></sup></p>
+<p>DAroh bird chukid ithe pahutd dh</p>
+<p>Sarkap dd sir katke tote kassdii chdr.</p>
+<p>Tain^h bandsdh ivohtri, main bansdii mihrdj I Grej'-horsed Raja, come with lowered lance Before thee is Raja Sarkap, he will take thy head If thou seek thy own good, then turn thee back<sup id="fnref:p348-1"><a class="footnote-ref" href="#fn:p348-1">59</a></sup></p>
+<p>Je ttidk, Rdjd, pdrd khehid, jeb hdth to pde. O my beloved, the Raja bought me</p>
+<p>I was born in the ocean, and with much gold. Come and jump on my back and</p>
+<p>I will take thee off with thousands of bounds. Wings of birds not catch me, though they go thousands shall King Ivaran, p. 267.—This is for Karna, the half-brother of Pamlu, and a great hero in the MahAbhdrata legends.</p>
+<p>Usually he appears like Herod among very character of a different typical tyrant, Christians, and for the same reason, viz. the slaughter of innocents.</p>
+<p>p. 268.—A man and a quarter Hundredweight, original, or about 100 lbs.</p>
+<p>269.—The<sup id="fnref:p350-1"><a class="footnote-ref" href="#fn:p350-1">60</a></sup><sup id="fnref:p350-2"><a class="footnote-ref" href="#fn:p350-2">61</a></sup><sup id="fnref:p350-3"><a class="footnote-ref" href="#fn:p350-3">62</a></sup></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p323-1">
+<p>[Skt.] TO [Skt.]</p>
+<p>SIR BUZZ</p>
+<p>I.—In the vernacular Miyan Bhunga, which is Panjabi</p>
+<p>Sir Buzz,</p>
+<p>The word</p>
+<p>clearly connected with the</p>
+<p>Beetle</p>
+<p>Bee.</p>
+<p>Sir</p>
+<p>Sir for common Aryan</p>
+<p>roots frem,</p>
+<p>bhran,</p>
+<p>as a bee</p>
+<p>bhah,</p>
+<p>bhin,</p>
+<p>buzz beetle.</p>
+<p>2.—Not otherwise described by the</p>
+<p>narrators than as a</p>
+<p>Tigress, p. bhAt, which is usually a malignant ghost, but here she is rather a benevolent fairy.</p>
+<p>etc.—The word</p>
+<p>the vernacular was hdth, the arm</p>
+<p>Span, below the elbow, or conventionally half-a-yard, or i8 inches.</p>
+<p>etc.—The</p>
+<p>vian, an</p>
+<p>Hundredweight,</p>
+<p>word</p>
+<p>here</p>
+<p>Indian weight of about 80 lbs.</p>
+<p>6.—Badshahzadi</p>
+<p>Blossom,</p>
+<p>Flower,</p>
+<p>Princess</p>
+<p>Phuli,</p>
+<p>Princess Phulazadi, Born-of-a-flower.</p>
+<p>Kotwdl</p>
+<p>is the word used</p>
+<p>One-eyed</p>
+<p>Chief Constable,</p>
+<p>the</p>
+<p>tales of Musalman</p>
+<p>; he is a very familiar original</p>
+<p>figure</p>
+<p>oriental</p>
+<p>all origin, and must have been one</p>
+<p>actual medieval</p>
+<p>oriental life, as he was the chief police</p>
+<p>(if such a term can be used with</p>
+<p>propriety) officer&#160;<a class="footnote-backref" href="#fnref:p323-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p323-2">
+<p>one-eyed</p>
+<p>The expression</p>
+<p>to show</p>
+<p>is introduced</p>
+<p>his</p>
+<p>all</p>
+<p>cities. evil nature, according to the well-known saying and universal belief</p>
+<p>Kdnd, kdchrd, hoch-gardand : yeh tinoh kamzdt I</p>
+<p>Jablag bos apnd chale, to koi na p{ichhe bat.</p>
+<p>Wall-eyed, blear-eyed, wry-necked</p>
+<p>these three are evil.</p>
+<p>While his own resources last none asketh them for help.</p>
+<p>etc.—The word</p>
+<p>Vampiie,</p>
+<p>used was</p>
+<p>Arabic</p>
+<p>the</p>
+<p>ghiil</p>
+<p>usually ghowl or ghoul), the vampire, man-devouring demon, English</p>
+<p>bhilt and pret, which corresponds</p>
+<p>the malignant ghosts of the</p>
+<p>the</p>
+<p>It may be noted here that the Persian ghol Hindus.</p>
+<p>is the</p>
+<p>lottp-garou of Europe, the man-devouring demon of the woods. the common round earthen pot of India, Ghard, Pipkin, known to Anglo-Indians as&#160;<a class="footnote-backref" href="#fnref:p323-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-1">
+<p>chatty&#160;<a class="footnote-backref" href="#fnref:p324-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-2">
+<p>{chdtt).</p>
+<p>18.—The vernacular word was</p>
+<p>Quarts of milk,</p>
+<p>ser, a weight</p>
+<p>natives always measure liquids by weight, not by capacity.&#160;<a class="footnote-backref" href="#fnref:p324-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-3">
+<p>lbs.</p>
+<p>Wild plum-tree,</p>
+<p>Ber, several, trees go by this name, but the species usually meant are (i) the Zizyphus Jujuba, which is generally a</p>
+<p>is the Pomum adami of garden tree bearing large plum-like fruit</p>
+<p>this Marco Polo;</p>
+<p>(2) the Zizyphus nummularia, often confounded with the camel-thorn, a valuable bush used for hedges, bearing a small edible fruit. The former is probably meant here.—See Stewart's Punjab Plants, pp. 43-44-</p>
+<p>Pennisetum italicutn, a very small grain.</p>
+<p>Millet, p. 20.</p>
+<p>20.—The words are</p>
+<p>Green plums I sell, etc., p.</p>
+<p>Gaderi gader ! gadert gadert</p>
+<p>Rdjd dt belt ckMd le gid gher.</p>
+<p>Green fruit&#160;<a class="footnote-backref" href="#fnref:p324-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p324-4">
+<p>green fruit</p>
+<p>The rat has encompassed the Raja's daughter.</p>
+<p>Ptrhi, a small, low, square stool with a straight upright</p>
+<p>Stool, p. back, used by native women.</p>
+<p>Stewpan-lid, p. 21.</p>
+<p>Sarposh, usually</p>
+<p>the iron or copper cover used to cover degchts or cooking-pots.</p>
+<p>THE FAITHFUL PRINCE</p>
+<p>23.—This tale is a variant in a way of a popular story</p>
+<p>Bahrdmgor, p.</p>
+<p>in various forms</p>
+<p>in the vernacular, under the published in the Panjab title of the Story of Bahrdmgor and the Fairy Hasan Bdno.</p>
+<p>The person meant is no doubt Bahramgor, the Sassanian King of Persia, known to</p>
+<p>as Varanes V., who</p>
+<p>The modern the Greeks</p>
+<p>reigned 420-438 A.D.</p>
+<p>represent the well-known stories, highly coloured with</p>
+<p>local</p>
+<p>folklore,</p>
+<p>Persian— of</p>
+<p>India—through</p>
+<p>Bahrdmgor</p>
+<p>Dildrdm.</p>
+<p>the</p>
+<p>atid tale Bahramgor was said to have been killed while hunting the wild ass {gor),</p>
+<p>it, when both quarry and huntsman by jumping into a pool</p>
+<p>after</p>
+<p>dis-</p>
+<p>He is said to be the father of Persian poetry. appeared for ever.&#160;<a class="footnote-backref" href="#fnref:p324-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p325-1">
+<p>King of China,' and so it is possible that the legendary fame of the celebrated Green Mount the Winter Palace</p>
+<p>at Pekin</p>
+<p>is referred to here</p>
+<p>(see Yule's Marco Polo,</p>
+<p>i. pp. 326-327 and 330).</p>
+<p>It is much more probable, however, that vol. the legends which are echoed here are local variants or memories of the tale of the Old Man of the Mountain and the Assassins, so famous in many story in Europe and Asia</p>
+<p>the Middle Ages,</p>
+<p>e.g. The Romans of Bauduin de Sebourg, where the lovely Ivorine is the heroine of the Red Mountain, and which has a general</p>
+<p>family likeness</p>
+<p>tale worth</p>
+<p>this observing</p>
+<p>(see on</p>
+<p>this point generally Yule's Marco</p>
+<p>Polo,</p>
+<p>vol. cxliv-cli and 1 32- 140, and the notes to Ind. Ant. vol. xi. p. 285</p>
+<p>; which last, though treated as superseded here, may serve to throw light on the</p>
+<p>that we are here</p>
+<p>It is evident</p>
+<p>treading on very subject).</p>
+<p>interesting ground, alive with many memories of the East, which it would be well worth while to investigate.</p>
+<p>Ndnak Chand, p. 30.—Judging by the analogy of the name Nanaksa</p>
+<p>in Indian Fairy</p>
+<p>and</p>
+<p>Tales,</p>
+<p>114</p>
+<p>where {sic)</p>
+<p>276,</p>
+<p>NanaksS, obviously Nanak Shah or Baba Nanak, the founder of the Sikh religion, ob. 1538 A.D.,</p>
+<p>is turned</p>
+<p>into a wonder-working y^^iV of the ordinary</p>
+<p>it is a fair guess to say that this name is meant for him too. sort, Safed, p. 31.—On the whole</p>
+<p>is worth while hazarding</p>
+<p>that</p>
+<p>this name is a corruption, or rather, an adaptation to a common word</p>
+<p>safed, white—of</p>
+<p>the name</p>
+<p>the demon</p>
+<p>Saifur</p>
+<p>for</p>
+<p>the</p>
+<p>older</p>
+<p>legends Bahramgor.</p>
+<p>it occurs .there</p>
+<p>If so,</p>
+<p>connection</p>
+<p>with</p>
+<p>the</p>
+<p>universal oriental name Faghffir,</p>
+<p>for the Emperor of China.</p>
+<p>Yule, Marco Polo,</p>
+<p>Faghffir = Baghbfir = Bagh vol.</p>
+<p>points</p>
+<p>out&#160;<a class="footnote-backref" href="#fnref:p325-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p325-2">
+<p>10,</p>
+<p>that</p>
+<p>Pur, for making a blot to avoid the evil eye (nazar) and the latter merely as a beautifier. 31.—For the yech or y&amp;ch Yech-cap, detailed account of Kashmir xi. pp. 260-261 and see Ind. Ant. vol. footnotes. Shortly, a humorous though powerful the shape of an animal sprite smaller than a cat, of a dark colour, with a white cap on its head. The When in this shape it has a feet are so small as to be almost invisible. All this probably refers to some peculiar cry chot, chot, chA-H-ot, chot. It can assume any shape, night animal of the squirrel (? civet cat) tribe. if its white cap can be got possession of, it becomes the servant of and, The cap renders the human wearer invisible. Mythothe possessor. classical Hindu the yech is the descendant of the logically speaking, as an yaksha, usually described inoffensive, harmless sprite, but also as a malignant imp. 32.—This The farther you climb the higher it groivs, evidently borrowed from the common phenomenon of ridge beyond ridge, each in turn deceiving the climber belief that he has reached the into the top. THE BEAR'S BAD BARGAIN Khichrt, p. 36.—A dish of rice and pulse {d&amp;l). weights the bear carries.—These The are palpable exaggerations; in India the regulation camel-load is under 3 cwts., but they will thus carry up to 5 cwts. A strong hill-man in the Himalayas will carry cwt. and on occasion almost a whole cwt. up the hill. PRINCE [Skt.] 42. — The Prince was Lionheart, vernacular full this title Sherdil Shahryar Shahrabad, Lionheart, the Friend and Restorer of the All these names are common titles of oriental monarchs. City. 43. — In Knifegrinder, Blacksmith, Carpenter, the vernacular The sdnwdld, lohdr, tarkhdtt. first in the East, like his brother in the is an itinerant journeyman, who wanders about with West, a wheel foi grinding.&#160;<a class="footnote-backref" href="#fnref:p325-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-1">
+<p>wise woman of which perhaps</p>
+<p>Kittm&#160;<a class="footnote-backref" href="#fnref:p327-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p327-2">
+<p>is the best rendering.</p>
+<p>is always a term of abuse and reproach, and is used in the sense of witch or wise woman, but the bearers do not seem to possess, as a</p>
+<p>rule, any super-</p>
+<p>Hag,</p>
+<p>any</p>
+<p>term natural</p>
+<p>powers.</p>
+<p>harridan,</p>
+<p>similar</p>
+<p>will</p>
+<p>usuallj correctly render the word. Ndnt koljdwdhgd Moid tdjd dwdhgd Pher tUn main nun khdwdngd. Of the second song Wan pid lelkard : wan pi til. Chal dhamkirid ! Dhaml Kd! Dhil! These the rhymes render The words dham, kd, dhU are exactly. pronounced sharply, so as to imitate the beats on a drum. D7-umikin, p. 62.—The dhainkirid or dharnkiri in Panjabi is a small drum made by stretching leather across a wide-mouthed earthen cup The Jatts make of hollow wood, 6 it of a piece inches by ipiydld).&#160;<a class="footnote-backref" href="#fnref:p327-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p328-1">
+<p>inches, with its ends covered with leather.</p>
+<p>[Skt.]</p>
+<p>p. 65.—Means Trickster.</p>
+<p>Bopol-AcM,</p>
+<p>uncle-in- law, p. 65.—The words used were mdmii, mother's</p>
+<p>Uncle: brother, and patiauhrd, husband's (or father-in-law's) younger brother.</p>
+<p>Pedlar, p. 65.— Wanjdrd or baftjdrd (from wanaj or banaj, a bargain), a class of wandering pedlars who sell spices,</p>
+<p>etc.</p>
+<p>66. — The word</p>
+<p>The</p>
+<p>used was</p>
+<p>Robber,</p>
+<p>thag,</p>
+<p>deceiver.</p>
+<p>lit. Thags are a class but too well known in India as those who make their</p>
+<p>Meadows Taylor's someliving by deceiving and strangling travellers. what</p>
+<p>The</p>
+<p>made</p>
+<p>sensational book,</p>
+<p>Confessions of a</p>
+<p>Thug,</p>
+<p>has</p>
+<p>their</p>
+<p>Indian Penal Code doings</p>
+<p>familiar enough,</p>
+<p>too, in England.</p>
+<p>the a thag</p>
+<p>defined</p>
+<p>as a person habitually associated with others for the purpose of committing robbery or child-stealing by means of murder.</p>
+<p>verses, pp. 66, 67.—The original words were—</p>
+<p>Crowds,</p>
+<p>etc.,</p>
+<p>Bopo Mchil</p>
+<p>Aqlon ghuthi,</p>
+<p>Thag 7idl thagi gat.</p>
+<p>Bopo Luchi</p>
+<p>You have lost your wits,</p>
+<p>And have been deceived by a thag. is the Solanum melongena, Europeans the egg-plant, or aubergine. it is a very common and popular India know it by the name of brinjdl; vegetable in the rains. Excha?iging veils, p. 73.—To exchange veils among women, and to exchange turbans among men, is a common way of swearing friendship The women also drink milk out of the same cup on among Panjabis. such occasions. Nine-lakh necklace, p. 75.—The introduction of the iVau-lakkkd hdr, Nauor niviQ-ldkh necklace, is a favourite incident in Indian folk-tales. means worth hundred thousand lakkhd nine lakhs, nine rupees. this necklace, but the term Frequently magic powers are ascribed has come nau-lakkhd to be often used conventionally 'very also for valuable,' and so is applied to gardens, palaces, etc. Probably all rich really possess such a necklace, and Rajas have a hankering the last fifteen years ago, bought a real one of huge Maharaja of Patiala, about for Rupees 900,000. is on show diamonds, including the Sansy, always at the palace in the fort at Patiala. VALIANT VICKY 80, 81.—In the original the Vicky, the Brave Weaver, pp. Valiant is 'Fatteh Khan, the valiant weaver.' Victor Prince is a very fair title The original says his nickname translation of the name Fatteh Khan. or familiar name was to Vicky for Fattu, which would answer exactly full name Fattu is a familiar (diminutive form) of the Fatteh Victor. See Proper Names of Panjdbts, passim, for the explanation of Khan. this. THE SON OF SEVEN [Skt.] For a long and interesting variant of this tale see Itidian Antiquary, 151 vol. x. 89.—Properly T^^zV, is a Muhammadan devotee, but Fakir, is used for any kind of holy man, whatever be modern India the term&#160;<a class="footnote-backref" href="#fnref:p328-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-1">
+<p>Salvation Army&#160;<a class="footnote-backref" href="#fnref:p329-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p329-2">
+<p>were styled at Lahore,</p>
+<p>For instance, the his religion. at a meeting of natives, by a Sikh gentleman of standing, as</p>
+<p>Vildyati&#160;<a class="footnote-backref" href="#fnref:p329-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p331-1">
+<p>Toren singatwd,</p>
+<p>KJiddeh chalarwd,</p>
+<p>Nikdleii panai-wd,</p>
+<p>Dhoieii chiinjarwd,</p>
+<p>Khdweh khijarwd,</p>
+<p>Dehk chiriyd kd ch/lchld.</p>
+<p>Main kdng saparwd.</p>
+<p>You are Mr. Blacksmith,</p>
+<p>I am Mr. Crow,</p>
+<p>You give me a spade,</p>
+<p>And I will dig the grass,</p>
+<p>That I may give</p>
+<p>it the buffalo to eat,</p>
+<p>And take her milk,</p>
+<p>And give</p>
+<p>it the deer to drink.</p>
+<p>And break his horn.</p>
+<p>And dig the hole.</p>
+<p>And take out the water.</p>
+<p>And wash my beak.</p>
+<p>And eat my khichri.</p>
+<p>See the bird's playfulness,</p>
+<p>I am a clean crow.</p>
+<p>THE BRAHMAN AND THE TIGER</p>
+<p>ff.—A very common The Tiger, the Brdhman, and the Jackal, p. 107 and popular Indian tale.</p>
+<p>Under various forms</p>
+<p>it is to be found in most</p>
+<p>Variants</p>
+<p>the Bhdgavata Purdna and collections.</p>
+<p>exist</p>
+<p>Gul</p>
+<p>the</p>
+<p>A variant Bakdoli, and</p>
+<p>in the Amvdr-i-Suheli.</p>
+<p>also given</p>
+<p>in the Indian Antiquary, vol.</p>
+<p>xii.</p>
+<ol>
+<li>Buffalo's complaint, p. 108.—The work of the buffalo in the oil-press is the synonym</li>
+</ol>
+<p>India over—and with good reason—for hard and</p>
+<p>all thankless toil for another's benefit.</p>
+<p>109.—In As miserable as a fish out of water,</p>
+<p>the</p>
+<p>original</p>
+<p>the</p>
+<p>to a well-known proverb</p>
+<p>mandd hdl wdngJatt jhari de allusion</p>
+<p>Any one who has seen the appearas miserable as a Jatt in a shower. ance of the Panjabi cultivator attempting to go</p>
+<p>fields on a wet,</p>
+<p>his&#160;<a class="footnote-backref" href="#fnref:p331-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-1">
+<p>13.</p>
+<p>The ceremony of sanchit, ing the finger and toe nails of the bride red. or conveying the henna to the bride by a party of the bride's</p>
+<p>friends, is the one alluded to.</p>
+<p>LITTLE ANKLEBONE</p>
+<p>ff.—This</p>
+<p>to be unique among</p>
+<p>Little Anklebone, p. 118</p>
+<p>tale appears Indian folk-tales, and</p>
+<p>is comparable with Grimm's Singing Bone. current in the Bdr or wilds of the Gujranwala District, among the cattle-</p>
+<p>Wolves are very common there, and the story seems drovers' children. to point to a belief in some</p>
+<p>invisible shepherd, a sort</p>
+<p>of Spirit of the Bar, whose pipe may be heard.</p>
+<p>The word used&#160;<a class="footnote-backref" href="#fnref:p332-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-2">
+<p>Little</p>
+<p>Ankle-</p>
+<p>for&#160;<a class="footnote-backref" href="#fnref:p332-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p332-3">
+<p>was Giri, a diminutive form of the common word gittd. bone</p>
+<p>In the course of the story in the original, Little Anklebone calls himself Giteta Ram, an interesting instance of the process of the formation of PanjabJ proper names.</p>
+<p>Auntie, p,</p>
+<p>Mdsi, maternal aunt.</p>
+<p>118.</p>
+<p>Tree</p>
+<p>weeps</p>
+<p>over yonder pond,</p>
+<p>Ban,</p>
+<p>that</p>
+<p>119.</p>
+<p>Salvado7'a oleoides, a common tree of the Panjab forests.</p>
+<p>119.—A common evil omen. Jackal howled, p.</p>
+<p>120.—The word used was daurd, a wide-mouthed</p>
+<p>Marble basins, earthen vessel, and also in palaces a marble drinking-trough for animals.</p>
+<p>122. —The</p>
+<p>The</p>
+<p>original and</p>
+<p>verses,</p>
+<p>translation</p>
+<p>are</p>
+<p>literal follows</p>
+<p>Kyiln garjde badald garkande ?</p>
+<p>Gaj karak sdre des;</p>
+<p>Ohndn hirntdn de than pasmde</p>
+<p>Gitetd Rdm gid pardes I</p>
+<p>Why etho, O thundering clouds ?</p>
+<p>Roar and echo through all the land</p>
+<p>The teats of the does yonder are full of milk</p>
+<p>Giteta Ram has gone abroad&#160;<a class="footnote-backref" href="#fnref:p332-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-1">
+<p>Two sayings, common to the present occasionally by the Raja himself.</p>
+<p>ideas—&#160;<a class="footnote-backref" href="#fnref:p334-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-2">
+<p>Woh</p>
+<p>Mahdrdjd</p>
+<p>dhaiile gaj par</p>
+<p>these day,</p>
+<p>illustrate</p>
+<p>hai,</p>
+<p>And sowdr:</p>
+<p>indeed</p>
+<p>for he</p>
+<p>the white</p>
+<p>king,</p>
+<p>rides</p>
+<p>elephant.' 'Mahdrdjd dhauld gajpati ki dohdi</p>
+<p>claim</p>
+<p>protection</p>
+<p>of the</p>
+<p>the)</p>
+<p>The idea appears to be a</p>
+<p>of the white great king, the lord</p>
+<p>elephant.'</p>
+<p>(Hist. Anim. vol. very old one, for ^lian</p>
+<p>46), quoting Megas-</p>
+<p>iii.</p>
+<p>mentions</p>
+<p>white</p>
+<p>See</p>
+<p>M'Crindle,</p>
+<p>India thenes,</p>
+<p>the</p>
+<p>elephant. described by Megasthenes and Arrian, pp.&#160;<a class="footnote-backref" href="#fnref:p334-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-3">
+<p>19; Indian Antiquary&#160;<a class="footnote-backref" href="#fnref:p334-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-4">
+<p>18,</p>
+<p>p. 333 and footnote. vol.</p>
+<p>The lotd, universal throughout India.</p>
+<p>Brass drinking bowl,&#160;<a class="footnote-backref" href="#fnref:p334-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p334-5">
+<p>33.</p>
+<p>ff.—In</p>
+<p>original rdkhas = the</p>
+<p>Ogre,</p>
+<p>the</p>
+<p>Sanskrit</p>
+<p>rdkshasa,</p>
+<p>135</p>
+<p>\:—The</p>
+<p>ogre</p>
+<p>following</p>
+<p>reasons</p>
+<p>rdkshasa translated</p>
+<p>advisedly</p>
+<p>the</p>
+<p>for</p>
+<p>in Hindu mythology as a superhuman [rdkshas, an injury)</p>
+<p>universal</p>
+<p>to man, on whom' he</p>
+<p>preys, and malignant</p>
+<p>fiend</p>
+<p>inimical</p>
+<p>that</p>
+<p>his</p>
+<p>He is elaborately described character, too, throughout Indian folk-tales. in many an orthodox legend, but very little reading between the lines in these shows him to have been an</p>
+<p>alien enemy on the borders of Aryan</p>
+<p>The</p>
+<p>really human</p>
+<p>character</p>
+<p>the</p>
+<p>rdkshasa</p>
+<p>abundantly tribes.</p>
+<p>about him and</p>
+<p>from evident</p>
+<p>the</p>
+<p>his</p>
+<p>doings.</p>
+<p>occupies</p>
+<p>stories almost</p>
+<p>exactly</p>
+<p>the</p>
+<p>position</p>
+<p>Indian</p>
+<p>that</p>
+<p>the</p>
+<p>ogre</p>
+<p>does</p>
+<p>tales European story, and for the same reason, as he represents the memory of the savage tribes along the old Aryan borders.</p>
+<p>The ogre, no doubt, is the Uighur Tatar magnified by fear into a malignant demon.</p>
+<p>For the rdkshasa see the Dictionaries of Dowson, Garrett, and Monier Williams,</p>
+<p>\: and for the ogre in verba ; Muir's Sanskrit</p>
+<p>Texts, vol.</p>
+<p>ii. p. 420,</p>
+<p>etc. see Panjab Notes and Queries,</p>
+<p>i. , in verba.</p>
+<p>vol.</p>
+<p>135.—The ogre's eating a goat</p>
+<p>is curious:</p>
+<p>Goat,</p>
+<p>cf. the Safiskrit name</p>
+<p>python</p>
+<p>(nowadays</p>
+<p>which</p>
+<p>ajagara,</p>
+<p>goat-eater,</p>
+<p>the</p>
+<p>ajgar),</p>
+<p>for corresponds to the izhdahd or serpent-demon on p.</p>
+<p>131.</p>
+<p>THE JACKAL AND THE LIZARD.</p>
+<p>ff.—In the original they are</p>
+<p>The verses,</p>
+<p>p. 144</p>
+<p>Chdndt dd tnerd chaimtrd, kot sond lipdi !</p>
+<p>Kdne men mei-d gHkrii, shdhzddd baithd hai ! Shoes are in thy ears ; some jackal sits there THE SPARROW'S MISFORTUlsE Verses, p. 149.—In the original these are Saukan rangan men charht. Main bht rangan men pari. My CO -wife got dyed, I too fell into the vat. 150.—In the original Verses, Ik sari, ik ball; Ik hinak mode charhi. One is vexed and one grieved And one is carried laughing on the shoulder. The allusion here is to a common The story goes that a man tale. Both wives wanted to go who had two wives wanted to cross a river. first with him, so in the end, leaving the elder to walk, he took the across younger on his shoulder, who mocked the elder with the words Ik sari, dM bait DUtJdt mAnde charht. First she was vexed, next she grieved While the other went across on the shoulder. Hence the sting of the old sparrow's taunt. 157.— In the original Verses, p. Ik chamkhat hM Chirt rangan charht Chird bedan kari Pipal patte jhart / Mahtn singjhart Nath bahi khdrt Kdil hM kdnt Bhagtu dtwdnt So ihs pipal shed its leaves, And the buffalo her horns. So the river became salt, And the cuckoo lost an eye. So Bhagtu went mad, And the maid took to swearing, So the Queen took to dancing, And the Prince took to drumming, And the King took to thrumming. THE PRINCESS [Skt.] 159.—In original Shdhzddt Mirchd Princess Pepperina, the Filjil Shdhzddt : mirch is the Capsicum annuum or common chilli, green and red. 165.—The chakwd, male, and chakwt, female, Sheldrakes, p. is the ruddy goose or sheldrake, known to Europeans as the Brahmani duck, Anas casarca or Casarca rutila. It is found all over India in the winter, Two and its plaintive night cry has given rise to a very pretty legend. lovers are said to have been for some indiscretion turned into Brahmani ducks, and condemned to pass the night apart from each other, on the opposite sides of a river. All night long each asks the other in turn The words supit shall join its mate, and the answer is always 'no.' posed to be said are Chakwd, main dwdh ? Nd, Chakwt I Chakwt, main dwdh ? Nd, Chakwd I Chakwa, shall I come ? No, Chakwi Chakwi, shall I come ? No, Chakwa [Skt.] AND [Skt.] 167.—In Peasie and Beansie, original Motho and Mungo. the Motho is a vetch, Phaseolus aconitifolius ; and tn/ing is a variety of pulse, Peasie and Beansie are very fair translations of the Phaseolus mungo. above. Ber, Zizyphus jujuba. Plum-tree, p. 167.&#160;<a class="footnote-backref" href="#fnref:p334-5" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p337-1">
+<p>And oh</p>
+<p>if there be an Elysium on earth,</p>
+<p>It is this,</p>
+<p>it is this. The verses run really thus Agarfrdiis ba r{i-e-zamin ast, Hamtn ast</p>
+<p>hamin ast</p>
+<p>hamin ast I If there be an Elysium on the face of the earth, It is here, and</p>
+<p>it is here, and</p>
+<p>is here raisins, cardamoms, and aniseed salt khichri of pulse and rice. The stone in the ashes, p. T&amp; pdras, in Sanskrit spars'amani, 184. the stone that turns what it touches into gold. 184.—In the Atak River the original Indus) Attack, (the The similarity near Hotl Mardan, which place is near Atak or Attock. in the names 'Ali Mardan and Hoti Mardan probably gave rise this They have no connection whatever. statement. THE WONDERFUL RING p. 185.—In ^ajab mundrd: The Wonderful Ring, the vernacular variant of the inexhaustible box. Holy place, p. 188. Chaunkd, a square place plastered with cow-dung, The cow-dung sanctifies used by Hindus when cooking or worshipping. and purifies Aunt, p. Mdsf, maternal aunt. 191. THE JACKAL AND THE PEA-HEN Plums, Ber, Zyziphus jujuba. 195. THE GRAIN OF CORN 201.—In the original they were Tlu verses, Phir gid billt ke pas,&#160;<a class="footnote-backref" href="#fnref:p337-1" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p338-1">
+<p>Billi, ri</p>
+<p>billt, m/tsd khdogi 1</p>
+<p>Khdti khilnd pdr nd I</p>
+<p>Khdnd chand de nd !</p>
+<p>Rdjd khdti dande nd /</p>
+<p>Rdjd rdni russe nd I</p>
+<p>Sapnd rdni dase nd I</p>
+<p>Ldtht sapnd nidre nd I</p>
+<p>Ag Idthi jaldve nd !</p>
+<p>Samundar dg bujhdve nd !</p>
+<p>Hdthi samundar sukhe nd I</p>
+<p>Ndre hdthi bandhe nd I</p>
+<p>Milsd ndre kdte nd !</p>
+<p>LUngd phir chorAn nd I Stick won't beat snake Fire won't burn stick Sea won't quench fire Elephant won't drink up sea Thong won't bind elephant Mouse won't nip thong it go I'll take (the pea) yet, I won't let It will be seen the order has been transposed that text the for obvious literary convenience. Verses, p, 202.—In the original these are lap, khiMgiP Usne kahd, 'Lap,&#160;<a class="footnote-backref" href="#fnref:p338-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>Ham bht Phir gid m^sd ke pds,&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-2">
+<p>Mi^sd, re mtisd, ab khd jdoge ? ndre katenge.&#160;<a class="footnote-backref" href="#fnref:p339-2" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-3">
+<p>Ndre, re ndre, ab kdte jdoge ?</p>
+<p>'Ham bht Phir gid ndre ke pds, hdthi bandhenge.'&#160;<a class="footnote-backref" href="#fnref:p339-3" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-4">
+<p>Ham&#160;<a class="footnote-backref" href="#fnref:p339-4" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-5">
+<p>Hdthr, re hdthi, ab bandhe jdoge ? Phir gid hdthi ke pds, bhi samundar siikhettge. Phir gid samundar ke pds,&#160;<a class="footnote-backref" href="#fnref:p339-5" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-6">
+<p>Satnundar,</p>
+<p>re samtindar,</p>
+<p>ab sukhe&#160;<a class="footnote-backref" href="#fnref:p339-6" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-7">
+<p>Ham bht dg bujhdenge. jdoge ? '&#160;<a class="footnote-backref" href="#fnref:p339-7" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-8">
+<p>Ham bht Idtht&#160;<a class="footnote-backref" href="#fnref:p339-8" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-9">
+<p>Ag, ri dg, ab bujhdt jdogt ? Phir gid dg ke pds, jaldvenge.'&#160;<a class="footnote-backref" href="#fnref:p339-9" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-10">
+<p>Ham bht&#160;<a class="footnote-backref" href="#fnref:p339-10" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-11">
+<p>Ldthi, re Idthi, ab jal jdoge ? Phir gid Idthi ke pds, sdmp mdrenge.'&#160;<a class="footnote-backref" href="#fnref:p339-11" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-12">
+<p>Ham bht&#160;<a class="footnote-backref" href="#fnref:p339-12" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-13">
+<p>Sdmp, re sdmp, ab mdre jdoge ? Phir gid samp ke pds, rdnt dasenge ?&#160;<a class="footnote-backref" href="#fnref:p339-13" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-14">
+<p>Ham bht rdjd&#160;<a class="footnote-backref" href="#fnref:p339-14" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-15">
+<p>Rant, rt rdnt, ab dasijdoge ? ' Phirgid rdnt kepds, nisenge.''&#160;<a class="footnote-backref" href="#fnref:p339-15" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-16">
+<p>Ham bhi Phirgid rdjd ke pds,&#160;<a class="footnote-backref" href="#fnref:p339-16" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-17">
+<p>Rdjd, re rdjd, ab rdnt rusjdoge ? khdtt ddndenge.'</p>
+<p>'Ham bht&#160;<a class="footnote-backref" href="#fnref:p339-17" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-18">
+<p>Khdti, re khdtt, ab dande jdoge ? Phir gid khdtt ke pds, khtind kdtenge.&#160;<a class="footnote-backref" href="#fnref:p339-18" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-19">
+<p>Ham Phir gid khund ke pds,&#160;<a class="footnote-backref" href="#fnref:p339-19" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-20">
+<p>KJiund, re khund, ab kdte jdoge ? bht chand denge. Phir woh chand lekar chald gid ? to the ocean, will you be drunk up will quench the fire.' He went&#160;<a class="footnote-backref" href="#fnref:p339-20" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-1">
+<p>Fire,</p>
+<p>fire, will you be quenched ?</p>
+<p>to the</p>
+<p>fire,</p>
+<p>will</p>
+<p>burn the stick.' He went to the stick,&#160;<a class="footnote-backref" href="#fnref:p340-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-2">
+<p>Stick, stick, will you be burnt ?</p>
+<p>'I will beat</p>
+<p>the snake.' He went to the snake,&#160;<a class="footnote-backref" href="#fnref:p340-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-3">
+<p>Snake, snake, will you be beaten ?</p>
+<p>'I will</p>
+<p>bite the queen.' He went to the queen,&#160;<a class="footnote-backref" href="#fnref:p340-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-4">
+<p>Queen, queen, will you be bitten ?</p>
+<p>'I will</p>
+<p>storm at the king. He went&#160;<a class="footnote-backref" href="#fnref:p340-4" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-5">
+<p>King, king, will you be stormed</p>
+<p>at by the</p>
+<p>to the king,</p>
+<p>queen ?</p>
+<p>'I will beat the woodman.&#160;<a class="footnote-backref" href="#fnref:p340-5" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-6">
+<p>Woodman,</p>
+<p>went</p>
+<p>woodman,</p>
+<p>woodman,</p>
+<p>you</p>
+<p>the</p>
+<p>will</p>
+<p>beaten ?</p>
+<p>'I will cut down the trunk.' He went&#160;<a class="footnote-backref" href="#fnref:p340-6" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-7">
+<p>Trunk, trunk, will you be cut down ?</p>
+<p>to the trunk,</p>
+<p>will give you the pea.' So he got the pea and went away.</p>
+<p>THE FARMER AND THE MONEY-LENDER Money-lender,</p>
+<p>Lidd, a</p>
+<p>203.</p>
+<p>disreputable</p>
+<p>tradesman,</p>
+<p>sharp practitioner.</p>
+<p>p. 203.—Rama Chandra, now</p>
+<p>^ God' par excellence. Rdm,</p>
+<p>Sankh, the shell used in Hindu worship for blowing</p>
+<p>p. 204. Cojtch, upon.</p>
+<p>THE LORD OF DEATH</p>
+<p>Maliku'l-maut is the Muhammadan form of Loi-d of Death, p. 207. the name, Kdl is the Hindu form.</p>
+<p>The belief is that every living being&#160;<a class="footnote-backref" href="#fnref:p340-7" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-8">
+<p>Lord has</p>
+<p>to him attached</p>
+<p>of Death,'</p>
+<p>is represented</p>
+<p>in the&#160;<a class="footnote-backref" href="#fnref:p340-8" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-9">
+<p>so common&#160;<a class="footnote-backref" href="#fnref:p340-9" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-10">
+<p>passion</p>
+<p>at the Dasahra and</p>
+<p>plays</p>
+<p>festivals by a</p>
+<p>other hunchbacked dwarf, quite black, with scarlet lips, fastened to a&#160;<a class="footnote-backref" href="#fnref:p340-10" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p340-11">
+<p>keeper</p>
+<p>The idea by a black chain and</p>
+<p>twirling about a black wand.</p>
+<p>that this chain is loosened or broken the life which he is to kill is safe. until The notion is probably of Hindu origin.</p>
+<p>For a note on the subject see Indian Antiquary,</p>
+<p>vol.</p>
+<p>pp. 289, 290. virhich weigh over 13,000 lbs. [Skt.] ff.—The Westarwan range Gwdshbrdri, p. 216 is the longest etc., The remarkably clear spur into the valley of Kashmir. tilt of the strata probably suggested this fanciful and poetical legend. All the mountains mentioned in the tale are prominent peaks in Kashmir, and belong what Cunningham [Laddk, 1854, ch. iii. ) calls the Pir Panjal and Midft., is to the N.W. Himalayan Range. Nanga Parbat, 26,829 ; Hara Mukh, 16,905 ft., to the N. ; Gwashbrari or Kolahot, 17,839 ft., to the Westarwan is a long ridge running N.W. to S.E., between Khru and Sotur, right into the Kashmir valley. Khru is not far from Srinagar, to the S.E. p. 219.—As a Lay at Gwdshbrdrfs feet, his head upon her heart, matter of fact, Westarwan does not lay his head anywhere near Gwashbrari's feet, though he would appear to do so from Khrfi, at which place the legend probably arose. An excellent account of the country between lying between Westarwan Khru and Sesh Nag, traversing most of that and Gwashbrari, by the late Colonel Cuppage, is to be found at pp. 206- 221 of Ince's Kashmir Handbook, 3rd ed., 1876. THE BARBER'S CLEVER WIFE Hornets' nest, p. 224.—Properly speaking, bees. This species makes i.e. a honey-comb hanging from the branch of a tree, a so-called nest, usually 2.pipal, over which the insects crawl and jostle each other When roused, and any accident may do this, myriads in the open air. they become dangerous enemies, and will attack and sting to death any They form a real danger in the Central animal near. Indian jungles, horses and men, even and authentic cases in which they have killed Europeans, are numerous. the story indicates a very common Pari, Fairy, p. 228. peri fairy, notion.&#160;<a class="footnote-backref" href="#fnref:p340-11" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p343-1">
+<p>is worthy of remark. philosopher, HOW [Skt.] WENT OUT INTO THE WORLD</p>
+<p>238. —The name of Rasalu's horse Bhatmr ^Irdqt, p.</p>
+<p>; but the name</p>
+<p>the underground probably should be Bhauhri Rakhi, kept</p>
+<p>cellar. 'Iraqi means Arabian. Verses, p. 240.— In the original these are Main did thd saldm niin, tiin baithd pith viaror Main nahih terd rdj wanddnundd ; main n{lh nahin rdj te lor. I came to salute thee, and thou hast turned thy back on me I have no wish to share thy kingdom</p>
+<p>I have no desire for empire. Mahldn de vich baithte, tun ro ro na stind !</p>
+<p>tilii 7nert tndtd ham, hot mat batld ! Matte dendi hai mdn tain niin, putar : gin gin jholi ghat Chdre KhUntdh tUn rdj kare, par changd rakhtn sat O sitting in the palace,</p>
+<p>let me not hear thee weeping If thou be my mother give me some advice Thy mother doth advise thee, son</p>
+<p>\: stow it carefully away in thy wallet Thou wilt reign in the Four Quarters, but keep thyself good and pure. Verses, p. 241.—In the original these are Thord thord, beid, tUn disih, aur bahott disi dhiir Putrjindh de tur chale, aur mdwdn chiknd chUr. It is little I see of thee, my son, but I see much dust. The mother, whose son goes away on a journey, becomes as a powder</p>
+<p>(reduced to great misery).</p>
+<p>HOW [Skt.] RASALU'S [Skt.] FORSOOK HIM Verses, p. 242. —Originals are</p>
+<p>Agge sowen lef nihdlidn, ajj sutd suthrd ghds !</p>
+<p>Sukh wasse yeh des, jdhan deajj di rat I Before thou didst sleep on quilts, to-day thou has slept on clean grass Mayest thou live happy in this land whither thou hast come this night Sadd na rdjidh hdkimi : sdda na rdjidn des Sadd na hove ghar apnd, nafrd, bhath pid pardes. flower, my servant Tcrts (a mustard plant) do not always it is not always the rainy season (time of joy). Youth does not always last \: no one lives for ever kings have not always lands Kings are not always rulers homes, my They have always they great not servant into fall troubles in strange lands. universal favourites, and have These verses of rustic philosophy are 281, 282 been thus rendered in the Calcutta Review, No. clvi. pp. Youth will not always stay with us We shall not always live Rain doth not always fall for us Nor flowers blossoms give. Great kings not always rulers are They have not always lands Nor have they always homes, but know Sharp grief at strangers' hands. HOW [Skt.] THE [Skt.] for which see previous notes. Rdkshasa, Giants, p. 245. p. 245.—Most probably Bagh Nilab on the Indus to the Nild city, south of Atak. Verses, p. 246.— In the original these are Na ro, viata bkolie : na aswah dkalkde Tere bete ki 'ivaz main sir desdii chde. Nile-ghorewdlid RdjA, muhh dhdri, sir pag. Wok Jo dekkte dunde, Jin kkdid sdrdjag. Weep not, foolish mother, drop no tears I will give my head for thy son. \: bearded face and turban on head, Gray-horsed Raja He whom you see coming is he who has destroyed my life Our fate has come, we shall now be destroyed Make some plan at once for our relief. 248. — Gandgarh Gandgari Mou7itains, the north Hills, Atak for a detailed account of this legend see Journal Asiatic Society of Bengal iox 1854, p. 150 HOW [Skt.] BECAME A [Skt.] 250. —A Hodinagart, will-o'-the-wisp in the ancient veritable is the name of Hodinagart, Udenagar, Udaynagar, Panjab geography innumerable ruins all over the northern Panjab, from Sialkot to Jalalabad in Afghanistan beyond the Khaibar Pass. Here it is more than probably some place in the Rawal Pindi or Hazara Districts along the Indus. p. 250.—The daughter of Hari Chand. Rdnt Siindrdh,&#160;<a class="footnote-backref" href="#fnref:p343-1" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p345-1">
+<p>In the Imperishable Name,' the cry of religious Alakk, p. 251 mendicants when begging.</p>
+<p>p. 252.—In original Verses,</p>
+<p>lia ndm Khiidd</p>
+<p>Jde bfthe te kilkid</p>
+<p>Dilroh chalke, Rdnt Sundrdn, terd nd</p>
+<p>Je, Rdnt, tA sakht ham, khartfaqi7'dn pd</p>
+<p>I took the name of God Coming to the threshold I called out Coming from afar, Rani Sundran, on account of thy name. If thou art generous. Rani, the beggar will obtain alms. The Musaltndfi word Khudd, God, here is noticeable, as Rasalu was personating a Hindis jogt. Verses, p, 252.</p>
+<p>Kab ktpdt mundran ?</p>
+<p>Kab kd kildfaqir ?</p>
+<p>Kis ghatd tndnioh ?</p>
+<p>Kis kd Idgd ttr !</p>
+<p>Mere ghar kt mangt bhikh ?</p>
+<p>Kete mdeti niangid ?</p>
+<p>Kal kd hudfaqtr !</p>
+<p>Kal kt pdt viundrdn I</p>
+<p>Na ghat, mdidn, mdnidn</p>
+<p>\: kal kd lagd ttr.</p>
+<p>Kuclih nahih mimh mangt : Kewal tere ghar ke bhikh. Verses, Tarqasjarid tir inottdii; Idldii jart kiimdn; \: yeh maindh aiir rang; Pinde bhasham lagdid Jis bhikhid kd Idbhi haitt, t{i wohi bhikhid tnang. Tarqas jarid merd motidh : Idldn jari ktiDidn. L&amp;l na jand beckke, rnott be-watti. Moti apne phir lai ; sdnAh pakkd idm diwd. thy bow is set with rubies Thy quiver is full of pearly arrows Thy body \: thy eyes and thy colour thus is covered with ashes Ask for the alms thou dost desire. My quiver is set with pearls \: my bow is set with rubies. I know not how to sell pearls and rubies without loss. \: give me some cooked food. Take back thy pearls p. 253.—In original Verses, Kahdn tiiTiihdrt nagari ? kahdn ttiinhdrd thdoii ? Kis rdjd kd betrdjogi? kyd tunihdrd ndon? Sidlkot hajfidri nagari ; wohi hatndrd thdoh. Rdjd Sdlivdhan kd main betrd : Lond part merd mdoh. Pinde bhasam lagde, dekkan teri jdoii. Tainiin dekhke chalid : Rdjd Rasdlil merd ndoh. Where is thy city ? Where is thy home ? What king's son art thou, jSgi? 'Whzi is thy name? Sialkot is my city that is my home. the fairy Lona is my mother. I am Raja Salivahan's son Ashes are on my body \: (my desire was) to see thy abode. Raja Rasalu is my name. Having seen thee I go away 254.—The rite by which widows burn themselves with their Sati, husbands. HOW [Skt.] TO THE CITY OF KING [Skt.] p. 255.—ZzV. King Beheader Rdjd Sarkap, is a universal hero fable, who has left many places behind him connected with his memory; but who he was has not yet been ascertained. If God grant him life he may talk a little with me. The clouds rose in the west and the storm was very fierce What hast thou done that the grave doth not hold thee ? Verses, p. 256.— In original Astn bht kadin duniydA te inhdi't the; Rdjd nal degridii pagdn banhde, Turde pahbdn bhdr. Atmde tara, iiachdwide tara, Hdiike sawdr. Zara na tiiitthiJhaldi Rdjd; Htui sau niandh dd bhdr. I, too, was once on the earth thus Fastening my turban like a king, Walking erect. Coming proudly, taunting proudly, I drove off the horsemen. The grave does not hold me at all. Raja Now I am a great sinner. Chaupur, p. 256.— Chaupiir is a game played by two players with&#160;<a class="footnote-backref" href="#fnref:p345-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p347-1">
+<p>men each on a board</p>
+<p>in the shape of a cross, 4 men to each</p>
+<p>cross</p>
+<p>The moves of the men are decided by the throws covered with squares.</p>
+<p>The object of the game of a long form of dice.</p>
+<p>is to see which of the players can move all his men into the black centre square</p>
+<p>of the cross</p>
+<p>A detailed description of the game is given in The Legends of the first. Panjdb, vol.</p>
+<p>i. pp. 243, 245. HOW [Skt.] SWUNG THE SEVENTY FAIR</p>
+<p>[Skt.] OF THE KING</p>
+<p>p. 257.—The scene The daughters of Rdjd Sarkap,</p>
+<p>this and</p>
+<p>the following legend is probably meant to be Kot Bithaur on the Indus near Atak. Verses, p. 25S.—In original—</p>
+<p>Nile-ghorewalid Rdjd, niveii neze dh !</p>
+<p>Agge Rdjd Sarkap hai, sir laisi uldh I I have come from afar under a vow of victory I will cut off Sarkap's head and cut it into four pieces. I will make thee my little bride, and will become thy bridegroom Man Hundredweight, the 258. original, over little&#160;<a class="footnote-backref" href="#fnref:p347-1" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p348-1">
+<p>lbs.</p>
+<p>p. 260.— In original Verses,</p>
+<p>Ik jo did Rajpilt katdd mdromdr,</p>
+<p>Paske Idrhdh kapidh sittid sine bhdr.</p>
+<p>Dharih dhariii bhereh bhatiidn aur bhane gharidlt</p>
+<p>Tain nUi't, Rdjd, niarsi ate sdn-dh kharsi hdl.</p>
+<p>A prince has come and</p>
+<p>is making havoc</p>
+<p>He cut the long strings and threw us out headlong.</p>
+<p>The drums placed are broken and broken are the gongs.</p>
+<p>He will kill thee, Raja, and take me with him</p>
+<p>p. 260.—In original Verses,</p>
+<p>Chhoti nagari dd waskin, Rdni wadi kari pukdr.</p>
+<p>/dj'i main nikldii bdhar, tdn men tan nachdve dhdl.</p>
+<p>Fajre rati tdn khdsdh, sir laisdh utdr. Princess, thou hast brought a great complaint about a dweller</p>
+<p>in a</p>
+<p>small city. When I come out his shield will dance for fear of my valour. In the morning I will eat my bread and cut off their heads. . HOW [Skt.] PLAYED [Skt.] WITH</p>
+<p>[Skt.] Dhol Rdjd, p. 263.—It is not known why the rat was so called.</p>
+<p>The</p>
+<p>love-tale bears the same name.</p>
+<p>Dhol or hero of a well-known popular Dhaul (from Sanskrit dhavala, white)</p>
+<p>in popular story the cow that supports the earlh on its horns. Verses, p. 263.—In original</p>
+<p>Sakhi samiDidar jamidili Rdjd lio rud gar thde</p>
+<p>Ao to charho tneripith te, hot tudh khardn tarpde miles. If thou wouldst gamble, Raja, keep thy hand on thy pocket. 264.—In original Verses, p. Na ro, RAjid bholid ; nd main charsdn ghdh, Na main tiirsdn rdh. Dahnd dast uthdeke jeb de vich pdh I Weep not, foolish Raja, I shall not eat their grass, Nor shall I go away. Take thy right hand and put it in thy pocket Verses, p. 265.—In original Dhal, we pdsd dhalwih ithe hasante lokt Sardn dhardn han bdzidh, jehri Sarkap kare so ho I Dhal, we pdsd dhalweh, ithe basantd lok I Sardii dhardn te bdzidn I Jehri Allah kare so hoi O moulded pieces, favour me \: a man is here Heads and bodies are at stake as Sarkap does so let it be. O moulded pieces, favour me a man is here as God does so let Heads and bodies are at stake it be Verses, p. 266.—In original Hor rdje mu7'ghdbtdn, tii rdjd shdhbdz I Bandi bdndn de band khalds kar ! umar tert drdz. Other kings are wild-fowl, thou art a royal hawk Unbind the chains of the chain-bound and live for ever MArtt Hills, p. 266.—Near Rawal Pindi to the south-west. Kokildh, p. 266.—Means 'a darling' \: she was unfaithful and most dreadfully punished by being made to eat her lover's heart. THE KING WHO WAS FRIED The king who wasfi-ied, p. 267. — The story is told of the hill temple (marhi) on the top of Pindi Point at the Murree {Marhi) Hill Sanitarium. Calcutta Review, No. Full details of the surroundings are given in the cl. p. 270 Manasasarovara Lake (= Mdnsarobar Lake, Tsho- Maphan) in the Kailasa Range of the Himalayas, for ages a centre of For descriptions see Cunningham's Laddk, pp. Indian fable. 128-136. Swan, lives on Haiisa in the original a fabulous bird p. 270. that Swan translates it better than any other word. pearls only. 270.—The King Bikram&amp;jtt, great Vikramaditya Ujjayini, popularly the founder of the present Samvat era in B.C. Bikru is a legitimately -formed diminutive name. Vikramaditya the figures folklore as Bikram, Vikram, and Vichram, and also by a constantly in false analogy as Bik Ram and Vich Ram. He also goes by the name of Bir Bikramajit or Vir Vikram, i.e. Vikramaditya, the warrior. some tales, probably by the error of the translator, he then becomes two brothers, Vir and Vikram. See Postans' Cutch, p. 18 PRINCE HALF-A-SON p. zy^.—Adhid in the original form The ; ddhd, a half. Half-a-son,&#160;<a class="footnote-backref" href="#fnref:p348-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-1">
+<p>Sat Bachi&amp;n didh Mdwdti,' natives, however, give the tale the title of i.e. the Mothers of Seven Sons.</p>
+<p>THE MOTHER OF SEVEN [Skt.]</p>
+<p>p. 275.—This, with scratching the ground with</p>
+<p>Broken-down old bed,</p>
+<p>is a recognised form of expressing grief in</p>
+<p>the</p>
+<p>Panjab. the fore-finger, The object is to attract ya^/rj- to help the sufferer.</p>
+<p>THE RUBY PRINCE</p>
+<p>a common name:</p>
+<p>Ldljt, Mr. Ruby,</p>
+<p>it can</p>
+<p>Prince Ruby,</p>
+<p>289.&#160;<a class="footnote-backref" href="#fnref:p350-1" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-2">
+<p>cherished son. also mean&#160;<a class="footnote-backref" href="#fnref:p350-2" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p350-3">
+<p>beloved son</p>
+<p>Mani, the fabulous jewel in the cobra's hood,</p>
+<p>Snake-stone,</p>
+<p>p. 290.</p>
+<p>See Panjdb Notes and Queries, according</p>
+<p>all over</p>
+<p>folklore</p>
+<p>India.</p>
+<p>for 1883-84. vol.&#160;<a class="footnote-backref" href="#fnref:p350-3" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-ruby-prince.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 43. The Ruby Prince">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+43. The Ruby Prince
+</div>
+</div>
+</a>
+<a href="analysis-of-the-tales.html" class="md-footer__link md-footer__link--next" aria-label="Next: Analysis of the Tales">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Analysis of the Tales
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
