@@ -1,0 +1,762 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-olddeccandaysorh00freruoft-text/sodewa-bai.html">
+<link rel="prev" href="chundun-rajah.html">
+<link rel="next" href="chandra-s-vengeance.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>21. SODEWA BAI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#211-sodewa-bai" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+21. SODEWA BAI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Old Deccan days (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="old-deccan-days.html" class="md-nav__link">
+<span class="md-ellipsis">
+OLD DECCAN DAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-third-english-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE THIRD ENGLISH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-collector-s-apology.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE COLLECTOR'S APOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-narrator-s-narrative.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE NARRATOR'S NARRATIVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punchkin.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PUNCHKIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-funny-story.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. A FUNNY STORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brave-seventee-bai.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BRAVE SEVENTEE BAI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="truth-s-triumph.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. TRUTH'S TRIUMPH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-and-luxman.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. RAMA AND LUXMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="little-surya-bai.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LITTLE SURYA BAI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wanderings-of-vicram-maharajah.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE WANDERINGS OF VICRAM MAHARAJAH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="less-inequality-than-men-deem.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LESS INEQUALITY THAN MEN DEEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panch-phul-ranee.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PANCH-PHUL RANEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-the-sun-the-moon-and-the-wind-went-out-to-dinner.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. HOW THE SUN, THE MOON, AND THE WIND, WENT OUT TO DINNER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="singh-rajah-and-the-cunning-jackals.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SINGH RAJAH AND THE CUNNING JACKALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-the-barber-and-the-brahman-who-had-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE JACKAL, THE BARBER, AND THE BRAHMAN WHO HAD SEVEN DAUGHTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tit-for-tat.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. TIT FOR TAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahman-the-tiger-and-the-six-judges.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE BRAHMAN, THE TIGER, AND THE SIX JUDGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-selfish-sparrow-and-the-houseless-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE SELFISH SPARROW AND THE HOUSELESS CROW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-valiant-chattee-maker.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE VALIANT CHATTEE-MAKER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rakshas-palace.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE RAKSHAS' PALACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blind-man-the-deaf-man-and-the-donkey.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE BLIND MAN, THE DEAF MAN, AND THE DONKEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muchie-lal.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. MUCHIE-LAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chundun-rajah.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHUNDUN RAJAH
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+21. SODEWA BAI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="sodewa-bai.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+21. SODEWA BAI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211-sodewa-bai" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 SODEWA BAI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chandra-s-vengeance.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHANDRA'S VENGEANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-three-clever-men-and-the-demons.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE THREE CLEVER MEN AND THE DEMONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-alligator-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE ALLIGATOR AND THE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-the-narrator-s-narrative.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON THE NARRATOR'S NARRATIVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-the-fairy-legends.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON THE FAIRY LEGENDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#211-sodewa-bai" class="md-nav__link">
+<span class="md-ellipsis">
+21.1 SODEWA BAI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-21-sodewa-bai">Chapter 21: SODEWA BAI<a class="headerlink" href="#chapter-21-sodewa-bai" title="Permanent link">&para;</a></h1>
+<h2 id="211-sodewa-bai">21.1 SODEWA BAI<a class="headerlink" href="#211-sodewa-bai" title="Permanent link">&para;</a></h2>
+<p>At her birth her father</p>
+<p>Bai.</p>
+<p>for all the wise men and mother had sent in the kingdom to tell her fortune, and they predicted that she would grow up richer and more fortunate than any other lady and so it was for, from her earliest youth, she was good and lovely, and whenever she opened her lips to speak, pearls and precious stones fell upon the ground, and as she walked along they would scatter on either side of her path, insomuch that her father soon became the richest Rajah for his daughter could not go across the room all that country without shaking down jewels worth a dowry.</p>
+<p>Moreover, Sodewa Bai was born with a golden necklace about her neck, concerning</p>
+<p>' This is no which also her parents consulted astrologers, who said, common child</p>
+<p>; the necklace of gold about her neck contains your let it therefore be guarded with the utmost care daughter's soul for if it were taken off, and worn by another person, she would die.' So the Ranee, her mother, caused to be firmly fastened round the child's neck, and as soon as she was old enough to understand, its value, and bade her on no account instructed her concerning ever allow it to be taken off.</p>
+<p>At the time my story begins, this Princess was fourteen years<sup id="fnref:p223-1"><a class="footnote-ref" href="#fn:p223-1">1</a></sup> i8o</p>
+<p>; but she was not married, for her father and mother had proold that she should not do so mised it pleased herself; and until although many great rajahs and nobles sought her hand, she constantly refused them all.</p>
+<p>Now Sodewa Bai's father, on one of her birthdays, gave her a lovely pair of slippers, made of gold and jewels.</p>
+<p>Each slipper was worth a hundred thousand gold mohurs. 1</p>
+<p>There were none like them in all the earth.</p>
+<p>Sodewa Bai prized these slippers very much, and always wore them when she went out walking, to protect her tender feet from the stones but one day, as she was wandering with her ladies upon the side of the mountain on which the palace was built, playing, and picking the wild-flowers, her foot slipped and one of the golden slippers fell down, down, down the steep hill-slope, over rocks and stones, into the jungle below. Sodewa Bai sent attendants to search for it, and the Rajah caused criers to go throughout the town and proclaim that whoever discovered the Princess's slipper should receive a great reward</p>
+<p>; but it was hunted for far and near, high and low, it could not though be found.</p>
+<p>this, a young</p>
+<p>It chanced, however, that not very long after Prince, the eldest son of a Rajah who lived in the plains, was out hunting, and in the jungle he picked up the little golden very slipper which Sodewa Bai had lost, and which had tumbled all the way from the mountain-side into the depths of the forest.</p>
+<p>it home with him, and showed took to his mother, saying, 'What a fairy foot must have worn</p>
+<p>'Ah, my this tiny slipper c this must in truth have belonged to a lovely Prinboy,' she said,</p>
+<p>!) would that you</p>
+<p>(if she is but as beautiful as her slipper cess</p>
+<p>Then they sent into could find such a one to be your wife all for the owner of the lost the towns of the kingdom, to inquire</p>
+<p>At last, when many months</p>
+<p>; but she could not be found. slipper had gone by, it happened that news was brought by travellers to the Rajah's capital of how, in a far-distant land, very high among the mountains, there lived a beautiful Princess who had lost her slipper, and whose father had offered a great reward to whoever</p>
+<p>; and from the description they gave, all were should restore it was the one that the Prince had found. assured</p>
+<p>' My son,</p>
+<p>Then his mother said to him, certain that the slipper you found belongs to none other than the great Mountain it to his palace, and when he</p>
+<p>; therefore take Rajah's daughter that you wish neither offers you the promised for reward, say silver nor gold, but ask him to give you his daughter in marriage. Thus you may gain her for your wife.'</p>
+<p>The Prince did as his mother advised</p>
+<p>; and when, after a long, long journey, he reached the court of Sodewa Bai's father, he pre-</p>
+<p>' I have found your daughter's sented the slipper to him, saying,</p>
+<p>I claim a great reward.'' What will slipper, and, for restoring</p>
+<p>' Shall</p>
+<p>I pay you you have ?' said the Rajah.</p>
+<p>in horses ? or</p>
+<p>'No,' answered the Prince, 'I will have none silver? or gold?'</p>
+<p>I am the son of a Rajah who lives in the plains, of these things.</p>
+<p>this slipper in the jungle where</p>
+<p>I was hunting, and and</p>
+<p>I found have travelled for many weary days to bring it you</p>
+<p>; but the only</p>
+<p>I care for is the hand of your beautiful daughter payment pleases you, let me become your son-in-law.'</p>
+<p>The Rajah replied, * This only</p>
+<p>I have vowed will not</p>
+<p>I cannot promise you for oblige my daughter to marry against her</p>
+<p>This matter dewill.</p>
+<p>I also am</p>
+<p>If she is willing to be your wife, pends upon her alone.</p>
+<p>; but it rests with her free choice.' willing</p>
+<p>Now it happened that Sodewa Bai had from her window seen the Prince coming up to the palace gate, and when she heard his</p>
+<p>' I saw that Prince, and I am willing errand, she said to her father, to marry him.'</p>
+<p>So they were married with great pomp and splendour.</p>
+<p>all the other Rajahs, Sodewa</p>
+<p>When, however,</p>
+<p>Bai's suitors, heard of her choice, they were much astonished, as well as vexed,</p>
+<p>' What can have made Sodewa Bai take a fancy to that and said, is not so wonderfully handsome, and he young Prince?</p>
+<p>But they all came is a most foolish marriage.'</p>
+<p>This very poor.</p>
+<p>it, and were palace, where the wedding the entertained festivities lasted many days.</p>
+<p>After Sodewa Bai and her husband had lived there for some</p>
+<p>' I have a great little time, he one day said to his father-in-law, to my own see my own people again, and return desire</p>
+<p>Let me take my wife home with me.'</p>
+<p>The Rajah said, country. ' Very well.</p>
+<p>I am willing that you should go.</p>
+<p>Take care of your</p>
+<p>; and be sure you never</p>
+<p>; guard her as the apple of your eye wife permit the golden necklace to be taken from her neck and given</p>
+<p>The Prince proto any one else, for in that case she would die.'</p>
+<p>; and he returned with Sodewa Bai to his father's kingdom. mised At their departure the Rajah of the Mountain gave them many elephants, horses, camels, and attendants, besides jewels innumer- 182 and much money, and many robes, and rich hangings, able,</p>
+<p>The old Rajah and Ranee of the Plain were delighted carpets. to welcome home their son and and there his beautiful bride they might all have lived their lives long in uninterrupted peace and happiness, had it not been for one unfortunate circumstance.</p>
+<p>(for that was name) had another Rowjee the</p>
+<p>Prince's wife, whom he had been married when a child, long before he found Sodewa Bai's golden slipper she, therefore, was the first Ranee, though Sodewa Bai was the one he loved the best (for the first Ranee was of a morose, and jealous</p>
+<p>His sullen, disposition). father, also, and his mother, preferred Sodewa Bai to their other</p>
+<p>The first Ranee could not bear to think of any daughter-in-law. one being Ranee beside herself</p>
+<p>; and more especially of another, not only in the same position, but better loved by all around than</p>
+<p>; and therefore, in her wicked heart, she hated Sodewa Bai she and longed for her destruction, though outwardly pretending to be</p>
+<p>The old Rajah and Ranee, knowing the very fond of her.</p>
+<p>first disposition, never liked Sodewa Bai Ranee's jealous and envious to be much with her</p>
+<p>; but as they had only a vague fear, and no certain ground for alarm, they could do no more than watch both</p>
+<p>; and Sodewa</p>
+<p>Bai, who was guileless and unsuspicious, carefully would remonstrate with them when they warned her not to be so intimate with Rowjee Rajah's other wife, saying,</p>
+<p>' I have no fear. I think she loves me as</p>
+<p>Why should we disagree ?</p>
+<p>I love her.</p>
+<p>One day, Rowjee Rajah was obliged to go Are we not sisters ? on a journey to a distant part of his father's kingdom, and being unable to take Sodewa Bai with him, he left her in his parents' charge, promising to return soon, and begging them to watch over her, and to go every morning and see that she was well</p>
+<p>; which they agreed to do.</p>
+<p>little while after their husband had gone, the first Ranee to Sodewa</p>
+<p>Bai's room and said to her,</p>
+<p>' It is lonely for us went both, now Rowjee is away</p>
+<p>; but you must come often to see me, and</p>
+<p>I will come often to see you and talk to you, and so we will amuse ourselves as well as we can.</p>
+<p>To this Sodewa Bai agreed and to amuse the first Ranee she took out all her jewels and pretty to show her.</p>
+<p>As they were looking over them, the things first Ranee said,</p>
+<p>* I notice you always wear that row of golden beads</p>
+<p>Why do you ?</p>
+<p>Have you any reason for always round your neck.</p>
+<p>same answered Sodewa ones ?</p>
+<p>the</p>
+<p>Bai wearing yes,'</p>
+<p>I was born with these beads round my neck, and thoughtlessly.</p>
+<p>183 the wise men told my father and mother that they contain my soul, and that if any one else wore them</p>
+<p>I should</p>
+<p>I always die.</p>
+<p>When the wear them.</p>
+<p>I have never once taken them off.'</p>
+<p>first Ranee heard this news, she was very pleased</p>
+<p>; yet she feared to steal the beads herself, both because she was afraid she might be found out, and because she did not like with her own hands to commit the crime.</p>
+<p>So, returning to her house, she called her most confidential servant, a negress, whom she knew to be trust-</p>
+<p>' Go this evening to Sodewa Bai's room, worthy, and said to her, when she is asleep, and take from her neck the string of golden beads, fasten them round your own neck, and return to me.</p>
+<p>Those soul, and as soon as you put them on, she beads contain her will</p>
+<p>The negress agreed to do as she was told cease to live.'</p>
+<p>for she had long known that her mistress hated Sodewa Bai, and desired nothing so much as her death.</p>
+<p>So that night, going into softly the sleeping Ranee's room, she stole the golden necklace, and, round her own neck, crept away without any one fastening was and when what done the the knowing negress put necklace, Sodewa Bai's spirit fled.</p>
+<p>Next morning the old Rajah and Ranee went as usual to see their daughter-in-law, and knocked at the door of her room. one answered.</p>
+<p>They knocked again, and again still no reply. They then went in, and found her lying there, cold as marble, and quite dead, though she had seemed very well when they saw her</p>
+<p>They asked her attendants, who slept just only the day before. outside her door, whether she had been ill that night, or if any one had gone into her room ?</p>
+<p>But they declared they had heard no sound, and were sure no one had been near the place.</p>
+<p>In vain the Rajah and Ranee sent for the most learned doctors in the kingdom, to see if there was still any spark of life remaining all said that the young Ranee was dead, beyond reach of hope or help.</p>
+<p>Then the Rajah and Ranee were very grieved, and mourned</p>
+<p>; and because they desired that, if possible, Rowjee Rajah bitterly should wife once of burying her under see his instead again, beautiful tomb ground, they placed her beneath a canopy in a near a little tank, and would go daily to visit the place and look</p>
+<p>Then did a wonder take place, such as had never been at her. known throughout the land before</p>
+<p>Sodewa Bai's body did not decay, nor the colour of her face change and a month afterwards, when her husband returned home, she looked as fair and lovely as on the night on which</p>
+<p>There was a she died.</p>
+<p>fresh 184 she seemed colour in her cheeks and on her to be only lips</p>
+<p>When poor Rowjee Rajah heard of her death, he was so asleep.</p>
+<p>He cursed the broken-hearted they thought he also would die. evil fate that had deprived him of hearing her last words, or bidding her farewell, if he could not save her life ; and from morning to evening he would go to her tomb and rend the air with his passionate lamentations, and looking through the grating to where she lay calm and still under the canopy, say, before he went away,</p>
+<p>To-morrow Death will take one last look at that fair face.</p>
+<p>O loveliness too bright for earth may have set his seal upon O lost, lost wife</p>
+<p>The Rajah and Ranee feared that he would die, or go mad, and they tried to prevent his going to the tomb</p>
+<p>; but all was of no it seemed to be the only thing he cared for in life. avail</p>
+<p>Now the negress who had stolen Sodewa Bai's necklace used to wear it all day long, but late each night, on going to bed, she off, and put it by till next morning, and whenever would take it off Sodewa Bai's spirit returned to her again, and she she took lived till day dawned and the negress put on the necklace, when</p>
+<p>But as the tomb was far from any houses, and she again died. the old Rajah and Ranee, and Rowjee Rajah, only went there by</p>
+<p>When Sodewa Bai first came to life day, nobody found this out. in this way she felt very frightened to find herself there all alone in the dark, and thought she was in prison</p>
+<p>; but afterwards she it, and determined when morning came got more accustomed to to look about the place, and find her way back to the palace, and recover the necklace she found she had lost it would have</p>
+<p>(for been dangerous to go at night through the jungles that surrounded the tomb, where she could hear the wild beasts -roaring all night</p>
+<p>; but morning never came, for whenever the negress awoke long) and put on the golden beads Sodewa Bai died.</p>
+<p>However, each night, when the Ranee came to life, she would walk to the little tank by the tomb, and drink some of the cool water, and return</p>
+<p>Now no pearls or precious but food she had none.</p>
+<p>stones fell from her lips, because she had no one to talk to</p>
+<p>; but each time she walked down to the tank she scattered jewels on either side</p>
+<p>; and one day, when Rowjee Rajah went to the tomb, of her path he noticed all these jewels, and thinking it very strange (though he never dreamed that his wife could come to life), determined to watch and see whence they came.</p>
+<p>But although he watched and long, he could not waited cause, because all day find out the</p>
+<p>185 Sodcwa Bai still and dead, and only came life at night.</p>
+<p>lay after she had been this time, two whole months It was just buried, and the night after the very day that Rowjee Rajah had spent in watching by the tomb, that Sodewa Bai had a little son but directly after he was born, day dawned, and the mother died. The little lonely baby began to cry, but no one was there to hear it chanced, the Rajah did not go to the tomb that him and, as</p>
+<p>' All yesterday</p>
+<p>I watched by the tomb and day, for he thought, saw nothing therefore, of going to-day, will wait instead, till find out how the evening, and then see again cannot the jewels came there.'</p>
+<p>So at night he went to the place. When he got there he heard but what it was he knew not a faint cry from inside the tomb</p>
+<p>As he was wonderit might be a Peri, or an evil perhaps spirit. ing, the door opened, and Sodewa Bai crossed the courtyard to the tank with a child in her arms, and as she walked showers of fell on both sides of her path.</p>
+<p>Rowjee Rajah thought he jewels but when he saw the Ranee drink some must be in a dream; water from the tank and return towards the tomb, he sprang up and hurried after her.</p>
+<p>Sodewa Bai, hearing footsteps follow her, was frightened, and running the tomb, fastened the door.</p>
+<p>into</p>
+<p>' Let me let me Then the Rajah knocked at saying,</p>
+<p>' Who are you ? She answered,</p>
+<p>Are you a Rakshas, or a spirit ?</p>
+<p>' Perhaps is some cruel creature who will (For she thought, this kill me and the</p>
+<p>' I am no no,' cried the child.</p>
+<p>Rajah,</p>
+<p>Let me in, Sodewa Rakshas, but your husband.</p>
+<p>Bai, if you are</p>
+<p>No sooner did he name her name than Sodewa indeed alive.' Bai knew his voice, and unbolted the door and let him in.</p>
+<p>Then, when he saw her sitting on the tomb with the baby on her lap, he fell down on his knees before her,</p>
+<p>'Tell me, little saying, wife,</p>
+<p>' No,' she answered,</p>
+<p>' I am indeed is not a dream.' that this alive, and this our child was born last night</p>
+<p>; but every day</p>
+<p>I die for while you were away some one stole my golden necklace.'</p>
+<p>Then for the first time Rowjee Rajah noticed that the beads were no longer round her neck.</p>
+<p>So he bade her fear nothing, for that he would recover them and and gouig return assuredly back to the palace, which he reached in the early morning, he summoned before him the whole household.</p>
+<p>Then, upon the neck of the negress, servant to the first Ranee, he saw Sodewa Bai's missing necklace, and seizing it, ordered his to take the woman to</p>
+<p>The guards prison.</p>
+<p>negress, frightened, 186 all she had done was by the confessed that first Ranee's order, at her command, she had</p>
+<p>And and how, stolen the necklace. when the Rajah first Ranee also learnt this, he ordered that the should be imprisoned for life</p>
+<p>; and he and his father and mother all went together to the tomb, and placing the lost beads round</p>
+<p>Bai's neck, brought her and the child back Sodewa's in triumph</p>
+<p>Then, at news of how the young Ranee with them to the palace.</p>
+<p>to life, there was great joy throughout had been restored all that country, and many days were spent in rejoicings in honour of that</p>
+<p>; and the old Rajah and happy event for the rest of their lives Ranee, and Rowjee Rajah and Sodewa</p>
+<p>Bai, and all the family, lived in health and happiness.</p>
+<p>XXII.</p>
+<p>1 wife who had no children.</p>
+<p>One npHERE was once a Sowkar's</p>
+<p>' What an</p>
+<p><em>Scan pages 223–230 of the <a href="https://archive.org/details/olddeccandaysorh00freruoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p223-1">
+<p>The Lady Good Fortune.</p>
+<p>179&#160;<a class="footnote-backref" href="#fnref:p223-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chundun-rajah.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 20. CHUNDUN RAJAH">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+20. CHUNDUN RAJAH
+</div>
+</div>
+</a>
+<a href="chandra-s-vengeance.html" class="md-footer__link md-footer__link--next" aria-label="Next: 22. CHANDRA&#39;S VENGEANCE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+22. CHANDRA'S VENGEANCE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,1008 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-olddeccandaysorh00freruoft-text/the-narrator-s-narrative.html">
+<link rel="prev" href="the-collector-s-apology.html">
+<link rel="next" href="punchkin.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>THE NARRATOR'S NARRATIVE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#the-narrators-narrative_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+THE NARRATOR'S NARRATIVE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Old Deccan days (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="old-deccan-days.html" class="md-nav__link">
+<span class="md-ellipsis">
+OLD DECCAN DAYS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-the-third-english-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO THE THIRD ENGLISH EDITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-collector-s-apology.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE COLLECTOR'S APOLOGY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+THE NARRATOR'S NARRATIVE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-narrator-s-narrative.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+THE NARRATOR'S NARRATIVE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-narrators-narrative_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE NARRATOR'S NARRATIVE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="punchkin.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PUNCHKIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-funny-story.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. A FUNNY STORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="brave-seventee-bai.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. BRAVE SEVENTEE BAI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="truth-s-triumph.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. TRUTH'S TRIUMPH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-and-luxman.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. RAMA AND LUXMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="little-surya-bai.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. LITTLE SURYA BAI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wanderings-of-vicram-maharajah.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE WANDERINGS OF VICRAM MAHARAJAH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="less-inequality-than-men-deem.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. LESS INEQUALITY THAN MEN DEEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="panch-phul-ranee.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. PANCH-PHUL RANEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-the-sun-the-moon-and-the-wind-went-out-to-dinner.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. HOW THE SUN, THE MOON, AND THE WIND, WENT OUT TO DINNER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="singh-rajah-and-the-cunning-jackals.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. SINGH RAJAH AND THE CUNNING JACKALS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-the-barber-and-the-brahman-who-had-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE JACKAL, THE BARBER, AND THE BRAHMAN WHO HAD SEVEN DAUGHTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tit-for-tat.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. TIT FOR TAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahman-the-tiger-and-the-six-judges.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE BRAHMAN, THE TIGER, AND THE SIX JUDGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-selfish-sparrow-and-the-houseless-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE SELFISH SPARROW AND THE HOUSELESS CROW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-valiant-chattee-maker.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE VALIANT CHATTEE-MAKER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rakshas-palace.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE RAKSHAS' PALACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-blind-man-the-deaf-man-and-the-donkey.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE BLIND MAN, THE DEAF MAN, AND THE DONKEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="muchie-lal.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. MUCHIE-LAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chundun-rajah.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHUNDUN RAJAH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sodewa-bai.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. SODEWA BAI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chandra-s-vengeance.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHANDRA'S VENGEANCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-three-clever-men-and-the-demons.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE THREE CLEVER MEN AND THE DEMONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-alligator-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE ALLIGATOR AND THE JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-the-narrator-s-narrative.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON THE NARRATOR'S NARRATIVE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-the-fairy-legends.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES ON THE FAIRY LEGENDS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#the-narrators-narrative_1" class="md-nav__link">
+<span class="md-ellipsis">
+THE NARRATOR'S NARRATIVE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="the-narrators-narrative">THE NARRATOR'S NARRATIVE<a class="headerlink" href="#the-narrators-narrative" title="Permanent link">&para;</a></h1>
+<h2 id="the-narrators-narrative_1">THE NARRATOR'S NARRATIVE<a class="headerlink" href="#the-narrators-narrative_1" title="Permanent link">&para;</a></h2>
+<p>; but they went and settled near Goa at the time in Calicut</p>
+<p>It was there my grandfather became a the English were there.</p>
+<p>He and his wife, and all the family, became Christians Christian. at once, and when his father heard it he was very angry, and turned them all out of the house.</p>
+<p>There were very few Christians</p>
+<p>Now you see Christians everywhere, but then we in those days.</p>
+<p>grandfather was were see one very proud anywhere.</p>
+<p>; and when the English in the English army Havildar fought against Tippo Sahib my grandmother followed him all through</p>
+<p>She was a very tall, fine, handsome woman, and very the war.</p>
+<p>; wherever the regiment marched she went, on, on, on, on, strong</p>
+<p>(' great deal hard work that old woman done ').</p>
+<p>Plenty stories tell about Tippo and how Tippo was my granny used killed, and about Wellesley Sahib, and Monro Sahib, and Malcolm Sahib,</p>
+<p>Plenty things had that old woman heard and Elphinstone Sahib. 2</p>
+<p>! My granny</p>
+<p>Ah, he was a good man, Elphinstone Sahib and seen. used often to tell us how he would go down and say to the soldiers,</p>
+<p>3 Baba,</p>
+<p>Win the battles, and each man well.</p>
+<p>shall 'Baba, fight full of money</p>
+<p>; and after the war have his cap</p>
+<p>I '11 send is over every one of you to his own home.'</p>
+<p>Then</p>
+<p>(And he did do</p>
+<p>'plenty proud' when we heard what children</p>
+<p>Elphinstone Sahib had</p>
+<p>In those days the soldiers were not low-caste said.</p>
+<p>caste men, and come people like they are now.</p>
+<p>Many very high far, from Goa, and</p>
+<p>Calicut, and Malabar, to join from very the English.</p>
+<p>4 and when the war was over my</p>
+<p>My father was a tent lascar, grandfather had won all the good he had done, five medals for<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">1</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">2</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">3</a></sup><sup id="fnref:p29-4"><a class="footnote-ref" href="#fn:p29-4">4</a></sup> xxiv and my father had three</p>
+<p>; and my father was given charge of the</p>
+<p>My grandmother and mother, and all the family, Kirkee stores. 1 were in those woods behind Poona at time of the battle at Kirkee. 2 I 've often heard my father say how full the river was after the floating down, and men baggage and bundles battle trying to swim across and horses and all such a bustle.</p>
+<p>Many people</p>
+<p>My father got a large chattee, and got good things on that day. two good ponies that were in the river, and he took them home to</p>
+<p>; but when he got there the guard took them away. camp all his trouble did him no good.</p>
+<p>were poor living was cheap, and we had but people, plenty comfort.'</p>
+<p>In those days house rent did not cost more than half a rupee a month, and you could build a very comfortable house for a</p>
+<p>Not such good houses as people now live hundred rupees.</p>
+<p>Then a whole family could but well enough for people like six or seven rupees a month as they can live as comfortably on now on</p>
+<p>Grain, now a rupee a pound, was then two annas thirty.</p>
+<p>Common sugar, then one anna a pound, is now worth a pound.</p>
+<p>Oil which then sold for six pice a bottle now four annas a pound.</p>
+<p>Four annas' worth of salt, chillies, tamarinds, costs four annas.</p>
+<p>last a family a whole month, now onions, and garlic, would then the same money would not buy a week's supply.</p>
+<p>Such dungeree as you now pay half rupee a yard for, you could then buy from</p>
+<p>You could not get such twenty to forty yards of for the rupee. good calico then as now, but the dungeree did very well.</p>
+<p>Beef then was a pice a pound, and the vegetables cost a pie a day.</p>
+<p>Water also For half a rupee you could fill the house with wood.</p>
+<p>You could then get a man to bring you two was much cheaper. large skins full, morning and evening, for a pie, now he would not</p>
+<p>If the children came crying for do it under half a rupee or more. fruit, a pie would get them as many guavas as they liked in the<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">5</a></sup><sup id="fnref:p30-2"><a class="footnote-ref" href="#fn:p30-2">6</a></sup><sup id="fnref:p30-3"><a class="footnote-ref" href="#fn:p30-3">7</a></sup><sup id="fnref:p30-4"><a class="footnote-ref" href="#fn:p30-4">8</a></sup><sup id="fnref:p30-5"><a class="footnote-ref" href="#fn:p30-5">9</a></sup><sup id="fnref:p30-6"><a class="footnote-ref" href="#fn:p30-6">10</a></sup><sup id="fnref:p30-7"><a class="footnote-ref" href="#fn:p30-7">11</a></sup></p>
+<p>xxv</p>
+<p>Now you 'd have to pay that for each guava.</p>
+<p>This shows bazaar. how much more money people need now than they did then. 1</p>
+<p>The English fixed the rupee to the value of sixteen annas those days there were some big annas and some little ones, and you could sometimes get twenty-two annas for a rupee.</p>
+<p>I had seven brothers and one sister.</p>
+<p>Things were very differto what they are now.</p>
+<p>There were no schools ent in those days it was only the great people who then to send the children</p>
+<p>If a man was known to be able to write he could read and write.</p>
+<p>' plenty proud,' and hundreds and hundreds of people would was</p>
+<p>Now you find a pen and ink in come to him to write their letters.</p>
+<p>I don't know what good all this reading and writing every house write, and my</p>
+<p>My grandfather does.</p>
+<p>father couldn't couldn't write, and they did very well</p>
+<p>; but all 's changed now.</p>
+<p>all day at his work, and my mother</p>
+<p>My father used to be out</p>
+<p>2 and she had to take my father his often went to do coolie-work,</p>
+<p>; and when my dinner (my mother did plenty work in the world) granny was strong enough she used sometimes to go into the if we wanted money, and grind rice for the shopkeepers, bazaar, and they gave her half a rupee for her day's work, and used to let her have the bran and chaff besides.</p>
+<p>But afterwards she got too that, and besides there were so many of us to do old children. So she used to stay at home and look after us while my mother</p>
+<p>' Plenty bother was at work.</p>
+<p>to look after a lot of children.</p>
+<p>'tis No sooner my granny's back turned than we all ran out in the sun, and played with the dust and stones on the road.</p>
+<p>' Come here, children,</p>
+<p>Then my granny would call out</p>
+<p>Come in, you '11 out of the sun, and</p>
+<p>I '11 tell you a story.</p>
+<p>all get</p>
+<p>So she used to get us together (there were nine of us, headaches.'</p>
+<p>; and there and great little fidgets, like all children) into the house she 'd sit on the floor, and tell us one of the stories</p>
+<p>But</p>
+<p>I tell you. then she used to make them last much longer, the different people telling their own stories from the beginning as often as possible so that by the time she 'd got to the end she had told the beginning</p>
+<p>And so she went on, talk, talk, talk, Mera over five or six times.</p>
+<p>Such a long time she'd go on for, Bap reh till all the children<sup id="fnref:p31-1"><a class="footnote-ref" href="#fn:p31-1">12</a></sup><sup id="fnref:p31-2"><a class="footnote-ref" href="#fn:p31-2">13</a></sup> xxvi</p>
+<p>; and the old women, who could do nothing else, used a young girl to tell them stories to keep them out of mischief.</p>
+<p>We used sometimes to ask my grandmother,</p>
+<p>' Are those stories</p>
+<p>Were there ever such people tell us really true?'</p>
+<p>in the you</p>
+<p>I don't know, but may be there</p>
+<p>She generally answered, world ?</p>
+<p>are any of those people are somewhere.'</p>
+<p>don't believe there</p>
+<p>; but my granny dare say, however, they did once live living believed more in those things than we do now.</p>
+<p>She was a Christian, she worshipped God and believed in our Saviour, but still she would always respect the Hindoo temples.</p>
+<p>If she saw a red stone, or an image of Gunputti or any of the other Hindoo gods, she would</p>
+<p>' May be kneel down and say her prayers there, for she used to say, there 's something in all things she would about men,</p>
+<p>About tell us pretty stories and animals, and trees, and flowers, and stars.</p>
+<p>There was nothing</p>
+<p>On the bright cold-weather she did not know some tale about. nights, when you can see more stars than at any other time of the year, we used to like to watch the sky, and she would show us the</p>
+<p>1 and</p>
+<p>2 and Hen and</p>
+<p>Scorpion, and the the the</p>
+<p>Chickens,</p>
+<p>Key, Snake, and the Three Thieves climbing up to rob the Ranee's silver bedstead, with their mother (that twinkling star far away)</p>
+<p>pit-a-pat, you can see for her sons' return. watching</p>
+<p>Pit-a-pat,</p>
+<p>' Perhow her heart beats, for she is always frightened, thinking, haps they will be caught and hanged</p>
+<p>3 that reminds us of our</p>
+<p>Then she would show us the Cross,</p>
+<p>4 on which He went up Saviour's, and the great pathway of light is what you</p>
+<p>My granny call the Milky Way. to heaven.</p>
+<p>; she used to say that when our Lord returned usen't to call it that up to heaven that was the way He went, and that ever since it has shone in memory of His ascension, so beautiful and bright.</p>
+<p>She always said a star with a smoky tail (comet) meant war, and she never saw a falling star without saying, 'There's a great man</p>
+<p>' but the fixed stars she used to think were all really good died people, burning like bright lamps before God.</p>
+<p>As to the moon, my granny used to say she is most useful</p>
+<p>A man who borrows debtors who can't pay their debts.</p>
+<p>Thus money he knows he cannot pay takes the full moon for witness</p>
+<p>Then, if any man so silly as to lend him money, and and surety.<sup id="fnref:p32-1"><a class="footnote-ref" href="#fn:p32-1">14</a></sup><sup id="fnref:p32-2"><a class="footnote-ref" href="#fn:p32-2">15</a></sup><sup id="fnref:p32-3"><a class="footnote-ref" href="#fn:p32-3">16</a></sup><sup id="fnref:p32-4"><a class="footnote-ref" href="#fn:p32-4">17</a></sup></p>
+<p>xxvii hold of the moon see, no man can do that</p>
+<p>; and</p>
+<p>Now, you what 's more, when the moon 's once full, it grows every night less and less, and at last goes out altogether.</p>
+<p>All the Cobras in my grandmother's stories were seven-headed.</p>
+<p>c Granny, are This puzzled us children, and we would say to her, there any seven-headed Cobras now ?</p>
+<p>For all the Cobras we see that the conjurors bring round have only one head each.'</p>
+<p>' No, of course there are no seven-headed which she used to answer, Cobras now.</p>
+<p>That world is gone, but you see each Cobra has a</p>
+<p>Then we would hood of skin, that is the remains of another head.' say, 'Although none of those old seven-headed Cobras are alive now, may be there are some of their children living somewhere.'</p>
+<p>this my granny used to get vexed, and But at say, 'Nonsense, you are silly little chatterboxes, get along with you.'</p>
+<p>And, though we often looked for the seven-headed Cobras, we never could find any of them.</p>
+<p>\: when she</p>
+<p>My old granny lived till she was nearly a hundred got very old she rather lost her memory, and often made mistakes in the stories she told us, telling a bit of one story and then joinit a bit of some other for we children bothered her too ing on to much about them, and sometimes she used to get very tired of</p>
+<p>' You talking, and when we asked her for a story, would answer, must ask your mother about it, she can tell you.</p>
+<p>! those were happy days, and we had plenty ways to amuse</p>
+<p>\: when</p>
+<p>I was very fond of pets</p>
+<p>I was seven years old ourselves.</p>
+<p>little dog that followed me everywhere, and played I had a all</p>
+<p>I and my youngest brother used sorts of pretty tricks, and to take the little sparrows out of their nests on the roof of our house, and of me tame them.</p>
+<p>These they would so fond birds little got always fly after me</p>
+<p>I was sweeping the floor one would perch on my head, and two or three on my shoulders, and the rest came</p>
+<p>But my poor father and mother used to shake after. fluttering their heads at me when they saw this, and say,</p>
+<p>! naughty girl, to take the little birds out of their nests that stealing will</p>
+<p>All my family were very fond of music.</p>
+<p>You bring you no good.' know that Rosie (my daughter) sings very nicely and plays upon the guitar, and my son-in-law plays on the pianoforte and the in our house now), but Mera Bap fiddle (we've got two fiddles</p>
+<p>! how well my grandfather sang</p>
+<p>Sometimes of an evening reh</p>
+<p>1 and be quite cheerful, and sing he would drink a little toddy,<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">18</a></sup></p>
+<p>; and all we children liked to hear him.</p>
+<p>I was very fond of away</p>
+<p>I was young, and my father</p>
+<p>I had a good voice when singing.</p>
+<p>to be so fond of making me used sing, and</p>
+<p>I often sang to him that Calicut song about the ships sailing on the sea l and the little wife watching for her husband to come back, and plenty more</p>
+<p>; and my father and brothers would be so pleased that I forget now at my singing, and laugh and</p>
+<p>' That girl can do anything.'</p>
+<p>say, But now my voice is gone, and didn't care to sing any more since my son died, and my heart been so sad.</p>
+<p>In those days there were much fewer houses in Poona than there are now, and many more wandering gipsies, and such like. They were very troublesome, doing nothing but begging and stealing, but people gave them all they wanted, as it was believed that ill-will was very dangerous.</p>
+<p>It was not safe even to incur their</p>
+<p>I remember one day, when to speak harshly of them.</p>
+<p>I was quite a little girl, running along by my mother's side, when she was on her way to the bazaar, we happened to pass the huts of some of</p>
+<p>* See, mother, what nasty, dirty</p>
+<p>; and these people said to her,</p>
+<p>; they live in such ugly little houses, and they look people those are</p>
+<p>When as if they never combed their hair nor washed.'</p>
+<p>I said this my mother turned round quite sharply and boxed my ears, saying, 1 Because God comfortable home and good has given you at others who are is that any reason for you to laugh parents, poorer and less happy ?</p>
+<p>I meant no harm,'</p>
+<p>said, and when</p>
+<p>I told my father what my mother had done, and he we got home her, 'Why did you slap the child?'</p>
+<p>She answered, 'If said to</p>
+<p>You you want to know, ask your daughter why</p>
+<p>I punished her. will then be able to judge whether</p>
+<p>I was right or not.'</p>
+<p>I told my father what</p>
+<p>I had said about the gipsies, and when</p>
+<p>I told him, instead of pitying me, he also boxed my ears very hard.</p>
+<p>So that was all</p>
+<p>I got for telling tales against my mother</p>
+<p>But they both did it, fearing if I spoke evil of the gipsies and were not instantly punished some dreadful evil would befall me.</p>
+<p>' Anna</p>
+<p>It was after my granny that</p>
+<p>I was named</p>
+<p>Liberata.' She died after my father, and when</p>
+<p>Her</p>
+<p>I was eleven years old. eyes were quite bright, her hair black, and her teeth good to the</p>
+<p>If I 'd been older then,</p>
+<p>I should have been able to remember last. more of her stories.</p>
+<p>Such a number as she used to tell afraid my sister would not be able to remember any of them. She has had much trouble</p>
+<p>; that puts those sort of things out of people's heads</p>
+<p>; besides, she is a goose.</p>
+<p>She is younger than think her so much am, although you would for her hair older, turned grey when she was very young, while mine is quite black</p>
+<p>She is almost now.</p>
+<p>she pulled out her hair bald still.</p>
+<p>too,</p>
+<p>* Don't do so it was grey. because</p>
+<p>I always said to her,</p>
+<p>; for you can't make yourself any younger, and is better when you are</p>
+<p>Then people will do whatever you ask getting old to look old. them</p>
+<p>But however old you may be, if you look young, they'll say to you, "You are young enough and strong enough to do your own work yourself."</p>
+<p>; but not so many as my</p>
+<p>My mother used to tell us stories too</p>
+<p>A few years ago there might be found several old people granny. who knew those sort of stories</p>
+<p>; but now children go to school, and nobody thinks of remembering or telling them they '11 soon with some there are books true all stories forgotten.</p>
+<p>put them down wrong.</p>
+<p>but they always something like these, Sometimes, when</p>
+<p>I cannot remember a bit of a story,</p>
+<p>I ask some</p>
+<p>' There is a story of that name one about</p>
+<p>; then they say,</p>
+<p>I don't know</p>
+<p>Then they read my book.</p>
+<p>it, but read.'</p>
+<p>it to</p>
+<p>I '11</p>
+<p>I get quite cross, and make them me, but all wrong, so that shut up the book.</p>
+<p>For in the books they cut the stories quite short, and leave out the prettiest part, and they jumble up the beginning of one story with the end of another so that it is altogether wrong.</p>
+<p>When</p>
+<p>I was young, old people used to be very fond of telling it seems to me that now the old these stories</p>
+<p>; but instead of that, people are fond of nothing but making money.</p>
+<p>Then</p>
+<p>I was</p>
+<p>I was</p>
+<p>Our married.</p>
+<p>twelve years old then. native people have a very happy life till we marry.</p>
+<p>The girls live with their father and mother, and brothers and sisters, and have to do but amuse themselves, and got father and got nothing mother to take care of them</p>
+<p>; but after they're married they go their husband's house, and the husband's mother and live at sisters are often very unkind to them.</p>
+<p>When</p>
+<p>You English people can't understand that sort of thing. an Englishman marries, he goes to a new house, and his wife the mistress of it</p>
+<p>; but our native people are very different.</p>
+<p>If the father is dead, the mother and unmarried sisters live in the son's</p>
+<p>And house, and rule is nothing in the house.</p>
+<p>the his wife<sup id="fnref:p35-1"><a class="footnote-ref" href="#fn:p35-1">19</a></sup> And if the wife complains to her husband, and he speaks about they say, 'Very well, if you are such an unnatural son you'd better turn your mother and sisters out of doors</p>
+<p>; but while we live here,</p>
+<p>So there is always plenty fighting.</p>
+<p>It 's not we'll rule the house.' unkind of the mother and sisters it 's custom.</p>
+<p>My husband was a servant in Government House that was</p>
+<p>When when Lord Clare was Governor here.</p>
+<p>I was twenty years old, my husband died of a bad fever, and left me with two children the boy and the girl, Rosie.</p>
+<p>I had no money to keep them</p>
+<p>'I'll go with, said,</p>
+<p>' How can you go with two service,' and my mother-in-law said, children, and so young, and knowing nothing ?</p>
+<p>But said,</p>
+<p>' and a kind lady took me into her service. can learn, and</p>
+<p>I '11 go When</p>
+<p>I went to my first place,</p>
+<p>I hardly knew a word of English</p>
+<p>I knew our Calicut language, and Portuguese, and Hindo- (though stani, and Mahratti well enough) and</p>
+<p>I could not hold a needle.</p>
+<p>l but my mistress was very I was so stupid, like a Coolie-woman</p>
+<p>; she did not mind the trouble of kind to me, and</p>
+<p>I soon learnt think, 'Where find such good Christian teaching me.</p>
+<p>often</p>
+<p>To take a poor, stupid woman and her two people in these days ?' children into the house for I had them both with me, Rosie and</p>
+<p>I did my mistress's</p>
+<p>I was a sharp in those days the boy.</p>
+<p>girl left them to work and</p>
+<p>I looked after the children</p>
+<p>I never too.</p>
+<p>If she wanted me for a long time,</p>
+<p>I used to bring any one else. the children into the room and set them down on the floor, so as to have them under my own eye whilst</p>
+<p>My mistress</p>
+<p>I did her work. was very fond of Rosie, and used to teach her to work and read. After some time my mistress went home, and since then</p>
+<p>I Ve been</p>
+<p>One lady with whom I stayed wished to take me in eight places. to England with her when she went home (at that time the children neither little or big), and she offered to give me Rs. 50x30 and warm clothes if I would go with her</p>
+<p>I a silly</p>
+<p>; but I wouldn't go. girl then, and afraid of going from the children and on the sea</p>
+<p>' May be I shall make plenty money, but what good if all I think the little fishes eat my bones ?</p>
+<p>I shall not rest with my old Father</p>
+<p>I told her I could not do and Mother if I go'</p>
+<p>2 up</p>
+<p>My brother-in-law was valet at that time to Napier Sahib,</p>
+<p>All the people and servants were very fond of that</p>
+<p>Sind.</p>
+<p>My brother-in-law was with him</p>
+<p>; and he for ten years Sahib.<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">20</a></sup><sup id="fnref:p36-2"><a class="footnote-ref" href="#fn:p36-2">21</a></sup> wanted me to go up there to get place as ayah, and said, 'You girl, and know English very well you quick, sharp easily get good place and make plenty money.'</p>
+<p>I such a foolish woman</p>
+<p>But</p>
+<p>I write and tell him, I would not go.</p>
+<p>I can't come, for Sind</p>
+<p>' plenty off, and</p>
+<p>I cannot leave the such a long way children.'</p>
+<p>But now what good?</p>
+<p>I give up all for the children. proud' then.</p>
+<p>What use ?</p>
+<p>To blow the fire ? I know your language</p>
+<p>I only a miserable woman, fit to go to cook-room and cook the dinner.</p>
+<p>in the world, a poor woman go down</p>
+<p>\: (not much good to have</p>
+<p>!) but if I 'd been a man plenty in head, and empty pocket</p>
+<p>I might now be a Fouzdar. 1</p>
+<p>2 at the time of the mutiny, and we had to</p>
+<p>I was at Kolapore run away in the middle of the night</p>
+<p>; but</p>
+<p>I 've told you before all</p>
+<p>Then seven years ago my mother about</p>
+<p>(she was died that. ninety when she died), and we came back to live at Poona.</p>
+<p>Not long afterwards my daughter was married there, and was so happy and pleased</p>
+<p>I gave a feast then to three hundred people, and we had music and dancing, and my son, he so proud, he dancing from morning to night, and running here and there</p>
+<p>* Throw the doors</p>
+<p>; and on that day,</p>
+<p>I said, arranging everything open, and any beggar, any poor person come here, give them what for whoever comes have like shall since they enough, eat, there's no more work for me in the world.'</p>
+<p>I should</p>
+<p>So, thinking be able to leave service, and give up work,</p>
+<p>I spent all the money</p>
+<p>That was not very much, for in sending my son to I had left.</p>
+<p>He was such a beauty boy school</p>
+<p>I 'd spent a great deal.</p>
+<p>tall, straight, handsome and so to say he looked</p>
+<p>They used clever.</p>
+<p>' Mammy, like my brother than my son, and he said to me, more you Ve worked for us life, now all your</p>
+<p>I 'm grown up</p>
+<p>I '11 get a</p>
+<p>You shall work no more, but clerk's place and work for you.</p>
+<p>live in my house.'</p>
+<p>But last year he was drowned in the river.</p>
+<p>That was my great lift up my head.</p>
+<p>Since then sad.</p>
+<p>couldn't can't remember things now as</p>
+<p>I used to do, and all is muddled in</p>
+<p>It makes me sad sometimes to hear you my head, six and seven. laughing and so happy father and mother with your talking of my family, when father, and mother, and think your all all dead and gone and brothers, and husband, and son,</p>
+<p>What should more happy home like that for me.</p>
+<p>I care to live</p>
+<p>I would come to England with you, for</p>
+<p>I know you would for ?<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">22</a></sup><sup id="fnref:p37-2"><a class="footnote-ref" href="#fn:p37-2">23</a></sup> be good to me and bury me when</p>
+<p>I cannot go so die, but far</p>
+<p>My one eye put out, my other eye left. from Rosie.</p>
+<p>I could not</p>
+<p>If it were not for Rosie and her children</p>
+<p>I should like lose it too. to travel about and see the world.</p>
+<p>There are four places</p>
+<p>I have always wished to see</p>
+<p>Calcutta, Madras, England, and Jerusalem (my poor mother always wished to see Jerusalem too that her great hope), but I shall not see them now.</p>
+<p>Many ladies wanted to take me to England with them, and</p>
+<p>I had gone</p>
+<p>I should have saved plenty money, but now it is too late to think of that.</p>
+<p>it would not be much</p>
+<p>What's the good of my use. Besides, it away with me when</p>
+<p>Can</p>
+<p>I take saving money ?</p>
+<p>die ? father and grandfather did not do so, and they had enough to live on till they died.</p>
+<p>I have enough for what</p>
+<p>I want, and</p>
+<p>I 've plenty all come to me asking for money, and</p>
+<p>They poor relations.</p>
+<p>thank our them.</p>
+<p>Saviour there are give enough good Christians here to give me a slice of bread and cup of water when I can't work for</p>
+<p>I do not fear to come to want. 1</p>
+<p>GOVERNMENT HOUSE,</p>
+<p>PARELL, BOMBAY, 1866.</p>
+<p>GOVERNMENT HOUSE.<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">24</a></sup></p>
+<p><em>Scan pages 29–38 of the <a href="https://archive.org/details/olddeccandaysorh00freruoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p29-1">
+<p>Sergeant of native troops.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>The Duke of Wellington, Sir Thomas Monro, Sir John Malcolm, and Mr. Mountstuart Elphinstone.&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>My children.&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-4">
+<p>Tent-pitcher.&#160;<a class="footnote-backref" href="#fnref:p29-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-1">
+<p>The Field Arsenal at Kirkee (near Poona).&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-2">
+<p>The battle which decided the fate of the Deccan, and led to the downfall of Bajee Row, Peishwa, and extinction of Mahratta rule.</p>
+<p>I3th Nov-</p>
+<p>Fought</p>
+<p>(See Note A.) ember 1817.&#160;<a class="footnote-backref" href="#fnref:p30-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-3">
+<p>The following shows the Narrator's calculation of currency</p>
+<p>i Pie = ^ of an English penny.&#160;<a class="footnote-backref" href="#fnref:p30-3" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-4">
+<p>Pie = i Pice.&#160;<a class="footnote-backref" href="#fnref:p30-4" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-5">
+<p>Pice = i Anna.&#160;<a class="footnote-backref" href="#fnref:p30-5" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-6">
+<p>Annas = i Rupee = 2 shillings.&#160;<a class="footnote-backref" href="#fnref:p30-6" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p30-7">
+<p>A 'coarse cotton cloth. Now there are plenty of schools to got quite tired and fell asleep. which to send the children, but there were no schools when I was&#160;<a class="footnote-backref" href="#fnref:p30-7" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-1">
+<p>See Note B.&#160;<a class="footnote-backref" href="#fnref:p31-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p31-2">
+<p>Such work as is done by the Coolie caste</p>
+<p>\: chiefly fetching and carrying</p>
+<p>s O, my Father heavy loads.&#160;<a class="footnote-backref" href="#fnref:p31-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-1">
+<p>The moon 's my surety, go catch go and ask him for it, he can say, i The Pleiades.&#160;<a class="footnote-backref" href="#fnref:p32-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-2">
+<p>The Great Bear.&#160;<a class="footnote-backref" href="#fnref:p32-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-3">
+<p>The Southern Cross.&#160;<a class="footnote-backref" href="#fnref:p32-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p32-4">
+<p>The Milky Way. This is an ancient Christian legend.&#160;<a class="footnote-backref" href="#fnref:p32-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p33-1">
+<p>An intoxicating drink, made from the juice of the palm-tree.&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p35-1">
+<p>This mother and</p>
+<p>is not your house</p>
+<p>sisters say to the son's wife,</p>
+<p>you cannot be mistress here.' you've not always lived&#160;<a class="footnote-backref" href="#fnref:p35-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>A low caste</p>
+<p>; hewers of wood and drawers of water.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-2">
+<p>Sir Charles Napier.&#160;<a class="footnote-backref" href="#fnref:p36-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>Chief Constable.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-2">
+<p>Capital of the Kolapore State, in the Southern Mahratta country.&#160;<a class="footnote-backref" href="#fnref:p37-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>Anna Liberata de Souza died at Government House, Gunish Khind, near Poona, after a short illness, on i4th August 1887.&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-collector-s-apology.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: THE COLLECTOR&#39;S APOLOGY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+THE COLLECTOR'S APOLOGY
+</div>
+</div>
+</a>
+<a href="punchkin.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PUNCHKIN">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PUNCHKIN
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

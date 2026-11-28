@@ -1,0 +1,532 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-legendsofindia0000wahb-text/the-game-of-dice.html">
+<link rel="prev" href="bhima-s-wrestling.html">
+<link rel="next" href="dan-ceea-ate.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8d90252f6e"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>12. THE GAME OF DICE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#121-the-game-of-dice" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+12. THE GAME OF DICE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Legends of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="legends-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+LEGENDS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sunda-and-upasunda.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SUNDA AND UPASUNDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king-nimi.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. KING NIMI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-demons-altar.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE DEMONS’ ALTAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-and-sita.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. RAMA AND SITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mucukunda.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. MUCUKUNDA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="can-ges.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CAN GES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="characters.html" class="md-nav__link">
+<span class="md-ellipsis">
+CHARACTERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ov-eason.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. OV EASON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krishna-s-wedding.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. KRISHNA’ S WEDDING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tork-uru-s.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TORK URU S
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="arjunas-banishment.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. ARJUNA’S BANISHMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bhima-s-wrestling.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. BHIMA S WRESTLING
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+12. THE GAME OF DICE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-game-of-dice.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+12. THE GAME OF DICE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-the-game-of-dice" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 THE GAME OF DICE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="dan-ceea-ate.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. DAN CEEA ATE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tae-rattle.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. TAE RATTLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tee-pna-ght.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Tee PNA GHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-consolation-song.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE CONSOLATION-SONG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-vaslon.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE VASLON
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#121-the-game-of-dice" class="md-nav__link">
+<span class="md-ellipsis">
+12.1 THE GAME OF DICE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-12-the-game-of-dice">Chapter 12: THE GAME OF DICE<a class="headerlink" href="#chapter-12-the-game-of-dice" title="Permanent link">&para;</a></h1>
+<h2 id="121-the-game-of-dice">12.1 THE GAME OF DICE<a class="headerlink" href="#121-the-game-of-dice" title="Permanent link">&para;</a></h2>
+<p>Proud, into prouder Hastina, he led his royal band; The Silver Knight and Bhima held his rein at either hand; Upon his right huge Bhima went, for next in age was Upon his left, the Pandus’ Pride; behind, the Twins, and she Who had the fairest, sweetest face that love had ever taught, The purest heart and truest wife that ever home was brought. To Sakun spoke th’ Invincible: “Do thou and Hardheart go “And greet our cousins, whom I hate as ne’er I hated foe. “Give them from me and Thronheld words of welcome; well may play “The lion with the hunted deer ere he devours his prey.” Sakun, the Hawk, and Hardheart went; right humble was their word; The heart of the All-conqueror beat gladly as he heard. Then, as they talked, th’ Invincible, in princely state drew near, Who led them to the palace door and gave them words of cheer: “I trow your journey has been slow with women in your train; “The greater joy, the joy deferred, to see our kin again. “How left ye queenly Subhadra, how fares your mother old, “And where is Kris, the king, or god, of whom such tales are told? “So many questions from the heart are thronging to the lip “I know not what to ask ye first, for love hath seized the whip “And lashed my tongue to run a race with all my soul would know. “But take your ease and break your fast and to your chambers go. “There will ye find such raiment poor as Hastina can boast; “Wash off the journey’s saucy dust and seek again your host, “Who never with a gladder heart the hand to guest has given, “For through the interchange of love we make of earth a heaven.” So spoke the Prince Invincible with kindly voice and eye. He touched his forehead to the ground and let the</p>
+<p>Emperor by; But when the Emperor passed him by and all his train was gone, There came into his face such look that, had they gazed thereon, The Pandus would have grasped with speed the swords they laid away And donned their closest fighting gear to watch that fatal play. Out from the robing-chamber came the Pandus’</p>
+<p>haughty king, But, ere they sate them at the board for feast and revelling, He sought Gandhari, Thronheld’s queen, and to her veiléd face Gave salutation, as a king greets dames of noble race. “The mother of th’ All-Conqueror,” said he, “is old and weak, “But as her son to Hastin came these words her lips did speak:<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">1</a></sup> “ ‘But weaker than its oldest woof be now all threads of ill “ ‘That once of yore in Hastina the wheel of discord spun. “ Tet kindness ravel hatred’s web, ere Pritha’s life be done.’ ” The queen of Thronheld, son of Kur, threw her white veil aside; All old and wrinkled stood she up, a tower of ancient pride. The flame that for a score of years had smoldered in her breast Broke blazing from her flashing eyes; her tongue supplied the rest: “If eer thou com’st to Indraplain, thou humbler of my son, “Say to Gandhari’s goal of hate that bitter waters run “Forever from a bitter fount. What Pritha’s lips have said “Was spoken but to mock my heart and serves my scorn, instead. “Tell her the Kurus nobler are than any king of kings; “And for the insult of her word fresh hate Gandhari brings.” Because a woman’s bitterness spoke that which he had heard The king of kings in silence turned and went without a word. But to blind Thronheld’s audience-hall strode he with sombre look, As one who humble duty does but will no humbling brook. “Hail, father of th’ Invincible. I greet thee, man to man; “Strange welcome got I from thy queen; like battle’s sharpest van “Her greeting was.” Old Thronheld rose, dim-eyed was he and weak, Such show of stuttering wrath he made that he could scarcely speak. “The rage of woman,” faltered he, “means nothing to a sage. “The queen is not of tender thought; bethink thee of her age. “Her heart still clings to memories old that others have forgot; “She still will hate the wheel of Fate and patience knoweth not. “Her anger on her pride has fed; her eyes and mind are dim. “But Thronheld greets thee as for both; then hear thou only him.”- Therewith he laid his feeble hand on the All-Conqueror’s brow: “Hail to my brother’s son,” he said, “who rules the</p>
+<p>Kurus now. “Would that I too were young enough to feast you in our hall, “But Hastin’s Prince is as the king; the Prince will care for all.” They sat before the loaded board; it was a warrior feast. They ate the flesh of slaughtered deer and drank as drinks a priest, When the gold moon-plant yields its juice to give the draught divine And fill the hearts of gods and men with happiness benign. And as the immortal maids above serve nectar, god by god, And play in heaven on silver bells, so lightly round them trod Maids of immortal loveliness and played on harp and lute, Till ’neath the strains of music low the heroes’</p>
+<p>tongues grew mute. In fluttering veils and golden chains the maids were all arrayed; To every knight they gave delight and long they danced and played. But when the royal feast was done, went every knight to bed And they whom loneliness oppressed went well accompanied. But when the clouds, the gods’ red kine, which pasture in the sky, Came running from the glowing east and the sun rose on high, Then woke the guests of Hastina and sought the gaming-hall, Where two by two the Elders sat, in rows against the wall. The Hawk stood by the gaming-board; beside him lay the dice; Within the hand of Battlestrong rested a pearl of price. “Now, Prince of Kurus, tall thy stake,” said he, “for here I hold “A pearl, whose mother was the sea, set in a ring of gold. “It hath inestimable worth. Name thou the counterstake.” Then quickly spoke th’ Invincible: “This compact first we make: “Sakun shall cast, but mine the stake; his loss or gain for me; “My crown of gold against thy pearl, whose mother was the sea.” “Strange compact this,” said Battlestrong, and lingered ere he played; But in his hands he took the shells. “What odds to me,” he said, “Who throws the dice? Let Sakun cast; much skill have I of Heaven. “Stake but enough and play me fair; I seal the compact given.” He flung the shells; down leaped the dice; their master’s heart they knew; With trembling haste they hid their best, their worst remained in view. “Now mine the throw,” false Sakun cried, and took the shells in hand; The little cowries turned and shook, to feel his soft command. They rolled, obedient to his will, upon the table tossed; The Hawk looked up at Battlestrong, “Lo, Emperor, thou hast lost.” “My chariot next,” said Battlestrong, “eight steeds thereto, well loved, “And gold piled in, against this pearl that traitor to me proved.” The cowries on the table rang, by magic turned and crossed, They rattled fast from Sakun’s hand: “Again, great king, and lost.” “I have at home,” said Battlestrong, “a treasurehouse of jars, “Unnumbered jewels in them each, with each an hundred bars “Of purest gold. Now thousands stake and wager like a king.” Quoth Sakuni, “An equal store against the stake ye bring.” Twice rolled the dice. “Thou losest still,” said</p>
+<p>Sakun, “try once more.” “A thousand maids,” cried Battlestrong, “the fruit of joyful war, “With jewels on their bosoms hung, in costly raiment clad, “Adorned with anklets gemmed with pearls, these for the jars I had.” Again he threw the trembling shells, again cried</p>
+<p>Sakun, “Lost.” “Now, by the gods,” said Battlestrong, “and if it kingdoms cost, “I yet will win. As many men I pledge, each man a slave “Fit for the retinue of a king,—these for the girls I gave.” Twice rolled the dice. “Lost, Emperor, lost.” But now an angry frown Settled upon the Emperor’s face. “What magic weighs me down, “To check my skill? My cattle all, two hundred thousand kine.” Twice rolled the dice. The Hawk looked up. “Lost,</p>
+<p>Emperor, all are mine.” “A thousand elephants of war, four thousand warlike steeds, “This for my kine.” The Hawk looked up. “Lost,</p>
+<p>Emperor! Now, who needs “The chariots that those stallions drew?</p>
+<p>Stake those,” “Aye, be it so,” Said Battlestrong, “a thousand cars of war and swift to go.” The dice won all his cars of war. “What, still?” cried</p>
+<p>Battlestrong. “But sixty thousand Aryan knights to Indraplain belong. “I stake the knights.” “And lose them, Sire,” said</p>
+<p>Sakun, “now the rest; “For every knight retainers hath and human stakes are best; “Or fear’st thou further play?” he sneered. “Fear?”</p>
+<p>cried the Emperor, “all “I stake, till nothing more remains, my riches great and small, “To win whatever I have lost. Can Emperors be afraid? “Nay, never have I shrunk from man, whatever casts be played.” The Hawk’s eye smote upon the shells like sun on quaking frost, Again they trembled, rolled, and turned. “Lo, all is played and lost,” Quoth Sakun, “now one venture more, for final loss or gain; “Against this town of Hastina stake thou thy Indraplain.” Beside their lord the Pandus sat; they neither spoke nor moved To halt the madness of that play and save the town they loved. For ill beseems a noble knight to check his lord at play; And Aryan hearts may never blench though all be swept away. But, springing to the Kuru’s side, his councilor,</p>
+<p>Vidur, Spoke: “Stop the play; pause while ye may; for sorrow, be ye sure, “Will follow on the track of gain. The Hawk is false at heart. “What mean ye then to leave your kin? What think ye? Will they part “Thus calmly from the greatest throne god Indra looks upon? “Now hearken to a wise man’s words, for all your wits are gone. “Ye stand upon a precipice, nor see beneath your feet; “Your gain is loss; your winnings, death; for Justice’s steps are fleet. “What though our Aryan law restrains yon knights from speaking now, “And, if until the Emperor stops, they still must smile and bow “Before the madness of their king? Think ye, when once ’tis done,. “That they will hand you Indraplain? ’Tis no man’s skill hath won. “What if these honest fools at last see straight? Stop while ye may, “Or long shall Hastina lament the playing played today.” Up flared the wrath of Hastina: “Whate’er we Kurus “We brook no interference. Go; my crown is small for two. “Who made thee king of Hastina? I rule myself alone. “My will is my sole councilor. Leave thou the Kurus’</p>
+<p>throne.” Then left Vidur the gaming-hall, but did not quit the town, Knowing the quicker wrath springs up the quicker sinks it down. “All hail the great All-Conqueror,”</p>
+<p>the Hawk sneered, “much is won, “And all is lost; so now, methinks, the Emperor’s game is done.” “Lost, all is lost?” said Battlestrong. “Who mocks an Emperor’s game? “And who will thwart me when I play for victory and for fame? “I play—my crown? Nay, that I lost. But much is left to me. “Eldest am I, their lord am I; my brothers still are free.’ He spoke, but stumbled in his speech. Then cried the Hawk again, “Now, bravo, great All-Conqueror, behold we play like men. “Here stand the Twins, a godlike pair; for them the dice be tossed.” The dancing cowries touched the board. The Twins were played and lost. Loud laughed the Hawk and stroked the dice. “Long gaming have we stood. “Thou hast indeed a hero’s heart. Now make thy boasting good “And, with thy younger brothers lost, enslaved before thy sight, “Play thou once more, the next of age, and stake the</p>
+<p>Silver Knight.” Black horror seized on Battlestrong; he felt his brain grow weak; But drunk with gaming was his soul; he forced himself to speak. “I play the Knight and all he hath,” he muttered to the Hawk, But on the table held his gaze, lest aught his fortune balk. He trembled like the writhing dice, he dared meet no man’s eye. The Silver Knight in speechless pride stood motionless thereby, Too loyal to his brother’s throne to question or to doubt. His life and freedom were his king’s till the king’s game was out. Into the air they flung the shells for the high-hearted knight, For his great bow, Gandiva, and for his horn of might. The cowries won the Sliver Knight and all that he held dear, His great horn, Devadatta, whose sounding bringeth fear, The bow Gandiva, shaped in heaven, the steeds th’</p>
+<p>immortals gave, And Arjuna, the Pandus’ Pride, became the Kurus’</p>
+<p>slave. But ever glowered within the king the madness born of play. “I hold this game for life or death, till all be swept away. “Here stands my last; intrepid he; as valiant as myself; “Bhima I stake, my own right arm, worth all my worldly pelf.” The hand of Bhima touched the Hawk and touching swept aside, But instantly spoke Arjuna: “Was not our king defied? “And shall the Pandu Emperor, dishonored in men’s eyes, “Not stake whatever stake he will, whatever servant dies “Or lose freedom? Hold thy hand. Die rather than do wrong. “Tis more than life, tis knightly worth at stake;</p>
+<p>for that be strong.” Silent stood Bhima and ashamed, nor moved he hand or tongue. The magic power of Sakun’s hand the dice for victory flung. “And have ye more,” cried Sakun then, “as sacrifice to bring? “Or is he destitute of all, who lately was a king?” “King am I still,” cried Battlestrong, “I have myself to lose. “I, Battlestrong, play Battlestrong; no challenge I refuse.” Once more upon the table’s groove the cowries played their game; Once more the Hawk looked laughing up: “Th’ All-</p>
+<p>Conqueror hath his name. “All else is lost. Oh, foolish stake, there being aught beside, “To play thyself, forgetting her who still remains thy bride. “Then pledge thy Krishna, win with her thy all, that now is mine. “Tis but a little stake to lay, this famous queen of thine. “Tis said she has the lucky signs, a favorite of the gods; “It were not wonderful if she, so wondrous, turned the odds.” But as he spoke and seized the dice and waited for the word, The faces of the brothers blanched, they trembled as they heard. For what themselves as slaves endured, was what brave men may bear, But Krishna was the sacred love of all, not only fair Of form, but dear through more than this, and less for beauty loved Than for a charm of winsome grace that all men strangely moved. A beauty of the soul had she, which crowned her more than queen And made her loved of everyone, as none had ever been. Still paused the king. The crafty words hummed buzzing through his brain. “°Tis but a throw of dice,” he thought, “and all is mine again. “A little stake, to turn the odds? Nay, Krishna’s form is tall. “How stately she, how fair to see and hold man’s heart in thrall! “Her eyes like autumn-lotus shine, her beauty passes praise, “Welcome as autumn welcome is after long summer days; “Gentlest and dearest—nay! No more. If all save her be gone, “Then—Battlestrong am I and king and cannot yield. Play on.” The dice for Krishna’s fate were flung; again the</p>
+<p>Emperor lost. “Joy!” cried the Prince of Hastina, “now let their arms be crossed “And bound; strip off their silken gowns.” The voices of the old Quavered across the gaming-hall and some were overbold And cried out, “shame”; but sternly spoke th’ Invincible to all: “This is no people’s meeting-place (he said); a royal hall “Is built for kings; let no man speak.” Then shrank they back dismayed, While the dull light of evil thought o’er their lord’s features played. “Bring forth,” he cried, “this whilom queen.” To her of royal birth Prince Hardheart ran. The Pandus five bowed them in shame to earth. But to the women’s inner court sped fast that soul of sin And burst into queen Krishna’s room, who sat unveiled within. “Thy lord will see thee in the hall; come now without thy veil.” She looked at him with startled eyes; her heart began to quail. She drew the scarf across her face; she turned to him again: “Prince, go and ask of Battlestrong if I be seen of men.” Before her virtue cowered the prince, but answered:</p>
+<p>“Say’st thou so? “Thy lord is the Invincible; he speaks, and thou must go. “Thy Battlestrong staked first himself, upon the cowries’ cast, “And, when that maddest throw had failed, he staked and lost thee last.” Then answered she: “Not lost am I, whom Aryan law will save, “If Battlestrong before he threw had made himself a slave. “For slaves possess nor gold nor child nor wife; then how could he “Who first enslaved himself at dice, possession claim in me? “Back, Hardheart, to the Elders go, and say thou com’st again “To learn if I be slave of slave or queen of Indraplain.” He bore her question to the hall and not an Elder spoke, They were as mute as docile cows beneath the wagon’s yoke. But taunting cried th’ Invincible: “Who ruleth here, good prince? “Thy king commands, ’tis thine to act. Or does brave</p>
+<p>Hardheart wince “Before the tongue of servile shrew?” Then angry back he fled. He seized fair Krishna by the arms and forced them o’er her head; He stripped the covering from her face, he tore her linen down; He bared her body to the waist and left her half a gown. He dragged her helpless to the hall across the courtyard sand. He smote her struggling, that her blood stained red his dastard hand. But at the door fear mastered pride; her lips with terror shook. “Not this,” she cried, “oh, prince, not this; how may</p>
+<p>I living brook “The eyes of men beneath a robe that is but nakedness?” “What odds,” he said, “what slaves may brook or what a slave’s distress? “Thou art the common wife of slaves.” Then said she nothing more; But Hardheart grasped her by the locks and dragged her through the door. “Now let us see this beauty rare,” exclaimed the</p>
+<p>Kuru king. “Is this the Pandus’ famous spouse of whom the poets sing? “Ill suits her such a wretched garb; tear off that ragged dress “And let us see what prudery hides. Hath she still comeliness?” Faint was she, sick, her limbs relaxed, her heart from</p>
+<p>Hastina Leaped back; down went the screen of years: “Help, help me, Arjuna.” Yet useless was her piercing cry and vain her wild appeal. He could but answer with a look, whose arm was held in steel. Then Bhima raised his shackled hands and rage shook all his frame. “Now hark,” he cried, “thou son of Kur, thou hound that lovest shame. “Hear thou my vow, hear Bhima’s vow: May the great hand of God “Turn me from Heaven forevermore and fling my soul abroad “Through all his hells, if what I swear I fail to render good, “For, as I live and see the light, I yet will drink thy blood.” But she that was so pure of heart, who ne’er had offered wrong To modest thought or wifely due, stood up before the throng And, turning from her stricken lords, looked up to</p>
+<p>Him on high, While through the awestruck gaming-hall rang her despairing cry: “God Vishnu, Savior, help me now; save thou the</p>
+<p>Pandus’ queen. “If always I have loved thy law and ever constant been “In thought and speech and action true, hide thou my form and face. “God, save thy loyal worshiper, and spare me this disgrace.” Then lo, a wonder sent from heaven—for ere her garment fell, A cloudlike veil in countless folds enwrapped her close and well, And fear came on them as they gazed, beholding how she stood By man forsaken, saved of God, in stainless womanhood. But as they dared to breathe once more, and deep the Elders sighed, Loud brayed an ass within the court and birds ill-omened cried, Startling again the Prince, whe paled: “Break up the meeting straight. “Go silently. Speak naught of this. My further word await.” Then stole they Hea away. But one, who feared a thing So dark with omens, Thronheld sought and to that timid king Whispered, till dread o’erpowered his soul: “It is a fearful day “For Hastina and for our throne. They must be got away “Unharmed; the Prince has gone too far. Mayhap kindly word “Will turn aside the wrath divine and quench the omen heard. “Bring here the queen of Indraplain.” Then spoke he soft to her. “Thou still art queen of Indraplain. All men are wont to err. “My son has done an evil thing; but if the Prince do ill, “T still, as father of the Prince, may grant what boon</p>
+<p>I will. “Choose thou whatever wish thou wilt.” Then she in glad surprise “Freedom for all of us I choose,” responded. “Thou art wise,” Said Thronheld. “Haste thou from this town, go with my full accord, “Free are ye all, upon my oath, who have the final word.” Then stood they free in Hastina because the monarch spoke. But Hardheart running found his chief: “Now slip they off the yoke. “Hast thou not heard? Our father’s fear has all the plot undone. “Thronheld has set the Pandus free and lost is all we won.” Swift to old Thronheld strode the Prince in wrath:</p>
+<p>“Blind even of soul, “What? Shall I run for victory’s prize and thou destroy the goal? “Wilt thou release the trap I set, to trap thyself and “O senile fool, too long a king, thou heart of kadaltree, “All show without and weak within. Speak, make them slaves again, “Our Hastina in ruin lies, if they reach Indraplain.” “I cannot change my royal word,” said Thronheld,</p>
+<p>“but I weep “To make thee angry where my heart thy love and trust would keep. “I would but save our Hastina from ill. Bring back again “Our cousins. I have still a plan to make their vengeance vain.” They brought the Pandus to the hall again, and old and weak Spoke Thronheld trembling on his staff: “Dear cousins, let us seek “The end of strife. I freedom gave, but now I give you more. “T render back whate’er ye lost, give all ye owned before, “Tf Battlestrong again will pit his skill at dice with ours. “Now listen to old Thronheld’s words and test again your powers. “Tf not, then are ye free, indeed, as promised; but not there “Where ye have lived; your town is ours. So, if to play ye dare, “We gamble not for slavery now, but only banishment. “Risking the selfsame lot for each, and so may war prevent. “Who loses, either ye or we, for twelve long years shall roam “As hermits through the woods, unarmed, and know no other home. “But when a dozen years have passed, they shall come back again “And rule their town and have their wealth, Hastin or Indraplain.” Thus, fearing Fate and fearing man, he spoke, a feeble thing, Who once was ruler of the north and now but half a king. The curséd dice rolled swiftly twice for virtue’s sure defeat. But half the town of Hastina thronged down its broadest street When they went forth to banishment, whom half the people loved And deemed their lords, had justice but prevailed; so now they proved Their sympathy and followed close behind, with whom Vidur Went hesitant. But when he knew their purpose:</p>
+<p>“Folly sure,” Said Battlestrong, “has led your hearts, what would ye here today? “Poor hermits of the woods are we, who through the world must stray “For twelve long years. Go back again.” But to</p>
+<p>Vidur: “Afar “Our mother lives in Indraplain. Give her a home, and war “Prepare in thought and deed abroad, among our allies all. “Tell them the fatal day will come and let them wait our call. “For never shall our hate decrease and ne’er our purpose fail “Till o’er the graves of Kurus slain their wives and children wail.”</p>
+<p><em>Scan pages 153–177 of the <a href="https://archive.org/details/legendsofindia0000wahb">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p155-1">
+<p>‘Greet thou fair Hastin’s mother-queen and say my</p>
+<p>loom is still;&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="bhima-s-wrestling.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 11. BHIMA S WRESTLING">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+11. BHIMA S WRESTLING
+</div>
+</div>
+</a>
+<a href="dan-ceea-ate.html" class="md-footer__link md-footer__link--next" aria-label="Next: 13. DAN CEEA ATE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+13. DAN CEEA ATE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
