@@ -1,0 +1,814 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-wg238-text/index-i.html">
+<link rel="prev" href="supplement.html">
+<link rel="next" href="corrigenda-c.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Index I. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#index-i_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Index I.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">1868 -A Collection Of Telugu Proverbs (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-collection-of-telugu-proverbs-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Collection Of Telugu Proverbs (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sanscrit-proverbs.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Sanscrit Proverbs
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="supplement.html" class="md-nav__link">
+<span class="md-ellipsis">
+Supplement
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Index I.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="index-i.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Index I.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index-i_1" class="md-nav__link">
+<span class="md-ellipsis">
+Index I.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="corrigenda-c.html" class="md-nav__link">
+<span class="md-ellipsis">
+Corrigenda, &c.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#index-i_1" class="md-nav__link">
+<span class="md-ellipsis">
+Index I.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="index-i">Index I.<a class="headerlink" href="#index-i" title="Permanent link">&para;</a></h1>
+<h2 id="index-i_1">Index I.<a class="headerlink" href="#index-i_1" title="Permanent link">&para;</a></h2>
+<p>1693</p>
+<p>§^)e&gt;o 1774</p>
+<p>ISp^Kgs5oo 1578</p>
+<p>2624</p>
+<p>2?&lt; 92</p>
+<p>T6eSo&amp;o 2169 ■jSd 838</p>
+<p>§^0o^ 874 [1813,2343</p>
+<p>1561,1650,2007</p>
+<p>S&#36;gS&#36;SrStftf» 220</p>
+<p>3Ko 156,217, 220, 918, 125 4, s5g75?5^» 930 -£&amp;'&amp;&gt; 2020,2370,2623,2625 at CO</p>
+<p>^r°g«g^x) 1151</p>
+<p>«&lt;2 737</p>
+<p>2003</p>
+<p>^-g§ 467,1690,2084 t52S;5m 1990 \~&amp;C&#36;V° *6 i5boe&gt;o 2008</p>
+<p>§8 1228, 1273</p>
+<p>362</p>
+<p>.sSj^^^r0^ 2236</p>
+<p>§s5^rD23ex) 941</p>
+<p>1484</p>
+<p>2046</p>
+<p>1488</p>
+<p>2277</p>
+<p>§s5i£o 485</p>
+<p>1330</p>
+<p>^^d5bs513 2111</p>
+<p>S£;5ooa3o0lf 1131</p>
+<p>2368</p>
+<p>^yryvo- 201, 1344, 1637 “•S&amp;o&amp;o 1157</p>
+<p>877, 913</p>
+<p>§~a 2111</p>
+<p>1998</p>
+<p>790, 2313, 2314 !&#36;X)&amp;€zr,&amp;&gt;o 2025</p>
+<p>2431</p>
+<p>2544 l&#36;e)oC£ 2323</p>
+<p>Is5b 438</p>
+<p>2450</p>
+<p>1141</p>
+<p>664, 899 1§ er&gt; 3 ?5 iy) 2017</p>
+<p>^^§^25c5&#36;t*^S6 2648,2649</p>
+<p>S'oS'u* 2328</p>
+<p>1507</p>
+<p>179 ■^er*^^r°(^o 605</p>
+<p>2363</p>
+<p>^n&gt;?5gs5^i53oftX) 2068 \~£t&gt;o 234, 1272, 1758</p>
+<p>&amp;r&gt;ti&amp;£Xx&gt; 2187 [2530</p>
+<p>%cip&#36;x&gt; 928 o ^5o £) o 7 s5cr* 543 l!oO'C5bn5S37TT“^o 1356</p>
+<p>^o7T°&lt;5^X) 453, 888, 1911,</p>
+<p>^§G?5sSco 2139</p>
+<p>2615</p>
+<p>^S)o7iT'8o^err€7ra 2069</p>
+<p>#€5s&amp;C&gt;k_£oo 2696</p>
+<p>\~^K 1924</p>
+<p>1055</p>
+<p>588</p>
+<p>§f^e£)ySs?5aco 1484</p>
+<p>181,926,1902,2326</p>
+<p>150, 2034</p>
+<p>&amp; 2, 1851 ■^5^sr°5S) 2003</p>
+<p>2445</p>
+<p>1606, 1871</p>
+<p>1941,1962 •^SxSoo 639,2231</p>
+<p>516</p>
+<p>2070</p>
+<p>2022</p>
+<p>Sftfcao 1699 2§ootfaoo 23, 121</p>
+<p>751 tfagoSS^ 2123</p>
+<p>S^o8 746 ^3§oo&amp;cX£r»^ 1259</p>
+<p>2630</p>
+<p>^ViSw 1140</p>
+<p>F'oeSo 2664</p>
+<p>.eS.^^oSbo 99</p>
+<p>^T,7TxS5boa 2693</p>
+<p>^^r^'Sjn'^giSx) 1578</p>
+<p>^'^§eSiftoerB 1518 ISi&amp;gT^ 1717 ]3i!fcg&amp;&gt; 478,1889</p>
+<p>2064</p>
+<p>1512 g-° Too er° 2476</p>
+<p>.§ xksHtxIL 830, 1202 2^ 1713</p>
+<p>§ott'&lt;&amp;) 2056</p>
+<p>2080</p>
+<p>•^p-£p&lt;ioo 448</p>
+<p>^0.8^° 330</p>
+<p>958</p>
+<p>1565</p>
+<p>2079</p>
+<p>1343, 1422,1791</p>
+<p>2381</p>
+<p>*PS5bg;Sx&gt; 1341 g^Sooi^M 2015 tfcfgffo 1678</p>
+<p>■fJpcs&amp;sdo 1593</p>
+<p>^5#3o 2107 ?3o^oO 1044</p>
+<p>^pc&amp;&gt;ex&gt; 2547 fc'^g 2106</p>
+<p>^pc&amp;jsjo-o 2661</p>
+<p>667</p>
+<p>^s5bi3bo 437 tfoAeJ'tfgo 837 d-'tf^gsfco 2051</p>
+<p>3s55;5bo7P 1483 •tfo-Qer* 2625</p>
+<p>798 [2524</p>
+<p>7vP&amp;&gt; o6 2129</p>
+<p>2288, 2291 3o-C5ber* 1784</p>
+<p>"&lt;5 oSxi ^5) ^5) "Xyy 41 p5o&#36; 640</p>
+<p>405, 1127, 1515, 1657,</p>
+<p>^i3bo^i5c» 844,1322, 2245 TSoeFtfo 2330</p>
+<p>•^P^o^b 2407</p>
+<p>#"£o&lt;L&gt;lb&lt;bo 256</p>
+<p>—i CO '6o§r*&amp;Xx&gt; 109,930, 1836</p>
+<p>£pvMg33o 729</p>
+<p>1?5c55cp&gt;o 2602 tfotfdT6 2481</p>
+<p>So7r'8o';^ 890</p>
+<p>£cCoge5oS)oc55pg 1100 ySozr&gt;^3 875</p>
+<p>§&gt;£&amp;&gt;oootf£) 1792</p>
+<p>&lt;6*5^ 22 ■tfocfc 205</p>
+<p>&amp;£Poe5i5bo 359</p>
+<p>"iv&gt; ?5 "i5 »S&gt;3 836</p>
+<p>1487</p>
+<p>S&gt;56s5oo 1925</p>
+<p>2637</p>
+<p>690,1777, 2438</p>
+<p>1870 tfer»o 382 ■&lt;5o§ 2105</p>
+<p>|sSo§6 2111</p>
+<p>*£;68 333 o£g 849, 1663, 2372</p>
+<p>894, 1332, 2679</p>
+<p>•£)5r°9 1229 tfoz^g 1640,2330 rSooS'S 1126</p>
+<p>•£&gt;^r'‘S&lt;y'3cpe3 240 ^o-qpgsSotftf 2489</p>
+<p>?^^J5oo 57, 2041, 2555</p>
+<p>73zp~f«&gt; 117, 2073</p>
+<p>53© 182</p>
+<p>2119</p>
+<p>109 }6c-gn8&gt;o-Q 2407</p>
+<p>J3o£T°£) 1831</p>
+<p>984 tfoiJn»tfgsfc&gt; 1405,2251</p>
+<p>^D^ioo-spe^ 2647</p>
+<p>TS^Pifrpoo 2282 rSo&amp;oo 1785 [2027, 2472.</p>
+<p>2565</p>
+<p>2048</p>
+<p>1728</p>
+<p>446, 821, 823, 1626,</p>
+<p>^SrSdSo^oo 121«8, 2144</p>
+<p>3fbo 1295 75o^r°s5^ 1566</p>
+<p>2342 TSo^sfriSoo 1942</p>
+<p>3o7r^ex&gt; 2155</p>
+<p>621, 1317 7&#36;otfcZbtfM 2438 t&#36;ovp&amp;&gt; 2013</p>
+<p>T^XCb 1764 #o&lt;6-*i5s&amp;o 1988, 2094</p>
+<p>1792</p>
+<p>434</p>
+<p>&amp;r°al3tt;5ooe&#36; 152</p>
+<p>1466</p>
+<p>*nXo&amp;rzS£x&gt; 2021</p>
+<p>2ij XXo 1954,2081,2253</p>
+<p>^cn»C5oe&gt;o 2266</p>
+<p>•£p&amp;3§ 22 c5Ks5bocw^a 1924 l&amp;rotfg'^sr® 2239</p>
+<p>2106, 2107 ■;5&#36;£k&gt; 2228 rS^X^s^ir'iJ_6^tr&gt; 507 t!p£o^&#36;) 49 o 2115,2125</p>
+<p>2151</p>
+<p>T^^Sbe^i&amp;p 2192</p>
+<p>T^*^5o^) 2424 J&#36;n&gt;&amp;o 2459</p>
+<p>'£v?p*Xo 2063</p>
+<p>Spo^ 2299</p>
+<p>402, 821, 1121, 1204,</p>
+<p>‘tivsXx 2480 sS^otiOr’zr9 42</p>
+<p>1418, 1598, 1914, 2141,</p>
+<p>£psp&lt;53oo 1524</p>
+<p>2461, 2472, 2541, 2578</p>
+<p>J^&gt;£5o 2095</p>
+<p>■^p^JSoo 1597, 2639</p>
+<p>2227</p>
+<p>Xr»;5bS&amp;o&amp;)i&amp;&gt; 2586 f5-^73"°£)i 1651</p>
+<p>278</p>
+<p>Sp;fcs5ooe&amp;&gt;3 2581</p>
+<p>144,1282</p>
+<p>763 ^ai 2646</p>
+<p>1^3n&gt;&amp;D{D 909</p>
+<p>1407 ?Jr€s5bcS&#36;r»2^,ej^ro8o4o 2053</p>
+<p>,?5^cS5So^nj^o 2651</p>
+<p>2088 j^rfoSoKo 204, 526</p>
+<p>TSSgeJ^S'ski 2126</p>
+<p>Zr&gt;TF'ir_TT3 184</p>
+<p>^5£tp&gt;;3§o 304</p>
+<p>Scp^J&amp;oex) 2068</p>
+<p>2161</p>
+<p>2121</p>
+<p>Sr'oAj-®s5-'o£3 2457</p>
+<p>1853</p>
+<p>’dr°£X&amp;o 2598 ?Jr«£oc£s5b 28, 150,2348 oS-^&amp;cXSj cibp^ 2489, 2636 ’ir’sp^&amp;xi 1506 ir°£Q 876</p>
+<p>■^pep'SSojSix) 1618 irzr* 2576</p>
+<p>•£pJJSo“T’tfgsSo-tfSo(So 2652 tlx.</p>
+<p>Tvp£ 3bo e; e5^ 1424 I) TPd&amp;S'o 2498 s55j5co 1669</p>
+<p>2261</p>
+<p>INDEX TO EUROPEAN PROVERBS QUOTED IN</p>
+<p>ILLUSTRATION OF TELUGU PROVERBS.</p>
+<p>A joke never gains an enemy, but often loses a A bad bush is better than the open field 314 friend 2097</p>
+<p>A lazy sheep thinks its wool heavy 150 A bad horse eats as much as a good one 793</p>
+<p>A leaden sword in an ivory scabbard 887 A bad workman complains of his tools 172 A barber learns to shave by shaving fools 1655</p>
+<p>A little dog, a cow without horns, and a short A barking cur does not bite 128 man are generally proud 1441 A bashful dog never fattens 220</p>
+<p>A little fire burns up a great deal of corn 674 A blind man is no judge of colours 782</p>
+<p>A little leaven leavens a great mass 1748 A blind man will not thank you for a looking</p>
+<p>A little man sometimes casts a long shadow 1441 glass 18</p>
+<p>A little neglect may breed great mischief 586</p>
+<p>A man may lead a horse to the water, but he A cask that will never fill 408 cannot make him drink unless he will 1835 A chip of the old block 1977</p>
+<p>A man may love his house weel and no ride on A cow from afar gives plenty of milk 1530 A deluge of words and a drop of sense 502 the riggin o’t 226 A diamond is valuable though it lie on a dung¬</p>
+<p>A man may make his own dog bite him 638</p>
+<p>A man under no restraint is a bear without a hill 645 A drop in the ocean 1147 ring 1834</p>
+<p>A man without money is a bow without an A flattering speech is honied poison 839 A fool’s bolt may sometimes hit the mark 2030 arrow 1876</p>
+<p>A man without money is like a ship without A fool’s speech is a bubble of air 2437 A fool’s tongue is long enough to cut his own sails 2168</p>
+<p>A modest man at court is the silliest wight throat 919 A fox should not be of the jury at a goose trial breathing 220</p>
+<p>A nod for a wise man and a rod for a fool 1661 405 A friend in court makes the process short 1937</p>
+<p>A pebble and a diamond are alike to a blind man A friend in need is a friend indeed 196</p>
+<p>782 A friend’s frown is better than a fool’s smile</p>
+<p>A precipice ahead, wolves behind 1749 1245</p>
+<p>A proud mind and a poor purse are ill met 20 A full purse never lacked friends 2270</p>
+<p>A shoemaker’s wife and a smith’s mare are A good bargain is a pick purse 858 always the worst shod 2532 A good gaper makes two gapers 207</p>
+<p>A short man needs no stool to give a great lubber A goose-quill is more dangerous than a lion’s a box on the ear 1552 claw 533</p>
+<p>A shower in July when the corn begins to fill, A growing youth has a wolf in his belly 1611</p>
+<p>Is worth a plough of oxen and all belongs A guilty conscience needs no accuser 786 there till 876 A hasty man never wants woe 177</p>
+<p>A sin confessed is half forgiven 937 A hog in armour is still but a hog 371</p>
+<p>A slip of the foot may be soon recovered; but A honey tongue, a heart of gall 834 that of the tongue perhaps never 603 A hundred tailors, a hundred millers, and a hun¬</p>
+<p>A stingy man is always poor 1912 dred weavers are three hundred thieves 2647</p>
+<p>A story without a head 534, 1006 A hungry ass eats any straw 606</p>
+<p>A table friend is changeable 1534 A hungry man discovers more than a hundred</p>
+<p>A thief knows a thief as a wolf knows a wolf lawyers 541</p>
+<p>2406 A hungry man sees far 541</p>
+<p>A thief thinks every man steals 2404 A woman’s mind and winter wind change oft 170</p>
+<p>As plain as a pike-staff 119 A word and a stone once let go cannot be recalled</p>
+<p>As plain as the nose-on a man’s face 1741</p>
+<p>As the old cock crows, so crows the young 1019 603 A word to the wise is sufficient 1G60</p>
+<p>As wary as a blind horse 1427</p>
+<p>As you make your bed, so you must lie on it 287 Advice whispered in the ear is worth a jeer 914 After a dream of a wedding comes a corpse 99</p>
+<p>As you sow you shall reap 287 After a feast a man scratches his head 1972</p>
+<p>Ask my chum if I am a thief 1127</p>
+<p>Ask which was bom first, the hen or the egg 905 After a storm comes a calm 457<sup id="fnref:p638-1"><a class="footnote-ref" href="#fn:p638-1">1</a></sup> Come but come stooping 1010 Come uncalled sit unserved 68 Coming events cast their shadows before them</p>
+<p>Each cross hath its inscription 414</p>
+<p>Early up, and never the nearer 369 903 Confession of a fault makes half amends 937</p>
+<p>Eat and welcome ; fast and heartily welcome 306 Consideration is the parent of wisdom 180</p>
+<p>Eaten bread is soon forgotten 399 Constant dropping wears the stone 2044</p>
+<p>Either Caesar or nobody 106<sup id="fnref:p639-1"><a class="footnote-ref" href="#fn:p639-1">2</a></sup> 1108 Foster a raven and it will peck out your*eyes 665 less son 57 Friends are the nearest relations 909</p>
+<p>Haste trips up its own heels 853 From a clear spring clear water flows 291</p>
+<p>He brings a staff to brak his ain head 977 journey 2091 V From one circumstance, judge of all 1921</p>
+<p>He brings his machines after the war is over From to-morrow till to-morrow time goes a long</p>
+<p>2069</p>
+<p>Ke cannot say bo to a goose 616 Full of courtesy, full of craft 5</p>
+<p>He draws water with a sieve 1311<sup id="fnref:p640-1"><a class="footnote-ref" href="#fn:p640-1">3</a></sup><sup id="fnref:p640-2"><a class="footnote-ref" href="#fn:p640-2">4</a></sup> He takes a spear to kill a fly 1439</p>
+<p>Hunger is the best sauce 156 He that buildeth upon the highway hath many</p>
+<p>Hungry dogs will eat dirty puddings 606 advisers 512 He that can’t ride a gentle horse, must not at¬ tempt to back a mad colt 304</p>
+<p>I ask your pardon, coach ; I thought you were He that courts injury will obtain it 516 a wheelbarrow when I stumbled over you 1862</p>
+<p>I dont want it, I dont want it, but put it into He that doth lend doth lose his friend 86<sup id="fnref:p641-1"><a class="footnote-ref" href="#fn:p641-1">5</a></sup> most eggs 502</p>
+<p>Lose nothing for asking 1009 It is only at the tree laden with fruit that people</p>
+<p>Luck is all 31 throw stones 2271 It is the raised stick that makes the dog obey 2298</p>
+<p>Make a virtue of necessity 224 It is truth that makes a man angry 320</p>
+<p>Make hay while the sun shines 316</p>
+<p>Man proposes, God disposes 1056 Jack o’ both sides 44</p>
+<p>Marry in haste and repent at leisure 135 One lie draws ten after it 2247</p>
+<p>Shaal waters mak the maist din 454 One lie makes many 2247</p>
+<p>Shame may .restrain what the law does not pro¬ One man is no man 480 hibit 215</p>
+<p>She hath a mark after her mother 1019. One man knocks in the nail, and another hangs</p>
+<p>She is well married who has neither mother-in¬ his hat on it 96 in-law nor sister-in-law 54 One never loseth by doing good turns 663</p>
+<p>Sick of the idle crick, and the belly-wark in One scabbed sheep will mar a whole flock 335 the heel 1829 One step forwards and two backwards 619 One “Take it” is better than two “You shall</p>
+<p>Sick of the idles 150</p>
+<p>Six of one and half a dozen of the other 295 have its” 62</p>
+<p>Slander leaves a slur 1928 One to-day is better than ten to-morrows 2091</p>
+<p>Slow and sure 872 One trick is met by another 281</p>
+<p>Smooth waters run deep 458 One word brings on another 2018</p>
+<p>So got, so gone 1927 Out of debt, out of danger 88</p>
+<p>Sorrow an’ ill weather come unsent for 1963 Over shoes, over boots 288</p>
+<p>Sour grapes, as the fox said when he could not reach them 979</p>
+<p>Spare the rod and spoil the child 2419 Penny wise and pound foolish 2191</p>
+<p>Steal the goose, and give the gibbets in alms Practice makes perfect 94</p>
+<p>829 Pride and poverty are ill met, yet often together</p>
+<p>Store is no sore 978 856</p>
+<p>Strew no roses before swine 393 Pride goes before and shame follows after 2241</p>
+<p>Strike while the iron is hot 2308 Priests bless themselves first 1251</p>
+<p>Such a father, such a son 176 Puppies imitating their mistresses 22</p>
+<p>Sufficient for the day is the evil thereof 691 Put a miller a weaver, and a tailor in a bag and</p>
+<p>Sugared words generally prove bitter 839 and shake them,-the first that comes out will</p>
+<p>Sune enough to cry “ chick” when it’s out of the be a thief 2045 shell 936 Put a snake into your bosom and when it is warm it will sting you 636 Put not a naked sword in a madman’s hand 2009 Put your finger in the fire, and say ’twas your</p>
+<p>Take a ay my good name, and take away my ill fortune 761 life 1716</p>
+<p>Take care of the pence, the pounds will take care of themselves 2446 Relationship gives rise to envy 909</p>
+<p>[ Take the chestnuts out of the fire with a cat’s Rich people are everywhere at home 560 paw ] * Riches have wings 210</p>
+<p>Take time while time is, for time will away 2308 Roguery hides under the judgment seat 1168</p>
+<p>Teach your grandmother to suck eggs 797 Rome was not built in a day 492</p>
+<p>Tell me the company you keep, and I’ll tell you what you are 291 Save a thief from the gallows, and he will be</p>
+<p>That is as likely to see a hog fly 59</p>
+<p>That which must be, will be 1980 the first to cut your throat 1850</p>
+<p>The ass of many owners is eaten by wolves 331 Say well, and do well, end with one letter,</p>
+<p>The ass that is common property is always the Say well is good, but do well is better 1707 worst saddled 1555 Saying and doingare two tilings 530 Send a fool to the market, and a fool he’ll return</p>
+<p>The best bearing trees are the most beaten 2271</p>
+<p>The best physicians are Dr. Diet, Dr. Quiet, and 609</p>
+<p>Dr Merryman 498 Set a beggar on horseback, he’ll ride to-the devil</p>
+<p>The biter bit 380 136 Set a frog on a golden stool, and off it hops again</p>
+<p>The chamber of sickness is the chapel of devotion into the pool 632</p>
+<p>1578<sup id="fnref:p643-1"><a class="footnote-ref" href="#fn:p643-1">6</a></sup> The countenance is the index of the mind 1760</p>
+<p>There is no argument like that of the stick 103</p>
+<p>There is no disputing of tastes, appetites, and The crow thinks her own bird the fairest 572 The devil was sick, the devil a monk would be;</p>
+<p>fancies 1616 The devil grew well, the devil a monk was he</p>
+<p>There is no pride like that of a beggar grown rich 136 182</p>
+<p>There is no stripping a naked man 819 The devil’s children have the devil’s luck 2370</p>
+<p>There is no Worse water than that which sleeps The eye is bigger than the belly 2117 The eye is blind if the mind is absent 1339 the coach 388 To look like a drowned mouse 188</p>
+<p>What belongs to nature lasts to the grave 1475 To lose one eye that you may deprive another</p>
+<p>What can’t be cured must be endured 1632 of two 1562</p>
+<p>What does the moon care if the dogs bark at her ? To make a mountain of a mole-hill 826</p>
+<p>What is not needed is dear at a farthing 858 To milk a he goat 1863 To one who has a pie in the oven, you may give</p>
+<p>What is play to the strong is death to the weak a bit of your cake 282</p>
+<p>1457 meat 1792 house 286</p>
+<p>You give the wolf the wether to keep 2387 Yesterday a cowherd, to-day a cavalier 1280</p>
+<p>You may force a man to shut his eyes but not You a lady, I a lady, who is to drive out the to sleep 2554 sow ? 2140</p>
+<p>You may judge of Hercules from his foot 1921 You cannot damage a wrecked ship 1672</p>
+<p>You must take the fat with the lean 933 You cannot drink and whistle at the same time</p>
+<p>You must pluck out the hairs of a horse’s tail one by one 481 147<sup id="fnref:p646-1"><a class="footnote-ref" href="#fn:p646-1">7</a></sup></p>
+<p>Silence is wisdom, and gets friends 328 Like cares like 91</p>
+<p>Silence is wisdom, when speaking is folly 326 Like king, like people 335</p>
+<p>Silence seldom doth harm 328 Like loves like 357</p>
+<p>Silly sheep, where one goes, all go 139</p>
+<p>So many countries, so many customs 347 Man is a bubble 325 Many kinsfolk, few friends 263 Money is the god of the world 345</p>
+<p>Take time by the forelock 422</p>
+<p><em>Scan pages 634–647 of the <a href="https://archive.org/details/wg238">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p638-1">
+<p>Asking costs little 1009 After one loss come many 794</p>
+<p>I At the gate where suspicion enters, love goes After shaving there is nothing to shear 810</p>
+<p>out 56 All beginnings are hard, said the thief, and began</p>
+<p>Avarice bursts the bag 71 by stealing an anvil 1117 All bite the bitten dog 908 All his geese are swans 1049</p>
+<p>Beads about the neck and the devil in the heart All is not gold that glitters 566</p>
+<p>941 All saint without, all devil within 1911</p>
+<p>Bees that have honey in their mouths have All’s lost that’s put into a riven dish 1078</p>
+<p>stings in their tails 834 All’s well that ends well 608</p>
+<p>Beggars breed, and rich men feed 943 All tastes are tastes 1616</p>
+<p>Beggars must not be choosers 606 All that he says is law 1990</p>
+<p>Bend the tree while it is young 901 All things are difficult before they are easy</p>
+<p>Better a bare foot than no foot at all 1906 1117</p>
+<p>Better a blind horse than an empty halter Among the common people Scoggin is a doctor</p>
+<p>1906 141</p>
+<p>Better a friendly denial than an unwilling com¬ An envious man waxes lean with the fatness of</p>
+<p>pliance 10 his neighbour 386</p>
+<p>Better a lean jade than an empty halter 314 An ill man in office is a mischief to the public</p>
+<p>Better a slip of the foot than of the tongue 603 798</p>
+<p>Better fare hard with good men than feast with An ill shearer never got a good hook 172</p>
+<p>bad 69 An ill wound may be cured but not an ill name</p>
+<p>Better lose a jest than a friend 2097 1395</p>
+<p>Better sit idle than work for nought 1996 An old dog will learn no tricks 126</p>
+<p>Between two stools fall to the bottom 331 An old physician, a young lawyer 1655</p>
+<p>Birds of a feather flock together 1698 Ane may lead a horse to the water, but four an’</p>
+<p>Bleed him, and purge him; if he dies, bury him twenty canna gar him drink 1835</p>
+<p>1259 Anger is a sworn enemy 2297</p>
+<p>Boil not the pap before the child is born 526 Anger is the fever and frenzy of the soul 2297</p>
+<p>Both in the same boat 878 Anger makes a rich man hated, and a poor man</p>
+<p>Bought wit is best 1865 scorned 1538</p>
+<p>Broad thongs are cut from other men’s leather Anger punishes itself 2376</p>
+<p>1560 Anger without power is folly 1538</p>
+<p>Broken friendship may be soldered but never Anoint a villain and he will prick you, prick</p>
+<p>made sound 257 a villain and he will anoint you 92</p>
+<p>3urn not your house to fright away the mice 407 Appearances are deceitful 276</p>
+<p>Building and the marrying of children are great As broad as long 1306</p>
+<p>wasters 263 A3 clear as crystal 119</p>
+<p>building castles in the air 553 As clear as the sun 1741</p>
+<p>Buy and sell and live by the loss 104 As demure as if butter would not melt in his</p>
+<p>By working we become workmen 2044 mouth, and yet cheese will not choke him 2615 As long as I was a daughter-in-law I never had a good mother-in-law, as long as I was a</p>
+<p>Calm weather in June sets corn in tune 876 mother-in-law I never had a good daughter-</p>
+<p>Cat after kind 1494 in-law 55</p>
+<p>Catching a Tartar 311 Continuance becomes usage 2531 Either live or die wi’ honor 1716 Count not your chickens before they are hatched Empty vessels give the greatest sound 1274 204 Envy is its own torturer 386 Cringing is a gainful accomplishment 599 Every couple is not a pair 391 Crocodile tears 50 Every day hath its night, every weal its woe 561 Crooked by nature is never made straight by Every fool can find faults that a great many education 632 wise men can’t remedy 512 Crows bewail the dead sheep and then eat them Every man has his faults 222 1452 Every man hath his lot 14&amp;0 Cupboard love 1981 Every man hath his own planet 1720 Custom makes all things easy 94 Every man in his way 479 Cut your coat according to-your cloth 556 Every man is a fool or a physician at forty 2038 Cutting off one’s nose to spite one’s face 53 Every man kens best where his own shoe pinches 802 Every man’s tale is gude till anithey’s be tauld Daub yourself with honey, and you’ll be covered 918 with flies 2507 Every one bears his cross 414 Daylight will come, though the cock do not crow Every one feels his own burden heavy 2665 Every one is a king in his own house 991 1255 Death at the tae door an’ heirship at the tither Every why has a wherefore 590 Experience teaches 1865 711 Death keeps no calendar 1963 Debt is the worst poverty 85 Deeds are love, and not fine phrases 2068 Fair words butter no parsnips 658 Deep rivers move in silence, shallow brooks are Fair words don’t fill the pocke 1349 noisy 1274 Fame is a magnifying glass 1546 Despair gives courage to a coward 844 Familiarity breeds contempt 2097 Desperate ills require desperate remedies 758 Far fetch’d and dear bought is good for ladies Devils must be driven out with devils 703 1530 Diamond cut diamond 1316 Far folks fare well and fair children die 1631 Did you ever before hear an ass play upon a Faults are thick where love is thin, 151 lute ? 1852 Fear not the loss of the bell more- than the loss Diet cures more than the lancet 498 Do good to a knave and pray God he requite of the steeple 676 Fiddlers’ dogs an’ flees come to a feast unca’d thee not 1079 Do not all you can ; spend not all you have; 1448 believe not all you hear; and tell not all you First creep, then go 668 Fish follow the bait 403 know 2610 Fools are pleased with their own blunders 416 Do not strip before bed time 461 Fortune and glass soon break, alas ! 1531 Dogs run away with whole shoulders 1968 Fortune and misfortune are two buckets in a Don’t buy a'pig in a poke 617 Don’t halloo till you are out of the wood 2302 well 561 Fortune is like the market, where if you bide Don’t play with the bear if you don’t want to&#160;<a class="footnote-backref" href="#fnref:p638-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p639-1">
+<p>be bit 1284</p>
+<p>your time, the price will fall 1477</p>
+<p>Fortune knocks once at least at every man’s Don’t reckon your eggs before they are laid 1470</p>
+<p>gate 1477 Don’t teach fish to swim 935 He earns a farthing and has a penn'orth of thirst 1920 Give a dog an ill name, and you may as well He eats till he sweats, and works till he freezes hang him 1928 1070 Give a clown your finger and he will take He falls into the pit who leads another into it your whole hand 923 920 Give a rogue an inch and he will take an ell 280 He fired at the pigeon and he killed the crow Give a thing and take again, 1404 And you shall ride in hell’s wain 81 He has a good estate, but the right owner keeps Give and spend, and God will send 283 it from him 411 Give him an inch and he’ll take an ell 923 He has given the hen for the egg 500 Give me a seat, and I will make myself room to He has sHut up his shop windows 1957 lie down 1290 He has two stomachs to eat, and one to work 73 Give out that you have many friends, and He is a poor cook that cannot lick his own fing¬ believe that you have but few 34^ ers 521 Give the piper a penny, and two pence to leave He is a very bad manager of honey who leaves off 1411 nothing to lick off his fingers 2486 Go forward, and fall; go backward, and mar He is able to buy an abbey 614&#160;<a class="footnote-backref" href="#fnref:p639-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p640-1">
+<p>all 1751</p>
+<p>He is building a bridge over the sea 2096 Go neither to a Wedding nor a christening with¬</p>
+<p>He is burnt to the socket 357 out invitation 68</p>
+<p>He is his father’s son 176 God gives every bird its food, but does not</p>
+<p>He is like a cat, he always falls on his feet 1425 throw it into the nest 2401</p>
+<p>He is no friend that eats his own by himself God helps those who help themselves 1183</p>
+<p>and mine with me 1709 God is where He was 1160</p>
+<p>He is not worth his salt 1069 God never sends mouths, but he sends meat 904</p>
+<p>He is on his last legs 1956 Gold is no balm to a wounded spirit 1690</p>
+<p>He is on the high ropes 1520 Good and quickly seldom meet 853</p>
+<p>He is rich enough who owes nothing 8(7 Good blood cannot lie 924</p>
+<p>He is so wary that he sleeps like a hare with Good men must die, but death cannot kill their</p>
+<p>his eyes open 1427 names 1657</p>
+<p>He is teaching a pig to play on the flute 778 Good riding at two anchors men have told;</p>
+<p>He laughs at scars who never felt a wound 398 For if one break, the other may hold 107</p>
+<p>He lies as fast as a dog can trot 2226 Good words and no deeds are .rushes and reeds</p>
+<p>He’ll flay a flint 1963 658</p>
+<p>He looks as if butter would not melt in his mouth Great barkers are nae biters 128</p>
+<p>239&#160;<a class="footnote-backref" href="#fnref:p640-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p640-2">
+<p>Gre^it cry and little wool’’ as the fellow said</p>
+<p>He looks for his ass and sits on its back 332 when he sheared the pig 661</p>
+<p>He may lie boldly who comes from afar 1622 Great vaunters, little doers 1708</p>
+<p>He paints the dead 2052 Grief borders on the extremes of gladness</p>
+<p>He robs Peter to pay Paul 576 2112</p>
+<p>He ruins himself in promises, and clears him¬</p>
+<p>self by giving nothing 1706 Half a loaf is better than no bread 312</p>
+<p>He’s a long-bow man 252 Halt not before a cripple 30</p>
+<p>He’s blown up 1957 Hand washes hand. and.finger finger 480</p>
+<p>He said devil, but meant you 65 He that goes a beast to Rome, a beast returns 609 my hood 36 He that goes a borrowing goes a sorrowing 402 I meant to cross myself and put out one of my He that has a muckle nose thinks ilka ane is eyes 114 speaking o’t 786 I taught you to swim, and now you’d drown me He that has nothing is frighted at nothing 819 1077 He that is ashamed to eat is ashamed to live 241 Idle folks lack no excuses 483 He that is born to be hanged shall never be Idleness is hunger’s mother and of theft it is drowned 1984 first brother 2399 He that was born a hen loves to be scratching Idleness is the root of all evil 2399 Idleness must thank itself, if it go barefoot 1977 He that will steal a pin will steal a better thing 342 2369 If my beard is burnt, others try to light their He that will steal an egg will steal an ox 2352 pipes at it 747 He went out shearing and he came home shorn If the doctor cures, the sun sees it; if he kills, 380 the earth hides it 478 He who begins ilf finishes worse 42 If the first of July it be rainy weather. He who has no children knows not what is love&#160;<a class="footnote-backref" href="#fnref:p640-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p641-1">
+<p>Twill rain more or less for four weeks together 808</p>
+<p>1486 lie who has no home of his own is everywhere</p>
+<p>If the wife sins, the hpsband is not innocent at home 513 He who has no voice in the valley, will have</p>
+<p>If to day will not, tomorrow may 2161 none in the council 266</p>
+<p>If you cannot bite, don’t show your teeth 1909 He who is born to misfortune stumbles as he</p>
+<p>If you laugh to-day, you may cry to-morrow goes, and though he fall on his back will</p>
+<p>2112 fracture his nose 1146</p>
+<p>If you want a. pretence to whip a dog, it is He who lends to the poor, gets his iiiterest from</p>
+<p>enough to say he ate up the frying pan 199 God 519</p>
+<p>If you will stir up the mire, you must bear the He who manages other people’s wealth does not</p>
+<p>smell 148 go supperless to bed 2486</p>
+<p>III got, ill spent 1927 He who praises in praesentia, and abuses in</p>
+<p>Ill luck is good.for something 930 absentia, have with himpestilentia 384</p>
+<p>In for a penny, in for a pound 639 He who spits against heaven will have it fall</p>
+<p>In hospitality it is the spirit that is the chief on his face 2622</p>
+<p>thing 76 He who touches pitch defiles himself 336</p>
+<p>In the forehead and the eye, the lecture of the Hear, see, and say nothing, if you wish to live</p>
+<p>mind doth lie 17 60</p>
+<p>It is all the same whether a man has both legs in peace 919 Hear the other side, and believe little 918</p>
+<p>in the stocks or one 288 Hens are ay free o’ horse corn 910</p>
+<p>It is an ill wind that blows nobody good 809 Hide nothing from thy minister, physician, and</p>
+<p>It is easy to be generous out of another man’s lawyer 1664</p>
+<p>purse 1560</p>
+<p>It is easy to bowl down a hill 2289 Hills see, wills hear 2456</p>
+<p>It is hard to please a’ parties 1976 Him that falls all the world run over 908 His bread fell into the honey 1886</p>
+<p>It is hard to please every one 2219</p>
+<p>It is hard to swim against the stream 695 Honey in his mouth, words of milk Gall in his heart, fraud in his deeds 4</p>
+<p>It is not easy to straighten in the oak the crook</p>
+<p>thatg ew in the sapling 2551 Hope and expectation are a fool’s income 38 Jack of all trades and master of none 2098 Measure twice, cut but once 617 John has been to school to learn to be a fool Meddle with dirt, and some of it will stick to 846 Joy and sorrow are to day and tomorrow 568 you 148 Might overcomes right 1598 Justice, but not in my house 981 Milk the cow, but don’t pull off the udder 923 Misfortunes seldom come alone 822 Kindness produces kindness 663 Money lent, an enemy made 86 Knock a man down, and kick him fpr falling Much praying, but no piety 941 908 Much religion, but no goodness 848 Know your opportunity 316 Much smoke and little roast 1934 Much would have more 213 Laughter is the hiccup of a fool 1248 Lazy folks take the most pains 491 Necessity has no law 1099 Let bygones be bygones 1932 Never be ashamed to eat your meat 241 Let him that has a glass skull not take to stone Never yowl till you’re hit 691 throwing 780 No butter will stick to his bread 1480 Let him that itches scratch himself 1092 No flying without wings 2075 Let not the tongue utter what the head must No one can see into another further than his pay for 1270 teeth 1604 Let that which is lost be for God 766 No one dies of threats 1072 Let the guest go before the storm bursts 306 No one has seen to morrow 1881 Let us have florins and we shall find cousins No one is content with his lot 213 1557 No one knows the Weight of another’s burden Let your trouble tarry till its own day comes 1841 691 No one likes justice brought home to his own Life is sweet 415 door 981 Lifeless, faultless 997 No one sees his own faults 788 Lightly come, lightly go 1927 No safe wading in an unknown water 355 Like a cat round hot milk 827 None so blind as those who won’t see 1278 Like father like son 176 None so deaf as he that won’t hear 1918 Like pot, like cover 735 None so deaf as those who won’t hear 1278 Like the dog in the manger, he will neither do Not too little, not too much 818 nor let do 717 Nothing is had for nothing 700 Like the smith’s dog, that sleeps at the sound of Nothing passes between asses but kicks 756 hammer, and wakes at the crushing of the Nothing so bad as not to be good for something teeth 1070 863 Like the bailor who served for nothing, and found thread himself 1996 Of two evils, choose the least 776 Like will to like 1846 Little enemies and little wounds are not to be Old men are twice children 125 Once an use, and ever a custom 1732 despised 896 Little knows the fat sow what the lean one One good turn deserves another 1739 One grain of pepper is worth a cart load of hail means 851 Little sticks kindle a fire, but great ones put it 2620 One ill calls another 1149 out 540&#160;<a class="footnote-backref" href="#fnref:p641-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p643-1">
+<p>Omitted to be entered under No. 081. 458 The feet of the avenging deities are shod with There’s nane without a faut 997 There’s nothing agrees worse than a proud mind wool 577 and a beggar’s purse 1608 The first cut, and all the loaf besides 838 They agree like cats and dogs 1282 The fool hunts for misfortune 902 The forest has ears, the field has eyes 1456 They are finger and thumb 1283 They are hand and glove 469 The full belly does not believe in hunger 851 They drink their water by measure, but eat The game is not worth the candle 160 their cake without 2191 The gladiator, having,entered the lists, is taking They scratch you with one hand and strike you advice 1890 The greatest talkers are always the least doers with the other 969 Those who live in glass houses should not throw 1704 The grey mare is the better horse 1823 stones 72 Though the speaker be a fool, let the hearer be The husband’s mother is the wife’s devil 49 wise 918 The jewel is not to be valued for the cabinet 1431 Three know it, all know it 525 The kiln calls the oven burnt house 652 Three may keep counsel if two be away 1521 The more one has, the more one wants 213 Throw in a sprat to catch a salmon 290 The more rogue, the more luck 2370 The mother-in-law forgets that she was a Throw much dirt, and some will stick 1395 Time and tide wait for no man 113 daughter-in-law 58 ’Tis good feasting in other men’s houses 1709 The old ape is taken at last 551 ’Tis the nature of the beast 630 The old branch breaks if bent 901 To a child all weather is cold 1451 The old fox is caught at last 551 To a hard knot a hard wedge 1864 The one-eyed is a king in the land of the blind To a rogue a rogue and a half 2073 830 The-pan says to the pot “keep off or you’ll To be between the hammer and the anvil 35 To break the Constable’s head and take refuge smutch me” 652 The peril past, the saint mocked 742 with the Sheriff 2390 The proof of a pudding is in the eating 1068 To bringdown two apples with one stick 1681 To carry coals to Newcastle 2266 The remedy is worse than the disease 681 To cast oil in the fire is not the way to quench The river passed, the saint forgotten 742 The secret of Anchuelos 685 it 29 The secret of two is God’s secret; the secret of To celebrate the triumph before the victory 1471 To cut into another man’s ear is like cutting three is all the world’s 525 into a felt hat 398 The shovel makes game of the poker 652 The tongue talks at the head’s cost 1270 To cut large shives of another man’s loaf 1396 The trade of thick-headed Michael: eating, To draw the snake out of the hole with another’s hand 984 drinking, and idling 1385 The treasure turned out charcoal 63 To entrust the sheep to the wolf 2387 The wife wears the breeches 1823 To have a belly up to one’s mouth 2066 The will is every thing 1107 To have nothing but one’s labour for one’s pains The will is the soul of the work 1107 1996 The wolf changes his hair but not,his nature To have two strings to one’s bow 107 To hold with the hare and hunt with the hounds 573 The wolf loses his teeth, but not his inclinations 233 Tokdl two birds with one stone 1681 515 To put the cart before the horse 2315 What is sport to the cat is ileath to the mouse To rip up old sores 1718 1457 To run into the lion’s mouth 2390 What the abbot of Bamba cannot eat, he gives To sit on two stools 43 away for the good of his soul 766 To take one a peg lower 1916 What will be, will be 1984 To the unskilled the voice of the sparrow is What you can’t have, abuse 979 music 2106 Whatever way you take there is a league of bad To throw pearls before swine 393 road 102 To-day a king, to-morrow nothing 475 What’s bred in the bone will never be out of To-day in finery, to-morrow in filth 476 the flesh 573 When a man grows angry, his reason rides out To-day stately and brave, to-morrow in the grave 2435 925 Tom Noddy’s secret 47 When love fails we espy all faults 365 Tomorrow comes never 1881 When the cat’s away, the mice play 1574 When the gude wife’s awa’, the keys are tint Too little and too much spoils everything 818 Trickery comes back to its master 2427 262 When Tom’s pitcher is broken I shall get the Trust, beware whom! 2418 Trust makes way for treachery 2418 sherds 2692 When you can’t get bread, oat cakes are not Trust not to a broken staff 631 Trust was a good man, Trust-not was a better amiss 1523 When you have given me roast meat, you beat 2418 Truth is bitter food 1275 me with the spit 397 Where bad is the best, naught must be the Truth is the daughter of time 1276 Truth produces hatred 321 choice 102 Where the carcase is, the ravens will gather Truth seeks no corners 2571 Truth will out at last 1401 2345 Where there are friends, there is wealth Two cats and a mouse, two wives in one house, two dogs and a bone, never agree in one 2250 1572 Two eyes, two ears, only one mouth i 521 Where there is no love, all are faults 199 Two heads are better than one 480 Where there’s a will, there’s a way 1107 Where you think there are flitches of bacon, there are not even hooks to hang them on 1542 Vows made in storms are forgotten in calms While the pot boils friendship blooms 1517 1578 While there is life there is hope 2488 Whither goest thou Misfortune ? To where there is more 651 Wait time and place to take your revenge, for Who has, is 558 it is never well done in a hurry 2273 Wash a dog, comb a dog, still a dog is but a dog Who has not, is not 1876 Who spits against heaven, it falls on his head 571 We have no son and yet are giving him a name 2622 With a grain of salt 918 204 We mustassistin deeds notin words 1936 Without debt, without care 87 Words are female, deeds are male 2068 Welcome is the best cheer 76 Words don’t fill the belly 1936 Well begun is half done 42 Well fed, but ill taught 73 Work done expects money 832 You used to be a baker though now you wear You cannot get blood out of a stone 1485 You cannot make an ass drink if he is not thirsty gloves 1916 2554 Your trumpeter’s dead so you trumpet yourself You can’t eat your cake and have it too 623 1414 OTHERS, TO BE FOUND AMONG THE [Skt.] PROVERBS. Every man to his trade 75 A bird in the hand is worth two in the bush 171 Every one thinks himself able to advise another 262 A fool, if he holds his tongue, passes for wise 169 Experience is a dear school, but fools learn in A little body often harbours a great soull 53 no other 295 A little knowledge is a dangerous thing 18 Experience is the mistress of fools 295 A spaniel, a woman, and a walnut tree, The more they be beaten,- the better they be 305 A woman’s vengeance knows no bounds 283 Feed sparingly, and defy the physician 366 A young wife is an old man’s post-horse to the Fortune favors the bold 458 grave 390 After dinner sit a while, after supper walk a mile 293 Good words cost nothing, but are worth much After eating, either stand, or walk a mile 293 371 All things are obedient to money 345 As the life is, so will be the language 348 He harps ay on ae string 151 He who says nothing, consents 327 Bad crow, bad egg 334 He’ll make nineteen bits of a bilberry 150 Human counsels are directed from heaven 29 Company in distress makes trouble less 215 If you cannot bite, never shew your teeth 61 If you would have a*thing well done, do it your¬ Death does not blow a trumpet 239 self 447 Death is the common lot of all 214 Do as you would be done by 59 Joy and sorrow are next-door neighbours 462 Every beginning is feeble 42 Every country has its custom 347 Keep yourself from the anger of a great man, Even ditch is fool of after-wit 243&#160;<a class="footnote-backref" href="#fnref:p643-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p646-1">
+<p>from the tumult of a mob, from a man of ill Every fool is wise when he holds his tongue 169</p>
+<p>fame, from a widow that has been thrice Every land its own custom, every wheel its own</p>
+<p>married, from a wind that comes in at a hole, spindle 347</p>
+<p>and from a reconciled enemy 186 Money makes the man 345 The admonition; nothing rashly, is every where useful 410 The gods sell us every thing for our labours 109 No rose without a thorn 231 The voice of the people, the voice of God 154 No smoke without some fire 332 To cover the well when the child is drowned Nothing is so freely given as advice 262 138 To make two bites of a cherry 150 To stop the hole when the mischief is done 243 Of judgment every one has a stock for sale 262 The master orders the man, the man orders the One nail drives out another 394 cat, and the cat orders her tail 447 Poison quells poison 394 What has a blind man to do with a mirror 344 Poor men’s words have little weight 390 When the head is broken the helmet is put on Poverty is no vice, but it is a sort of leprosy 182 243 Practise not your art and ’twill soon depart 18 Where there is no fire, no smoke rises 332 Where there’s smoke, there’s fire 332 Who keeps silence, consents 327 Who speaks, sows ; who keeps silence, reaps Self do, self have 447 Self is the first object of charity 62 326 Self-preservation i9 the first law of nature 160 Women and dogs set men together by the ears Self’s the man 480 283&#160;<a class="footnote-backref" href="#fnref:p646-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="supplement.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: Supplement">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+Supplement
+</div>
+</div>
+</a>
+<a href="corrigenda-c.html" class="md-footer__link md-footer__link--next" aria-label="Next: Corrigenda, &amp;c.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Corrigenda, &c.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
