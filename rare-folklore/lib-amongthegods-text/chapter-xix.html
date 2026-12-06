@@ -1,0 +1,510 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-amongthegods-text/chapter-xix.html">
+<link rel="prev" href="chapter-xviii.html">
+<link rel="next" href="chapter-xx.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>19. CHAPTER XIX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#191-chapter-xix" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Among the gods (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMONG THE GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-xix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-chapter-xix" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 CHAPTER XIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-chapter-xix" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 CHAPTER XIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-19-chapter-xix">Chapter 19: CHAPTER XIX<a class="headerlink" href="#chapter-19-chapter-xix" title="Permanent link">&para;</a></h1>
+<h2 id="191-chapter-xix">19.1 CHAPTER XIX<a class="headerlink" href="#191-chapter-xix" title="Permanent link">&para;</a></h2>
+<p>CHAPTER XIX, March is already far advanced when the travellers leave Lahor and set forth on that northward journey to which they have long looked forward as the crowning achieve¬ ment of their Indian wanderings, — an expedition wherein they hope to penetrate to the north-west frontier of India and into the wild recesses of the far-off Khaiber Pass. The first day's journey brings them to Rawal Pindi, and a very hot journey it is. Already the spring crops are gathered; and the plains, lately so richly covered with verdure, are turning, beneath the blazing sun, to a scorched expanse of yellow. Crossing the Eavi, the railway runs nearly due north for sixty-two miles, as far as Wazirabad on the southern bank of the Chenab; then, crossing the broad stream, arrives at Gujarat, where the travellers recall that memorable 21st of February in the year 1849 and the great battle that was fought thereon, the death¬ blow to the power of the Sikhs. Vividly do they picture to themselves the headlong flight and the hot pursuit, and the closing scene at Eawal Pindi, where General Gilbert received the Sikhs’ submission. Meanwhile the train speeds on north-westward through the Jetcli Doab, and so across the Jhilam and away north¬ westward still. Through the hottest hours of the day the scorched plains glow like a furnace; but on the right, from the north-eastward horizon, rise up in shining loveli¬ ness the snow-clad mountains of Kashmir ; and to bear the burden of the overwhelming heat is worth while, our travel¬ lers think, for the sake of that constant vision of ideal coolness and beauty.</p>
+<p>“ My dear,” says Irene to her youngest sister, “ why do you gaze at the mountains with that wool-gathering expression of countenance ? ”</p>
+<p>“ ‘ Wool - gathering/ Irene, is scarcely an accurate ex¬ pression! I was merely recalling the ancient Buddhist legends which tell how the land of Kashmir is guarded by an aged and venerable Dragon — a mighty Naga Prince, by reason of whose dignity the country is reverenced by all the surrounding peoples. In ancient days a vast lake filled all that region of the earth, and in the waters of that lake the Dragon had made his home. Then came Madhyantika, the wise and holy Arhat ; and he sat in a wood on a mountain’s summit, wrapped in profound medita¬ tion. And the Dragon saw him from the lake below, and being filled with reverence and faith, he besought the Arhat to fell him what service he might perform. And the Arhat made request that in the centre of that lake the Naga would grant Id™ so much dry ground as his knees might securely rest on. Then the great Naga Prince withdrew the waters, and granted that spot of ground ; but presently the Arhat began to grow, till his knees filled all the space where that great lake had been ; and the good Naga still kept back the waters, for he would not break his promise. So that kind Dragon could dwell no more in his ancient home ; and, going forth in sadness of heart, he abode in a little lake that lies to the north-west of Kashmir. There shall he dwell in silence while the law of Buddha endures ; but when the law declines and is no more taught on earth, then shall this land return and become a lake once more, and that good Dragon shall come to his home and dwell therein as aforetime. Kor is that day far distant now, for long years ago in Kashmir the fountains began to rise again, bub¬ bling up ever more and more in token that the time draws near.” “That is a pretty story,” says Philippa meditatively, " and its meaning is, I suppose, that, when Buddhism was preached in Kashmir, the old serpent - worship of pre¬ historic times was suppressed, and those who still adhered to it were obliged to leave the country. It is always wp.11, my dears, to sift these curious legends, and to seek, among worthless accretions, for hidden grains of truth.” “My poor, dear old Dragon!” sighs Sebaste; “I would never, never have mentioned him if I had thought he was to be ‘sifted’ by Philippa.” At length comes the welcome hour of sunset; and at a quarter to eight in the evening, wearied out with twelve hot hours’ travelling, our friends are fain indeed to arrive at Kawal Pindi. Except Bishop Milman’s tomb, the Fort, and the can¬ tonments, there is very little to see, and the next day the travellers are again rushing away north-westward, eager to reach Peshawar. On their right still lies in stainless glory the lofty chain of mountains. Here and there, between nearer and lower peaks, appear the far-off heights of snow; but more wonderful than even their dazzling and ethereal beauty are the iridescent opal -hues that rest and change and melt one into another on the rocky slopes and shadowy folds of the intervening ranges, — a harmony of exquisitely tender colours, the glory of many hot climates, but never to be seen in Europe. In those purple lights and deep-blue shadows, in the delicate softness of the rainbow lustre, is an irresistible enchantment as of some land of magic light that has nothing to do with earth. Above and beyond all the beauty there seems to be a radiant mystery about that far-off region, making one long to reach it with a wild and childish eagerness that is hard to understand. “And if you could have your wish, my friend,” some unseen moraliser seems to be saying, “how much do you think you would find there of the wondrous glories you imagine yourself to be looking at ? It is a mere effect of light which makes that part of the landscape look like a fairyland of mysterious loveliness. If you could go thither you would see that those shining heights and dreamy depths of shadow are nothing in the world but barren rocks and' gullies; and you would find the walking rough and dis¬ agreeable, and would very soon wish yourself back again. It wpuld be a good lesson of experience for you, and would teach you to realise that ‘ things are not what they seem/ ”</p>
+<p>Ah yes, Mr Moralist, I had not thought of that ; and it is indeed a saddening reflection. And in like manner were we to examine accurately the greatest picture that ever brought fame to an artist, we should see (if only we could get near enough) that it is really nothing in the world but blotches of paint on a canvas ground. Nay, sir, even your own learned and eloquent books, if their pages were accurately examined with a microscope and subjected to chemical analysis, would enforce the same sad moral that “ things are not what they seem.15 Is it not so with all that is beautiful when we draw near to look into it? And if so, surely there is no such thing as real beauty. Beauty exists not, save in the vain imagination of those who fancy they see it ; — unless, indeed, it were possible to think that beauty is a spiritual thing, and that it is with the spirit that we must draw near to it. te What a frown, Sebaste ! ” exclaims Irene in alarm. “And what are you muttering under your breath?” “It is absurd and ridiculous, Irene, what people say! They had better hold their tongues instead of setting up to be moralists and philosophers.” “This is serious!” exclaims Philippa; “Sebaste speaks, and no philosopher or moralist is ever to bark again.” “ But, my dear,” says patient Irene, “ try to tell us ! What have they said lately to hurt your feelings ? ” “ One of them says that a statue is in the marble block, only waiting for the sculptor’s hand to call it forth, Irene ! To think that it is more than twenty-two centuries since Aristotle wrote, and that men don’t know the difference yet between matter and form ! ” “But, my dear, that saying abo'ut the statue is only a fanciful mode of expression. Why do you consider it a personal affront?” “It is an affront, Irene, an insult to the understanding; and the evil lies much deeper than mere fancy and grace of expression. Even dear Thomas 4 Kempis was infected by it, thanks to his exaggerated asceticism. For, exhorting the 4 good monk ’ to seek no earthly delight but to remain alone in his cell, in the persuasive cadence of his sweet Church- Latin he says, c What canst thou see elsewhere which here thou seest not ? Behold the sky and the earth, and all the elements ; for of these all things are made? The fallacy is so obvious and childlike that one almost loves him the better for it ; but of that same fallacy the moralisers have made to themselves spectacles through which to look, not only at the beauties of Nature, but also at those life-landscapes, the distant views of the future that wayward hope is wont to gaze at, till they see in them nothing but stocks and stones and mists of dull delusion.” " My dear,” says the Father, &lt;e I do not quite see what such moralisings have to do with the Punjab ! We are just arriving at Atak, and here is the Indus that you ought to be looking at, and in a moment more we shall see the Kabul Paver flowing into it. See what a narrow gorge the great Indus is rushing through, and how bare and rugged the mountains are.” “ What a savage landscape it is ! ” exclaims Philippa. uWe must be coming to the ends of the earth at last. And how quaintly the little town of Atak is perched up there, with its antique fort, that Akbar built, overlooking the deep, swift river! How wild it all looks, with only the little red-roofed church to seem familiar and home-like!” So the train rushes on, past the junction of the mighty streams, and up the valley of the Kabul Kiver, westward toward Peshawar. Here the travellers arrive soon after sunset; whereupon two turbaned drivers of gharries fight furiously together for them and their luggage, and have to be forcibly separated by some dark-faced native policemen. Purushapura, now called Peshawar, is an ancient city; and Fa-hien, who was here about the year 400 of our era, has many things to say of its long and marvellous history, while Hiuen Tsiang, who journeyed to India in 629, tells us still more curious matters ' of fantastic Buddhist tradi¬ tion. Here it was that for long centuries was preserved the Buddha’s sacred begging-bowl, that venerable fourfold vessel that the four Guardian Deities gave him, coming from the four corners of heaven and presenting each his separate bowl; whereupon the Buddha placed them one within another, and caused them to grow together and to form one single vessel. And of old it happened that a great conqueror had subdued the land, and in the pride of his boastful heart would carry away in triumph that bowl of far-famed virtue. So, when he and his captains had made to the Three Precious Ones abundant offerings with great devotion, he caused to be caparisoned a mighty ele¬ phant, and placed the bowl on its back; but the great elephant fell on his knees beneath that holy burden, and could not rise or move. Then in a four-wheeled waggon they reverently set the bowl, and eight elephants were yoked thereto and dragged it with all their strength, but they could not move it at all. So the mighty conqueror was ashamed, and the alms - bowl abode in peace at sacred Purushapura. There it still resided at the time of Pa-hien’s visit; and well hath he described the worship it daily received, and how, when poor folk cast therein an offering of but very few blossoms, the bowl was straight¬ way full, but how rich men might throw in thousands of bushels of flowers and never be able to fill it. But the venerable antiquities of Purushapura are now no more. Gone is that ancient pipal-tree which Hiuen Tsiang describes as about 100 feet high, and under which, Tradition avers, the Buddha discoursed of old. The very name is almost forgotten of the mighty King Kanishka, who at first “had no faith either in wrong or right,” and “ lightly esteemed the law of Buddha,” but who was event¬ ually converted to the faith, and held, about 79 A.D., the fourth great Buddhist Council ; — and vanished from the city is that great stupa of his that once reared its towering summit to a height of 400 feet, — the grandest and most majestic building that Fa-hien saw in his journeyings. Gone, too, is the famous Buddhist Monastery, and that other most sacred building wherein was enshrined in solemn splendour the Buddha's begging-bowl. Muham¬ madanism reigns supreme ; and the chief interest of Pesha¬ war lies now in the variety of the unfamiliar races that haunt its winding streets. Our travellers love the native town with its encircling ^alls of mud, and find wandering through the crowded ways thereof an intensely interesting occupation. Never before have they found themselves in such unconventional company. There are mighty Afghans arrayed in sheep¬ skins, and wild -looking Afridis, and shaggy specimens of those other unconquered mountain - tribes who, owning allegiance to none, have favoured the British with their friendship.</p>
+<p>It is a strange city, and our travellers have time to ex¬ plore it while awaiting an opportunity to visit the Khaiber Pass, for only on certain days do the Afridis undertake to guard the Pass so that it may be safe for travellers. But at length the day arrives, and early in the morning, while the sunshine is as yet innocent of the cruel fierceness to come, our friends drive westward across the plain, gazing the while at the grand amphitheatre of rocky heights that hems the lowland round with so stern and immovable a barrier. Wonderful is the colouring thereof, — deep purples and browns, and luminous depths of azure shadow, with now and then a radiant glimpse of far-off snow-clad peaks.</p>
+<p>About ten miles and a half the travellers drive, to the Fort of Jamrud, a point in that line, visible only on maps, which is the boundary of British India. Here they find awaiting them their picturesque mounted escort, two turbaned Afridis, bearing themselves with martial dignity, and riding on horses so beautiful that our friends feel envious, and eye with ungracious contempt the tumtmis to which they are fated. Now a tumtuTn - But no ! let me not disperse with impertinent explanations the glamour of that mystic word. Tumtums are tumtums ; and in them our travellers dispose their tiffin-basket and themselves, and so set forth in procession. Crossing the invisible border, they speed on westward still, and enter with eager expectation the mouth of the rugged Pass. Many and uncouth are the figures which they meet or overtake, — wild, shaggy men free as their own rude mountains, and proud as untamed lions. And there are journeying caravans with hundreds of lordly camels — no sleek, meek -spirited creatures, but rough and unkempt as their masters, with thick masses of curling mane. Those from Afghanistan are doubtless laden with silk and nuts and dyes ; those journeying toward Kabul, with salt and tea and spices, and stuffs from Indian looms. The rocky sides of the narrowing Pass are almost wholly bare of vegetation, and, as mile after mile the sun pours down an ever more merciless heat, they glow like the sides of an oven. But at length the watershed is passed, and a refreshing line of verdure marks the course of the Khaiber stream, as it flows away north-westward to pour itself into the Kabul. And now the fort of Ali Masjid is visible, towering aloft on its isolated height, beyond which, alas ! the Pass is not safe for Europeans. Presently the travellers pass some of the dwellings of the mountain-folk, many of them mere holes in the moun¬ tain-sides like the lairs of wild beasts; and then, arriv¬ ing at the foot of the rock whereon Ali Masjid stands, they leave their tumtums , and, in the cheerful warmth of the noonday sun, climb up some 400 feet to the top, guided by a wild man clad in white and carrying a very long gun. Starting merrily, they arrive subdued, and, with eyes too nearly blinded to look at anything, creep feebly into the fort. Presently they find themselves in a shady verandah, whence they look abroad at their leisure on a panorama more absolutely rude and savage in its grandeur than any they have ever seen. Around and above them rise in endless variety of form tall crags and masses of rock, while at their feet, far, far below, winds on, north-westward still, the narrowest part of the Pass, a deep way shut in by the rugged cliffs which rise to right and left. Onward it winds, and onward march the caravans in long procession, moving slowly along the narrow passage, and away on the road to Kabul ; but our travellers may not follow. The shaggy camels may go onward and onward still; but they, on the very verge of that alluring country which is ever a little beyond, must sadly turn away and retrace their wasted steps. Oh, these turnings back! What strange disappointment they bring! what* a ridiculous bitterness of spirit, what perversity of vague discontent ! They make one to think that all travel is vanity, to suspect that those eager longings for the Beyond, which are the very essence of the travelling spirit, are after all the expression of an instinct too deep to be satisfied by mere fresh mountains and valleys, fresh streams and plains and cities.</p>
+<p>Wistfully the travellers gaze along the Pass, and away into the northern mountains. To think that they have come all this way for nothing ! — that they have journeyed over those thousands of miles to he turned away at last from the gate of that enchanted region on whose very borders they seem to stand. “ Oh, how impatient it makes one/' exclaims Sebaste, “ to reach that other pass toward which we are journeying, and to get through it and out into a wider world where barriers of time are not, and where perhaps (who knows ?) we may have the whole universe before us, and explore it all at our leisure ! ” “You talk wildly, my dear,” says Philippa, reprovingly, “and flippantly too, I think” “ Flippantly ! ” cries Sebaste. “ Do you think that death is a graver matter than life, Philippa ? Would you like me to copy those good people who pull a long face when they talk of their souls, — just as if all the rest of them were not exceedingly serious too? Oh, it is dreadful to be stopped like this! Why can't we be disguised as camels, and go to Kabul in a caravan ? ” In a dejected frame of mind, but laughing too at their own dejection, the travellers eat a picnic tiffin, and, having rested through the fiercest heat of the afternoon, descend at length to their waiting tumtums, and begin the return journey to Peshawar. But as the overpowering glare is softened, and the air grows cooler and yet more cool, their drooping spirits revive ; and when the sun is low and all things shine trans¬ figured in the glow of the evening light, they are lost in wondering admiration of the wild beauty of form, the gor¬ geous richness of colour, which on every side surround them. Though the rocky crags are bare and dry, yet are they so brightly bathed in vivid and changing hues that they seem to breathe and live, until it is hard to believe it possible for any reverent mind to look upon material Nature as a life¬ less, mechanical thing. It is a scene such as makes the soul spring up in sudden exultation, exclaiming, The world is Thought ; and thought is Life ; and life is Light, and Love !</p>
+<p><em>Scan pages 343–354 of the <a href="https://archive.org/details/AmongTheGods">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xviii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. CHAPTER XVIII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. CHAPTER XVIII
+</div>
+</div>
+</a>
+<a href="chapter-xx.html" class="md-footer__link md-footer__link--next" aria-label="Next: 20. CHAPTER XX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+20. CHAPTER XX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

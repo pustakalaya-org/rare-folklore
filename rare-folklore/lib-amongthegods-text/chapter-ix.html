@@ -1,0 +1,546 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-amongthegods-text/chapter-ix.html">
+<link rel="prev" href="chapter-viii.html">
+<link rel="next" href="chapter-x.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. CHAPTER IX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-chapter-ix" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Among the gods (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMONG THE GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-ix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-ix" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER IX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-ix" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER IX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-chapter-ix">Chapter 9: CHAPTER IX<a class="headerlink" href="#chapter-9-chapter-ix" title="Permanent link">&para;</a></h1>
+<h2 id="91-chapter-ix">9.1 CHAPTER IX<a class="headerlink" href="#91-chapter-ix" title="Permanent link">&para;</a></h2>
+<p>CHAPTER IX. The good ship Cathay, which is to take our travellers to Calcutta, after keeping them waiting for five days, appears at length on the 11th of January. Prom the end of the pier our friends watch the passage of their luggage through the tumbling surf. The surf-boats wherein it is conveyed are picturesque native vessels sewn together with coco-nut fibre and painted red. A more solidly constructed boat would not last long among the Madras breakers. The travellers themselves are taken off from the pier, and presently rejoice to stand again on a genuine fragment of England, to see white faces around them, and hear the sound of their native tongue. The most interesting people on board are a mission party of five sent out (with the help of S.P.G.) by the Dublin University. They are on their way to Chota Nagpur, where they will be a welcome and much-needed addition to the Bishop’s staff of workers. The five Clergy are all graduates of Dublin University, and one of them is a physician and surgeon as well There is also a lady who has had long experience as a missionary-nurse, and who looks after the younger Missionaries’ health with a motherly care delightful to behold. Unfortunately the passage out has been terribly stormy ne boat has been lost and two damaged — and all this is the ault of the Missionaries, it being a law of nature well known o seamen that “ one Parson on board means bad weather, two ring a gale, and three a hurricane.” However, there is no Lenying that they are a great acquisition to the society of the Cathay. Their daily Services in the saloon give a homelike atmosphere even to the Bay of Bengal, and their delicious Irish humour is the brightest thing on board. Long will be ■em ember ed an encounter between one of them and a certain acetious personage who considers that his rank entitles him iO the exercise of a certain amount of insolence. “ Do you mow you are speaking to a Baronet ?” he demands of one of he Missionary Clergymen. “ I don't know about your being l Baronet,” answers a quiet voice with a soft Irish accent ex¬ cessive of the utmost politeness and a deep, bubbling spring )f suppressed fun, “ but I know that ye haven’t the manners &gt;f a gentleman.” The poor Baronet will take long to forget hat gentle set-down, and will ever after uphold with vehenence all vulgar saws about the incapacity of Missionaries. To come into contact with the energy and life of real vorkers, though humiliating to mere holiday-makers, is very refreshing too ; and it is invigorating to hear something )f the thorough and efficient work carried on with such levotion and blessed with such wonderful success in the far¬ away diocese whither the Missionaries are bound. Pifty pears ago the people of Chota Nagpur— an aboriginal, non- A.ryan race known as Kols — were sunk in the grossest vice and ignorance, slaves to drunkenness and terrifying super¬ stitions, as miserable a people as one could easily imagine. In 1845 four Lutheran Missionaries were sent out to India by Pastor Gossner of Berlin, and began to work in Chota Nagpur. For five years they laboured, enduring much hard¬ ship and suffering, and not a single convert did they make. But in 1850 four Kols came to the Mission-house at Eanchi and said that they had seen some of the Scriptures distributed by the Missionaries, that they had read in them of Christ, and that they wished to see Him. These four became the first converts to Christianity, and their baptism was followed by many more, until the native Christians were counted by thousands. In 1869 the Missionaries and 7000 of their converts presented a petition to the Bishop of Calcutta, asking to be admitted into the Anglican Church. Bishop Milman granted their request, and in April of that year he visited the district to hold a Confirmation, and to bestow Catholic Ordination on the Missionaries.1 The Mission was affiliated by the Society for the Propagation of the Gospel, and has greatly prospered ever since. According to the ordinary method of that very wise Society, the work was placed on a sound educational basis, mission schools were efficiently organised, and arrangements made for the training of native Clergy and Catechists. The Bev. J. C. Whitley, transferred from Dehli in 1869, threw into the work all his great powers with the most entire devotion, labouring with the German Missionaries on terms of the deepest respect and affection; and on March 23, 1890, after twenty-one years1 strenuous and successful work, he was consecrated as Bishop of the new Diocese of Chota Nagpur. Terribly short-handed as the workers have been, and hin¬ dered too by want of funds, their work has grown and pros-<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">1</a></sup> pered, so that there are now among the Kols 12,519 baptised members of the Anglican Church, about half of whom are Communicants. There are 20 Clergy, 60 Readers, and a large number of Catechists. These are no mere surface results. Rapid as the growth has been, the work is all most thorough and searching. The people are required to give liberally in support of their churches and schools. Church discipline is strictly enforced, and the native candidates for the Ministry, after many years of careful training, have to pass a severe examination before being admitted to Holy Orders. For those who can remember the wretchedness of the old days, it is strange to visit the Chota Nagpur of the present, where in more than 500 native villages Christians assemble daily, at sunrise and sunset, for Service in their own tongue; where education is growing and ignorance retreating, and where is good hope that, if Christians at home will give the prayers and the help that are so urgently needed, the whole nation will at length be added to the Church. To study such histories suits well with the quiet leisure of a tropical day at sea ; but when the glowing sunshine is gone, and there reigns over all things the magic enchantment of an Indian night, then all that has practical reality must needs be ignored and forgotten. Then doth the aged Metaphysician discourse of Absolute Existence and Universal Truth, and the world of troublesome particulars is as though it had never been. Then doth the full moon ride aloft on her three¬ wheeled car, and the ten horses thereof “that are sprung from the bosom of the waters 991 are all “of the whiteness of the jasmine.” Then the glassy expanse of the sea shines with so strange and mysterious a glory that one must perforce believe that saying of Parasara the Sage, who set forth of old<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">2</a></sup> how “ day or night retires into the waters according as they are invaded by darkness or light ; it is from this cause that the waters look dark by day, because night is within them; and they look white by night, because at the setting of the sun the light of day takes refuge in their bosom.” The voyage from Madras is very smooth sailing, and in all respects delightful. Not the least amiable of the passengers are the cockroaches, of whom, as always in hot climates, there is a considerable company, and who have a particularly endearing way of crawling over one’s pillow at night. No wonder they wish to be sociable, seeing that they too were originally human beings. Unfortunately in that former ex¬ istence they were ill-advised enough to filch oil from their neighbours, thereby bringing upon themselves that dreadful condemnation which Markandeya, the Immortal Sage, pro¬ nounced in ancient days, “He that stealeth oil is born a cockroach.”</p>
+<p>It is quite disappointing to arrive (on the evening of J anuary 14) at the mouth of the Hugli, and to realise that but ninety miles of the pleasant journey remain. The passage of the Hugli, with its shallow waters and shifting sand-banks, is not one to be attempted at night, and the Cathay lies at anchor until six o’clock the next morning. Slowly, as she proceeds, the low banks converge, and there come into view the dense jungle-forests of the swampy Sunderbans where tigers and fevers range at large. This is the busiest and most important of all the Ganges’ mouths; but so desolate is the scene at first that our travellers can think of nothing more cheerful to rehearse than the Five^ meritorious Kinds of Suicide, whereof one, saith Hindu legend, is to cut one’s throat at Allahabad (where the Jamna and the Ganges meet), and another is to betake oneself “ to the extremity of Bengal, where the Ganges discharges itself into the sea through -a thousand mouths,” 1 and there, wading into the water, to enumerate one’s sins and devoutly to say one’s prayers till the alligators come and eat one.</p>
+<p>But as the day wears on and Calcutta draws nearer, many ships go by, and the flag of each vessel is flying half-mast high. The newly arrived Cathay knows nothing of any occasion for mourning, but presently the news is signalled to her by a passing steamer, " The Duke of Clarence is dead.”</p>
+<p>It is evening before the travellers can land ; and they drive away from the quay through the horrible, smoky night-fog for which Calcutta is famous. Nor can even daylight im¬ pressions indue the city with great attractiveness. Calcutta is terribly modern — for the greater part of the seventeenth century Kalighat and the neighbouring villages were still mere collections of native mud-huts; the public mourning has cast a gloom over the city, and the travellers, were it not for a certain Major-general— that kindest of kind friends — would gain but a colourless impression thereof. Thanks to him, they are admitted, soon after their arrival, to a large meeting of Natives assembled in the Town-hall to vote addresses of condolence to the Empress and the Prince of Wales. More than 5000 are present, and our friends, from their seats on the platform, have an excellent view of that sea of native faces, and an excellent opportunity for study¬ ing the physiognomy of Bengal. If judged only from their aspect here in Calcutta, the Bengali folk would not, in the matter of good looks, compare favourably with the Tamils. The complexion is lighter, the features are less regular, there is much more vivacity of manner, and far less dignity of<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">3</a></sup> bearing. The whole assembly is composed of men, for native ladies have, of course, nothing to do with public matters. The Lieutenant-Governor of Bengal presides, and the other speakers are certain dignified Maharajas, who, resplendent with jewelled turbans, address the meeting in very credit¬ able English. The speeches are full of loyal feeling, and the memorials to be sent to England — “the humble and loyal Addresses of the inhabitants of Calcutta in meeting as¬ sembled” — set forth in the language of sincere sympathy how the grief of the Boyal Eamily “ is shared by millions of hearts throughout the Empire ” ; but the proceedings of the meeting look, to English eyes, somewhat formal and cold. All is done in accordance with a previously settled pro¬ gramme, the 5000 listeners take no part whatever, and but very few can hear what is said, since all the dusky Princes speak only to those on the platform.</p>
+<p>During the whole of our travellers’ stay in Calcutta the daily papers from England are full of joyful prognosti¬ cations and of the preparations for wedding festivities. To read them with the knowledge in one’s mind that the cable has brought, is a taste of what life would be like if prevision of the future were often possible.</p>
+<p>On January 20 the travellers attend, in S. Paul’s Cathe¬ dral, a memorial Service held nearly simultaneously with the Prince’s funeral Service in England. The crowd is great, and the thousands of worshippers are clad in mourning, the officers appearing in full-dress uniform. The organ is sup¬ ported by a military band, and the playing of the Dead March is most solemn and impressive. The choral Service, like all the worship of the Calcutta Cathedral, is very beautiful and devout.</p>
+<p>Indeed, so striking is the spiritual aspect of the Cathedral that the material building is not so distressingly prominent as it otherwise might be. Still, considered in itself apart from its sanctity, the building is so hideous as to be actually terrifying. They would never dream of building such a thing now; but the fact is that, as Dr Fergusson points out, there used to be no architects in India, and the church¬ building was carried on by military engineers. The Calcutta Cathedral is builded in what that same authority defines as “ the Strawberry Hill form of Gothic art/5 I would describe it if I could, but the subject is too painful ; one can but turn away with a shudder. Turning away from the Cathedral, one strays naturally into the Maidan, a wide, grassy plain bordered on the East by the European houses of Chowringhee, and on the "West by Fort William and other things of that kind. This is the great breathing-space of Calcutta. Herein, during our trav¬ ellers’ stay, the Commander-in-Chief holds a grand review of volunteers, and an impressive spectacle it is. The horses are beautiful and spirited, the Maidan is a capital gallopingspace, and the horsemanship is worth looking at. The most delightful day of sight-seeing enjoyed by our friends at Calcutta is that whereon that most thoughtful of major-generals places at their disposal, for an expedition up the Hugli, a delectable little steam-launch which rejoices in the name of Firefly. Being unable to accompany them, he sends as their guide one of his zamindars, an imposing personage who is undoubtedly the most handsome Native in Calcutta. His dignified countenance — of comparatively light complexion — is adorned with a luxuriant beard and moustache of fine silky black, and with a wonderful pair of shining dark eyes. His costume is an oriental uniform of white and scarlet and gold, such as dazzles the eyes of beholders. Even from a merely aesthetic point of view, such a personification of brilliant colour is a considerable addition to the pleasure of the day’s impressions. With most exhilarating speed the Eirefly darts forth into the broad stream, parting the sunny waters with the sharp edge of her prow, whence two rushing curves of spray, with mirthful roaring and dashing, fleet ever sternward, and vanish in her foam-flecked wake. But the bright and animated scenes of that morning on the river what words can describe ? What shall we say of the stately river-side buildings, of the wonderful architect ture of the temples, of the green luxuriance of the trees? How can we set forth the sights at the burning ghats, where the murky clouds of smoke from the funeral pyres float far through the clear air, and where the dead man’s friends, clad in sordid robes, are bathing in the Eiver below to wash away the pollution of having touched the corpse ? Above all, what pen could move lightly or swiftly enough to set forth the multitudinous energy, the thronging life, of the varied and crowded shipping? Why will not my words sparkle and flash with the dancing waters, or go puffing and fuming along with the busy steamers, or come lumbering down with the clumsy grotesqueness of those quaint and formless native boats piled high with the pro¬ duce of Upper Bengal ? Why cannot they catch the merry turmoil of the spray, or rush by with the sound of the wind, as the Eirefly darts on her way ? What is the use of words if they won’t reflect one’s mind ? Some folk make them do it ; but those are they whose spirits are blessed with such intense and exuberant life as will burst through any barrier, and so can subdue unto itself even the thorny obstructions of language, the hardness of stubborn words. When will the day come, I wonder, when language shall he superseded by (or leastwise develop into) some higher mode of expression that shall use, not the lifeless symbols of convention, but forms which shall be vitally one with that which they perfectly symbolise? Yet even now, may be, we have the germ of such future expression ; and methinks that germ is rhythm. “My dear,” says the Father, “you have had twenty miles of wool-gathering ; but here we are at Barrackpur, and you would not like to miss the Viceroy’s country-house ” Leaving the Firefly at his Excellency’s private landing-place, the travellers wander away through the park, and marvel at the beauty thereof. Landscape-gardening in India is a wonderfully easy matter, and the sight of an English park full of tropical trees and flowers is one to be long remembered. The direct path from the River to the house has been converted into a delightfully shady alley by means of bamboos planted close together on each side and bent over during their growth so as to interlace with one another and to form an arched covering of dense, luxuriant verdure, — a grateful protection from the fiercely glowing sunshine. The house — built by Lord Minto and enlarged by the Marquis of Hastings — is adorned with flowering creepers, bright masses of purple and orange blossoms dazzling as the sun¬ shine itself. Before leaving the grounds our friends visit Lady Can¬ ning’s tomb — a white-marble sarcophagus placed under a spreading tamarind ; and they also see the sombre memorialhall — a melancholy thing, with not a single Christian symbol about it— builded by Lord Minto in 1813 as a tribute “ to the Memory of the Brave who gloriously fell in the Service of their Country during the conquest of the Islands' of Mauritius and Java, in the years 1810, 1811.” Ten miles more of rapid steaming up the Eiver bring the Firefly and her passengers to Chandarnagar. Settled by the French in 1673, twice captured by the English and twice given back, the little town at the present day is a delightful picture of wholesome whitewash and prim French neatness. The most conspicuous feature is the large church built by some Missionaries from Italy in 1726. But there are many English residents here, and an Anglican church as well as the Boman one. The travellers land for tiffin, and then, when the hottest hours are over, again embark on the Firefly, and float gaily down to Calcutta. They have not yet half done their duty by the city’s “ objects of interest.” There is the Fort to see, and that terrible place where the Black Hole once was; and there are the state apartments of Government House to explore, and the Mint, where one watches the transformation of bullion into shining pice and rupees. Specially interesting is the Indian Museum in the Chowringhee Boad, One thousand one hundred and seventy native visitors enter it every day on the average, — and well they may. Herein our travellers contemplate weird sculpture from ancient temples, and some fragments of the original bodhi-tree at Buddha Gaya, said to be that under which Gautama sat on the night wherein he attained to Buddha- *hood. Most interesting of all is the famous Bail from Bharhut, a grand specimen of early Buddhist sculpture, dating from about 200 b.c. In another part of the museum are antiquities of earlier date in the shape of a megathe¬ rium or two and other notable fossils. Here the travellers learn what the megalosehelornis was like, the megalonyx and the glyptodon, the amphicyon and the machairodus, and the gigantic Siwalik cat. Returning to the India of the present day, the travellers bethink them of their great desire to see something of the bome-life of the native gentlefolk of Calcutta. Accordingly bhe sisters appeal to a kind friend who is working, in con¬ nection with the Zenana Society, among the Muhammadan ladies, and in her company pay a . round of calls. The last nouse they enter is by far the most magnifical, — a large and 30Stly mansion of such dreary and sordid grandeur as is lepressing only to think of. They are received by the eldest son of the house, an intelligent youth of about seven¬ teen, who is on the eve of departure for England, where he s to finish his education. His three little brothers, who wear sparkling caps of Indian embroidery, entertain the visitors while he goes to tell his mother of their arrival. To %each the zenana the travellers have to ascend a staircase ind thread their way through some very dusty passages; )ut they finally emerge into the presence of the lady of ;he house, a handsome woman much adorned with jewels. STear her sits her sister, whose robes of fine white muslin, ind the fact that she wears no ornaments, show her to be i widow. There are other lady relatives who have come &gt;o bid the son farewell, and the room presents a richly coloured picture of dusky faces and beautiful native dresses. The visitors are courteously welcomed, are presented with [ndian scent, and are further entertained with the some¬ what childish and personal conversation wherein Muhamnadan ladies delight. The missionary lady acts as inter¬ preter, and, thanks to her, the visit is a pleasant and inter¬ esting experience. The travellers, who have come to India with a pardonable lesire to learn something of the Indians, are not a little Lstonished and amused at the vulgar contempt for all things native which they meet with now and then in the European society of Calcutta. “ You have no idea,” says some one in the garh of a gentleman to one of our friends at a dinner¬ party — “you have no idea of the scorn and derision with which we look on the natives. To treat them like human beings is out of the question, — they are far too detestable for anything of that kind ! ” It is a change from this kind of talk to visit the Oxford Mission - house, whither our travellers repair one Sunday evening to hear an English lecture given in the hall thereof for the benefit of educated Hindus. Here is no suspicion of contempt on the one hand, or of anything like sentimental weakness on the other ; but the gentle directness, the stern simplicity of those who speak the truth in love. The Mis¬ sionaries are all honours men from Oxford, and their chief work is among the most highly educated of the Natives. Of these, when our travellers arrive, a large audience of men has already assembled, and throughout the lecture they listen with the greatest attention. This is one of a course of Sunday evening lectures, and its subject is “ Life as a School.” Nothing could be more scholarly than the quiet, lucid development of the argument; and the merest outsider can appreciate the wisdom whereby the method of exposition is adapted with wonderful tact to the subtle, metaphysical mind of the educated Bengali. Beginning with the burning question of political freedom, and arguing that it is useless until moral freedom has been first obtained, the Lecturer likens the training of life to that of a school. The first lesson to be learned therein is the recognition of individual responsibility to God, and the teacher is Con¬ science. Then follows a masterly piece of psychological analysis, wherein is vindicated the authority of Conscience s a primary and ultimate faculty which makes uncondiional claim to rule all other powers of the soul. Strenu¬ ously is combated the doctrine of fatalism as making moral reedom impossible, and the tendency of the caste system o destroy the sense of personal responsibility is gently nd fearlessly touched upon. Much more there is of well-easoned Christian philosophy, and the lecture ends on his wise: — “ Do not think that we Christian missionaries have come o make you Christians. No ; but we come to arouse your onsciences that they may bring you to Christ. If any num¬ ber of you were to become Christians from interested motives, hat would be no happiness to us or to our Master. That 'ou may be true Christians some day I pray and long ; but hove all I long now that you may be true men, true to he light that is in you, the light of Conscience, the Light hat lighteth every man that cometh into the world.” The lecture is followed by a short Service, the few Native Christians present coming forward to join in it, and many of he others staying in their places to listen. Then the travllers are invited to see the rest of the Mission-house, and hey forthwith seize the opportunity to ask all the troubleome questions they can think of. The Mission, it seems, vas founded in 1880, its chief object being to work among he educated Natives. Its Superior is the Eev. H. Whitelead, M.A. (of S.P.G.), who, like this evening's lecturer, is a ate scholar of Trinity College, Oxford. Five other Priests all Oxford M.A.'s) are working under him, and there are hree “ lay brothers ” as well. Every day after 3 p.m. some )f the Missionaries are at home to receive inquirers; and nany are the educated Hindus who present themselves, some of them real seekers after truth, others coming, in the first instance, rather with the purpose of showing off their fine English and their subtle powers of argument, and only gradually to be won from the display of captious dialectic to the exercise of earnest inquiry. Besides this, there is plenty of educational work ; for not only is there in connection with the Mission a boarding-school for Native Christian boys, but the Superior has now undertaken, at the request of SJP.G., the direction of Bishop’s College, which, affiliated to the Calcutta University, and giv¬ ing a sound general collegiate education, has for its special object that indispensable part of all sound Missionary effort, the training of Native Clergy, Catechists, Schoolmasters, and Readers. This institution, with the schools attached to it, contains 147 Native Christians, and the work it is doing is most useful and important. It has twenty-one scholarships for maintaining theological students who are preparing for work in the Mission-field.</p>
+<p>Moreover the Oxford Missionaries are carrying on much hopeful work among the dwellers in the melancholy Sunderbans, those unwholesome marshes about the mouth of the Hugli, where for half the year all the country is flooded, so that one goes from village to village in a rudimentary boat that is the hollowed trunk of a tree, while the tropical sun pours down his merciless and stifling heat. Missionaries have to go everywhere, but theirs are the only white faces that haunt those dismal regions ; yet the Christians in the “Tollygunge and Sunderbans” district are 3455, and the number of catechumens is 1484. Twenty -five mission schools have been established, and their scholars already number more than 700.<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">4</a></sup> The educational part of it is specially vigorous, and the schools are too many to mention. During their stay in Calcutta the travellers endeavour to gain some general idea of Anglican Church - work in Bengal, studying especially the doings of the Society for the Propagation of the Gospel. Whereupon they become aware that in Bengal (including Chota Nagpur) the Society is now1 at work in 632 native villages, and has established 85 mission schools wherein are being educated 2468 pupils. The two Bishops have working under them, in connection with the Society, 32 Clergy (of whom 20 are Natives) and 198 lay agents. The Society has now in connection with its Missions in this part of India 17,457 Christians, of whom 8243 are Communicants. But our friends have not long time to spend on such cheerful objects of study; soon they are plunging back again into the murky atmosphere of heathenism, and devot¬ ing a morning to a visit to one of the burning ghats by the River, where the Hindus burn their dead, — a place of fear and mourning, where, as saith the ancient scripture, “ the colour of the smoke - trails from the funeral piles spreadeth gloom over the regions of the sky, and where the night-roaming demons' are joyful through the delight of tasting carrion.”2 Truly a forcible similitude is that of the precept of old which saith, “A man destitute of truth should be avoided even as a burning ground!” To this particular burning ground are brought, on an average, twenty - four bodies a - day. When the visitors arrive no funerals are in progress, but the wood-fires are burning in readiness. Presently a man appears carrying the bodies of two little children wrapped up in a bundle. 142 It seems that in the case of such young children no kind of funeral ceremony is used. The man who brings the bodies is only a servant, and he proceeds to throw them on to one of the fires as though they were a couple of logs. The travellers5 thoughts wander away to the poor mother, not allowed to come to the burning ghat, but sitting at home with the consolation of believing her little ones to be safe in the clutches of Yama, the Lord of Death, who sitteth enthroned “surrounded by hundreds of deformed, horrible, and crooked diseases, his mouth gaping with projecting teeth, his countenance dreadful with frowns.55 But this shall not be our last impression of Calcutta! Let us rather accompany our friends the travellers to the beautiful gardens which stretch along the right bank of the Pdver a little below the city. To call them (as they do) the Botanical Gardens is absurdly incongruous. It is painful and ridiculous to be obliged to refer to such an enchanted region of verdant delights by so hopelessly prosaic .an appellation. These gardens are like that lovely place that Tareke found of old, “a pleasant and beautiful spot in the wood Madhu, adorned with verdure and blossoms.55 1 They are like that sacred grove which Bama once beheld, “ fascinating beyond compare,55 wherein he “listened to the copious, pleasure-inspiring, love-soft, beautiful, ear-delighting, melodious songs poured forth from the mouth of the birds, and saw the trees there loaded with the weight of the fruit, and bright with the blossoms of every season — mango-trees and hog-plums and pomegranates ; jujubes and almond-trees; citrons, jak-trees, and plantains; Palmira palms and cocoanuts, and delightsome bignonia-trees in blossom ; with lakes,<sup id="fnref:p169-1"><a class="footnote-ref" href="#fn:p169-1">5</a></sup><sup id="fnref:p169-2"><a class="footnote-ref" href="#fn:p169-2">6</a></sup></p>
+<p>143 Wandering at random, the travellers find themselves entering at length the deep forest-shade of that far-famed banyan-tree, the largest they have ever seen, or ever will see. Its vast corona covers an acre of ground, the central trunk has a girth of 51 feet, and nearly 200 lesser stems support the mighty branches with their continuous roof of luxuriant foliage. The tree is only one hundred years old; but it seems by a metaphoric yet vital symbolism to reflect some age-long growth. As one wanders on into the green depths of shadow, there comes over the mind a sense of some living fund of energy, ever spreading farther from its birthplace, yet finding everywhere a new birthplace for itself, everywhere a home and rest ; ever drawing fresh supplies from ever more distant sources; with many roots in many places, yet never losing in the multitude of off¬ shoots the essential unity of its central life. One thinks of a Vine one has heard of, stretching out her branches eastward to the far-off Eiver, and westward to the bound¬ less sea - “Sebaste,” says Philippa suddenly, “who is it ‘whose eyes are in the ends of the earth’ ?” “ Ah, well, it does not so much matter about the outside’ eyes. It is the eyes of the mind, Philippa ! ” “And where, pray, were the eyes of your mind a moment<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">7</a></sup> is nothing left but a mindless gulf filled only with a col¬ lection of multitudinous impressions, but the spirit that takes all impressions into its own unity, and that has the patience to stay in each place long enough to pierce through the varying outer crust and get down to that substratum of vital truth which underlies all the multitude of superficial appearances ! ” “What a nice long sermon, Sebaste! You should have preached it to the American gentleman who sat next to me at dinner last night. He had arrived the day before; and was leaving by last night’s train. He had seen, he said, ‘ all that was necessary.’ I did not ask him what he thought of the Oxford Mission ; I knew that he had never even heard of it. It makes me quite restless only to think of him ! Father dear, we have been half an hour under the banyan-tree ! Don’t you think we have seen 1 all that is necessary 9 by this time ? ” Whereupon our friends move away to seek out a wonder¬ ful collection of orchids, — an assemblage of exquisite blooms many of which seem to subsist on nothing but air, — and well they may, for assuredly they are far too ethereally delicate for any more earthly food. Then the travellers wander back toward the entrance through vistas and groves of palm-trees; and as they go they talk with eager hope of Darjiling and the Himalaya.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0170.jpg" alt="Page 170 of the scan: a picture, a plate or a page with little text." loading="lazy" width="524" height="728">
+<figcaption><strong>Scan page 170.</strong> Page 170 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0171.jpg" alt="Page 171 of the scan: a picture, a plate or a page with little text." loading="lazy" width="515" height="814">
+<figcaption><strong>Scan page 171.</strong> Page 171 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 153–173 of the <a href="https://archive.org/details/AmongTheGods">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p155-1">
+<p>Of the three German Missionaries ordained by the Bishop, only one, the Rev. F. Batsch, had been among the original four. Two had died, and one had been obliged, by ill health to return home.&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>From the c Vishnu Pur ana, 5 translated by H, H. Wilson, M.A., F.R.S.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>See the conclusion of the ‘Ayeen Akbery’ . . . translated from the ■original Persian by Francis Gladwin.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>As for the rest of the Church- work in Calcutta, it is, in spite of all difficulties and anxieties, living and prospering.&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-1">
+<p>beautiful and placid, crowded on all sides with the lotus.55&#160;<a class="footnote-backref" href="#fnref:p169-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p169-2">
+<p>Sheeve Pouran. Halted.&#160;<a class="footnote-backref" href="#fnref:p169-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>They were far beyond the ends of the earth, at all events. ago?” They were in the world of symbolic truth, Philippa.” “Indeed! And what symbolic truth does the banyan-tree elucidate ? ” “For one thing, methinks it sets forth the true spirit of travel ; not that dissipated cosmopolitanism which seems to leave part of the mind in every place it visits until there&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-viii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. CHAPTER VIII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. CHAPTER VIII
+</div>
+</div>
+</a>
+<a href="chapter-x.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. CHAPTER X">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. CHAPTER X
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

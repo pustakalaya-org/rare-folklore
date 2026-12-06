@@ -1,0 +1,589 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-amongthegods-text/chapter-iii.html">
+<link rel="prev" href="chapter-ii.html">
+<link rel="next" href="chapter-iv.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. CHAPTER III - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-chapter-iii" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Among the gods (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMONG THE GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-iii.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-chapter-iii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CHAPTER III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-chapter-iii" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 CHAPTER III
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-chapter-iii">Chapter 3: CHAPTER III<a class="headerlink" href="#chapter-3-chapter-iii" title="Permanent link">&para;</a></h1>
+<h2 id="31-chapter-iii">3.1 CHAPTER III<a class="headerlink" href="#31-chapter-iii" title="Permanent link">&para;</a></h2>
+<p>CHAPTER III It is about eleven o’clock in the morning of Christmas Even when, after some twenty-two hours’ enjoyment of that rhythmic and vibratory motion which is the outcome and expression of the universal principle of polarity, our friends the travellers set foot on the much -desiderated, long - in - vain - looked - for, sometime - almost - despaired - of, now-at-length-with-rejoicing-attained-unto shore of India, whereon having landed, they find themselves too late for the morning train to Tinnevelli, and Nazareth for the present out of the question. Wherefore they reluctantly determine to spend Christmas Day in Tuticorin. Truly it is not a lovely place, nor in any respect famous except with regard to its pearl-fishery. Tear by year are dragged from their peaceful homes, and in this place ruthlessly slaughtered, thousands upon thousands of unoffending oysters, of whom the greater number are altogether in¬ nocent of pearls, but must nevertheless fall victims to the grasping, undiscriminating greed of man by reason of those hypothetic pearls which they might contain, but don’t. Yet though Tuticorin, qud Tuticorin, cannot honestly be called attractive, our travellers have only to take a wider view of their position in order to find themselves in one of the most interesting places of the East — to wit, in Southern India. To Christian folk the history of its extensive and prosperous Missions would alone indue it with interest enough. From very ancient times there has been in this part of the world a Christian Church known by the title “Chris¬ tians of S. Thomas/’ and claiming to have been founded by S. Thomas the Apostle during his visit to India. Many quaint Church legends there are concerning that same visit, all of which may be found in those Gnostic Acta Thomae adopted by Catholic Christians in the fourth century. But forasmuch as the original is not unto every one accessible, we may be allowed, perhaps, to translate one of them here. Some there are to whom this, like all other such legends, may appear absurd, and therefore irreverent; but that is from want of education: — The Apostles,1 being assembled at Jerusalem, did cast lots for the regions of the earth, that each might go to that nation whither the Lord should send him ; and India fell by lot to Thomas, who is also Didymus. But he would not go thither, saying, “I cannot go by reason of the weakness of the flesh ; and how can I, being an Hebrew, journey to the country of the Indians and there preach the truth ? ” And the Saviour appeared unto him by night and said unto him, “ Fear not, Thomas, but go thou to India.” But he was disobedient and said, " Send me elsewhither, for to the Indians I go not.” And there chanced to be a merchant in Jerusalem whose name was Abbanes, and he was come from India, from King Gondophares, having received commandment of him to buy for him a carpenter. And the Lord met him<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">1</a></sup> as lie walked at noon in the market-place, and said unto him, “ Desirest thou to buy a carpenter ? ” And he said, “ Tea.” And the Lord said unto him, “ I have a bond-servant that is a carpenter, and I desire to sell him.” And when He had so said, He showed to him Thomas afar off. And He agreed with him for a certain sum of silver. Then He took Thomas and brought him to Abbanes the merchant. And Abbanes looked upon him, and said unto him, “ Is this thy master ? ” And the Apostle answered and said, “ Tea, He is my Lord.” And he said, “ I have bought thee at His hand.” And the Apostle kept silence.</p>
+<p>And on the next day, early in the morning, he prayed, and said, “ I go whither Thou wilt, 0 Lord.” And he went to Abbanes the merchant, and took nothing with him but only the money of his price ; for the Lord had given it unto him. And they journeyed to India.</p>
+<p>And when the Apostle came unto the cities of India with Abbanes the merchant, Abbanes went to salute Gondophares the King, and asked his pleasure concerning the carpenter that he had brought with him ; and the King was glad, and commanded that the carpenter should be brought in.' So, when he was come in, the King said unto him, “ What craft understandest thou?” The Apostle said unto him, “The carpenter’s and the builder’s craft.” And the King said, “Wilt thou build me a palace?” And he answered, “Tea, I will accomplish the building thereof, for to this end am I come.” How the King was departing on a journey. And he gave the Apostle much wealth, and departed. And from time to time he sent him money and provisions and whatsoever was requisite for himself and his workmen. But Thomas took these things and distributed them, giving alms to the poor and the distressed ; and he brought comfort unto them. And the King wrote and sent unto him, saying, “ Tell me what thou hast done, or what things I shall send thee, or of what thou hast need” The Apostle sendeth unto him, saying, “The palace is builded, but there remaineth yet the roof thereof”* And the King, when he heard that, sent unto him again gold and silver ; and this also did Thomas distribute in like manner. But when the King was returned to the city and found not the palace that should have been builded, he covered his face with his hands, and did shake his head a great while. And being very angry, he ordered both the merchant and Thomas to be bound and cast into prison. And he sought by what death he should destroy them. But when he had determined to flay them and to burn them with fire, in that same night the King's brother died. And the Angels took him and brought him up to Heaven, and showed him the places and the dwellings there, and asked him saying, “ In which place wilt thou dwell ? ” And seeing a great and splendid palace, he said to the Angels, “I pray you, my lords, suffer me to dwell herein.” But they said unto him, “ Thou canst not dwell in this house, for this is thy brother’s palace that was builcfed by Thomas the Christian.” And he said, “I pray you, my lords, suffer me to go to my brother, that I may buy this palace of him.” Then the Angels let his soul go ; and as men were putting upon him the garment of burial, his soul came into him. And he said to the King, “ I beseech thee to sell me that palace which thou hast in Heaven, that was builded for thee by the Christian that is now in the prison.”</p>
+<p>And immediately the King sent and brought out of the prison both the merchant and the Apostle. And he said unto Thomas, "I beseech thee that thou wouldest make supplica¬ tion for me and pray unto Him whose servant thou art, that He may forgive me all that I have done unto thee.” Then did the Apostle preach the truth unto the King and unto his brother, and they were converted to the truth of the Gospel. And by reason of this legend S. Thomas is to this day rep¬ resented in paintings with a carpenter’s rule in his hand. Would there were space wherein to set forth the more authentic and not less interesting doings of that later Indian Missionary, S. Francis Xavier, the “ Apostle of the Indies,” who in 1542-44 preached the Gospel at Goa, and to the fisherfolk on the coast, and in Travancore and elsewhere. But space we have not, and those who wish to know of him had best look him up in encyclopaedias, and suchlike. Or if any have no great appetite for those dry bones, let them rather read, in Torsellino’s Life 1 (published not in these matter-offact days, but in 1596), of his sweet, merry boyhood, and of his studious youth, and of that strange compassion for heathen India which haunted him so long ; and of - Hay, it cannot be helped, we must translate a little ! “For often in sleep it seemed unto Xavier that he was carrying upon his shoulders an Indian who was so heavy that he would awake from sleep exhausted by that weight. And the event afterwards showed that this thing twas no freak of the mind in sleep, but rather a sign of what was to come.” For long afterwards Ignatius Loyola, his Superior, “ with a cheerful countenance as his manner was, said unto him,<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">2</a></sup> c Doubtless, Francis, God Himself hath intended for thee the province of India. . . . Go, follow thither His voice Who calleth thee/ “Whereat Xavier, blushing like a maiden, and with tears of joy, replied, CI am ready to do all things, for the sake of Christ/ ” And finally, would that we could relate the labours of that succession of modern Missionaries whose devotion has been crowned with such manifest and tangible results, and such far-reaching success, as the most unsympathetic mind can neither deny nor explain away. But historic disquisitions must be left to mightier pens and more ambitious pages. Our task is rather to describe with faithfulness the scenes and incidents actually beheld by our travelling friends of the present day. They take up their abode in Tuticorin at the delightfully primitive hotel, where the rain, finding its way through the interstices of the roof, obliges them to sleep under open um¬ brellas. The hotel is kept by some native Christians who are most anxious to please, and do all they can to make their stay a pleasant one. The travellers attend their first Christmas Service after sunset, on the day of their arrival, in the chapel of the S.P.G. Missionary College, which bears the well-loved name of Bishop Caldwell, who founded it.1 This College is doing an excellent work, and boasts 120 pupils, of whom 90 per cent are Christians. The .standard of education is high, and students are prepared for the B.A. degree of the Madras<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">3</a></sup> University. There are also several outlying schools in con¬ nection therewith, bringing the total number of pupils up to nearly 700, exclusive of the boarding-school for girls, founded by Mrs Caldwell, which also has a good attendance. The boys of Caldwell College have gone home for the Christmas holidays, but there remain the members of the Tamil choir, who have been so carefully trained by the Principal 1 of the College that very few English choirs could sing more beauti¬ fully. To see the procession of Choir and Clergy entering the decorated church, while every voice joins in the most familiar of our Christmas hymns, is a strange and beautiful sight. The ordinary white cassocks have been replaced by scarlet ones in honour of the Festival, and the glowing colour brightly contrasts with the snowy surplices, and with the bare, brown feet which make not a single sound as they slowly move along. Very impressive are the quiet reverence and earnestness of the grave Tamil faces, and the devout sweetness of the singing. The procession is closed by the College Principal and a barefoot Tamil Clergyman who assists in the English Services. At length the rainy night gives place to the warmth and light of a tropical Christmas morning. The choral Services of the English chapel begin at seven o’clock, and more beautiful or devout Christmas Services our friends have never attended. Later on they are hospitably entertained at tiffin by the College Principal, who is also the presiding Missionary of the Tuticorin group of mission stations. The travellers have come to India with a great desire to see (among other things) something of Indian Missions; but forasmuch as to gain a general idea of those same Missions would be the work of<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">4</a></sup> many winters instead of one, they will for the most part confine themselves to visiting a few mission stations of the Society for the Propagation of the Gospel. Working as it does “on Church lines always, on party lines never,” this venerable Society has a very special claim on all who desire unity for the Anglican Church both at home and abroad. The Society disclaims any spiritual authority over its Mis¬ sionaries, and any kind of interference with the rights of Bishops abroad would be utterly contrary to its principles. Every S.P.G. Missionary who is sent out places himself at once under the authority and direction of the Bishop in whose diocese he is to work, so that nothing like friction can ever be felt between the managers of the Society at home and the authorities of the Church abroad. This very simple and natural rule is of the utmost importance ; for the harm that may be done by party feeling and disloyalty to Bishops (and that in the very face of the heathen) is altogether incalculable. Our friends accordingly persecute their kind host with innumerable questions, and learn much of the efficient and prospering mission-work carried on by the S.P.G. in Tuticorin and in twenty of the surrounding villages, and very much, alas! about the want of men and of funds whereby the work is sadly crippled and impeded. The workers, including the native Clergy, are but very, very few; but what has been achieved by their means is very notable. All the pupils of the Mission schools receive careful Christian instruction, and the native Christians be¬ longing to this one Mission already number 1356. In the afternoon our friends attend the Evensong and Baptismal Service in the Tamil church, which, is gaily decorated in the native fashion with long, pendent garlands of flowers. This church is the place of worship for 1000 Tamil Christians, and the congregations have been very large to-day. The Tamils dearly love very early church-going, and their Services began at three o’clock this morning. At eight o’clock there was a congregation of 700, and a children’s Service was held at two. Now, at the last Service of the day, most of the dark-brown faces look, for all their happi¬ ness, somewhat tired out. Not so, however, that of their Priest, who receives our travellers with a kindly welcome which is most refreshing. The day comes to an end with English Evensong — not Even say, but a beautiful Service of choral praise long to be remembered. S. Stephen’s Day is spent by our travellers in a very unfestival-like manner — that is, in the long journey from Tuticorin to Tinnevelli and thence to Nazareth. As far as Tinnevelli they travel by railway, taking eager note of their first glimpses of South Indian landscapes. Beside the railroad grow silver-green aloes, with here and there a great candel¬ abra-like flower towering high into the air; and beyond them stretches forth a boundless plain of soft green — wide stretches of padi alternating with strange trees, Palmyra palms, and feathery " umbrella-trees,” ■ and many more of unfamiliar names. On arriving at Tinnevelli, they are met by a very charming greeting — a letter from the S.P.G. Missionary at Nazareth, inviting them all to stay with him as long as they can, over New Year’s Day if possible. The delight of receiving this kind welcome from one who is an entire stranger to them (except that his name1 is familiar to all who know anything of Indian missions), can only be appreciated by those who<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">5</a></sup> have wandered about, in a homeless manner, through strange and distant lands. It is specially comfortable now that the travellers are bidding farewell to all that savours of Euro¬ pean civilisation, and intend to take up their abode in a far-off native village. The twenty-two miles’ journey thither must be accom¬ plished in bullock-bandies — quaint and original conveyances wherein our travellers presently dispose themselves. It is now mid-day, and the bullocks — handsome and amiable creatures with humps and soft dew-laps and sweet brown eyes — being somewhat feeble-minded beasts, will take nine hours to achieve the aforesaid journey. At first the way is haunted by picturesque native figures — men with variously coloured turbans, and women clad in bright -hued saris, that most graceful of garments, which consists of one broad length of cotton stuff twisted about so as to envelop the whole figure. Eirst it passes round the head (with one end thrown back over the shoulder), then drapes itself in classical fashion, leaving one brown arm free, and finally, fastened round the waist, falls to the ankles in graceful folds. And the colour thereof is very commonly a deep crimson that is a feast to the eyes of beholders. But soon the path grows more lonely, and strikes out away into the open country. Bordering the red soil of the road grow great banyan-trees, each one in itself a little forest, with tasselled roots dangling in mid-air, or just reaching the ground, or deeply planted therein and supporting a straight, smooth, pillar-like stem whereon rests the parent branch. Hither and thither over the mighty trunks dart numberless palm-squirrels with light-brown fur striped with bands of black ; while in and out of the dark foliage above flutter the bright, emerald-green parrots, filling the world with cries which here in the open air are neither harsh nor piercing, but merely sprightly and cheerful. Beyond are broad expanses of padi, and streams, and great reservoirs of shallow water, and banana - plantations, and Palmyra palms innumerable. These last do not grow at Palmyra, and are quite unlike the date-palms of those regions. For these Palmyra palms (called by the learned Borasms flabelliformis) have fan-shaped leaves, and tapering stems which widen so suddenly at the base that they seem to be balanced thereon, and look like those rootless trees of our infancy which went into a box at night. But the most interesting features of the landscape are the Hindu temples and demon-shrines and pillared mantapams,1 and, now and then, a native village of mud -huts thatched with palm-leaves. Slowly the afternoon goes by, and the sun sets, and the night is dark but still the journey continues hour after hour, until it seems as if it would go on for ever and ever. But at length there breaks upon the still night-air the welcome sound of a Christian church-bell; and the next moment the travellers arrive at the Mission bungalow, and are received with the kindest and brightest of welcomes into an atmosphere of homelike rest and comfort such as words are too chilly to describe. The next day, being not only Sunday but also the Feast of S. John, is the dedication festival of the Nazareth church, and the occasion of much rejoicing. The principal Service is at 8.30; and the travellers, coming out of their rooms<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">6</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">7</a></sup> dark-brown faces beaming with, happiness — more than 500 1 of them. These are the pupils and teachers of the Mission schools and Orphanage.2 The children have assembled to make their morning salutation before falling into procession and moving churchward. Each little brown hand touches the bronze-hued forehead, and there is a simultaneous cry of “ Salaam ! Salaam ! ” Presently the procession is formed, and a beautiful pro¬ cession it is. In front moves the uplifted Cross gleaming brightly in the sun ; then follows the Choir, robed in white and scarlet, and chanting a Tamil hymn ; and then the Tamil Clergy, the one white face contrasting strangely with all the dark-brown countenances around it. Finally, in order due, march the 500 children clad in their graceful, bright-hued garments, most of which were woven in the Industrial School hereafter to be described. The procession moves all round the church, which is already half filled with the village-folk kneeling or sitting with quiet reverence on the stone floor, for all the Nazareth people are Christians. The church holds 1200, and, when the school-children have moved noiselessly to their places, it is quite full. All things are in festal array, and the church is profusely decorated with native garlands of sweet-scented flowers hanging down from above over the heads of the worshippers. So devout and reverent a congregation the travellers have seldom seen before. The Service is fully choral, and not one voice is silent. It is a little sad to “occupy the room of the unlearned,” but the universal Giving of Thanks is the same in all languages ; and it is easy to follow in the English Prayer-Book when one has once grasped<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">8</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">9</a></sup> the fact that the Tamil version is necessarily about twice the length of the English, from which it is translated. The sermon is given by a very eloquent Tamil Priest, and is listened to with a rapt attention which to behold would do some English congregations good. After Service the travellers return to the bungalow for chota hazri; and there follow some delightful hours of quiescence, during which they may revel at will among the books of the Missionary’s library. He is physician and surgeon to his people as well as their spiritual Father; and this explains the delightful jumble of scientific and devotional works to be found among his books. Lives of the Saints and Diseases of the Eye here associate on an equal footing and in amicable contiguity, and so do many other learned volumes not elsewhere found on terms of intimacy. When the heat of the day is over, the Missionary takes his guests through the village. Although the people are all Christians, they are very far removed from any European¬ ising influences, and there is nothing on the surface to distinguish Nazareth from a heathen village, except the orderly cleanliness of the palm-thatched cottages, the bright, intelligent faces of the people, the fearless happiness of the children, and the church-tower presiding over all instead of a Hindu temple or some sordid demon -shrine. It is delightful to watch the beaming smiles and glad salaams which greet the well -loved Missionary whithersoever he goes. The little brown boys and girls follow the visitors about, watching them with wondering eyes of intense and insati¬ able curiosity. Elizabeth, being very soft of heart where children are concerned, presently begins to distribute sweetmeats, to the general satisfaction. “ They are so very good,” she explains. “ There was one tiny black boy near me in church who was too little to keep his eyes shut in the prayers, and so his brother, who was just a little bigger, put his fingers over them and kept them fast shut, and his own too ! And just now I was going to give a sweet¬ meat to a child who had one already; but he shook his head, and showed me another who had none.” A large congregation assembles for Tamil Evensong, and afterwards there is a pretty scene at the Mission bungalow. The smallest of the orphan girls are admitted to be fed with bananas and generally petted. They are quite at home, and trip about over the matted floors, with their tiny bare brown feet, in a very frolicsome manner, their bright garments fluttering round them, and their lustrous black eyes overflowing with fun and happiness. The Tamils are a very handsome race, and the little girls are the prettiest of them all. The day comes to an end with English Even¬ song — the only English Service of the week. It is under¬ stated by many of the people, since all the children learn English in school.</p>
+<p>By seven o'clock next morning the church is again filled with reverently kneeling figures, and dark faces lit up with a quiet simplicity of earnestness that is very impres¬ sive. The travellers are eager to see the daily working of the Mission, and the Missionary devotes to his troublesome visitors so much time and pains that they do not know how to thank him.</p>
+<p>He takes them first to the Dispensary, which, founded by Dr Strachan (now Bishop of Eangoon), is a great feature of the Nazareth work, and wherein the Missionary generally spends three hours every morning prescribing for the in- * numerable patients who flock to Nazareth from far and near. He has studied at S. George’s Hospital in London, and does all the dispensary work himself with the help of one native assistant. During the present1 year he has treated the almost incredible number of 15,000 different cases. “There would be plenty of occupation here,” says he, “for a doctor who could give up his whole time to this one branch of our work. The number of heathen who are brought in this way under Christian influence is very great indeed. At Trichendore on the coast there is a god who passes his worst patients on to me to cure. The sick people go to consult his oracle, and if he is puzzled what to answer, he says, e Go to Nazareth ! ’ But my most serious cases are those which have been treated already by native doctors. When an arm has been broken, they tie it up so tightly that gangrene sets in, so that, when the patient comes to me, there is nothing to be done but instant am¬ putation. They give the most extraordinary medicines too. Quicksilver (in large quantities and unprepared) is a very favourite one, and so are peacock’s feathers ! ”</p>
+<p>The Missionary sits at a table to receive his patients, and presently there softly enters behind him one of the Tamil folk with a large palm-leaf wherewith he surreptitiously fans away the flies, very gently so that he may not know.</p>
+<p>The patients do not understand English, and the Missionary keeps up a running commentary upon them for the travellers’ benefit, who thus learn to distinguish the different castes, with many other interesting matters. One of the sick folk is a Brahman. His complexion is comparatively fair, and he wears over his left shoulder the sacred cord which shows</p>
+<p>1 1891. - that he belongs to one of the “ twice-born” castes, and where¬ with he was solemnly invested when he was about to com¬ mence the study of the Vedas. The different castes, it seems, were separately created by “ the truth-meditating Brahma,” the “ Lord of gods and creatures ” ; and the Brahman came forth from his mouth. His duty is threefold — liberality, study, and sacrifice. To kill a Brahman is the worst of all possible crimes, more dreadful even than the terrible sin of slaying a cow. The wise Queen Madalasa, when “with prattling words ” 1 she spoke to her infant son Alarka (“ as he lay on his back crying not unmelodiously ”), could find no better wish for him than this, “ Mayest thou meet thy death, my child, on behalf of cattle and Brahmans ! ”</p>
+<p>Another patient, of lower caste, wears on his swollen leg a silver anklet which he has vowed to offer to one of the gods if he gets well. He has grown worse instead of better, and at last has come to Nazareth, where he obtains some medicine and a little quiet advice as to not applying to idol-gods in future.</p>
+<p>A woman brings a tiny child suffering from a bad ear.</p>
+<p>“ Have you been careful,” asks the Missionary, “ to ram a<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">10</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">11</a></sup><sup id="fnref:p74-3"><a class="footnote-ref" href="#fn:p74-3">12</a></sup><sup id="fnref:p74-4"><a class="footnote-ref" href="#fn:p74-4">13</a></sup> the school-buildings is a large hewn stone. “ That,” says the Missionary, “was once a god. The boys think it fine fun to tread his godship under foot as they go in and out.” The teachers at Nazareth are, of course, all Tamils, and have almost all been educated at Nazareth. All of them — women as well as men — have passed the Matriculation Ex¬ amination of the Madras University, and some have taken their degree. Nazareth has taken the lead in the higher education of Indian women. Eor seven years it has prepared its pupils for Matriculation; and teachers educated and trained at Nazareth may be found all over India in Gov¬ ernment schools, carrying Christian influence whithersoever they go. One of the most interesting of the Nazareth institutions is the “Art and Industrial School,” wherein are most efficiently taught carpentry and blacksmith’s work, tailoring, Indian and Muhammadan embroidery, weaving and lace-making, and drawing. The eleven looms of the weaving department manufacture all the clothes worn by the 350 children of the Nazareth Orphanage and Industrial and Boarding Schools. Orders are also executed for many outsiders. Moreover, the “ tailoring ” department is very flourishing, and each member of the church choir makes his own surplice and cassock. * The pupils of the Industrial School are about 160, of whom about 50 are girls. Every one learns two trades at least. Carpentry is a great feature thereof, and the boys engaged in it can make chairs, tables, cots, desks, benches, and many other suchlike things. The present school was opened on November 14, 1887, when the Bishop and fifteen other Clergymen, English and native, together with the Nazareth Choir, entered the building in procession and held in it a Service of dedication. There seems still to linger about the place an echo of one of the prayers then used: “0 Thou, who in Thy home at Nazareth didst sanctify earthly labour, grant that all these Thy children, who follow Thy holy example therein, may work with their hands the thing which is good.” The motto of the school is “Work and Pray.” In 1888 the Government Inspector reported this to be “ by far the best Industrial school in the division.” The modest sum of £2, 10s. a-year is enough to provide for a boy or girl therein. In the afternoon one of the teachers of the Nazareth Training School brings some of the elder girls to the Mis¬ sion bungalow, and gives a model lesson in English for the travellers’ benefit. .The lesson is excellent, but the charming picture presented by the teacher and her pupils is more in¬ teresting still. The girls have adorned their glossy black hair with beautiful white flowers ; and their pretty dark faces are beaming with intelligence and with a shy delight at the part they have to play. Their dresses are graceful as only Eastern dresses can be, and their bare brown feet peep out beneath them. But the most charming figure of all is that of the teacher. She wears a short jacket of purple silk, and soft flowing draperies of bright-coloured cotton reaching to the feet. Her intelligent face, moreover, has one of the sweetest expressions imaginable.</p>
+<p>Shortly after the conclusion of this scene, there follows another still more strange. ' The travellers are standing ' about the room, admiring some Nazareth embroideries, when there enters a little crowd of Tamils — the chief men of the<sup id="fnref:p76-1"><a class="footnote-ref" href="#fn:p76-1">14</a></sup><sup id="fnref:p76-2"><a class="footnote-ref" href="#fn:p76-2">15</a></sup> Tamil folk brings forward a huge cluster of bananas, and lays it before them as a present. Then comes forth another swarthy figure laden with native garlands — thick, closely woven ropes of sweet-scented oleander-blossoms, white and pink and crimson, forming bright circles of delightful fresh¬ ness, two or more whereof he suspends round the neck of each of the English folk, placing at the same time in their hands fragrant balls of snow-white blossoms. Then forth stands the oldest member of the congregation — blind and feeble, but of very kindly countenance — and makes a Tamil speech, thanking the visitors for coming to Nazareth, and offering them a very heartfelt welcome. "When the Mis¬ sionary has construed this little oration into English, and the Eather’s English reply into Tamil, he further narrates to the good Tamil folk some of his guests9 former travels, and more especially their visit to that original Nazareth after which the Indian Nazareth was named. It is charming to watch the delighted interest of the good people when they hear of Jerusalem and Bethlehem and many other well-loved places. Soon after this little ceremony, the travellers, still rejoicing in their fragrant adornments, are taken to see the school¬ girls9 drill, and some of their very delightful games. Those which are accompanied with singing are the most attractive. Among them “ Bound the Mulberry-Bush” is conspicuous, but with certain unavoidable modifications, such as the banishment of “shoes” and “frosty mornings,” and the introduction of Indian in the place of European customs. But far prettier than this Western importation is an exqui¬ sitely rhythmic native dance accompanied with a Tamil chant in a plaintive minor key. After Tamil Evensong, the Choir and Native Clergy assemble in the verandah of the bungalow to say farewell to the visitors, who, alas ! are obliged to depart to-morrow morning. The dark faces and the white and scarlet robes make in the dim light an impressive picture, and the kind Good-bye is very sweet indeed. Then follows the pleasant evening meal, set out on a table beautifully decorated (by the native servant) with flowers and leaves, after the Tamil manner. The travellers take this opportunity of showering all kinds of ignorant questions on their kind host, who, with inexhaustible patience, tells them all that is in their hearts with regard to the working of the Nazareth Missions. He is the only white -man within _ twenty miles, and has under his care 12,500 native Chris¬ tians, divided into seventy congregations. Six Tamil Clergy¬ men work under him, and many Catechists ; but the English Missionary visits each congregation every quarter. The lone¬ liness of this isolated position, for a mind of high cultivation, and the terrible strain of responsibility, can only be realised by those who know the dependence of the native character, and the constant support required by all branches of such work as this. It is sad to hear of the want of men and of money which prevents the taking up of new and most hope¬ ful work. “We are afraid ,” says the Missionary, “of the » outsiders who send asking us for Christian teaching. To look after our own people is already almost more than we can do.” The visitors now learn of many charming native customs, whereof one is that of the offerings of the congregation being made in kind. The mother of a family cooks rice twice a- day for meals, and on these occasions she never forgets to set apart a handful “for the Church.” These offerings are brought every month to the Mission bungalow, and go to feed the Missionary’s many orphan children, who, like all his people, always call him “ F ather. ’ But these are not the only contributions of the people, and the visitors are astonished to hear how much is done by even the poorest of the native congregations toward the support of their Clergy and churches. “Natives of India,” says the Missionary, “do not believe in a religion which costs them nothing ” Another striking point in these Missions is the uncom¬ promising manner in which are brought home to the people the responsibilities of the laity. “ Evangelistic work,” says the Missionary, “ forms an integral part of the duty of every one who calls himself a Christian ; and though most of our Christians are not qualified to *go and teach/ yet each in his sphere can bear witness to the truth, and thus be a missionary.” Gladly, too, do the travellers hear in detail of that great Baptismal Sendee of a few years ago, when more than 300 converts were in one day added to the Church. Their conversion was brought about on this wise: — The inhabitants of four hamlets not far from Nazareth were suffering from the raids of the Maravars, or thief caste, who plundered the defenceless people with the utmost cruelty. The sufferers appealed to the Missionary, who went to live with them for a week, and, by the prestige of his white face and well-known name, protected them from their foes. The impression which he then made was so great that the people asked to join the Mission, and were admitted as “ hearers.” After nearly two years’ instruction and proba¬ tion, the occasion was seized of a visit of the beloved Bishop Caldwell to make arrangements for their Baptism.</p>
+<p>Bound the foot of the rising ground whereon used to stand the people’s demon-temple runs a brook. Over this brook was erected, as a necessary protection from the sun, a canopy of white cloth adorned with flowers and fruit. The Bishop, with eight other Clergy and the Nazareth Choir in its festal robes of scarlet and white, stood beside the water. A Tamil hymn was sung ; and then, while the hun¬ dreds of worshippers knelt in silence, the Baptismal Office began. The 303 converts (many of whom were children) went down into the water, and were baptised. “It was touching,” says an eye-witness, from whose description our own is borrowed, “ to see the husband carefully leading his wife down, parent lovingly holding his child, sons helping their aged parents in. . . . Their earnestness was very noticeable, and many uttered exclamations of thanksgiving as they came up out of the water.” “ The ceremony,” says the Missionary, “ took exactly an hour, and at the close the venerable Bishop exhorted the people and gave them his apostolic Benediction.” Ninety- eight other converts, who were unable to be present on this day, were baptised shortly afterwards, bringing the whole number up to 401.</p>
+<p>Our friends’ last evening at Nazareth is brought to an end by an event which, if only for the sake of its delicious incongruity with all serious thoughts, shall be squeezed in at the chapter’s end. It seems that for months past those boys who are advanced English scholars, and who have to study Shakespeare for the University examinations, have been learning “As You Like It” with a view to acting that play at Christmas-time ; and this evening has been chosen for the long-expected representation. It takes place out of doors, and the whole village has assembled to witness it, sitting under the stars on the grass of the Mission compound. The Missionary and his guests having taken their seats on chairs from the bungalow under a kind of extemporised canopy, and having been duly adorned with fresh and fragrant garlands, the proceedings begin with an exposition of the Play, given by one of the school-teachers in Tamil. This con¬ tains a summary wherein the Forest of Arden figures as “ the jungle,” and so forth. Next are represented the Seven Ages of Man ; and then follow scenes from the Play itself. All the actors have care¬ fully whitened their faces and hands to a truly European complexion, and are clad in an imitation of European gar¬ ments, probably sent forth by the “ tailoring ” department of the Industrial School. Most conspicuous of the performers is the Prompter, who, being in native costume and theoretically invisible, walks about among the actors proper, and pats the shoulder of whoever is to speak next. The action consists in sitting still on chairs or walking to and fro with the greatest rapidity, no compromise being allowed between these two extremes. All is done with the utmost solemnity, and the Play is followed by an address in English (with a somewhat strong Tamil accent) setting forth the Moral thereof. Finally the National Anthem is sung with a great deal more reverence than is generally shown in Britain. The unwelcome morning comes too soon, and our travellers, having said Good-bye to their kind entertainer, once more dispose themselves in their bullock-bandies and set forth for Tinnevelli, attended by the salaams of the villagers whom they chance to meet by the way.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">16</a></sup> should reside there for a week or a fortnight, according to inveteracy of the malady. The course of treatment should begin with gentle walks in the Mission compound. The bright intelligence as well as the natural and healthy life of the school- children and orphans should be specially brought under their observation. Such as are convinced that Mission schools are conducted on sentimental rather than practical lines should be induced to study the sentiments of the Government Inspectors as set forth in their reports. By-andby the patients would be strong enough for excursions to the outlying villages, and at length would be led to the dis¬ covery that the Nazareth Missionary is only one of many devoted labourers, and that the Christians in this Tinnevelli Division alone already number 150,000. When this bright side of the subject had been sufficiently impressed on their minds, they should gradually be allowed to perceive that what has been done is only a drop in the ocean of what remains, and to observe how the work is everywhere crippled for want of that sympathy and help from home on which so much depends. Their cure being completed, they should be shipped back home, and so make room for others.”</p>
+<p>This plan is eagerly discussed as the bullock-bandies jog, pleasantly along through the early morning sunshine. And so Good-bye, 0 happy Nazareth !</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0068.jpg" alt="Page 68 of the scan: a picture, a plate or a page with little text." loading="lazy" width="540" height="728">
+<figcaption><strong>Scan page 68.</strong> Page 68 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="515" height="814">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0078.jpg" alt="Page 78 of the scan: a picture, a plate or a page with little text." loading="lazy" width="563" height="662">
+<figcaption><strong>Scan page 78.</strong> Page 78 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0079.jpg" alt="Page 79 of the scan: a picture, a plate or a page with little text." loading="lazy" width="515" height="814">
+<figcaption><strong>Scan page 79.</strong> Page 79 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 57–84 of the <a href="https://archive.org/details/AmongTheGods">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p58-1">
+<p>Abridged from the Greek text.&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>* Be Vita Francisci Xaverii . . . libri sex Horatii Tursellini, e Societate Jesu,* Antuerpise, mdxcvi.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>All particulars of Mission-work given in this and the following chapters refer to the time of the travellers’ visit (i.e., Christmas 1891), unless other¬ wise specified.;&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>The Rev. J. A. Sharrock, B.A,, of Jesus College, Cambridge.&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>Rev. A. MargoscHs of S. Augustine’s College, Canterbury.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>into the verandah a little before that time, see a crowd of.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>These buildings are “temple property,” andTserve"as resting-places for the gods on their journeys of ceremony. Travellers also of all castes rest therein when none of their idol-majesties happens to be in possession.&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>There are 350 boarders and orphans, and 150 day-scholars.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>This Orphanage was the outcome of the great famine of 1877.&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>stick well into the ear and screw it about to see what is the matter ? ”&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>I have done so many times ! ” says the poor mother.&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-3">
+<p>Yes, and that is the reason why the child does not get well” “I have to prevaricate a little,” adds the Missionary in English, “ or I should never be able to get at the truth I ” The more serious cases having been dealt with, the rest are left to the assistant ; and the Missionary takes his guests to visit the Orphanage and schools. The threshold of one of&#160;<a class="footnote-backref" href="#fnref:p74-3" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-4">
+<p>From the ‘Markandeya Purina,’ translated by F. E. Pargiter, C.S.&#160;<a class="footnote-backref" href="#fnref:p74-4" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-1">
+<p>place, sent by the congregation to greet the English visitors.&#160;<a class="footnote-backref" href="#fnref:p76-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p76-2">
+<p>I think,” says the Missionary, turning with a smile to his guests, “ that they would like you to sit down.”</p>
+<p>When the visitors are duly seated in a row, one of the&#160;<a class="footnote-backref" href="#fnref:p76-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>I think,” says Philippa, “ that there ought to be established at Nazareth a Hospital for the treatment of those who suffer from the obscure disease of not appreciating Missions. Patients&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-ii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. CHAPTER II">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. CHAPTER II
+</div>
+</div>
+</a>
+<a href="chapter-iv.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. CHAPTER IV">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. CHAPTER IV
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

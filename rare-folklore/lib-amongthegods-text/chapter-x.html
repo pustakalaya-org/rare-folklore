@@ -1,0 +1,549 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-amongthegods-text/chapter-x.html">
+<link rel="prev" href="chapter-ix.html">
+<link rel="next" href="chapter-xi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>10. CHAPTER X - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#101-chapter-x" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Among the gods (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMONG THE GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-x.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#101-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+10.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-10-chapter-x">Chapter 10: CHAPTER X<a class="headerlink" href="#chapter-10-chapter-x" title="Permanent link">&para;</a></h1>
+<h2 id="101-chapter-x">10.1 CHAPTER X<a class="headerlink" href="#101-chapter-x" title="Permanent link">&para;</a></h2>
+<p>CHAPTER X.</p>
+<p>DAEJILING. In a hot and glowing afternoon the travellers set forth on the northward journey to Darjiling perched high among ’ Himalayan snow-peaks 367 miles away. For a while, as the train speeds onward, the smooth, green plains of Bengal glide past, with lovely groups of trees and palm -thatched native cottages lit up by the mellow radiance of the softly westering sun; but too soon the swift darkness blots all things from view, and the travellers have nothing but stars to look at until, about 8 p.m., they arrive at Damukdiya on the southern bank of the Ganges. The River here is nearly three miles broadband the cur¬ rent is so strong that the steamer must make a considerable &lt;Utour up-stream, which takes time. Wherefore the wan¬ derers hope that this, their first introduction to the main stream of holy Ganges, will be no hurried meeting, but a peaceful gliding over calm and starlit waters, with time for much exalted musing, for the telling of Ganga’s ancient legends, and for recalling the dreams of Indian poets in days of old. Is not this the River in whose pure waters the seven Sages “ practise the exercises of austerity,” 1 wreathing their<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">1</a></sup> braided locks with her swiftly flowing streams? Nay, are there not some who tell how this sacred Eiver, “heard of, desired, seen, touched, bathed in or hymned day by day, sanctifies all things/’ so that “ those who, even at a distance of a hundred leagues, exclaim ‘Ganga! Ganga !’ atone for the sins committed during three previous lives;” and how from the mountain Meru she takes her divided way, flowing forth to the' four quarters of the earth to accomplish its purification ? With expectant minds filled with such dreamy fragments of* legendary lore, the travellers leave their train and hasten on board the boat. To find that it is a steamer is of itself a shock to the poetic mind; but, as if this were not mortifying enough, the deck has been roofed over and screened round with ridiculous, impertinent, idiotic awnings through which not one ray of starlight can penetrate. The apartment thus formed is artificially illuminated, and in the middle of it is a dinner-table. It is pitiful, but true, that round this last odious object the travellers are obliged to dispose themselves, and (chained to their seats by courtesy to the other passengers) to remain in that humiliating position during the whole of the transit, while course succeeds to course in an unfeeling and despicable manner until the Sara Ghat, the northern landing-place, is reached. Whereupon our friends must hurry to the train that awaits them, bestow themselves on shelves therein, and go rattling and bumping away through the plains of Upper Bengal.</p>
+<p>But if the night is dark and noisy, the morning brings dewy- freshness and a glory of golden light. Gladly awak¬ ing from uneasy slumbers, our friends alight at Siliguri for rest and chota hazri . Then, wandering forth, they find themselves in the very presence of the mighty heights of Himalaya. Around still lie the rich, green plains, the smooth, low-lying level broken only by luxuriant groups of tufted vegetation; but rising abruptly from that sea of verdure, towering far overhead in stupendous masses and peaks, yet clothed to the very summits with dense tangles of jungle-forest, the great outer spurs of the range rise far above and beyond the flight of puny words. Yet these lesser giants do but nestle at the feet of Kinchinjanga’s shining heights, whose vast snow-fields lie far, far above in the heart of the clear blue sky. Though our friends may now almost be compared with Nared, that ancient worthy who “tra¬ versed ” of old “ with the foot of curiosity the surface of all the earth "j1 yet in all their wanderings they have never seen the like. To stand on a flat, unbroken plain but 300 feet above the level of the sea, and thence to lift up one's eyes to a great mountain-summit whose snow-fields are shining in the morning sunlight at a height of more than 28,000 feet, is not a frequent incident of life, or one to be lightly forgotten. One is astonished no longer at the wildness of those ancient legends that cluster round the mighty Himalaya — “Hima¬ chal,” as they called him of old. Benign and amiable he always was, but never seemed his countenance so kindly or so venerable as on that festal day long, long ago when Parvati, his lovely daughter, was wedded to Siva the three-eyed lord, the “compilation of all perfections” Then did the great Himachal, “exerting himself in preparations for the mar¬ riage,” “arrange himself with all the other mountains and their wives and children, arrayed in chains and fine gar¬ ments, to wait upon Siva ” the bridegroom. And when Siva, with all the multitude of his lordly train, was yet at a<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">2</a></sup> 148 distance, “the mountain Gendemadher 1 was despatched to meet him, and Himachal himself sat still awaiting his arrival ; ” hut “ when the procession came nigh at hand, then Himachal hastened forward to meet” the bridegroom, and affectionately “ took him in his arms.” Siva had need to be a god, I fancy, to survive that giant embrace. Eager to ascend into the piled-up heights that rise before and above them, the travellers set forth on their further journey by the so-called Himalayan railway, which should rather be called a steam tramway, were it not that both words are far too miserably commonplace to be used in con¬ nection with so exciting and so romantic a mode of travelling. The rails are laid, on a 2-foot gauge, along the side of the wonderful mountain-road, said to be one of the finest in the world, which was made at the cost of £6000 per mile. Seated in an open car, protected from the sun, but with nothing to interrupt the glorious views, the travellers hurry along toward the mighty wall of the mountains, speeding through the verdant plain of the Tarai, where the morning sunshine lights up the strange landscape so that it is a won¬ der to see. Here and there, springing high into the air like forest-trees, spreading abroad gigantic, fern-like fronds, the exquisite lines of their curving culms half hidden in the depths of feathery foliage, rise the luxuriant clumps of bam¬ boo, while often the eye is startled by I know not what gorgeous trees all ablaze with crowded blossoms of vivid orange and crimson.</p>
+<p>At first the rich soil is partially cultivated; but soon all signs of human life are gone, and the travellers find them¬ selves entering on that wild tract of marshy jungle which lies at the very foot of the stupendous mountain-chain. High<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">3</a></sup> overhead wave the giant grasses, and all around is a marvellous tangle of rankly luxuriant growth. It is a rude and uncouth region, where tigers and elephants live, and the rhinoceros roams at large, — such a region as the wise N&amp;rada sought of old, “ an impenetrable wilderness full of reeds and bamboos and canes, of tufts of grasses and plants with hollow stems, a wilderness that was very great, terrible, and fearful, wherein serpents dwelt and jackals, and frogs and owls.” 1 Therein did N&amp;rada the wise sit him, down beneath a pipal-tree, and “ attaining to the summit of inaction, became drowned in the flood of blessedness.” But what happened to him after that, if any desire to know, let him read thereof in that venerable poem, the f Bhagavata/ “ which fell to earth from the lips of Suka, even as it had been a fruit falling from the productive tree of the Law, a fruit whereof the juice is none other than Amrita ” the elixir of life. As for me, I must hurry away after those troublesome travellers of mine, who are nowplunging deep into the shadows of the primeval forest that wraps in sombre stillness the steepest mountain-slopes. Postered by the great heat and by the heavy rains of these eastern regions of the Himalaya, the jungle -growth of the forests is a wild profusion of exuberant vegetation, a mighty tangle of verdant life, such as overwhelms the dullest mind with an ever-rising, irresistible tide of wonder and exultation. Stately tree-ferns and wild bananas mingle in the undergrowth’s mazy pomp; high into the golden sunlight rise the thronging forest-trees, their stems clothed with the dense mosses, the orchids, and other parasite plants that love this humid atmosphere; the relentless scandent trees grapple with the forest giants, and rear themselves<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">4</a></sup> up beside them, and seize them with relentless grasp, and slowly strangle the very life that seemed so strong; while, most wonderful of all, the mighty creepers twine themselves in folds of living verdure about the larger trunks, and mount upward to the topmost branches, wrapping them deep in cloudlike shadow, and descending thence in bright cascades of rich and lovely blossoms. Beautiful and delightful are the fair gardens of the earth, wherein each stately plant stands free with space and air and sunshine enough for full and harmonious development; lovely is the order of art, wherein all things are distinct and definite, with no secret mazes of intricate perplexity nor ever a shadow of deepening mystery. We love those peace¬ ful parks wherein none can lose his way, the graceful group¬ ings of chosen trees, and the smoothness of tended lawns; but oh I who cares to think of them in the midst of primeval forests ? Who would not rather choose to plunge into these abysses of solemn shade, and lose himself in the dim world of the boundless jungle, where from tree to tree, from thicket to thicket, the giant trailing plants fling ever their tangled wreaths; where all things are twined and massed together into a profound, inextricable unity; where all the multi¬ tudinous growth seems stirring from its inmost depths with the wildness of buoyant and undivided life ? We love the fair poems of the world, the thought-gardens that men have planted, with all their grave and ordered groupings of perfected and harmonious forms; but oh! how different a poem must be from the forest of the poet’s mind ! Carefully and with loving zeal doth he labour, bringing out choice plants to set them each by itself where it may most per¬ fectly develop on all sides, and where it may best be seen; but methinks, when his work is done, he will not linger long, but flinging wide the gate for the public to enter, will gladly turn him back again to wander away and away into the lonely depths of that pathless forest whither we may not follow. “ Yes, I like that ! ” exclaims Philippa. “ It reminds me somehow of one of those old Indian similitudes that you are so fond of quoting, Sebaste : ‘ Even as a path overgrown with weeds, such is the speech of the ignorant, which conveys no certain meaning/ ” “ My dears,” says Irene hurriedly, “ do, pray, observe how quickly we are mounting. In every seven miles we rise more than 1000 feet.” “The making of this railway is one of the greatest en¬ gineering feats ever achieved,” says Philippa didactically. “ Sebaste, you should observe what extraordinary curves we describe. They think nothing at all here of curves with a radius of only 70 feet. Of course the wheels are constructed bn the bogie system, and turn under the carriages.” “Yes, Philippa,” says Sebaste submissively, “it is very interesting and improving. Here we are at a reversing station. Will you expound it, please ? ” “ It is a device,” answers Philippa, “ for rising to a higher level where the slope is so steep as to make a curve im¬ possible. The engine pulls and pushes alternately, and the train describes a figure like the letter Z, the only difference being - ” “ Philippa, look at the view ! ” Indeed no one can help looking at it. The travellers have now reached a height whence they are able to look abroad over the mighty billows of the heaving jungle-sea, away to the dim expanse of the boundless plains lying far below, and already shrouded in delicate haze through which gleams like silver the Mahanadi’s winding stream. Every moment the view grows broader and grander and more over¬ whelmingly wonderful. In an ever-increasing multitude the great mountains assemble, gathering themselves together in lordly companies, towering to greater and yet greater height as their stupendous slopes are less foreshortened; while slowly the vast plains sink down, and vanish out of sight. Already the heat of the lowlands has given place to the freshness of mountain ‘ air when the travellers arrive at Karseong, a ^Himalayan village perched, above a deep valley, in close conjunction with a tea-plantation. But still our friends have ascended only a very little way the lower skirts of the mountains. Here they are only 466 feet higher than the summit of Ben Nevis, and very low down in the world they feel themselves to be as they gaze up to the snowy peaks still so far away.. Withdrawing thence their eyes to fix them on nearer things, they are struck by the altered looks of the Natives. The type of countenance is now un¬ mistakably Mongolian, — a wonderful change from the Solemn faces of the plains. So many are the hill-tribes which haunt these heights of British Sikim that our friends are fairly bewildered. Most numerous, perhaps, are the Bhuteas.</p>
+<p>“ One might suppose from their name/' remarks Philippa, “ that they all came from Bhutan ; but the natives of Bhutan are called Bhatanese, — a distinction that must be carefully borne in mind”</p>
+<p>“ Well, Philippa, where do they come from, then ? ”</p>
+<p>“ Some of them come from Bhutan, but many also from Tibet, and some live here in Sikim. If you were to give a little more time to study, Sebaste, you would not need to be a walking question-mark.”</p>
+<p>The Bhutea men wear their hair in long pigtails; and their fvjtat faces, cocked eyebrows, and oblique, slit -like eyes are J further reminders that China is not far off. Their turned-up caps, moreover, have an unmistakably Chinese air, and so have their thick-soled shoes conjoined with leggings, which last are a delectable patchwork of green and scarlet and blue. The rest of their attire is a full blouse-like garment gathered in at the waist with a hidden girdle, and reaching as far as the knee. As for the women, they are wild -looking indeed, but undoubtedly picturesque. Their faces would often be very handsome were it not for the thick, red -brown pigment wherewith they relentlessly adorn them. It may be a pro¬ tection from the cold ; but on the whole I incline rather to regard the custom as a necessary concession to fashion ; for these rude people of the mountains are in some things almost as barbarous as certain less distant tribes. Some of their fashions, however, are in excellent taste, notably the way in which the women dispose their plentiful, silky, black hair. It is parted in the middle, and in some cases flows loose over the shoulders, but more often is braided in two long plaits, while round the head is sometimes worn a beautiful silver coronet. They all carry their savings about with them in the shape of ornaments ; and the most sordid of threadbare robes is always relieved by some delicate piece of Tibetan silver-work adorned with rare chasing and with turquoises set therein. The large pendent earrings are specially admirable, and so are the beautiful little silver cases wherein charms are carried. The charms are various, sometimes being the nail-parings of some one of the “ Lamas,” as the Buddhist priests call themselves in Sikim and Tibet. Very noticeable are the strength and activity of the Bhutea womankind. It is said that one Bhutea lady once carried up on her back, from the plains to Darjiling, an English visitor’s grand piano. Our travellers, during their stay at Darjiling, will not have an opportunity of seeing the instru¬ ment; but that is no argument for its non-existence; and in any case, as an American gentleman once remarked, “ It is a great mistake to spoil a good story merely for want of facts.” Soon the travellers are again speeding on their way, still struggling upward with ever greater depths beneath them of precipice-guarded valley. Only by looking downward can they in any wise realise the heights to which they attain. All around still flourish the teeming masses of the im¬ memorial forest. Where in northern countries begin the regions of perpetual snow, still the giant peaks and ridges are overflowed and overwhelmed by that troubled ocean of fathomless jungle - growth; still the unfamiliar trees deck themselves out in faery vesture of mosses and blossoming creepers ; still far above and beyond are the colder tracts of scanty vegetation which border the dazzling snows. The whole ascent to Darjiling takes about seven hours; and the afternoon is wearing away when the travellers arrive at Ghoom, a quaint little native village set on a ridge 7372 feet high. Curiously the people assemble to gaze on the white-faced visitors. A wonderful group they make, those shaggy mountaineers ; but most wonderful of them all is an aged Bhutea lady — the most striking old lady our travellers have ever seen. Her wild locks are tangled and knotted so as to be a marvel to see, and she weareth a multitude of charms and other mysterious things of curious and magical appearance. She is known as the Witch of Ghoom, and is assuredly most uncanny. She is specially polite to our travellers, and entertains them with much discourse which it is a pity they cannot understand. Thence the journey continues for four miles more to the scarcely less exalted Darjiling, a cheerful collection of scat¬ tered houses with an English church presiding, all brightly lit up by the pleasant afternoon sunshine. No sooner have our friends arrived than they are pounced upon by pig-tailed coolies, assisted each into a rickshaw, and pulled up the narrow footpaths that lead to their novel abode. A de¬ lightful lodging-place they find it, in the court whereof are displayed for sale a collection of leopard-skins, little stuffed bears, and other hunters’ spoils from the neighbourhood. After sunset these curiosities vanish, and in their place comes a company of live jackals, who yelp and whine and wail the long night through. Our travellers feel much flattered at being thus assiduously serenaded. More strange and bright are the days spent in Darjiling than days that children dream of. To live for even a little while so far above the ordinary world, is a delight to be long remembered. The view from Darjiling of the Kinchinjanga range is perhaps the grandest on earth, and never will our travellers forget the sight to which they awake on the morn¬ ing after their arrival. All transfigured by the morning light, the mighty, forest-clad mountains tower up from the depths range beyond range, till the last gigantic ridge seems to stand out against a background of soft and hazy sky. But yet above and beyond, far, far removed from earth, shine forth from the midst of the sunlit heavens the radiant snow-clad heights. They are forty-five miles away, yet, though viewed from a height of 7200 feet, they seem to tower over¬ head and to dominate all the world. Floating on shadowy haze, islanded in the blue depths of the cloudless northern sky, and reflecting from vast fields of snow the glowing sun¬ rise light, they belong not at all to this dim world of ours. Exalted and pure and perfect as some momentary cloudland glory, yet are they steadfast and strong as the very ground beneath our feet, — like some dream of ideal longing realised beyond all hope, found true and unchangeable for ever. But the delightful expeditions which the travellers achieve, how shall we ever relate them as brightly and merrily as they deserve ? On these precipitous mountain-ridges is no room for roads or carriages, and the paths are narrow and winding. Walking would be pleasant enough, but the air is at first difficult to breathe, being so rare that one cannot obtain enough oxygen without such rapid respiration as, in violent exercise, becomes panting pure and simple. Where¬ fore our friends have recourse to some amiable Tibetan horses, sprightly little creatures who are always ready to be off, and who, being well accustomed to mountaineering, trot gaily along the edges of the precipices with never a start or a stumble.</p>
+<p>To rise before the sun, and, mounting one of these willing steeds, to fare forth and away in the first flush of the day¬ break among Himalayan heights and depths, — such joys what pen can describe ? The mountain-air is pure and keen, the mountain -path winds onward through forests of mag¬ nolias and rhododendrons and Himalayan oak-trees, where he dews lie thick on the trailing plants and the delicate ferns and mosses. Far overhead the changeless snow-peaks shine, and beneath one's feet lie the dim abysses of the vast and yawning valleys. From 5000 to 6000 feet deep they are said to be, and the eye is scarcely able to fathom their awful and mysterious depths. There are many valleys in the Himalaya — great dislocations of the earth's crust — into any one of which, as saith a great authority of scientific and sober mind, the, whole of the Alps might be cast “ without producing any result that would be discernible at a distance of ten or fifteen miles.” Well doth that same authority lament that for these great things we have only little words to use, and that in writing of Himalayan mountains we must needs, even as though our subject were the little giants of Europe, talk only of peak and valley, of range and spur and ridge ! But if mere dimensions even are too much for words to express, far less can be told how the immensity of Darjiling scenery affects our travellers' minds. Humiliating (is it not ?) that so merely relative a thing as size must assuredly be should so deeply stir our feelings, — that what would seem to be in itself nothing in the world should overwhelm our very souls, so that, as the eye springs up to the radiant heights or plunges down and away to the shadowy depths beneath, the mind is perturbed with wondering awe and a struggling, exultant joy. But then are not all our im¬ pressions in some sense relative ? The beauty we see in a landscape, is it of its stocks and stones ? Is there any such phenomenon as what we call light except there be an eye to see it ? The beauty of a poem, is it in the printed page ? Hay, surely not, but rather in the author's thought, and (by means of the material medium) in the mind of him who reads it. How humiliating that paper and lines of ink should affect our hearts so strongly ! Hay, rather how convincing a proof that there is a mind behind them. Only let us not think that the cosmic writing is made up of such mean and lifeless symbols as these conventional alphabets of ours, symbols that have no essential or vital connection with that which they mechanically symbolise ! “ Sebaste, take care ! You will be down the precipice ! Your pony will always walk with one foot over the edge.” “ Philippa, I can't help my pony ! He is far more to my mind than the majority of human beings, who go jogging along in the ready-made paths and keep always to the middle of the way.” “ My dear,” says Irene gently, “ try to tell us calmly what you object to in human beings.” “They are ungrateful, Irene, and irreverent and stupid! They will not recognise the vitality of the world or treat it like a living thing. It is bad enough to look upon books as we do — to use them, as ancient temples have been used, as mere quarries to hew our thoughts from, nor ever to realise that there are human spirits behind them ; but surely it is a thousand times worse so to treat Nature itself. It is strange how men will criticise and pass judgment on beau¬ tiful scenery, nor ever dream of the eternal Spirit behind it, infinitely transcending all glorious self-expressions, yet through them reaching out to our spirits that we may know and love and worship - ” “ So that is your new and untrodden path, Sebaste ! ” exclaims Philippa. “If you were to read your Keble a little more carefully, perhaps the originality of your ideas would not strike you so forcibly. But that is the way with this younger generation - ” “ Why, Philippa, are you my grandmother, then ? ” “ Don’t interrupt me, my dear. I was about to point out the persistency with which the young people of the present day are accustomed to dress up old truths in the newest possible fashions, and then to trot them out as their own inventions, being led thereto by such a morbid fear of ortho¬ doxy, such a weak desire to seem original, a!s passes my understanding.” “ My dears,” says the Father, “ the ascent of Senchal is scarcely a fitting occasion for acrimonious discussions.” Indeed it is not. The travellers have reached the summit at length, and, standing at a height of 8163 feet, look north¬ ward and eastward over the massive ranges of Sikim and Nipal, and upward toward the frozen snows of Everest’s far-off peak. Surely through all the day no mist or haze or shadow may reach his shining crown ; yet between our travellers’ eyes and those ever-sunlit snow-fields a curtain of cloud is drawn. Wistfully and long do they wait, if per¬ chance they may catch one glimpse of that rounded summit whereon no foot * of man may ever tread, but the height whereof man hath notwithstanding measured, pronouncing the number of feet therein to be 29,002. But if Everest be the highest peak in the world, he exceeds by only 846 feet the majestic Kinchinjanga, who, being so much nearer to British Sikim, is a far greater and grander feature in Mount Senchal’s panorama. Yet even as our travellers gaze, his glorious heights have receded, and swiftly the mountain-haze is rising and spreading abroad, blotting out all the varying hues of the vast landscape with one uniform, transparent tint, till the great mountain-ranges are all one sea of watery blue, rolling in liquid masses toward the rock whereon the travellers stand — mighty waves, tossing up their crests to heaven, as though they would overwhelm the solid land and sweep the world away. Wild fancies are apt to haunt the mind while it is still in the strange commotion stirred up by the first amazing glimpse of Himalayan scenery ; but let it not be thought that these fanciful travellers of ours spend all their time in dreaming. Exhorted by the inexorable Philippa, they repair to the weekly market held in Darjiling (whereto the many hill-tribes flock from many miles around), and there improve their minds by ethnologic studies. There are pig -tailed Lepchas and hardy Hipalese, and Limboes and Bhuteas beside, and I know not how many more. It is impressive to see a strong Bhutea woman come trudging down the mountain - paths,, carrying her market produce in a great funnel-shaped basket which, resting on the back of its bearer, is kept in position by a band of woven grass passed across her forehead. And the jewellery they wear on market days is astonishing to behold, — great necklaces of gold, and other delights too many for me to describe. Here, too, our friends become familiar with the sight of those Buddhist prayer- wheels which hitherto they have but vaguely heard of. How a prayer-wheel commonly consists of a metal cylinder revolving at the end of a wooden handle. Within is a roll of manuscript, and without is engraved a mystic formula. As the cylinder revolves, the words, it would seem, are by some mysterious centrifugal force pro¬ jected into space, to the great advantage of all concerned. Among the busy groups of marketers moves an aged Bhutea lady, who, twirling her prayer- wheel over their grateful heads, earns many an honest copper. Very convenient must be this method of saying prayers by proxy, with never a moment’s interruption of pressing worldly business. On another day our friends climb down the mountain to a little Buddhist temple where they are politely received by an affable red-robed Lama. A cheerful race are the Lamas, much given to trumpeting on dead men’s thigh-bones and performing in musical wise on drums which are human skulls. This particular gentleman has under his charge at the temple many prayer-wheels of wood, some of them 8 *or 10 feet high, with large and mysterious letters piously painted thereon. Hear each hangs a bell, and from the wheel projects a stick which maketh the bell to ring at every revolution. And each time the bell is struck the Lama chants aloud, “ Om Mani padme hum,” which meaneth (so the learned aver) ostensibly and literally, “ Ah, the jewel is in the lotus ! ” but intrinsically and symbolically (though one might not think it), “The self-creative force is in the Kosmos ” In Tibet (so our travellers are assured) such wheels take the form of water-mills, and windmills also there are for the meritorious grinding of prayers. Hard by this same temple the travellers contemplate some sacred trees of the law. How a tree of the law is a staff of bamboo whereunto is attached as a flag a length of cotton or silk, and on the flag are inscribed those same magical words, “ Om Mani padme hum.” One of our greatest authorities on Buddhist lore thus sets forth the purpose of these very curious erections : “ Whenever,” saith he, “ the flags are blown open by the wind, and 'the holy six syllables’ are turned towards heaven, it counts as if a prayer were uttered; a prayer which brings down blessings not only upon the pious devotee at whose expense it was put up, but also upon the whole country-side.” 1 At length comes the last day at Darjiling, and the last expedition must be made. “We will go,” say our travellers, “ to the top of Tiger Hill ” A hill it calls itself advisedly, for it is but 8514 feet high, and the mountains hereabout are very different things. Early our friends set forth, and merrily ride away through the sparkling morning dews. Beaching Senchal, they pass him by, and so press gladly on to the farther and higher point. As they reach it, the snow-clad peaks to the northward are<sup id="fnref:p192-1"><a class="footnote-ref" href="#fn:p192-1">5</a></sup><sup id="fnref:p192-2"><a class="footnote-ref" href="#fn:p192-2">6</a></sup> I had meant to tell so many mountain-legends of India among these stupendous heights ! “ There is a fair and stately mountain/5 saith one,1 “ and its name is Meru ; . .. and it stands, piercing the heavens with its aspiring summit, a mighty hill inaccessible even by the human mind!55 I should have liked to tell that story. And Mandar, too, the King of Mountains, and Yindyachel who of old was despised, but who by devout observance attained to an excel¬ lent height, so that the mountain Sumeiru might never more boast himself against him - But no, it may not 'be. In these exalted regions the air is too pure and bright for the' heavy and sickly exhalations of old Hindu mythology ! I dare not tell such vanities in face of those shining heights — so far away *in distance and in unattainable glory, yet towering so high overhead that they seem to have drawn near in their radiant might as though with a spiritual presence. Well hath Plato told us how, in that ideal world above us, whose sea is our misty air, whose air the glorious ether, there are islands that lift themselves out of our grosser atmosphere into transcendental light ! But even Plato’s stately cadences seem not majestic enough for the unim¬ aginable heights, the solemn abysses, of Himalayan scenery. Such grandeur no words can reach, unless it be those of that ancient Psalm of ours : —</p>
+<p>“ In His hand are the deep places of the earth;</p>
+<p>The strength of the hills is His also.”</p>
+<p>But already the mountain - slopes are overwhelmed in billowy seas of cloud. Por a little while the shining peaks on high seem floating hither and thither above the heaving<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">7</a></sup> surface, then slowly they sink and vanish, away from mortal ken. Next morning Darjiling itself is deeply wrapped in mist, and sadly our friends set forth to journey back to Calcutta. Through the day they descend, gliding and rushing and plunging downward with a swiftness and an impetus that are delightfully exhilarating. “It makes one feel,” says Sebaste sentimentally, “like one of the heavenly bodies.” Soon the clouds are left far above, and the sunshine glows warmer and still more warm. Wraps are thrown off one by one, until at last the hot, heavy air of the plains has closed in overhead, and our travellers arrive at evening in beauti¬ ful Siliguri. All the night they travel southward over the plains, reaching the Ganges’ northern bank in that strange “ interval between day and night ” wherein, as the ancient legends tell, “ the terrific fiends called Mandehas attempt to devour the sun.” Still the glittering stars fill the dome of the deep-blue sky; awnings and dinners are happily absent; and, as the travellers glide from the bank over the unruffled expanse of water, they may star-gaze as much as they like, recalling the strange astronomic lore wherewith Hindu scriptures abound, — how on Dhruva, the pivot of the atmosphere, the seven great planets rest, and how all the celestial luminaries are bound by aerial cords to the steadfast polar star. But soon the stars grow dim, and red in the eastern sky appears the sudden dawn. Above that rosy glow the cres¬ cent moon is gliding, and our travellers must needs repeat •one more- quaint Indian legend, — how, when Ganga flowed down from heaven, she encompassed the orb of the moon, who, bathed by her holy stream, hath thence derived her lustre. Ever more brightly the sunrise glows, its glories clearly mirrowed in the River’s glassy surface; and before the southern bank is reached, all the world is transfigured in a flood of golden sunshine, a radiance of spiritual loveli¬ ness which to behold, methinks, might do the Materialists good.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0182.jpg" alt="Page 182 of the scan: a picture, a plate or a page with little text." loading="lazy" width="606" height="799">
+<figcaption><strong>Scan page 182.</strong> Page 182 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0183.jpg" alt="Page 183 of the scan: a picture, a plate or a page with little text." loading="lazy" width="93" height="93">
+<figcaption><strong>Scan page 183.</strong> Page 183 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 174–195 of the <a href="https://archive.org/details/AmongTheGods">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p174-1">
+<p>Vishnu Purana. Wilson.&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>From Halhed’s e Sheeve Pouran. *&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>This is Mr Halhed’s spelling, for which I am not responsible.&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>From * Le Bhagavata Pur eld a,’ . . . traduit . . . par M. Eugene Burnouf.&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-1">
+<p>still glowing in the early Sunlight&#160;<a class="footnote-backref" href="#fnref:p192-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p192-2">
+<p>From ‘ Buddhism/ By T. W. Rhys Davids, M.A., Ph.D. (S.P.C.K.)&#160;<a class="footnote-backref" href="#fnref:p192-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>Wilkins, ‘ Episode from the Mah&amp;bh&amp;r ata, 5 quoted by Poley.&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 9. CHAPTER IX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+9. CHAPTER IX
+</div>
+</div>
+</a>
+<a href="chapter-xi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 11. CHAPTER XI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+11. CHAPTER XI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,558 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-amongthegods-text/chapter-xv.html">
+<link rel="prev" href="chapter-xiv.html">
+<link rel="next" href="chapter-xvi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. CHAPTER XV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-chapter-xv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Among the gods (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="among-the-gods.html" class="md-nav__link">
+<span class="md-ellipsis">
+AMONG THE GODS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-xv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. CHAPTER XV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-chapter-xv" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 CHAPTER XV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. CHAPTER XXII
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-chapter-xv" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 CHAPTER XV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-chapter-xv">Chapter 15: CHAPTER XV<a class="headerlink" href="#chapter-15-chapter-xv" title="Permanent link">&para;</a></h1>
+<h2 id="151-chapter-xv">15.1 CHAPTER XV<a class="headerlink" href="#151-chapter-xv" title="Permanent link">&para;</a></h2>
+<p>CHAPTER XV. Before leaving Benares our travellers have an opportunity, such as they have hitherto never enjoyed, of seeing that most terrific of natural dramas, a protracted tropical thunder¬ storm. All day the still air has glowed with an almost unbearable heat. So long is it since rain has fallen that the grassy level of the compound is scorched and yellow, while the thirsty ground is cleft by long, gaping cracks, and the pipals and nims and tamarinds, covered with parching dust, hang down with a drooping hopelessness their dry and weary leaves. Even the sunshine has lost its life, and on the dusty earth it is poured, from the dead and colourless sky, in a cruel, blinding, glaring blaze that has no sense of pity. But when the sun is near his setting, rolls up from the northern horizon a bank of inky clouds, — no freely floating masses such as we know in England, but a dense and solid wall of angry, blue-black hue. Swiftly, irresistibly it comes, swallowing up the sky ; and forth leaps the lightning-flame — not yellow or steely blue, but of a lurid, rose-red colour unknown, so far as our friends are aware, in our feebler northern storms. A thunderstorm at night so near the tropics is not a sight to be missed. Stay not within in lamplit rooms, but go out into the verandah and watch. It will give you a headache may be, but it is well worth that. Black and thick the night has fallen, hiding the world from view; but more awful than the deepest gloom are the moments of leaping light when the weird spell of the lightning calls all things forth in a moment into strange, unnatural distinct¬ ness. Then every colour is clear and vivid, every leaf on the frightened trees is plain for all to see. One would well-nigh think it day, were it not that all things, in their dazzled stillness, seem staring and stiff with terror, were it not that the sky in its dreadful brightness is of so livid and ghastly a hue. A moment more, and again the whole world is engulfed in the murky darkness, overwhelmed by the roar of devouring thunder and the floods of the rushing rain. Ever more fiercely rages the tumult, until the lightning-flashes are joined together, until the clamours of the storm- wind and the sound of the waters are all one with the din of the bellowing thunder that hurtles round the great vault of heaven with one unceasing roar of never-resting, unappeas- ‘ able despair. So the turmoil rolls and crashes till the strength of the storm is spent, until the lightnings fade back into darkness and the thunder dies in silence, until Nature, as though she were wearied by her passionate burst of grief, at length sinks down exhausted and cries herself to sleep.</p>
+<p>But next morning all is dewy freshness, and the earth has renewed her youth. Clear and blue is the radiant sky, and the sunshine’s smiling brightness is gentle and sweet as the tenderest light of eyes that beam and glisten. Green blades are springing from the breathing ground, and the trees are stirring and quivering with the joy of their verdant life. The brilliant parrots flutter among them, filling the air with their cries that blithely answer the Indian woodpecker’s soft and bell-like note.</p>
+<p>As the calm and peace that come with the dawn after -long, dark hours of weeping; as the hope and the rest that the sick man feels when a wasting fewer has left him, when renewed and cleansed from its inmost springs the tide of life flows back, — so are the gladness, the sweetness, and mirth that have come with the new-born day. For the dewy flowers, the broad green leaves, and all living things beside, are trans¬ figured and full to overflowing of some bright, mysterious secret. They know it, they have heard it, but we may not hear just yet; and the trees, as the soft air stirs them, make smiling signals one to another, as though they whispered of us, &lt;e What will they say when they know it ? What will they do ? How will they bear such joy as they dream not now is in store ? And soon they shall know, but wTe may not tell them yet. Hush — hush ! ” Even as when we were children, in the bright and distant days, sometimes, when a birthday drew near, the elder faces around us were full of delightful mystery, and all the air was astir with a half -suspected secret that we would not know too soon, — so now through the world that lives and smiles is bursting the glory of some great good above all that we ask or think. On such a morning as this the travellers leave Benares, and set forth on a 200 miles’ north-westward journey into Awadh (or Oudh, as the vulgar usage hath it), that they may spend some days at Lucknow and Cawnpore in visiting the ever -memorable sites connected with the Sipahi Mutiny. But of the impressions of these days, of their meditations in these places, our friends may be forgiven if they keep no written record. And now again the rich Indian landscape, with its strangely beautiful vegetation and its boundless level of verdant plain, is swiftly fleeting past, as our travellers pursue their way north-westward to Agra, the City of Akbar. Starting from Cawnpore at 11 a.m., they arrive about tiffin-time at Etawah, which used to be the headquarters of the Thags, and doubt¬ less would be still were it not for the British raj. The historically minded Philippa is called upon for an account of that amiable community, and a gruesome story she tells : how they were bound together by devotion to the terrible Kali, in whose honour it was their vocation in life to strangle as many people as possible; how they had a secret language, and signs whereby to recognise each other, and an elaborate organisation ; and how their method was to make friends with well-to-do travellers, and remain in their company on terms of intimacy and kindness, until at an opportune moment they could strangle and plunder and bury them. When they attacked a company of travellers, every one of them had to be strangled, that none might be left to give information.1 Only, if very young boys were of the party, the Thags would adopt them and bring them up to the craft. In the whole system of Thagi there was nothing, perhaps, so horrible as the cautious and gradual education of these young recruits. It was so gently done ; all danger of shocking their minds was so carefully avoided, as step by step they were insensibly promoted, until that proud day was reached when the neophyte, solemnly presented with the noose, acquired<sup id="fnref:p265-1"><a class="footnote-ref" href="#fn:p265-1">1</a></sup> the privileges of the fully initiate, and began his sacred career. The sacredness thereof must on no account be lost sight of. Each expedition began and ended with an im¬ pressive religious ceremony, and a number of omens were strictly observed, including the chirping of lizards. At the preliminary sacrifice a sheep was slain before Kali’s silver image, prayers for success were devoutly offered, and there was a solemn dedication of the instruments of the art. These instruments were three. The first was the noose of cord, for which might be substituted, in ordinary practice, a turban or any other length of cloth, provided that its colour was none other than yellow or white, which hues are sacred to the goddess Kali. The second instrument was the knife wherewith they used horribly to lacerate their victims’ dead bodies, that the process of dissolution might go on speedily. The third was a pickaxe for the digging graves. Not always had they all been needed, for in the good old days, long, long ago, the victims were left unburied, and Kali herself (following on the track of her pious devotees) devoured them every one. But once on a time it came to pass that a company of Thags had slain a man; and, as they were departing from the place, a young neophyte dared to look back, and he beheld the dark goddess in the midst of her banquet, and the dead body of the victim hung dangling out of her mouth. Then the goddess, filled with rage, did make declaration that never more would she deign to feast on those that the Thags should slay. Only so far she relented that she gave for a pickaxe one of her teeth, for a knife a rib of her own, and the hem of her robe for a noose. After that, it seems, the Thags went on and prospered; and a great deal of business they did, especially in the hot weather when men travelled by night. In this one district of Etawah were found in wells, during the years 1808 and 1809, sixty-seven bodies of the victims of Thagi. The num¬ bers of the Thags were astonishingly large ; but those outside the Society had no means of recognising them, and the terror of their unseen presence must have been awful. But then their devotion, though doubtless mistaken, was certainly most sincere ; and it is a comfort to think that it matters not what we believe so long as we act up to our convictions. Through the hot afternoon the journey continues; the sun goes down, and our friends arrive at Agra in the sweet and dreamy stillness known only to those who have felt the magic of an Indian night. The Zodiacal Light is faintly gleaming, and, as they cross the J amna, the starlight shimmers on the broad stream, while Jupiter, wonderfully large and brilliant, throws a shining path across the waters. But with the morning comes eager haste, and astonish¬ ment of wondering admiration. Hindu architecture has grown familiar enough to our travellers; but of Muham¬ madan buildings in India they have hitherto seen but little, and their minds are ill prepared for the splendours of this stately city of the Mughals. Earing forth in the cool, fresh air of early morning, they betake them first to the palace-fort which Akbar (in the sixteenth century) began to build, and his magnificent successors finished. Built of deep-red sandstone, its towering walls and its mighty gates glow with rich, crimson colour. More than a mile and a half is the circuit of those royal walls ; their height is nearly 70 feet; and they are crowned with strange “ beehive ” crenelations which add much to the extraordin¬ ary impressiveness of the unfamiliar architecture. Surely this is no common fortress builded by the hand of man! It belongs not to this ordinary world, but rather, one would think, to some Eastern fairy tale. Doubtless it was reared by demon-builders long ago for some mighty magician to dwell in. Nay, so mysterious is its oriental grandeur that one scarcely believes it to exist at all, unless it be in some vague, meta¬ phoric manner like that other fortress, of Indian allegory, whereof spake of old those pious sons of the soul-subdued Sukrisha. “Great,”1 said they, “is the fortress which has Wisdom for its rampart, and the bones for its pillars. . .. It is enclosed on all sides with sinews; and there the Sentient Soul sits firm as king. Two rival ministers hath he, the Intelligence and the Understanding;” and four enemies who desire his destruction, even Desire and Anger and Covetousness and Folly. These four besiege the fortress, and the Understanding betrays his king. Then doth the Intelligence perish, and the Sentient Soul is subdued. With minds still haunted by such old-world similitudes, our travellers enter the Fort by way of the Elephant Gate, and speedily find themselves opposite the entrance of the Moti Masjid, the famous Pearl Mosque built by Shah Jahan in 1648-1655. Ascending a high flight of steps, they pass through a gateway of red sandstone lined within with polished white marble ; and so they find them¬ selves in the shining marble court. A beautiful cloister sur¬ rounds it; in the centre is the marble tank for ablutions; and opposite the gateway, raised by steps above the white pavement of the court, is the lovely praying - place, its cusped Saracenic arches retreating in stately perspective to the cool shadows that reign within. From the roof rise many light and graceful cupolas, and three great bulb-<sup id="fnref:p268-1"><a class="footnote-ref" href="#fn:p268-1">2</a></sup> ous domes that curve upward against the cloudless sky in lines of perfect loveliness. Domes and cupolas, arches and pillars and court, all the building is of radiant white marble such as we know not at all in our cold and watery atmosphere. One dreams that the Emperor who builded so beautiful a place of worship must needs have been pious and devout, and it is pleasing to recall that picture of him which his admiring chronicler has left us, who tells in florid Persian how, “ at the close of night,” 1 “ the sun which illumines the firmament in the universe of royalty and dominion, the moon that irradiates the sky of monarchy and felicity” — that is to say, the King — “with an attentive heart . .. offers up his devotions to the true Deity;” and “when the true dawn is about to appear, he, with readiness of heart and purity of mind, employs himself in reading the glorious and renowned Koran with perfect fluency and eloquence.” Long do the visitors wander in this enchanted precinct, penetrating to the mihrab , and admiring most of all the exquisite screens of marble fretwork behind which the ladies used to worship. Words are too clumsy and commonplace for these faery webs of such delicately intricate design that one almost dreads to touch for fear of tearing them. The fairest lace is not more dainty, yet are they as fresh and stainless now as when first their makers wrought them three centuries and a half ago. Finally our travellers as¬ cend to the roof, and look away over a great curving bend of the Jamna, to the white domes and minarets of that most lovely of marble tombs, the far-famed Taj MahalL But that is the crown and the flower of Agra’s splendours, and we must not describe it yet.<sup id="fnref:p269-1"><a class="footnote-ref" href="#fn:p269-1">3</a></sup></p>
+<p>Leaving the mosque at length, our friends betake them to the great cloistered square which was the Carrousel or Tilt-yard. Herein is the tomb of Mr Colvin, the Lieutenant- Governor of the North-West Provinces, who died in 1857 during the Mutiny, when Agra Fort was crowded with refugees and besieged by the rebels. A brass gun, taken from the mutineers, is here to this day.</p>
+<p>On one side of the grand court, and opening on to it, is the Diwan i Am, the Hall of Public Audience, which seems not to have been completed (in its present form) until the twenty - seventh year of the reign of Aurangzib. It is a triple colonnade of red sandstone, with slender pillars and cusped Saracenic arches ; but all has now been so mercilessly whitewashed (or leastwise painted white) that it is pitiful to see. Within, at the back of the hall, is a beautiful estrade of marble, whereon, in solemn, cross-legged dignity, the Mughal sat enthroned. The Audience Hall is raised by steps above the great court ; and the Emperor's throne commanded a view not only of those in his immediate presence, but also of all the crowd without. What saith our florid chronicler concerning the great Assembly held every morning by the Emperor in the stately Diwan i Am? The prayers have long been finished; and that distribution of presents is over wherein it was manifest that “ the hand of the Emperor is boundless as the ocean in bestowing bounties, being the key of the gates of kindness and liberality ; 99 the Gracious Monarch has repaired to the plain of the Jerokahdursun, where “the eyes of those who entertain hopes and expectations ” have been “ brightened by the light-diffusing countenance;” and now “the sun of the heaven of prosperity and empire, the shadow of God, the asylum of the universe, the splendour of whose instructive front causes light and gladness to the world and to man¬ kind,” “ increases b 7 his presence ” the splendour of the Hall of Audience, “ where the servants of the court stand ready to enjoy the blessing of making obeisance.” Now the Emperor has taken his place, and there follows a review of “ fleet steeds, with inlaid and enamelled furniture,” and “ renowned elephants, resembling mountains, and decked in complete trappings ornamented with gold and precious stones. Then the princes of high descent, agreeably to their respective ranks, have permission to be seated near the im¬ perial throne. After which the following persons: Khans, Omrahs, and Mirzas, . . . Ministers of State, viziers of high degree, . . . gentlemen of the sword and of the pen, valiant and cautious, . . . armour-bearers of great exertions, archers, . . . dilapidators of mountains, and other respectable persons.” Meanwhile the behaviour of the servants is exemplary beyond belief. “ Struck with veneration and attachment on behold¬ ing the august countenance,” they are “lost and immersed in wonder and amazement. Notwithstanding they are so much pressed together, they do not presume to converse one with another, but, having closed their lips with the seal of silence, and girded up the loins of obedience, completely armed and accoutred, listen to commands inevitable as the decrees of fate, and, in the road of obedience and compliance, outstrip the lightning and the wind.” Then follows the reception of foreign ambassadors, and of those “merchants and traders” who “from remote regions resort to this court, the asylum of mankind, permanent as the sky; and, opening their own packages, display bright jewels, and the choicest piece goods, with other wares, arti¬ cles, and things ; and having derived immense profit, erect a monument of fame, by spreading through all the quarters of the earth reports of the virtue and renown of this immortal emperor.” There are also officers of State to he interviewed, and col¬ lectors of revenues, and so forth, who “ on being introduced or on taking leave, , . . the Ministers of State having caused them to approach,” “ are directed to kiss the august feet ; and some, through excess of favour, have the sacred hand laid upon their hack;” while “other Omrahs and officers at a distance are honoured with especial notice by the bend of the eyebrow, or by a side glance from the august eye, the seat of favour and kindness.” When our friends have sufficiently feasted their imagina¬ tion on the gorgeous spectacles that, in the days of their Sublime Majesties the Lords of the Age, the Diwan i Am must have witnessed, they wander on into the Palace, and presently find themselves in the Anguri Bagh, an oriental garden-square round which, in stately loveliness, stand some of the more private halls and chambers. Opposite to the visitors, on the other side of the garden, are the arches of the Xhas Maliall. Within is a hall, but on the garden side is an open colonnade. The whole is of snow-white marble, wherewith richly contrast the gilded cupolas that crown the roof, resting on slender pillars. Beneath the flat roof, and supported by brackets, runs a broad, slanting drip¬ stone, whereof the soft, luminous shadow reaches the top¬ most cusps of the Saracenic arches of the supporting colon¬ nade. Along the bright pavement within lie the shadows of the pillars, and beyond are dim recesses of cool and shadowy gloom. To the left of the Khas Mahall extends a faery pavilion, between whose columns our travellers catch a glimpse of the River flowing far below. This pavilion, like the Khas Mahall, is built of richly sculptured and snow-white marble, and is roofed with gilded plates of copper, which flash and burn in the sunlight. Other buildings there are, each more lovely than the rest. The brilliance of the sunlit surfaces, the soft coolness of the shadows, the mystery of the reflected lights, the contrasting splendour of the golden roofs, methinks the palaces of Fairyland could scarcely equal. Turning to the left, the visitors make their way to the north side of the garden, and thence enter the Shish Mahall, the Palace of Glass, which is the most fantastic bathing-place they have ever seen. Ceilings 'and walls are all lined with numberless tiny mirrors, divided only by the mazy lines of intricate and graceful arabesques delicately wrought in stucco. IN’ o daylight can enter, and there is nothing to mar the extraordinary effect of the torch which our travellers carry, and the light whereof is thrown back from every¬ where in multitudinous twinkling reflections. There is a wonderful device, moreover, whereby the water, as it flowed in its marble channel toward the bath, was made to descend in little cascades, behind which lamps were set to light up the falling drops. Crossing southward the Anguri Bagh, our friends seek next the Jahangir Mahall, where they find themselves again surrounded by the quaintly beautiful but weird and un¬ intelligible forms of Hindu architecture. Herein doth Philippa discourse on Jahangir in general, and in particular upon his rebellious behaviour to Akbar his princely father. He was fonder of drinking than of business, it seems, and during his reign the government was conducted by Hurjahan, his famous and strong-minded consort. Nur Mahall, they called her, the Light of the Palace, and a very wonderful personage she assuredly must have been. Those were strange times ; and we know something about them too, for was not Mr Finch, Merchant, our own fellow-countryman, staying at Jahangir’s court, and has he not told us many things of the wonders and splendours thereof ? Best of all his descriptions, I think, is his account of “ the vast Army of the Mogul,” and the lordly manner of its marching. “ It is reckoned,” saith he, “that the whole Body of the Camp amounted to 500,000 if not six. They eat and drank up the Country as they passed along, the largest stores were ex¬ hausted, and the rivers not able to supply them with drink ” The Jahangir Mahall (built, they say, by Jahangir1 about 1605 A.D., at the very beginning of his reign) is a magnifical palace of a red sandstone; and the deep crimson colour thereof greatly augments the wild effect of the strange and fanciful sculpture. From the Jahangir Mahall our friends find their way to the high sandstone wall overlooking the Biver, and wander along at the top of it through a succession of lovely white-marble chambers and pavilions, so marvellously light and graceful that English seems to have no phrases to fit them; — and besides (as aforesaid) we do not know in England what white marble is. Everywhere is sculpture of flowers, not in the crowded wreaths and bunches that Western taste delights in, but each plant separated and spread out on the marble surface as botanists arrange their specimens for pressing, and generally accompanied by a curious, cloud-like device which symbolises, may be, the scent thereof. Every¬ where too is rich embroidery of more conventional sculp¬ ture, and (most admirable of all) beautiful inlayer’s work<sup id="fnref:p274-1"><a class="footnote-ref" href="#fn:p274-1">4</a></sup><sup id="fnref:p274-2"><a class="footnote-ref" href="#fn:p274-2">5</a></sup> lapis-lazuli, and other precious stones, all set in the white marble so perfectly as to preserve the polished surface abso¬ lutely unbroken. There are fountains too, and channels cut in the marble pavements for sparkling waters to flow in, and clustered arches, and fluted columns, and screens of faery lace-work shining and light and various like films of melting cloud, yet firm and solid and cool as though carved in frozen snow. Of such is the low balustrade which, supported on sandstone brackets, hangs round the edge of the walls ; and over it our friends look down on the courses .of deep-red masonry,1 where brilliant parrots perch on every ledge and nestle in every recess. Smooth and delicate is their plumage of soft, rich emerald-green, and some have crimson beaks and nar¬ row crimson collars. In their long tails are golden feathers which gleam in the glowing sunlight when they spread them out in flight. A charming contrast do the parrots maVa with the deep-red sandstone walls, but still more radiant are they when they sweep across the marble courts and perch on the shining rail. The travellers fail not to visit the room wherein died, in December 1666, the Emperor Shah Jahan. It is a marble chamber, perched near the edge of the wall, whence he could look away across the waters of the Jamna to the Taj Mahall that he himself had builded. There, beneath that stainless dome, lay his well-loved Empress, the beauti¬ ful Arjmand Banu, — “Mumtaz Mahall,” the Chosen of the Palace, — while their son Aurangzib, keeping his father a prisoner at Agra, exultingly governed in his stead from his lordly court in Dehli. Poor old Shah Jahan ! It was a sad<sup id="fnref:p275-1"><a class="footnote-ref" href="#fn:p275-1">6</a></sup> ending for him whose head (so onr Persian authority avers) had been “ exalted to the Greater and the Lesser Bear,” who had been “the sun of the firmament of pomp and glory, the Monarch, bestower of treasures, wdio is bounteous as the sea,” whose “sacred and sublime cavalcade5’ had been of such marvellous “ state and splendour ” that the “ concussion of the people, together with the sound of the kettle-drums and blasts of trumpets, occasioned an earthquake” when¬ soever he travelled ; who rode “ on an elephant swift as the spheres, and firm as a mountain, whilst abundance of money was flung on all sides among the populace;” before whom was carried “an umbrella touching the sky,” while behind him marched “ the principal officers with chowries and fans inlaid with precious stones, like the shadow after the sun in the firmament of greatness.” Wandering northward along the walls, the visitors reach at length the Khas Mahall, and, passing through it, make their way to the Diwan-i Khas, or Hall of Private Audi¬ ence, which, if possible, is more beautiful still. Its lovely colonnade looks upon a terrace whereon are two thrones opposite one another, and made, the one of slate, the other of white marble. Each is a large, flat slab, raised above the pavement on a low marble platform. On the black throne sat the Emperor ; and some say that his jester sat on the white one, confronting the mighty despot with a parody of his princely state. This place is that “Sem¬ blance of Paradise” whither his Majesty the Asylum of the World used to repair at evening, when (saith his chronicler), reclining on “the throne of state, the sem¬ blance of the empyrean one,” he “ exerts his great abilities in arranging the affairs of government; and the pearl of ordinary designs which lies hidden and concealed from others the most intelligent, his Majesty, by diving to the depths of reflection, with the aid of his discerning mind grasps the gem, and makes it an ornament for the ear of the wise.” On the Black Throne Akbar himself may have sat, for it bears a chronogram which, the learned say, gives the date 1011 of the Hegira, which is A.D. 1603. The slab is traversed by a great crack. It was not always so, for of old the surface was smooth and even; but there came an usurping sovereign, a violent Jat who had no right to the Mughal’s seat, and when he sat thereon the Black Throne quaked, and it cracked with a thundering noise, and drops of blood oozed forth. To this day the red-brown stain is there, and some have wisely talked of I know not what compound of iron; but in that mechanical explanation I have no faith at all. Hear the Diwan-i Khas is a jpachisi- board inlaid in the marble pavement. PacMd has been learnedly defined as “a kind of Eastern backgammon.” This board is on a large scale, as the pieces which the Mughals employed in the game were slaves. Thence our friends go on to the Saman Burj, or Jasmine Tower, a pavilion wherein the chief sultana used to live; and thence find their way to a tiny mosque built of white marble and intended for the ladies of the palace to worship in.' Its three snowy domes recall the Moti Masjid ; and the whole has a delightful air of infancy, as though it would grow up some day. But one cannot go on for ever enumerating buildings; and besides, it seems to our travellers to be more than time for breakfast. Before finally leaving the Eort, how¬ ever, they are introduced to the venerable Gates of Somnath ; and the Father, who alone can remember Lord Ellenborough’s days, presently recounts their history. Made of sandal-wood and originally the portals of the famous Hindu temple at Somnath, they were seized, so long ago as the year 1024, by the Sultan Mahmoud, and carried away, together with the temple treasure, to Ghuzni, his capital. After his death they were set up at his tomb, and there they remained until Lord Ellenborough, with a great flourish of trumpets, brought them to Agra on a triumphal car; and a magniloquent proclamation he boastingly issued about them. The romance of this return is somewhat clouded by the fact that their long residence among the Mussalmans has strangely affected them. In fact they (with all their ornamentation) have turned Muhammadan. Moreover, they are of sandal -wood no longer, but only of deodar pine. Indeed they are sadly changed; but it is very hard work to hold out against one’s environment, especially if one is made of wood. Often do the travellers visit the Fort, and they fail not to pay their respects to other noteworthy buildings, especially the Jam ’i Masjid, the Great Mosque built by Shah Jahan, a.d. 1639-1644, to do honour to his daughter Jahanara, that very lovable Princess who afterwards shared her father’s imprison¬ ment with such affectionate devotion. It is a grand erection, builded of red sandstone and white marble in very pleasing contrast. But oftenest our friends are attracted by the Taj; and now doth it behove us to celebrate the beauties of that stately garden-tomb. The effect of the first impression thereof is greatly height¬ ened by the very imposing approach. One is not allowed to rush into its presence with unprepared and unexpectant mind. Our travellers enter first a grand outer court, and thence pass beneath the arches of the most majestic gate¬ way they have ever seen. Its height is 140 feet, and it is builded of red sandstone richly inlaid with white marble, and crowned with twenty-two small, white-marble cupolas and four larger ones, all resting on slender sandstone columns. The spandrels of all its arches are of white marble inlaid with floral arabesques ; and round the two greater arch¬ ways run, in a broad band of black marble inlaid in white, long texts from the Koran. Within, beneath the gateway’s arches and semi -domes, are lofty spaces filled with shadow. Through the gloom and the stillness the travellers hasten, and emerge therefrom into dazzling sunshine and a world of verdant loveliness. Before them stretches a long, long vista bordered by cypresses and other trees, and luxuriant clumps of bamboo. Down the centre stretches a broad, marble channel filled with running water, whence many fountains rise. At the far end is a low red - sandstone platform whereon rests that radiant group of marble forms like nothing else in the world, — a great white platform, smooth and shining, its four corners guarded by four strong, snow-white minars , each crowned with a gleaming cupola; and in the centre thereof a majestic octagonal building with slender pinnacles, and four large marble cupolas placed round the vast central dome which rises upward and upward yet, swelling in bulbous curves till the topmost point is crowned by a gilded crescent 243J feet above the garden-level. Each of the four chief arches irises 63 feet from the pavement, and the spandrels thereof, as well as those of the smaller arches to right and left, are inlaid with arabesques drawn in great, sweeping lines, distinctly visible even at so great a distance. Long do the travellers gaze, and then, to obtain a wider view, ascend to the top of the great gateway, whence they can look abroad over the garden and past the Tomb itself to the wide, green plains beyond the Pdver. Now are more clearly visible the twin mosques (of red sandstone with snow-white marble domes) which, standing to right and left, so nobly support the Taj. Symmetry demanded that they should both face inward to the central group, wherefore only the mihrab of one of them can look, as it ought, toward Mecca; whence it follows that only the left-hand building is really a mosque, while the other is nothing particular. This is a pity; but so charming is the general effect that one has not the heart to complain. As for the Taj itself, from this high standpoint, whence the view is uninterrupted by the trees, it looks fairer and more wonderful than ever. No photograph ever could catch its mystery of enchanting loveliness, for such unearthly and ethereal beauty can hardly be reproduced. They talk of the cost of the Taj being nearly £2,000,000 ; and they say that for seventeen years there laboured upon it day by day some 20,000 workmen. But I know better ! It was. built in a night from the moonlit snows that lay on the peaks of Himalaya. Frozen and hard were the gleaming crystals, but the snow -sprites deftly quarried them, and qn waggons of cloud they brought them in haste and budded the Tomb therefrom ; but the delicate mouldings, around the dome are the petals of jasmine - blossoms. Through the hours of night the sprites did labour, and finished their work at dawn, when the spirits of morning came riding on sunbeams around the topmost crescent, and touched it lightly with glittering wings till it turned to radiant gold. Some there are who have dared to blame this bright handiwork of the fairies, and many things have they foolishly alleged against it. Yet still (as one has sug¬ gested) it is even as a lovely face that smiles away reproof. “It is wanting in structural form,” a learned critic avers, — a somewhat vague accusation, it seems to unlearned me. Does he mean that one cannot discern how the weight of the dome is supported, the thrust of the arches met? Hay, but is it not this which gives so magic a charm, and such unsubstantial lightness, that the building seems not to rest at all, but rather to float without need of support in an unapproachable glory? So pure and fair is the marble, that it seems immeasurably far removed from the dark -red sandstone beneath it, the dark -green trees around. It is like the bright castles in the air that child¬ ren love to build — not all untrue as the elders think them, and not all unattainable either, but true with a truth that is ideal and cannot be mechanically approached, so that no mere journeying through the years can ever bring them nearer. Just so (as all travellers wonderingly notice, though none can in any wise explain it) the Taj seems to recede as one tries to approach, and its distance can only be judged from the wonderful smallness of the native figures that move like brilliant flies beside its lofty walls.</p>
+<p>Happily the Taj does not go on receding for ever, and our friends have at length traversed the garden and mounted first the sandstone platform, and then the higher marble one whereon no Native ever treads except with shoeless feet. Passing beneath the great southern archway, they enter at length the central hall of the Tomb.</p>
+<p>Herein is welcome shadow and the hush of perfect still¬ ness. Each ray of light that enters must pass through two several screens of marble lattice -work, and the result is a wondrous twilight wherein is no gloom at all. Exactly under the centre of the dome is the marble tomb of Mumtaz Mahall, the lady for whom the Taj was builded and from whom it takes its name. That of her husband, Shah Jahan, is a little to the left. Both are richly carved and inlaid. They are only cenotaphs, for the bodies rest in a vault far below. Around them is a screen of marble fretwork such as, even in India, is almost too wonderful to be believed in. The mazes of its snowy traceries are intricate and light as the melting foam-wreaths that float and change on deep-blue waves at sea ; and round each compartment of marble lace runs a band of inlayer’s work, marvellously harmonious designs of semi-conventional flowers. The dome above the tombs possesses a strangely beautiful echo, and Irene is presently called upon to sing the notes of chords, which are caught up in a wonderful manner and given back in a softened harmony that sounds like the voices of spirits. Then our friends leave the hall, and descend a sloping marble passage to the real tombs below, each exactly under its ornate representative above. Thence ascending, and emerging on to the marble plat¬ form, they spend a long time in admiring the rich sculpture of flowers and the endless inlaid ornament that adorn the outside of the building. At length, oppressed by overmuch sunshine, they retreat to the western mosque, and, seated on the step beneath its arches, gaze still at the shining Taj from a luxury of cool repose. Overhead, in the curve of the cen¬ tral arch of the mosque, a swarm of bees have built their nest — a dark-brown shapeless mass whose buzzing crowd of inhabitants reminds the travellers beneath of those other metaphoric bees who live in the boughs of the Tree of Selfishness ; whereupon our friehds must needs repeat that quaintest of Indian similitudes, with its edifying moral of apathetic inaction which seems peculiarly fitting in this cool and sheltered retreat. It was Dattatreya, the wise and illustrious Sage, who told that story long ago to King Alarka, the tiger -hero. The Tree of Selfishness is great and high, filling the path of final emancipation. “Home and lands are its topmost boughs; children and wife and other relatives are its young shoots; wealth and corn are its great leaves. ... It is rich with festoons of bees, which are the desire to be doing.” Our travellers are much given to haunting the Taj and its garden, but there is one picture thereof which, more than all others, will remain vividly impressed on their memories. It is the afternoon of February 27, the birthday of Shah Jahan, and a native festival kept in his honour. The gallery of the great gateway is filled with musicians, and the thun¬ derous native music, somewhat terrible when near at hand, is heard throughout the far -stretching garden in sweetly softened rumblings, recalling to mind those splendid days of Shah Jahan’s pre-eminence when his “auspicious approach” (so the Persian chronicle states) was wont to be proclaimed aloud by the voice of “ the kettle-drum of joy.”</p>
+<p>On their first visit our friends were too eager for the splendours of the Taj itself to do justice to its lovely garden; but to-day they wander far among its lawns and thronging trees, gaze with wonder at the flowers, and gladly linger beside the waters, which reflect with glittering clearness the sunlit domes of the Tomb. Everywhere the trees are haunted by birds of brilliant plumage. Most beautiful of all, perhaps, are those which have straight, sharp beaks, and plumage of the softest emerald green that ever was seen on earth. But even the birds are outshone to-day by the gorgeous native dresses. The festal crowd, dispersed among the trees and lawns of the garden, or moving with unslippered feet over the snow-white pavement of the Tomb, is a continual feast to the eyes, and will ever be remembered by the travellers like some strange and dazzling dream. Our friends climb up to the marble platform, and descend to the vaulted chamber, where they find the Emperor’s tomb decked out with freshly gathered flowers and all the air per¬ fumed with the breath of fragrant incense. Then, standing again in the sunshine on the platform’s eastern edge, they watch the shifting rainbow throng gradually concentrating itself on the sandstone level beneath them, where carpets have been spread with a view to a natch-dance which will presently begin. The heat of the day is over, and the golden light, already tinged with the rosy evening glow, blends into a wonderful harmony of colour the luxuriant verdure of the southern vegetation, the countless hues of the native crowd, the white pavements and walls of marble, and the clear, blue sky above; while still the faint and far-off sounds of Indian music swell through the radiant air in dreamy, monotonous cadence. To say farewell to the Taj is sad indeed ; but it must be done at last, and late in a moonlit evening the travellers take their leave of it. The moon is not nearly full, but her light is wonderfully soft and bright, reminding them of the legendary childhood of Parikchita the Son of Kings, who, “ loaded with the cares of his parents, grew swiftly from day to day as grows the moon throughout the time that fills her radiant orb.” 1<sup id="fnref:p286-1"><a class="footnote-ref" href="#fn:p286-1">7</a></sup> If the garden of the Taj is a faery precinct by day, it is pervaded at night by an elfin mystery enchanting beyond description. The waters glimmer beneath the moonbeams, and between the dark masses of foliage rises in ghostly loveliness the faintly shining dome. The deep stillness is broken only by the deep, grating sound of the bull-frog’s mournful croak. So awe-inspiring is all the shadowy scene that one scarcely dares to speak except in whispers ; and it is under her breath that Sebaste exclaims — “ Why, Philippa ! it is true after all, what Aristophanes says.” “What does Aristophanes say?” “ That there are frogs who say f3petceiceice% ! And I have been unhappy about it for years. Every one knows that all common frogs say fcoa^} koo% but /3pe/cefc€Ke% I knew they never did, which was terribly distressing to a truthful mind. And after all, he must have meant the bull-frog ! What are the commentators thinking about, that they never told us ? Of course Aristophanes is true to human nature; but to find him so accurate about froggish nature as well, — it is delightful ! ”</p>
+<p>“ My dear,” answers Philippa in a crushing whisper, “ if I had known that you were coming to India to talk about Greek frogs, I should have suggested your remaining at home! Nothing, it seems to me, can be in worse taste than to trot out scraps of European classics here in the East where they are altogether incongruous with the oriental atmosphere around us, with which we should be trying to bring our minds into harmony.”</p>
+<p>“ But, Philippa dear, it was the bull-frog who began it. There again! Do you not hear him? /Spe/cevee/ee^”<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">8</a></sup> fully. “ Let us go away to the mosque, where we can’t hear him.” The moonlight falls full on the western face of the Taj, and very lovely is the view of the Tomb from our travellers’ favourite seat on the step of the western mosque. The still¬ ness is wonderful ; even the bees, those restless desires to be doing, are fast asleep, and nothing moves at all, except once, when a dark shadow crosses the step of the mosque, and a soft-footed jackal glides swiftly past, away into the darkness within. Long do the visitors linger ; but at length it is time to go, and slowly they move away beside the shimmering waters, where still, at intervals, the bull-frog thoughtfully remarks, /3p6K€K6K€f;.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0263.jpg" alt="Page 263 of the scan: a picture, a plate or a page with little text." loading="lazy" width="507" height="751">
+<figcaption><strong>Scan page 263.</strong> Page 263 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0264.jpg" alt="Page 264 of the scan: a picture, a plate or a page with little text." loading="lazy" width="339" height="83">
+<figcaption><strong>Scan page 264.</strong> Page 264 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0277.jpg" alt="Page 277 of the scan: a picture, a plate or a page with little text." loading="lazy" width="545" height="729">
+<figcaption><strong>Scan page 277.</strong> Page 277 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0278.jpg" alt="Page 278 of the scan: a picture, a plate or a page with little text." loading="lazy" width="515" height="814">
+<figcaption><strong>Scan page 278.</strong> Page 278 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 260–288 of the <a href="https://archive.org/details/AmongTheGods">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p265-1">
+<p>See ‘Asiatic Researches' for 1820 (vol. xiii.).&#160;<a class="footnote-backref" href="#fnref:p265-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p268-1">
+<p>Markandeya Purina. Pargiter.&#160;<a class="footnote-backref" href="#fnref:p268-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p269-1">
+<p>From Mr Gladwin’s translation. See the “ Persian Moonshee.”&#160;<a class="footnote-backref" href="#fnref:p269-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-1">
+<p>of delicate floral designs wrought in agate, cornelian, jasper,&#160;<a class="footnote-backref" href="#fnref:p274-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p274-2">
+<p>This seems to be at least a common opinion ; but some of the more learned sort aver that it was built by Akbar for the use of his son Jahangir.&#160;<a class="footnote-backref" href="#fnref:p274-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p275-1">
+<p>A story is told that there is rubble inside, and that the red-sandstone slabs are only facing-stones. People have no right to sky such things as these.&#160;<a class="footnote-backref" href="#fnref:p275-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p286-1">
+<p>1 IVom 4 Le BMgavata Purina,’ . . . traduit * . . par M. Eugene Burnouf.&#160;<a class="footnote-backref" href="#fnref:p286-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>I believe he does it on purpose ! ” says Philippa wrath-&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xiv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. CHAPTER XIV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. CHAPTER XIV
+</div>
+</div>
+</a>
+<a href="chapter-xvi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 16. CHAPTER XVI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+16. CHAPTER XVI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
