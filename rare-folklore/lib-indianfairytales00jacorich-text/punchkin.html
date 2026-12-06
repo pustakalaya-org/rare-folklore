@@ -1,0 +1,911 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-indianfairytales00jacorich-text/punchkin.html">
+<link rel="prev" href="how-the-raja-s-son-won-the-princess.html">
+<link rel="next" href="the-cruel-chaste-outwitted.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. Punchkin - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-punchkin" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. Punchkin
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian fairy tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-fairy-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+Indian Fairy Tales
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lion-and-the-crane.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Lion and the Crane
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-the-raja-s-son-won-the-princess.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. How the Raja's Son Won the Princess
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. Punchkin
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="punchkin.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. Punchkin
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-punchkin" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Punchkin
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-cruel-chaste-outwitted.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Cruel Chaste Outwitted
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="loving-laili.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Loving Laili
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tiger-the-brahman-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Tiger, the Brahman, and the Jackal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-charmed-ring.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Charmed Ring
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-rupee-for-a-bit.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. A Rupee for a Bit
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-lesson-for-kings.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. A Lesson for Kings
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ass-in-the-lion-s-skin.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Ass in the Lion's Skin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-boy-who-had-a-moon-on-his-forehead.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Boy Who Had a Moon on His Forehead
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prince-and-the-fakir.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Prince and the Fakir
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-the-fish-laughed.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Why the Fish Laughed
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-demon-with-the-matted-hair.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Demon with the Matted Hair
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-city-and-the-ivy.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. The City and the Ivy
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-sun-moon-and-wind-went-out-to-dinner.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. How Sun, Moon, and Wind Went Out to Dinner
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-the-wicked-sons-were-duped.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. How the Wicked Sons Were Duped
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pigeon-and-the-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. The Pigeon and the Crow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-and-references.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes and References
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-punchkin" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 Punchkin
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-punchkin">Chapter 3: Punchkin<a class="headerlink" href="#chapter-3-punchkin" title="Permanent link">&para;</a></h1>
+<h2 id="31-punchkin">3.1 Punchkin<a class="headerlink" href="#31-punchkin" title="Permanent link">&para;</a></h2>
+<p>NCE upon a time there was a Kaja who had seven beautiful daugh</p>
+<p>They were all good girls ters.</p>
+<p>but the youngest, named Balna, was more clever than the rest.</p>
+<p>The Eaja s wife died when they were quite little children</p>
+<p>; so these seven poor prin cesses were left with no mother to take care of them.</p>
+<p>it by turns</p>
+<p>The Raja s daughters took to cook their father s dinner every day, while he was absent deliberating with his ministers on the affairs of the nation.</p>
+<p>About this time the Prudhan died, leaving a widow</p>
+<p>; and every day, every day, when and one daughter the seven princesses were preparing their father s dinner, the Frudhan s widow and daughter would come and beg for a little fire from the hearth.</p>
+<p>Then</p>
+<p>&quot; Send that woman Balna used to say to her sisters</p>
+<p>; send her away.</p>
+<p>Let her get the fire at her away own</p>
+<p>&quot;What does she want with ours?</p>
+<p>house. we allow her to come here we shall suffer for it some day.&quot;</p>
+<p>&quot; Be quiet, But the other sisters would answer</p>
+<p>; why must you always be Balna quarreling with this poor woman ?</p>
+<p>Let her take some if she fire</p>
+<p>Then the Prudhan s widow used to go to likes.&quot; the hearth and take a few sticks from it</p>
+<p>; and while no one was looking she would quickly throw some mud into the midst of the dishes which were being prepared for the Raja s dinner.</p>
+<p>ISTow the Raja was very fond his daughters. Ever since their mother s death they had cooked his dinner with their own hands, in order to avoid the danger of his being poisoned by his enemies. when he found the mud mixed up with his dinner, he thought it must arise from their carelessness, as it did not seem likely that any one should have put mud there on purpose</p>
+<p>; but being very kind, he did not like to reprove them for it, although this spoil ing of the curry was repeated many successive days.</p>
+<p>At last, one day, he determined to hide and watch his daughters cooking, and see how it all happened so he went into the next room, and watched them through a hole in the wall.</p>
+<p>There he saw his seven daughters carefully wash rice and preparing the curry, and as each ing the dish was completed they put it by the fire ready to</p>
+<p>Next he noticed the Prudhan s widow be cooked. come to the door, and beg for a few sticks from the</p>
+<p>Balna turned fire to cook her dinner with.</p>
+<p>to her</p>
+<p>&quot; Why don t you keep fuel in your angrily and said own house, and not come here every day and take</p>
+<p>Sisters, don t give this woman any more wood ours ? let her buy it for herself.&quot;</p>
+<p>&quot; Balna, let the</p>
+<p>Then the eldest sister answered, poor woman take the wood and the fire</p>
+<p>; she does</p>
+<p>&quot; If you us no harm.&quot;</p>
+<p>But Balna let her replied, often maybe come here us some she will do harm, and make us sorry for it some day.&quot;</p>
+<p>The Kaja then saw the Prudhan s widow go to the place where all his dinner was nicely prepared, little mud and, as she took the wood, she threw a into each of the dishes. At this he was very angry, and sent to have the woman seized and brought before him.</p>
+<p>But when the widow came she told him that she had played this trick because she wanted to gain an audience with him cleverly, and pleased</p>
+<p>; and she spoke so him so well with her cunning words, that instead of her, and made married her, the</p>
+<p>Kaja punishing her his Ranee, and she and her daughter came to live in the palace.</p>
+<p>Now the new Eanee hated the seven poor prin cesses, and wanted to get them, if possible, out of the way, in order that her daughter might have all their riches, and live in the palace princess to them</p>
+<p>; and instead of their place being grateful for their kindness to her, she did she could to all make them miserable.</p>
+<p>She gave them nothing but bread to eat, and very little of that, and very little water to drink</p>
+<p>; so these seven poor little princesses, who had been accustomed to have everything com and good and good about food fortable them, long, were very miserable clothes their lives all</p>
+<p>; and they used to go out and unhappy every-da}^ sit by their dead mother s tomb and cry and and say:</p>
+<p>&quot; Oh, mother, mother, cannot you see your poor children, how unhappy we are, and how we are starved by our cruel stepmother</p>
+<p>One day, while they were thus sobbing and cry ing, lo and behold ! a beautiful pomelo tree grew up out of the grave, covered with fresh ripe pomeloes, and their hunger by eating the children satisfied some of the fruit, and every day after this, instead the bad dinner of trying to their eat stepmother to go out provided for them, they used their mother s grave and eat the pomeloes which grew there on the beautiful tree.</p>
+<p>Then the Ranee said to her daughter,</p>
+<p>&quot; I. cannot tell how it is, every day those seven girls say they don t want any dinner, and won t eat any</p>
+<p>; and yet they never grow thin nor look ill</p>
+<p>; they look better</p>
+<p>And she bade</p>
+<p>1 cannot tell how it than you do.</p>
+<p>is.&quot;</p>
+<p>princesses, and see if any one her watch the seven gave them anything to eat.</p>
+<p>So next day, when the princesses went to their mother s grave, and were eating the beautiful porne-</p>
+<p>Prudhan s daughter followed them, and the loes, saw them gathering the fruit.</p>
+<p>&quot; Do you not see</p>
+<p>Then Balna said to her sisters, drive her away, or</p>
+<p>Let us that girl watching us ?</p>
+<p>go and her hide the pomeloes, else she will tell that will be very bad mother all about it, and for us.&quot;</p>
+<p>&quot; Oh, no, do not be un</p>
+<p>But the other sisters said,</p>
+<p>The girl would never be so cruel as to kind, Balna.</p>
+<p>to come</p>
+<p>Let us rather invite her tell her mother.</p>
+<p>And and have some of the her to calling fruit.&quot; them, they gave her one of the pomeloes.</p>
+<p>sooner had it, however, than the she eaten Prudhan s daughter went home and her said</p>
+<p>&quot; I do not wonder the seven princesses will mother, not eat the dinner you prepare for them, for by their mother s grave there grows a beautiful pomelo and every day and there eat the they tree,</p>
+<p>I ate one, and it was the nicest</p>
+<p>I have pomeloes. ever tasted.&quot;</p>
+<p>The cruel Ranee was much vexed at hearing this, and all next day she stayed in her room, and told the Raja that she had a very bad headache.</p>
+<p>The Raja was and said his deeply grieved, wife, &quot; What can I do for you F</p>
+<p>&quot; There</p>
+<p>She answered, is only one thing that will make my headache well. By your dead wife s tomb there grows a fine pomelo</p>
+<p>; you must bring that here, and tree boil it, root and branch, and put a little of the water in which it has been boiled on my forehead, and that will cure my headache.&quot;</p>
+<p>So the Raja sent his servants, and had the beautiful pomelo tree pulled up by the roots, and did as the Ranee</p>
+<p>; and when some of desired the water, in which it had been boiled, was put on her forehead, she said her headache was gone and she felt quire well.</p>
+<p>Next day, when the seven princesses went usual to the grave of their mother, the pomelo tree had disappeared.</p>
+<p>Then they all began to cry very bitterly.</p>
+<p>Now there was by the Ranee s tomb a small tank. and as they were crying they saw that the tank was filled with a rich cream-like substance, which quickly hardened into a thick white cake.</p>
+<p>seeing this all the princesses were very glad, and they ate some of the cake, and liked</p>
+<p>; and next day the same for many thing happened, and so it went on clays.</p>
+<p>went the their Every morning princesses mother s grave, and found the little tank filled with</p>
+<p>Then the cream-like the cake.</p>
+<p>cruel nourishing</p>
+<p>&quot; I cannot to her daughter stepmother said tell how it is, I have had the pomelo tree which used to grow by the Kanee s grave destroyed, and yet the nor look more grow no thinner, sad, princesses though they never eat the dinner give them. cannot tell how it is</p>
+<p>And her daughter said,</p>
+<p>&quot; I will watch.&quot;</p>
+<p>Next day, while the princesses were eating the cake, who should come by cream but their step</p>
+<p>Balna saw her mother s daughter.</p>
+<p>first, and said, &quot; See, sisters, there comes</p>
+<p>Let us that again.</p>
+<p>girl sit round the edge of the tank and and not allow her if we give her some of our cake she to see it, for will go and tell her mother, and that will be very unfortunate for us.&quot;</p>
+<p>The thought Balna un other sisters, however, necessarily suspicious, and instead of following her advice, they gave the Prudhan s daughter some of the cake, and she went home and told her mother all about it.</p>
+<p>The Ranee, on hearing how well the princesses fared, was exceedingly angry, and sent her servants to pull down the dead Ranee s tomb, and fill the</p>
+<p>And not little tank with the content with ruins. this, she next day pretended to be very, very ill and when the Raja was fact, at the point of death much grieved, and asked her whether it was in his power to procure her any remedy, she said to him &quot; Only one thing can save my life, but I know you</p>
+<p>&quot; Yes, whatever it</p>
+<p>He replied, will not do is, I it.&quot;</p>
+<p>&quot; To save my life, you will do</p>
+<p>She then said, it.&quot; must kill the seven daughters of your first wife, and put some of their blood on my forehead and on the palms of my hands, and their death will be my life.&quot; At these words the Raja was very sorrowful</p>
+<p>; but because he feared to break his word, he w rent out with a heavy heart to find his daughters.</p>
+<p>found them crying by the ruins their mother s grave.</p>
+<p>Then, feeling he could not kill them, the Raja spoke kindly to them, and told them to come out</p>
+<p>; and there he made a into the jungle with him fire and cooked some rice, and gave it to them.</p>
+<p>But in the afternoon, it being very hot, the seven princesses arid when he saw they were fast all fell asleep, father, stole away and asleep, the</p>
+<p>Raja, their left them</p>
+<p>(for he feared himself his wife), saying is better my poor daughters should die here u It than be killed by their stepmother.&quot;</p>
+<p>He then shot a deer, and returning home, put some of its blood on the forehead and hands of the Ranee, and she thought then that he had really killed the princesses, and said she felt quite well.</p>
+<p>Meantime the seven princesses awoke, and when they found themselves all alone in the thick jungle they were much frightened, and began out call of making their as they as loud could, hopes</p>
+<p>; but he was by that time far away, and father hear would not have been able to hear them even had their voices been as loud as thunder.</p>
+<p>It so happened that this very day the seven young sons of a neighboring Raja chanced to be hunting in that same jungle, and as they were returning home, after the day s sport vas over, the youngest prince</p>
+<p>&quot; Stop, I</p>
+<p>I hear some said to his brothers think one crying and calling out. Do you not hear voices ? Let us go in the direction of the sound, and find out what it is.&quot;</p>
+<p>So the seven princes rode through the wood until they came to the place where the seven princesses</p>
+<p>At the sight sat crying and wringing their hands. of them the young princes were very much astonished, and still more so on learning their story</p>
+<p>; and they settled that each should take one of these poor forlorn ladies home with him, and marry her.</p>
+<p>first and eldest prince took the the eldest princess home with him, and married her.</p>
+<p>And the second took the second;</p>
+<p>And the third took the third</p>
+<p>And the fourth took the fourth</p>
+<p>And the fifth took the fifth</p>
+<p>And the sixth took the sixth</p>
+<p>And the seventh, and the handsomest of all, took the beautiful Balna.</p>
+<p>And when they got to their own land, there was great rejoicing throughout the kingdom, at the mar of the seven young princes seven such riage beautiful princesses.</p>
+<p>About a year after this Balna had a little son, and his uncles and aunts were so fond of the boy that it was as if he had seven fathers and seven mothers. None of the other princes and princesses had any children, so the son of the seventh prince and Balna was acknowledged their heir by all the rest. They had thus lived very happily for some time, when one fine day the seventh prince (Balna s hus band) said he would go out hunting, and away he went</p>
+<p>; and they waited long for him, but he never came back, Then his six brothers said they would go and see what had become of him ; and they went away, but they also did not return. And the seven princesses grieved very much, for husbands must have their kind feared that they been killed.</p>
+<p>One this had happened, as day, not long after Balna was rocking her baby s cradle, and while her sisters were working in the room below, there came to the palace door a man in a long black dress, who</p>
+<p>The</p>
+<p>Fakir, and came to beg. said that he was cannot the servants said into him,</p>
+<p>&quot;You all gone away; we the Kaja s sons have palace think they must be dead, and their widows cannot</p>
+<p>&quot; I</p>
+<p>But he be interrupted by your begging.&quot;</p>
+<p>said, am a holy man, you must let me</p>
+<p>Then the in.&quot; stupid servants let him walk through the palace, but they did not know that this was</p>
+<p>Fakir, but a wicked magician named Punchkin.</p>
+<p>Punchkin</p>
+<p>Fakir wandered through the palace, and saw many beautiful things there, till at last he reached the room where Balna sat singing beside</p>
+<p>The magician thought her her little boy s cradle. more beautiful than all the other beautiful things he to go home had seen, insomuch that he asked her</p>
+<p>&quot; My with him and to marry him.</p>
+<p>But she said, dead, but my little boy is husband, I still fear,</p>
+<p>I will stay here and teach him to grow quite young; up a clever man, and when he is grown up he shall go out into the world, and try and learn tidings of</p>
+<p>Heaven forbid that I should ever leave his father. him, or marry</p>
+<p>At these words the magician you.&quot; was very angry, and turned her into a little black</p>
+<p>&quot; Since you will not dog, and led her away, saying, come with me of your own will make free will, I</p>
+<p>So the poor</p>
+<p>Avas dragged away, princess you.&quot; without any power escape, or of effecting letting her sisters know what had become of her. As Punchkin the palace gate the passed through did you servants that said him, &quot;Where get</p>
+<p>&quot; One of the</p>
+<p>And he answered, pretty little dog princesses gave it to me as a present.&quot;</p>
+<p>At hearing which they let him go without further questioning.</p>
+<p>Soon after this the six elder princesses heard the little baby, their nephew, begin to cry, and when they went upstairs they were much surprised to find him</p>
+<p>Then they all alone, and Balna nowhere to be seen. questioned the servants, and when they heard of the Fakir and the little black dog they guessed what had happened, and sent in every direction seeking them, but neither the Fakir nor the dog were to be</p>
+<p>What could poor women found.</p>
+<p>six</p>
+<p>They gave up all hopes of ever seeing their kind husbands, and their sister, and her husband again, and devoted themselves thenceforward to teaching and taking care of their little nephew.</p>
+<p>Thus time went on, till Balna s son was fourteen</p>
+<p>Then, one day, his aunts told him the years old.</p>
+<p>; and no sooner did he hear history of the family than he was seized with a great desire to go search of his father and mother and uncles, and he could find them alive to bring them home again. His aunts, on learning his determination, were much</p>
+<p>&quot; We alarmed and dissuade him, saying, tried to have lost our husbands, and our sister and her hus band, and you are now our sole hope if you go away what shall we do</p>
+<p>M I pray</p>
+<p>But he replied, you not to be discouraged soon, and</p>
+<p>I will return bring my father and mother and is possible uncles with</p>
+<p>So he set out on his travels</p>
+<p>; but me.&quot; for some months he could learn nothing to help him in his search.</p>
+<p>At last, after he had journeyed many hundreds of weary miles, and become almost hopeless ever hearing anything further of his parents, he one day came to a country that seemed stones, and full of rocks, and trees, and there he saw a large palace with a high tower ; hard by which was a Malee s little house.</p>
+<p>As he was looking about the Malee s wife saw</p>
+<p>&quot; My dear him, and ran out of the house and said, boy, who are you that dare venture to this danger ous place</p>
+<p>&quot; I am a Eaja s son, and I come</p>
+<p>He answered, search of my father, and my uncles, and my mother whom a wicked enchanter bewitched.&quot;</p>
+<p>&quot; This country and</p>
+<p>Then the Malee s wife said, this palace belong to a great enchanter all powerful, and if any one displeases him he can turn them into stones and trees.</p>
+<p>All the rocks and trees you see here were living people once, and the Magi cian turned them to what they now are.</p>
+<p>Some time ago a Raja s son came here, and shortly afterward came his six brothers, and they were all turned into stones and trees</p>
+<p>; and these are not the only unfor tunate ones, for up in that tower lives a beautiful princess, whom the magician has kept prisoner there for twelve years, because she hates him and will not marry him.&quot;</p>
+<p>&quot; These must be</p>
+<p>Then the little prince thought, my parents and my uncles.</p>
+<p>I have found what</p>
+<p>So he told his story to the Malee s seek at last.&quot; wife, and begged her to help him to remain in that place awhile and inquire further concerning the un happy people she mentioned</p>
+<p>; and she promised to befriend him, and advised his disguising himself lest the magician should see him, and turn him likewise the into stone.</p>
+<p>the this prince agreed. Malee s wife dressed him up saree, and pre in a tended that he was her daughter.</p>
+<p>One day, not long after this, as the magician was walking in his garden he saw the girl (as he little thought) playing about, and asked her who she was. She told him she was the Malee s daughter, and the girl, and are a pretty little magician</p>
+<p>&quot;You said, to-morrow you shall take a present of flowers from me to the beautiful lady who lives in the tower.</p>
+<p>The young prince was much delighted at hearing the Malee s this, and went immediately to inform after consultation with whom he determined wife that it would be more safe for him to retain his dis guise, and trust to the chance of a favorable oppor tunity for establishing some communication with his mother, if it were indeed she.</p>
+<p>Now it happened that at Balna s marriage her husband had given her a small gold ring on which her name was engraved, and she had put it on her little son s finger when he was a baby, and after^ ward when he was older his aunts had had it en larged for him, so that he was still able to wear The Malee s wife advised him fasten the well-known treasure to one of the bouquets he presented</p>
+<p>This to his mother, and trust to her recognizing it.</p>
+<p>as such a was not be done without difficulty, strict watch was kept over the poor princess</p>
+<p>(for fear of her ever establishing communication with her</p>
+<p>Malee s that the though supposed friends), daughter was permitted to take her flowers every slaves was always day, the magician or one of his in the room at the time.</p>
+<p>At last one day, however, opportunity favored him, and when no one was look ing the boy tied the ring to a nosegay, and threw it at Balna s feet.</p>
+<p>It fell with a clang on the floor, see what made the strange and Balna, looking to sound, found the little ring tied to the flowers.</p>
+<p>at once it, she believed the story her recognizing son told her of his long search, and begged him to advise her as to what she had better do ; at the same time entreating him on no account to endanger his life by trying to rescue her.</p>
+<p>She told him that for twelve long years the magician had kept her shut up in the tower because she refused to marry him, and she was so closely guarded that she saw no hope of release.</p>
+<p>Now Balna s son was a bright, clever boy, so he</p>
+<p>&quot; Do not fear, dear mother</p>
+<p>; the first thing to said, do is to discover how far the magician s power ex tends, in order that we may be able to liberate my uncles, whom he has imprisoned in the father and</p>
+<p>You have spoken form of rocks and trees.</p>
+<p>to him</p>
+<p>; now angrily for twelve long years rather speak</p>
+<p>Tell him you have given up all hopes of kindly. again seeing the husband you have so long mourned,</p>
+<p>Then en and say you are willing to marry him. deavor to find out what his power consists in, and whether he is immortal, or can be put to death.&quot;</p>
+<p>; and</p>
+<p>Balna determined to take her son s advice the next day sent for Punchkin, and spoke to him as had been suggested.</p>
+<p>The magician, greatly delighted, begged her to allow the wedding to take place as soon as possible.</p>
+<p>But she told him that before she married him he must allow her more time, in which she little might make his acquaintance, and that, after being enemies could but their long, friendship</p>
+<p>&quot; And,do tell me,&quot; she said, strengthen by degrees. &quot; are you quite immortal ?</p>
+<p>Can death never touch</p>
+<p>And are you too great an enchanter ever to you ? feel human suffering</p>
+<p>&quot; Why do you ask</p>
+<p>?&quot; said he.</p>
+<p>I am to be your wife</p>
+<p>&quot; if</p>
+<p>Because,&quot; she replied, I would fain know if any all about you, in order, calamity threatens you, to overcome, or if possible to avert it.&quot;</p>
+<p>&quot; that I am not</p>
+<p>&quot; It is true,&quot; he added, others. Far, far away, hundreds of thousands of miles from this, there lies a desolate country covered with thick</p>
+<p>In the midst of the jungle grows a circle jungle. of palm-trees, and in the center of the stand circle six chattees full of water, piled one above another below the sixth chattee is a small cage which con</p>
+<p>; on the life of the parrot tains a little green parrot depends my life</p>
+<p>; and if the parrot is killed</p>
+<p>I must</p>
+<p>&quot; impossible that is, however,&quot; he die.</p>
+<p>added, parrot should sustain any injury, both on ac the country, and count the the inaccessibility because, by my appointment, many thousand genii all who approach surround the palm-trees, and kill the place.&quot;</p>
+<p>Balna told her son what Punchkin had said</p>
+<p>; but at the same time implored him to give up all idea of getting the parrot.</p>
+<p>&quot; Mother, unless</p>
+<p>The prince, however, replied, can get hold of that parrot, you, and my father, and uncles cannot be liberated; be not</p>
+<p>I will afraid,</p>
+<p>Do you, meantime, keep the magi shortly return. cian in good humor still putting off your marriage with him on various pretexts</p>
+<p>; and before he finds</p>
+<p>So saying, out the cause of delay, I will be here.&quot; he went away.</p>
+<p>Many, many weary miles did he travel, till at last he came to a thick jungle</p>
+<p>; and being very tired,</p>
+<p>He was sat down tree and under a fell asleep. awakened by sound, and looking soft rustling about him, saw a large serpent which was making its way to an tree under eagle s nest in the built and nest were two young which in the lay,</p>
+<p>The prince, seeing the danger of the young eagles. birds, drew his sword, and killed the serpent the same moment .a rushing sound was heard in the air, and the two old eagles, who had been out hunt ing for food for their young ones, returned.</p>
+<p>They quickly saw the dead serpent and the young prince</p>
+<p>; and the old mother standing over it eagle said to</p>
+<p>&quot; Dear boy, for many years all our young ones him, have been devoured by that cruel serpent</p>
+<p>; you have now saved the lives of our</p>
+<p>; whenever you children to us and we are in need, therefore, send will help eagles, take them and</p>
+<p>; and as for these you little let them be your servants.&quot;</p>
+<p>At this the prince was very the two glad, and eaglets crossed their wings, on which he mounted and they carried him far, far away over the thick jungles, until he came to the place where grew the circle of palm trees, in the midst of which stood the</p>
+<p>It was th e middle of the six chattees full of water. day, and the heat was very</p>
+<p>All round the great. trees were the genii fast asleep ; nevertheless, there were thousands such that countless them, quite impossible for any one would have been</p>
+<p>; down walk ranks the their through place down jumped swooped the strong-winged eaglets</p>
+<p>; in an instant he had overthrown the six the prince of water, and little green chattees full seized the parrot, which he rolled up in his cloak while, as he mounted the air, below into the again all genii awoke, and finding their treasure gone, set up a wild and melancholy howl.</p>
+<p>Away, away flew the little eagles, till they came to their home in the great</p>
+<p>; then the tree prince</p>
+<p>&quot; Take back your said to the old eagles, little ones they have done me good if ever again service stand in need of help, I will not fail to come to you.&quot; He then continued his journey on foot till he arrived once more at the palace, where he sat magician s down and the door with the began playing</p>
+<p>Punchkin saw and came him him, parrot.</p>
+<p>&quot; My boy, where did you get that quickly, and said,</p>
+<p>Give it to me, I pray parrot ?</p>
+<p>you.&quot;</p>
+<p>&quot; Oh, no, I cannot give</p>
+<p>But the prince answered, away my parrot, it is a great pet of mine</p>
+<p>I have had it many years.&quot;</p>
+<p>&quot; If it is an</p>
+<p>Then the magician said, old favorite I can understand your not to give it away caring but come, what will you sell it for</p>
+<p>&quot; I sell my will not the</p>
+<p>Sir,&quot; replied</p>
+<p>Prince, parrot.&quot;</p>
+<p>&quot; Any Then Punchkin got frightened, and said,</p>
+<p>; name what will, and price you thing, anything</p>
+<p>&quot; Let the</p>
+<p>The prince shall be answered, yours.&quot; PUNCHKIN S PRISONERS ARE SET FREE. seven Raja s sons whom you turned into rocks and trees be instantly liberated.&quot;</p>
+<p>&quot; It as you done the magician, said desire,&quot; &quot; only give me my</p>
+<p>And with that, by a parrot.&quot; stroke of his wand, Balna s husband and his brothers</p>
+<p>&quot; Now, give me my resumed their natural shapes. parrot,&quot; repeated Punchkin.</p>
+<p>&quot; Not so fast, my rejoined the prince;</p>
+<p>master,&quot; &quot; I must first beg that you will restore life all whom you have thus imprisoned.&quot;</p>
+<p>wand</p>
+<p>The waved his magician immediately</p>
+<p>; and while he cried, in an imploring again voice, &quot; Give me my parrot</p>
+<p>!&quot; the whole garden became where rocks, and stones, and suddenly alive trees had been before, stood Eajas, and Punts, and Sir and mighty men on and prancing dars, horses, jeweled pages, and troops of armed attendants.</p>
+<p>&quot;Give me my</p>
+<p>Then cried Punchkin.</p>
+<p>parrot!&quot; the boy took hold of the parrot, and tore off one of its wings; and as he did so the magician s right arm fell off.</p>
+<p>Punchkin then stretched out his left arm, crying, &quot; Give me my parrot</p>
+<p>The prince pulled off the magician s left arm parrot s second wing, and the tumbled off.</p>
+<p>&quot; Give me my parrot</p>
+<p>!&quot; cried he, and fell on his</p>
+<p>The prince pulled off the parrot s right Ieg5 knees. the magician s right leg</p>
+<p>; the prince pulled fell off leg, down the magician s off the parrot s left fell left.</p>
+<p>Nothing remained of him save the limbless body</p>
+<p>; but still he rolled his eyes, and cried, and the head</p>
+<p>&quot; Take your parrot, &quot; Give me my parrot then,&quot; cried the boy, and with that he wrung the bird s neck, and threw it at the magician; and, as he did so Punchkin s head twisted round, and, with a fear ful groan, he died</p>
+<p>Then they let Balna out of the tower</p>
+<p>; and she, their own her son, and the seven princes went to country, and very happily ever afterward.</p>
+<p>lived And as to the rest of the world, every one went to his own house.</p>
+<p>THE</p>
+<p>BROKEN&quot; POT.</p>
+<p>I HERE lived in a certain place a</p>
+<p>Brahman, whose name was Svabwhich means havakHpawa,</p>
+<p>&quot;a</p>
+<p>He had collected a born miser.&quot;</p>
+<p>quantity of rice by begging, and after having dined off it he filled</p>
+<p>He hung the pot on a pot with what was left over.</p>
+<p>beneath, and a peg on the his couch wall, placed</p>
+<p>&quot; Ah, looking intently at it all the night, he thought, that pot is indeed brimful of rice.</p>
+<p>Now, if there should be a famine I should certainly make a hun dred .rupees by it. With this I shall buy a couple of have ones</p>
+<p>They will young six every goats. months, and have a whole herd thus shall</p>
+<p>Then, with the goats, I shall buy cows. goats. soon as they have calved the shall calves.</p>
+<p>sell shall buy buffaloes ; with Then, with the calves, I the buffaloes, mares. When the mares have foaled I shall have plenty of horses ; and when sell them,</p>
+<p>With that gold I shall get a house plenty of gold.</p>
+<p>And then a Brahman will come with four wings. to my house, and will give me his beautiful daugh</p>
+<p>She will have a son, and ter, with a large dowry.</p>
+<p>When he call him Somasarman.</p>
+<p>old shall enough to be danced on his father s knee I shall sit with a book at the back of the stable, and while reading the boy will see me, jump from his mother s lap, and run toward me to be danced on</p>
+<p>He will come too near the horse s hoof, my knee. and, full of anger, I shall call to my wife,</p>
+<p>Take take him</p>
+<p>But distracted son, baby she,</p>
+<p>Then I get domestic work, does not hear me. and give her such a kick with my</p>
+<p>While he foot.&quot; thought this he gave a kick with his foot, and broke</p>
+<p>All the rice fell over him, and made him the pot.</p>
+<p>&quot; He who makes</p>
+<p>Therefore white. quite say, for the future will be white all over5 foolish plans like the father of Somasarman.&quot;</p>
+<p>THE MAGIC FIDDLE.</p>
+<p>]STCE upon a time there lived seven brothers and a sister. The brothers were married, but their wives did not do the cooking for the family.</p>
+<p>It was done by their sister, who at home</p>
+<p>The cook.</p>
+<p>stopped wives for this reason bore their sister-in-law much ill-will, and at length they combined together to oust her from the office of cook and general provider, so that</p>
+<p>&quot; She one of themselves might obtain it.</p>
+<p>They said does not go out to the to work, but remains fields quietly at home, and yet she has not the meals ready</p>
+<p>They then called upon their at the proper time.&quot; Bonga, and vowing vows unto him they secured his and assistance then good will they said the</p>
+<p>&quot;At midday, when our sister-in-law goes to Bonga bring water, cause it thus to happen, that on seeing her pitcher the water shall vanish, and again slowly this way she</p>
+<p>Let will reappear.</p>
+<p>delayed.</p>
+<p>pitcher, and you may the water not flowjinto her keep the maiden as your own.&quot;</p>
+<p>noon, when she went to bring water, it sud denly dried up before her, and she began to weep. Then after awhile the water began slowly to rise. When it reached her ankles she fill her tried pitcher, but it would not go under the water.</p>
+<p>Being frightened, she began to wail and cry to her brother</p>
+<p>&quot; Oh<sup id="fnref:p77-1"><a class="footnote-ref" href="#fn:p77-1">1</a></sup><sup id="fnref:p77-2"><a class="footnote-ref" href="#fn:p77-2">2</a></sup></p>
+<p>The water continued to rise it reached her until knee, when she began to wail again</p>
+<p>&quot; Oh! my brother, the water reaches to my knee,</p>
+<p>Still, oh! my brother, the pitcher will riot dip.&quot;</p>
+<p>The water continued to rise, and when it reached her waist she cried again</p>
+<p>&quot;Oh! my brother, the water reaches to my waist,</p>
+<p>Still, oh! my brother, the pitcher will not dip.&quot;</p>
+<p>The water still rose, and when it reached her neck she kept on crying</p>
+<p>&quot;Oh! my brother, the water reaches to my neck,</p>
+<p>Still, oh! my brother, the pitcher will not dip.&quot;</p>
+<p>At length the water became so deep that she felt herself drowning ; then she cried aloud &quot; OhI my brother, the water measures a man s height,</p>
+<p>Oh! my brother, the pitcher begins to fill.&quot;</p>
+<p>The pitcher filled with water, and along with she sank and was drowned.</p>
+<p>The Bonga then trans formed her into a Bonga himself, and carried like her off. After a time she reappeared as a bamboo growing on the embankment of the tank in which she had</p>
+<p>When the bamboo had grown to an been drowned. immense size a Jogi, who was in the habit of pass-</p>
+<p>&quot; This will ing that way, seeing it, said to himself make a splendid</p>
+<p>So one day he brought an fiddle.&quot; ax to cut it down</p>
+<p>; but when he was about to begin</p>
+<p>&quot; Do not cut the bamboo called out at the root</p>
+<p>When he lifted his ax to cut high cut higher up.&quot;</p>
+<p>&quot; Do not cut up the stem, the bamboo cried out near the top; cut at the the</p>
+<p>Jogi</p>
+<p>&quot;When root.&quot; again prepared himself to cut at the root as requested,</p>
+<p>&quot; Do not cut at the root the bamboo said</p>
+<p>; cut higher</p>
+<p>And when he was about to cut higher up, it up.&quot;</p>
+<p>&quot; Do not cut high up again called out to him</p>
+<p>; cut</p>
+<p>The Jogi by this time felt sure that a at the root.&quot; Bonga was trying so becoming frighten him;</p>
+<p>cut down the bamboo at the root, and angry, he taking it away, made a fiddle out of it.</p>
+<p>The instru all who ment had a superior tone and delighted</p>
+<p>The Jogi carried it with him when he heard went a-begging, and through the influence its sweet music he returned home every evening with a full wallet.</p>
+<p>He now and then visited, when on his rounds, the house of the Bonga girl s brothers, and the strains</p>
+<p>Some of them of the fiddle affected them greatly. were moved even to tears, for the fiddle seemed to</p>
+<p>The elder brother wail as one in bitter anguish.</p>
+<p>it, and wished to purchase to support the offered Jogi for a whole year if he would consent to part</p>
+<p>The Jogi, however, with his wonderful instrument. knew its value, and refused to sell it.</p>
+<p>It so happened that the Jogi some time after went to the house of a village chief, and after play ing a tune or tvo on his fiddle asked for something fiddle and prom to buy his to eat.</p>
+<p>They offered ised a high price for it, but he refused to sell it, as his fiddle brought to him his means of livelihood. When they saw that he was not prevailed upon, they gave him food and a plentiful supply of</p>
+<p>Of the latter he drank so freely that he liquor. presently became</p>
+<p>While he was in intoxicated. this condition they took away fiddle, and sub his</p>
+<p>When stituted their own old one for it.</p>
+<p>the Jogi recovered he missed his instrument, and suspecting that it had been stolen asked them to return it to it, so he had to</p>
+<p>They denied having taken him.</p>
+<p>The depart, leaving his fiddle behind him.</p>
+<p>chief s play on the Jogi s son, being a musician, used fiddle, and in his hands the music it gave forth de all who heard it. lighted the ears of</p>
+<p>When household were the absent their all labors in the fields the Bonga girl used to come out of the bamboo fiddle and prepared the family meal. Having eaten her own share, she placed that of the chiefs son under his bed, and covering it up to keep</p>
+<p>This happening off the dust, re-entered the fiddle.</p>
+<p>other members day, the household the every thought that some girl friend of theirs was in this manner showing her interest in the young man, so to find out how they did not trouble themselves came about.</p>
+<p>The young was chief, however, termined to watch, and see which of his girl friends</p>
+<p>He said in his own was so attentive to his comfort.</p>
+<p>&quot; I will catch her to-day, and give her a sound mind, she is causing me to be ashamed before beating</p>
+<p>So saying, he hid himself in a corner the others.&quot;</p>
+<p>In a short time the girl came in a pile of firewood. out of the bamboo fiddle, and began to dress her</p>
+<p>Having completed her toilet, she cooked the hair. meal of rice as usual, and having eaten some her self, she placed the young man s portion under his before, and was about enter the fiddle bed, as again, when he, running out from his hiding-place,</p>
+<p>The Bonga girl exclaimed, caught her in his arms.</p>
+<p>! you may be a Dom &quot; Fie or you may be a</p>
+<p>! Fie with whom Hadi some</p>
+<p>I cannot other caste</p>
+<p>&quot; No.</p>
+<p>He said,</p>
+<p>But from to-day, you and marry.&quot;</p>
+<p>So they began lovingly to hold con are one.&quot;</p>
+<p>When the others returned verse with each other. home in the evening they saw that she was both a human being and a Bonga, and they rejoiced ex ceedingly. Now in course of time the Bonga girl s family became very poor, and her brothers on one occasion came to the chief s house on a visit.</p>
+<p>The Eonga girl recognized them at once, but they did not know who she</p>
+<p>She brought them was. water on arrival, and afterward set cooked their</p>
+<p>Then, sitting down near them, rice before them. she began upbraid them on in wailing tones account of the treatment she had been subjected to that had</p>
+<p>She related by their wives.</p>
+<p>befallen all her, and wound up by</p>
+<p>&quot;You must have saying, known it all, and yet you did not interfere to save</p>
+<p>And that was all the revenge she took. me.&quot;</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="447" height="703">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0070.jpg" alt="Page 70 of the scan: a picture, a plate or a page with little text." loading="lazy" width="447" height="703">
+<figcaption><strong>Scan page 70.</strong> Page 70 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 49–82 of the <a href="https://archive.org/details/indianfairytales00jacorich">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p77-1">
+<p>my brother, the water reaches to my ankles,&#160;<a class="footnote-backref" href="#fnref:p77-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p77-2">
+<p>my brother, the pitcher will not dip. Still, oh&#160;<a class="footnote-backref" href="#fnref:p77-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="how-the-raja-s-son-won-the-princess.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. How the Raja&#39;s Son Won the Princess">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. How the Raja's Son Won the Princess
+</div>
+</div>
+</a>
+<a href="the-cruel-chaste-outwitted.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. The Cruel Chaste Outwitted">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. The Cruel Chaste Outwitted
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
