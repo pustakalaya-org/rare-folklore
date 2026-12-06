@@ -1,0 +1,616 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-242224-text/introduction.html">
+<link rel="prev" href="eastern-bengal-ballads.html">
+<link rel="next" href="mymensing-ballads.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Eastern Bengal Ballads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eastern-bengal-ballads.html" class="md-nav__link">
+<span class="md-ellipsis">
+EASTERN BENGAL BALLADS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="mymensing-ballads.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MYMENSING BALLADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mahua-the-gypsy-glurl.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. MAHUA THE GYPSY GLURL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chandravati.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHANDRAVATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kamala.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. KAMALA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>first Chandra Kumar hesitated to accept the post on the ground of his ill health.</p>
+<p>He feared lest he might not prove equal to the task or failed to render a good account of himself fiy steady and regular work.</p>
+<p>But at last on my repeated assurance that the University would not he hard upon him, in case he fell ill, he accepted a post on Rs. 50 a month. This pay included his travelling expenses and incidental charges for the collection of poems.</p>
+<p>He was appointed m starch 1921 and has now served more than a year. His term was extended to one year more by the Senate on the expiration of the first year and T am glad to say that he has worked with a conscientiousness and energy during this time which have done him a great credit.</p>
+<p>His ill health has not deterred him from sending me new songs and ballads regularly, the rare poetic excellence of which, apart from their historical and philological value, has been a perfect suipiise to me and to those who have heard them recited. But on this point I will speak later on.</p>
+<p>Babu Chandra Kumar travelled in many villages of the districts of Mymensing and Sylhet such as, Samaj, Mohonganj, Khoraimul, Pukhuria, Pauchkahauia, Nasir-uljiral, Fateh pur, Baniachong, Mangalsiddhi, Bhatergaon, Dattanoaja, Hatiwar, Telighati, etc., from each of "which he got portions of poems and stray songs which he subsequently put in their proper place while compiling a whole ballad.</p>
+<p>He writes from his native village—Aithor— on the 30th May, 1921</p>
+<p>“ It is a great inconvenience that one individual singer is scarcely found in this district who knows a whole poem. It is to be recovered from various persons living in widely distant places, so that a long journey is required to get hold of a whole poem.</p>
+<p>Disappointments are sometimes faced in the course of such searches.</p>
+<p>It often turns out that after a long and difficult journey the man sought for is not found at his place or that the information previously obtained, of his knowing a particular poem or song proves untrue.”</p>
+<p>It is not possible to make previous engagements in such cases; the singers are to be attacked on the spot without notice. For, they generally try to avoid those who approach them for the songs.</p>
+<p>Sometimes he had to travel on foot 35 or 10 miles a day, conveyances not being available as the villageroads are kancha and unlit for traffic or carriages of any sort.</p>
+<p>In May, 1021, he suffered a good deal in the course of his travel owing to the Railway strikes.</p>
+<p>While engaged in this arduous work grim poverty often stared him in the face, the thought of the liquidation of his debts hanging heavy on him. He wrote to me sometime a°ro have no home, I live in another man’s house with my wile.”</p>
+<p>The pathos of this short sentence will be realised by all Bengalis, for, there are few men in this country, who however poor, do not own a few huts to call by the dear name of ‘ home.’</p>
+<p>Struggling with poverty, ill health and domestic trouble and anxieties lie has done for our literature what I consider •-0 be really yeoman s service.</p>
+<p>He has been instrumental in discovering a find which is likely to prove a unique treasure to our literature.</p>
+<p>No praises are too high for the songs and ballads that he has sent me, as the readers will themselves judge from the texts herein published.</p>
+<p>At each stage of his travel Chandra Kumar reports to me the progress of his work.</p>
+<p>On the 30th of May, 1921, he sent me the whole of the interesting poem of Kenaramthe robber, only short extracts from which had appeared the “ Sourabha,”</p>
+<p>The complete songs of</p>
+<p>«Mahua ’ ind ‘ Adhua Sundari</p>
+<p>O Surat Jamal ” were sent on the bth</p>
+<p>May, 1921.</p>
+<p>Previous to his appointment under the Calcutta I niversity, he had sent me Vidya Sundar by Kabi-Kanka, the baramashi of Lila and the Gopini Kirtan by the poetess Sula Gdyin.</p>
+<p>These he had collected in April,</p>
+<p>Chandra Kumar secured some exquisite</p>
+<p>Kabi HOngs chiefly on Radha Krishna from one Satis Chandra Das, a m erchant o f K alipur in his district.</p>
+<p>H e sent m e ‘ Bhelua, Sundari ’ in tw o parts on the 6th A pril, 1922, and Asam a on the 13th June, 1923.</p>
+<p>I have received from him up to now the A list of poems collected up to now.</p>
+<p>follow in g poem s on various dates</p>
+<p>List.</p>
+<p>Lines.</p>
+<p>Mahua bj'Dwija Kanai</p>
+<p>755</p>
+<p>Malua</p>
+<p>1,247</p>
+<p>Jay Chandra and Chandravati by Nayanchand Ghosh</p>
+<p>354</p>
+<p>Kamala by Dwija Ishan</p>
+<p>1,210</p>
+<p>Dewan Bbabna ...</p>
+<p>378</p>
+<p>Kanka and Lila by Raglmsut, Damodar, Nayanchand and Srinath Baniya</p>
+<p>1,122</p>
+<p>Dewana Madina by Mansur Bayati</p>
+<p>758</p>
+<p>Rupavati</p>
+<p>493</p>
+<p>Kenaram by Chandravati</p>
+<p>1,054</p>
+<p>Kajairekha</p>
+<p>480</p>
+<p>Dewan Masnadali (excluding prose matter)</p>
+<p>877</p>
+<p>Feroj Khan</p>
+<p>9G0</p>
+<p>Bhelua Sundari ...</p>
+<p>1,402</p>
+<p>Jiralani</p>
+<p>828</p>
+<p>Madan Kumar-O-Madhumala (excluding prose portion)</p>
+<p>Vidya Sundar by Kavi Kanka</p>
+<p>1,489</p>
+<p>Ramayana by Chandravati ...</p>
+<p>747</p>
+<p>Kavi songs</p>
+<p>660</p>
+<p>Radha Krishna and Jatra songs (spoiled by worms)</p>
+<p>about</p>
+<p>620</p>
+<p>Asama Sundari ...</p>
+<p>527</p>
+<p>Gopini Kirtan by Sula Gayan</p>
+<p>1,060</p>
+<p>Dewan Manhar Khan</p>
+<p>880 have altogether received 17,297 lines o f these old songs and balladas up to now .1<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">1</a></sup></p>
+<p>I Avould not have been more pleased if these lines were all gold.</p>
+<p>The songs, perfectly artless, written mostly by Hindu and Muhammadan peasants, often show the real heart of poetry and some of them at least, I believe, will rank next only to the most beautiful of the Araisnava songs in our literature.</p>
+<p>Eastern Mymensing</p>
+<p>But before we dicuss the merits of these ballads, it is necessary say a few words about the Earl}' History.</p>
+<p>political and cultural history of Eastern Mymensing, from which most of these beautiful specimens of our old rural literature have been recovered.</p>
+<p>The Eastern part of Mymensing, indeed the whole of the kingdom of Pragjotispur of which it once formed a part, acknowledged the sovereignty of the Gupta kings in the 4th century A.D. During the best days of the Pal kings, Pragjotispur had acknowledged their sway, but with the decadence of thenpower it gradually separated itself from the great empire and asserted its political independence in a complete manner.</p>
+<p>The Sen kings, along with their new conquests, carried their propaganda of converting the whole country into the Brahmanism of the new order; but Eastern Mymensing, had for a long time, remained true to the throne of Pragjotispur. hen the latter power decayed in the thirteenth century, this part reduced itself several small principalities ruled by the</p>
+<p>Rajvansis, the Hajaugs and the Koches who were generally known to the Hindus by the common name of the “ Kira la.”</p>
+<p>They had a seat in Jangalbari in the Kishoreganj sub-division, where the las* Rajvansi chiefs, Lakshan Hazra and Ram Hazra, were ousted of their dominions by Isha Khan about 1590 A.D.</p>
+<p>In the north one Vaisya Garo, another chief of that semi-Arvan trb&gt;e, ruled till the thirteenth century and was overthrown Jahangir calls this pergana and its adjacent places by the common name of ‘ Bhati ’ in the sanads which he granted to the descendants of Lambodar.</p>
+<p>The line “</p>
+<p>«T^| 5=1*51 ?fft ” in the Mainamati songs clearly refers to this portion of Mymensing.</p>
+<p>Close by the river Dhanu and bordering on the eastern boundaries</p>
+<p>Pergana Rhaliajuri lay the ancient villages</p>
+<p>Bamun Kandi, Baman Thakurer bkiti, Badiar dighi and Ulnakandi, where the gayest of the singing birds in these ballads—Mahuafirst listened to the flute of Naderchand and yielded herself to his embrace, and where her uncle Manik’s eyes feasted on the sight of the rich sliali crops that sprang in the fields of Ulnakandi.</p>
+<p>Further down, about nine miles south of Khaliajuri lies Arulia, on the river Bahadair, a branch of the Dhanu, a village which will at once recall to the minds of the readers of Malua, the blind tank overgrown with weeds and water-plants and fenced on its four sides with hedges of the thorny mdnda»’ plants.</p>
+<p>It was here that Chand Binod had stood awhile witnessing the beautiful wood land scene and the transparent water of the tank appearing like silver linings at intervals of weeds and plants with which it was covered.</p>
+<p>Here did his Kora send one of its wild shrieks which startled Malua and which made our hero who had fallen asleep on the landing steps to open his eyes and behold the loveliest flower that ever sprang up in such a lonely place—Malua, the heroine of the tale. Close to Arulia still flows the Sutia on the banks of which once stood the fine and artistic bungalows that Chand Binod had built with his own hands.</p>
+<p>The Dhalai Ml abounding with purple-coloured lilies which offered a mild resistance to the pinnace of Dewau Jahangir as it proceeded on, led by Malua’s directions, is about nine miles from Arulia and ten miles from Jahangirpur, the seat of the Dewan Sahib. There are more ballads which we expect from Chandankandi, Budhpasa and Raipur.</p>
+<p>The ballads secured from Jangalbari are full of a geographical interest, and though the subject relates to the adventures of the Muhammadan Dewans, they show a kindred element to the other ballads both in language and spirit, particularly in the character-sketches of the heroines.</p>
+<p>Further down near Tangail Avas the old Chandrapur mentioned in the folk-tale of Malanchamala;</p>
+<p>and the recent publications of Bengal folk-tales by Muhammadan writers have mostly issued from Tangail and Manikganj. The story of Malanchamala itself was secured from a village near Tangail by Dakshinaranjan Mitra Majumdar.</p>
+<p>We find that Duftaries as a class are recruited in</p>
+<p>Dufturies</p>
+<p>Calcutta from Eastern Mymensing and the neighbouring places.</p>
+<p>These people were called e kagajia ’</p>
+<p>Pre-English days.</p>
+<p>Hindus and Buddhists were at one time the founders of great libraries, especially the Buddhists who made immense collection of books in their monasteries.</p>
+<p>The ‘ kagcyia ’ (lit. makers of paper) did not give up their calling but continued in their hereditary avocation when they turned Muham­ madan converts.</p>
+<p>The existence of a large community of Duftaries in this part of Bengal bear evidence to the extensive cultural progress which it had made in ancient times.</p>
+<p>from what has been said above, it will be observed that thi-' region of ballads and folk-tales possesses a special interest to the Bengalis, specially to the people of Eastern Bengal, for these songs of our rural poets are some of the best ever composed our literature, though " e ^ave ^eRn late in discovering them.</p>
+<p>The Hindus and Muhammadans have made equal contributions to this literature; at times we find the composer to be a Muhammadan ■oul the singers Hindus and at others vice versa, and the language is the common country dialect spoken by both the sections.</p>
+<p>xxiii V one Someswar Pathak—a Brahmin chief, the founder of the present family of the Maharajas of Susang Durgapur. Someswar is said to have come from Kanoj in 12S0 A.D. The great river Someswari still hears the name of the tutelary goddess of this</p>
+<p>Brahmin conqueror.</p>
+<p>At a place called Garli Jaripa near Serpur, Dal ip Samanta, another Itajvansi chief, ruled in the 15th century , the ruins of his fort are still to be seen and called Jaripa, a corruption of the W01’d Dalip.</p>
+<p>This Itajvansi chief was killed by Majlish Humayun, a general of Firoj Shah in 1491 A. D.</p>
+<p>The other ton ns which formed administrative centres in Mymensing under these semi-Aryan chiefs till the loth century wrere Bokainagar, Madanpur and Khalijuri.1</p>
+<p>Eastern Mymensing, called Mnzzambad by Mahomedans, extended up to Laur in Sylhet, and was finally conquered by Husen Saha in 1513.</p>
+<p>I lorn the south of the Garo Hills where begin the teriitoiies of the ltajas of Susang to the northern frontiers of the district of Dacca comprisingKapasia, Bhowal andDhamrai, the vast tract of country was thus for long ages swayed by the Kami’up a Rajas, and the religion of the people was old Hinduism broadened by Buddhist ideas.</p>
+<p>I have already referred ' o the fact that this kingdom gradually made itself free from Kamrupa and resolved itself into small fragments ruled by the various tribes of the Koches. But they remained true to the ancient culture disseminated by the Hinduism of the pre-Renaissance type.</p>
+<p>Bhowal and Kapasia, the original seats of the manufacture of the Dacca muslin, were ruled by the Koch king Sisupal in the 11th century. Savar was snatched away from the Rajvansis by the ancestors of Haris Chandra probably in the</p>
+<p>12th century, as we learn from an inscription of Mahendra, his son, published in the Dacca Review of 1920. Dhamrai was ruled about this time by Jasapdl whose name is associated with the celebrated god Jasa Madhab of that ancient town.<sup id="fnref:p24-1"><a class="footnote-ref" href="#fn:p24-1">2</a></sup></p>
+<p>The priestly religion dominated over by Brahmins, regarded as demi-gods,— based on caste-orthodoxy and Kulinism and founded by the Sen dynasty, could have no access into the Eastern part of Mymensing.</p>
+<p>In fact, the enemies of Ballal Sen often took refuge in these regions of Eastern Bengal for protection.</p>
+<p>It is well-known that Ballal Sen was opposed by his own people in his autocratic ways of re-building the caste system.</p>
+<p>The Barendra</p>
+<p>Brahmins refused to recognise his new order of Kulinism.1 The Suvarna- Yaniks openly assumed a hostile attitude as will be seen from the testimony of the Ballal Charit.</p>
+<p>The king incurred the displeasure of his own son Laksman Sen by his attempts to raise a woman of the Bom caste, named Padmini, to the status of the chief queen.</p>
+<p>TV e find from the traditions current in the countryside and from numerous Sanskrit slokas, said to have been interchanged between the father and the son, that Laksman Sen headed a party against his royal father and fled to Eastern Bengal and remained there for some time to escape from the wrath of his infuriated father.</p>
+<p>Ballal had tried to persuade the principal citizens of some of the higher castes recognise the Bom woman Padmini as his chief queen, by taking food cooked by her.</p>
+<p>Those who carried out the royal oiuer got thrones of solid gold as reward.</p>
+<p>They were branded as Svarnapithis ” or “ Owners of golden thrones ” by the more respectable and orthodox of the Hindu community and lost their status in society inspite of the patronage accorded them by the monarch.</p>
+<p>This is mentioned in the Kabikanthar, Chaturbhuj and other old genealogical works written in the 16th century.</p>
+<p>“ Branded by infamy for taking food at the palace of Ballal is a line which we often come across in those genealogical books,</p>
+<p>It is found in an old document dated 1132 A.D., mentioned by</p>
+<p>Balm Kedarnath Majumdar in his History</p>
+<p>&lt;39, ^tcrsf 3it^.| fo* SR f fR aRtf I of Mymensing (p. 25) that one Ananta Dutta settled in the village of Kastul in the Subdivision of Kishoreganj to escape from the persecution of Ballal Sen.</p>
+<p>A stanza in this interesting document runs thus fqsift ^ ii1</p>
+<p>Thus it will be seen that the whole of Eastern Mymensing with the hilly lands dotted over by Bhowal, Savar and Dhamrai in the district of Dacca, were under the sw'ay of of the Rajvansis, the Garos and other tribes whose culture and civilisation were quite different from those of the school dominated over by the Brahmins established by the Sen dynasty. These semi-Aryan tribes were a powerful and peace-loving people and loved art and literature. Some scholars have tried to prove them to be identical with thePanis of Rig-Veda known in history as Phoenicians.</p>
+<p>Mr. Nagendranath Vasu in his history of the Kamrup Rajas has, I believe, very ably started and established this theory. It was due to their encouragement that Dacca muslin owed its high excellence in ancient times. They were great traders and held liberal yiews on religious matters as will be observed from the fact that though Hiuen Tsung was a Buddhist zealot, he was invited by Bhaskar Burman of Kamrupa, a Hindu of Hindus, to visit his capital. The big cannon of Dacca called Jhumjhum Khan and its twin brother, Kalu Khan now lost in the Buriganga, had been probably manufactured in the royal factory of some Raja of these tribes, though they were latterly possessed by Moslem chiefs and adopted Muhammadan names. 1<sup id="fnref:p26-1"><a class="footnote-ref" href="#fn:p26-1">3</a></sup></p>
+<p>We have been taking a survey of the political history The Biahminic of these places chiefly with the purpose of showing that the culture disseminated there was found materially different from and opposed to the dogmas of the Renaissance Brahmins.</p>
+<p>The Hinduism or more properly speaking Brahmanism planted by the Sen kings with the help of the Kanoj Brahmins emphasised devotion to God and altogether ignored Karma (action).</p>
+<p>The Brahmins went so far as to say that one could not commit so many crimes in his life as might not be expiated by merely uttering the name of God once in a devout spirit. By accentuating devotion they lost sight of the ethical side of religion without which the ordinary machinery of social life could not work.</p>
+<p>The Brahmins enacted rules for Gauriddn—or marriage of daughters eight years old and left no field to the bride or bridegroom for selection by mutual choice.</p>
+<p>They laid down strict rules in regard to taking meals, for fast and vigil, which are no doubt' important and essential for purely spiritual purposes, but they disregarded secular ideas in the most uncompromising tone and left no door open for romance in matters between the sexes.</p>
+<p>Above all, they enforced strict obedience to Brahmins who Avere to be held even higher than the gods.</p>
+<p>In fact the old social fabric was now reconstructed mainly on the basis of a reverence to the Brahmins verging on worship.</p>
+<p>fn the Vernacular literature from the 14th century down we find Brahminic ideas of the above type fossilised; we find a supreme Brahminic dignity maintained with a supreme regard for Sanskrit.</p>
+<p>During this age Sanskrit metaphors and similes were largely imported into Bengali. Indeed the Vernacular of Bengal wras so highly Sanskribised by the Renaissance Brahmins, and its metamorphosis so completely hid its original Prakrit form, that some of our people have been erroneously led to trace its orgin to Sanskrit and explain its construction! by the rules of Panini and Mugdhabodha xxvii</p>
+<p>But when we come to these ballads we come to an altogether different atmosphere.</p>
+<p>The difference forcibly commands our attention showing the state of</p>
+<p>Hindu culture before the priestly Renaissance in an unmistakable manner.</p>
+<p>The high cultural level reached by the people of Eastern</p>
+<p>Mymensing is manifest in their folk-lore A quite different and ^Rads.</p>
+<p>In the style of composition standard of culture. and in spirit they show, as I have stated, a quite different standard from that inspired the</p>
+<p>Brahmins.</p>
+<p>Here the girls select their own bride-grooms and they do not marry before attaining puberty.</p>
+<p>IVIaliua • was sixteen years old when she fell in love with Naderchand.</p>
+<p>Mahua, Bhelua and Kamala were sixteen when they felt the “ pangs of the live arrows” and got themselves married. If the choice of the girls ran counter to that of their guardians they did not yield to the decision of their elders, but followed the bent of their own minds.</p>
+<p>In doing so they remained pure and true to their vows and still behaved as modest women without showing that spirit of defiance and coquettish revolt which have characterised the heroines of some of our modern novels.</p>
+<p>On the other hand their spirit shows the holy flame of unflickering devotion with a graceful modesty and firmness of purpose which truly adorn the feminine nature. Mahua, though so meek and lovely, shows her quiet resolve aiul uncompromising preference when she says to her foster-father that Nadercliaud is like the sun while</p>
+<p>Shujan whom she commanded to marry is like a glow-worm.</p>
+<p>The girl Sunai who has just attained her fourteenth year writes a love letter to Madhab. girl of a</p>
+<p>Hindu family dominated over by modern Brahminic influence would dare write a lo .'-epistle before her marriage.</p>
+<p>There is a frankness mingled with a spirit of freedom from all conventions and sostvic canons which gives a sense of relief to our souls sickened by Brahminic rigidity in matrimony.</p>
+<p>Sunai escapes from her uncle and guardian Bhatuk, in order to follow her own choice in marriage, and Sakhina in spite of the opposition of her father, Omer Khan—the chief of Kella Tejpur— marries Firoj Khan of Jangalbari, nay, wages a war against her father to rescue her husband from prison.</p>
+<p>No girl would show such boldness in a Muhammadan home governed now bv almost the same rules of discipline and obedience as are prevalent among the Hindus.</p>
+<p>Chandravati after her disappointment in love takes the vow of maidenhood for life with her father’s permission,—a course which is unheard of in Bengal during the several centuries since the days of the Buddhist Bhilckhunis. Kamala delivers her wonderful speech before the Raja of Raghupur, in which her pathetic appeal, no less than her modesty, moves the whole court to compassion, though like Desdemona she feels no shyness in describing the story of her love before her distinguished audience, presided over by no less a personage than the Raja himself.</p>
+<p>Lila is free as Mahua; no convention, no caste-prejudice, and no false modesty check her sentiments—pure and fragrant as the Indian lotus.</p>
+<p>From this Eastern Mymensing were also recovered the five wonderful folk-stories called by Babu Eakshinarajan Mitra Majumdar, “ The Giti-kathas” of which Malanchamala displays the very flower of Indian womanhood and its fully blossomed ideal.1 Malancha, Mahua, Malua, Sakhina, Kajalrekha, Kamala, Lila and Chandravati are all flowers from the same garden; the world’s dust cannot soil them, and their inborn sweetness and purity assert themselves in all their severe trials.</p>
+<p>Kanchanmala of the giti-kathas the twin sister of Malancha and should be placed in the front rank of our heroines.</p>
+<p>Like the treasures of Luxor these have been our latest and richest find.</p>
+<p>We knew only of one such woman—Beliula in our old vernacular literature ; but<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">4</a></sup></p>
+<p>xxix we have here at least a dozen of the same type, showing the level of culture and force of character of quite a unique type.</p>
+<p>Now if we take a bird’s-eye view of the tract of land covered bv Susunga and Garo hills on the north, run over by the rivers Someswari and the Kangsa, and gradually passing to the south-east, glance at the sub-divisions of Netrakona and Kishorganj, and then wend our course to the south-west up to the limits of Bhowal including Kapasia, Tangail and some portions of Savar and Manikganj, now forming the northern limits of the Dacca district, we have a well-defined boundary-line of a large country which had once formed a part of the old province of Assam under the sway of the Rajas of Pragjotismir, and which never bore any sign of the priestly influence, that has marked Bengal proper under the domination of Brahminic revival, the nick-name given to this part of the country the Brahmins of the Renaissance is bciju which is derived from the word barjitci (prohibited).</p>
+<p>It is a prohibited area, because the</p>
+<p>Rajas who reigned there were found too formidable for the</p>
+<p>Sen</p>
+<p>Rajas cope with, and the Brahminic canons with their ‘ Kiulinya’</p>
+<p>and stringent marriage rules could find no access into it.</p>
+<p>But this tract of land, ruled by a different society and a different standard of moral and communal life, is extremely interesting to us ; as its culture is indigenous, and far more natural and fresh than that of the Renaissance.</p>
+<p>Where could a man be found like Garga amongst the Renaissance-Brahmins who had the courage to take a lad into his family and treat him like a son, though from his babyhood the hoy was reared up and suckled by a Ohandal-woman ?</p>
+<p>Whore could a Brahmin be found like lvanka who bowed down publicly to his foster-parent — the Chandal woman—and said that ho considered her to be more sacred than all the shrines taken together P</p>
+<p>This society was not one of dogmas hut of real life which flowed in its ^ xxx natural course.</p>
+<p>Tire characters painted in the ballads show great freedom and independence but are no propagandists. Being true offsprings of Nature, they never mislead us by settled and pre-conceived ideas but always elevate us by their direct inspiration and innate freshness.</p>
+<p>They do not depend on divinity but on their own action.</p>
+<p>They are full of tacts and resourcefulness.</p>
+<p>Mahua, when she felt a misgiving as to her chance of meeting Naderchand, resolved to commit suicide; but she instantly recollected that all possible recources had not yet been tried.</p>
+<p>So she proceeded on to make a further search for her lover without yielding to despair.</p>
+<p>She said that she would not end her life until she had tried her very best.</p>
+<p>Any of the characters in our Renaissance-literature under similar circumstances would sit down to weep and pray, depending entirely upon Providential help.</p>
+<p>This resourceful­ ness and self-dependence mark out the characters as essentially distinct from the Renaissance men and women. In the conception of the latter, devotion and faith have been emphasised and the ethical side completely ignored.</p>
+<p>The Hinduism prevalent in</p>
+<p>Eastern Mymensing followed the Buddhist maxim “ As you will sow, so you will reap.”</p>
+<p>Erom Durgapur we are expecting every day “ Raja</p>
+<p>Raghur Pala.”</p>
+<p>He was a descendant of ed with the ballads.</p>
+<p>someswar Smg who usurped the throne of Susung from Vaisya Garo, the Koch Raja, in the 13th century.</p>
+<p>The devotion of the queen Kamala and her sacrifice form the essence of the plot of this ballad.</p>
+<p>The river Kangsa which streams out of Someswari is associated witn</p>
+<p>Mahua and Naderchand.</p>
+<p>Here the unfortunate hero met his love after months of Aveary search, alas! to be cruelly assassinated by Homra’s gang!</p>
+<p>The river Dhanu is mentioned in the ballad of Kenaram. (lows by Pergana Khaliajuri, which was in those days known as the ‘ Bhati.’</p>
+<p>The ‘ Bhati ’ in the 15th century tell into the hands of a Kshatriya chief named Lambodara.</p>
+<p>III 1 he School of Indigenous Songs and that of the Renaissance</p>
+<p>—a Comparison and a Contrast.</p>
+<p>There is certainly a classical dignity in Kabikankan</p>
+<p>(16th century) and more especially in Bharat aE^spiritn3kritl&lt; &amp;tyl°</p>
+<p>Chandra (b. 1712) who are the great land­ marks of the two different epochs of the Renaissance literature. Kabikankan is a poet of the transition period and undoubtedly ranks high among Bengali poets of his age.</p>
+<p>His English translator, Mr. E. B. Cowell, justly compares him to Chaucer and Crabbe. But Kabikankan makes a hotch-potch of the classical and the indigenous elements in his poem.</p>
+<p>There is much of a rustic character in it though attempts have been made by the poet to refine the crude material by classical elements of the</p>
+<p>Renaissance School; while Bharatchandra, though he introduces scenes of vulgar and erotic humour in his poem of</p>
+<p>“ Annada Mangal,” is admittedly the high priest of the temple raised by the Renaissance Brahmins.</p>
+<p>His humour may be crude but there is no crudeness whatever in his language which is highly polished and dazzles us with its Sanskritic splendour.</p>
+<p>But these ballads of Mymensing are pure Bengali and there is hardly any obtrusive Sanskritic element in them. They are all unadulterated metal of a high quality recovered from the purely Bengali mine.</p>
+<p>Most of the old Bengali poems, outside Vaisnava songs, struggle to express the classical ideas that had come Avith the new priests from Kanouj.</p>
+<p>The characters painted in them are seldom Sustained or consistent.</p>
+<p>The poems are monotonous and they often embody an almost encyclopaedic mass of traditions after the Sanskrit Purans whose foot-prints they seem to follow. the enthusiasm of the poet, to say a thing in the literary</p>
+<p><em>Scan pages 18–32 of the <a href="https://www.indianculture.gov.in/rare-books/title=Eastern_Bengal_Ballads_Mymensing_Vol._I_Part_I/nid=242224">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p20-1">
+<p>Slight discrepancies between the numbers of linos given on this list and those stated in the preface to the ballads are dne to omissions in counting the preliminary hymns in some eases and in others owing to printing errors which wore left nnnotieod during the revision of proofs. Bat as the original texts are published separately, the readers will be able to calculate the numbers accurately if necessary.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p24-1">
+<p>Kedar Natli Majumdars History of Mymotusing, p. 2&amp;&#160;<a class="footnote-backref" href="#fnref:p24-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p26-1">
+<p>In Stika 1001 (1130 A.D.) Atlanta Dutta, a prince of the Dattn family, left, Bangn (Bengaj, id which Eastern Mymensing was not included at that time) for fear of Ballal Sen, with his Guru Snkanta.&#160;<a class="footnote-backref" href="#fnref:p26-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-1">
+<p>See “ F&lt;&gt;lk Literature of Uonpral " (CalouKa University), pp. 265-3]0.&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="eastern-bengal-ballads.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: EASTERN BENGAL BALLADS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+EASTERN BENGAL BALLADS
+</div>
+</div>
+</a>
+<a href="mymensing-ballads.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. MYMENSING BALLADS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. MYMENSING BALLADS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,690 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-242921-text/king-dyach-and-bijal.html">
+<link rel="prev" href="punho-and-saswi.html">
+<link rel="next" href="momul-and-rano.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. King Dyach and Bijal - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-king-dyach-and-bijal" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. King Dyach and Bijal
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales of Old Sind (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-old-sind.html" class="md-nav__link">
+<span class="md-ellipsis">
+Tales of Old Sind
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="punho-and-saswi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Punho and Saswi
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. King Dyach and Bijal
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="king-dyach-and-bijal.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. King Dyach and Bijal
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-king-dyach-and-bijal" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 King Dyach and Bijal
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="momul-and-rano.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Momul and Rano
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saif-ul-muluk.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Saif-ul-Muluk
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="umar-and-marai.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Umar and Marai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kauru-and-chanesar.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Kauru and Chanesar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rajbala.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Rajbala
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-amul-manik-and-the-princess-husini.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Prince Amul Manik and the Princess Husini
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="jam-tamachi-and-nuri.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Jam Tamachi and Nuri
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suhni-and-mehar.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Suhni and Mehar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="hirand-ranjho.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. Hirand Ranjho
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="birsing-and-sunderbai.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Birsing and Sunderbai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kamsen-and-kamrup.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Kamsen and Kamrup
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dodo-and-chanesar.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Dodo and Chanesar
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-king-dyach-and-bijal" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 King Dyach and Bijal
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-king-dyach-and-bijal">Chapter 2: King Dyach and Bijal<a class="headerlink" href="#chapter-2-king-dyach-and-bijal" title="Permanent link">&para;</a></h1>
+<h2 id="21-king-dyach-and-bijal">2.1 King Dyach and Bijal<a class="headerlink" href="#21-king-dyach-and-bijal" title="Permanent link">&para;</a></h2>
+<p>W hen the slave came to the C h a r t ’s village, Bijal was not in his house, and in his absence his wife took the plate of jewels from the slave. W hen Bijal came back and learned what his wife had done, he grew very angry.</p>
+<p>“ Woman,” he said, “ why did you take the plate?</p>
+<p>You have forced me to go on a hopeless quest.</p>
+<p>Y et, if 1 do not go, king Anira s men will come and kill us all and plunder our village.”</p>
+<p>Having said this, Bijal took his fiddle, tied to it. a string of white shells, and putting on white garments, set forth on foot to the Girnar. When he drew near to the great fortress, he prayed to Allah, “ O Lord! grant this my prayer, that I may snare king Dyach with my music, even as near my own village 1 have often snared the deer!</p>
+<p>Then he began to / play so sweet a melody, that all the townspeople ran into the streets and offered him alms.</p>
+<p>But he would take nothing, and all through the might he played, while the townspeople sat by his side, for they never felt sleepy so long as Bijal drew his bow across the strings.</p>
+<p>Next morning the news of this strange beggar reached the ears of king Dyach.</p>
+<p>That evening he sent a palki for Bijal and bade him come to his palace.</p>
+<p>All that night Bijal played, until king Dyach in gratitude offered him as a gift any village in his kingdom.</p>
+<p>But Bijal shook his head. When morning broke, he went and rested some hours under a tree outside the city.</p>
+<p>That evening again, king Dyach sent for him, for he was failing into the boy’s snare, just as the deer had done when Bijal led them to be slaughtered helplessly in the Charan’s village.</p>
+<p>All that night and for three nights afterwards king Dyach listened enraptured to the magic melodies, until at last he said, “ Ask me any boon you wish, and 1 will give it to you.”</p>
+<p>This was the answer for which Bijal had plotted, and he cried, “ O ! king, the boon for which I ask is your head.”</p>
+<p>The king, caught in the boy’s toils, struggled in vain to free himself. H e offered Bijal his costly raiment, his palaces, his houses, his treasure and his dancing girls.</p>
+<p>But Bijal merely shook his head, and taking up his fiddle began again to play ; and as he played, the king’s heart sank within him, for he knew that he could never free himself from the charm of the music.</p>
+<p>Indeed he had no longer power to send Bijal away.</p>
+<p>The boy stayed in th;e palace and every evening boldly entered the king’s chamber and began unasked to play.</p>
+<p>A t last the king said,</p>
+<p>“ O ! of what use,</p>
+<p>Bijal, would my head be to you?</p>
+<p>I should be ashamed to give you so sorry a gift.</p>
+<p>Take my wealth and go on your way rejoicing,”</p>
+<p>But the boy shook his head and answered,</p>
+<p>“ You bade me choose my boon and I have chosen it.</p>
+<p>You cannot now break your promise.</p>
+<p>A fter all, O king, what is life without honour ? Keep your promise ; and even though your life ends, your fame will live for ever.</p>
+<p>Break your promise ; and even though your life endures a few years longer, your fame will die to-day.” The king could find no answer, for the magic music had clouded his wits just as it had clouded the wits of the birds and the forest-beasts; and he listened helplessly, while Bijal stood beside him and wound round and round him more firmly the web of his sorcery.</p>
+<p>A t last king Dyach bade queen Surat try to free him from the net of the Charan.</p>
+<p>She sent a palki for Bijal, and just as the king had done, she offered him rich clothes and jewels and elephants.</p>
+<p>But the boy would not yield : “ The king,” he said, “ has given me his word.</p>
+<p>H e is no king if he breaks it.”</p>
+<p>When Dyach learnt that Surat had failed to rid him of Bijal, he went to his mother, queen Khatu, and said:</p>
+<p>‘‘ W hat shall I do ?</p>
+<p>If I give him my head, I must leave you and my wives, my kingdom, and my glory.</p>
+<p>Y et if 1 do not, he taunts me with breaking my word and he vows that all the world shall know my infamy." Queen Khatu replied, ‘‘My son, what is life? It is but a little thing, for no man knows how long his life lasts.</p>
+<p>You should not have made a rash promise, but now that you have ?nade it, you must keep it, so that your fame may endure for ever.”</p>
+<p>The king went back sadly to his room.</p>
+<p>That evening Bijal came and played a melody of which the charm was more terrible than any that the king had yet heard.</p>
+<p>A t last Dyach rose in despair and drawing his sword sheared off his own head with a single blow.</p>
+<p>The boy picked it up, and wrapping his fiddle in his cloak, went with the head to Ajmir, where lived king Anira.</p>
+<p>The news of his deed had gone before B ijal; so when king Anira learnt that he was come near Ajmir, he sent his men and bade them beat him and drive him forth from the kingdom.</p>
+<p>“ H e caught in his snare," he cried, “ the greatest king in all India ; if I let him come to Ajmir, he will kill me, as he killed king Dyach.” So King Anira’s soldiers beat Bijal and drove him out into the desert, warning him that if ever he came back, they would kill him in spite of his music.</p>
+<p>Bijal went to his village, and calling his wife took her with him back to the Girnar.</p>
+<p>As he neared it, he saw a great crowd outside the city, and learnt that king Dyach*s wife, Surat, was about to commit suttee.</p>
+<p>T A L E S O F O L D S I N D H e stood and watched.</p>
+<p>As he watched, Surat mounted a great pyre, which she had caused to be made ready.</p>
+<p>Then queen Khatii mounted by her side and the two queens bade their attendants light the R^re. A great remorse seized Bijal, when he saw the sorrow that he had brought on king Dyach’s house; and as the flames rose, he rushed past the attendants and flung himself into the burning mass.</p>
+<p>Then Bijal’s wife knew mat by taking king Anira’s jewels she had led her husband to his death, and in an agony of grief she too threw herself into the flames.</p>
+<p>MiM<sup id="fnref:p29-1"><a class="footnote-ref" href="#fn:p29-1">1</a></sup><sup id="fnref:p29-2"><a class="footnote-ref" href="#fn:p29-2">2</a></sup><sup id="fnref:p29-3"><a class="footnote-ref" href="#fn:p29-3">3</a></sup><sup id="fnref:p29-4"><a class="footnote-ref" href="#fn:p29-4">4</a></sup></p>
+<p>M O M U L A ND</p>
+<p>R A N O</p>
+<p>N C E upon a time there lived in Sind a king, Nanda by name. H e had a wonderful pig’s tooth which had the power oi drying up water, if put close to it.</p>
+<p>King Nanda used the pig s tooth in this way.</p>
+<p>H e took it to the Indus, and putting the tooth close to the surface of the water, dried up the great river.</p>
+<p>Whenever king Nanda wanted money, he would go to the bank of the Indus and dry it up with his magical tooth, take fsom it such treasure as he needed, and return home. When he took the pig s tooth away, the river began to flow once more.</p>
+<p>Now it so happened that an anchorite learnt about the pig’s tooth by means of his inner knowledge. Filled with greed, he went to the king’s palace when Nanda was absent.</p>
+<p>King Nanda had nine daughters, of whom Momul was the most beautiful, and the wisest, Somal.</p>
+<p>!(/hen the anchorite reached the palace, he began to weep and moan and groan so loudly that his cries roused the princesses.</p>
+<p>Unhappily the wise Somal, who would have seen through the anchorite s pretence, had gone away with king Nanda.</p>
+<p>As it was, the beautiful Momul sent for the anchorite and asked him what ailed him.</p>
+<p>H e told her that he was very ill and like to die, but could he but get a pig’s tooth, he would at once get well. Momul remembered that her father, the king, had a pig’s tooth.</p>
+<p>Not knowing its magical properties, she took it from Nanda’s room and gave it to the stranger.</p>
+<p>The anchorite took it and instantly recovered from his feigned illness.</p>
+<p>Then, going to the bank of the Indus, he dried up its waters, dug out a treasure, and travelling to a distant city spent the rest of his life there, in great peace and happiness.</p>
+<p>W hen king Nanda came back with his daughter Somal and learnt that Momul had given his pig’s tooth to a wandering anchorite, he was so angry that he would have killed Momul, had not his wise daughter Somal soothed him by saying that she knew a way in which Momul could get back just as big a treasure as the anchorite had stolen.</p>
+<p>Next day she took Momul to a spot far out on the Sind “ pat” or desert, and there by her sorcery she created a beautiful palace and round it a garden blooming with flowers, and fragrant with fruit. In front of the garden she laid out a maze, round which there seemed to flow a great red river, which she named the Kak.</p>
+<p>Leading into the maze was a tunnel.</p>
+<p>Inside the tunnel Somal put by means of her sorcery terrible contrivances which roared and streamed at her will.</p>
+<p>A t each corner of the magic palace she chained a lion, ready' to tear in pieces, any one who sought to enter.</p>
+<p>When her task was done, she called Momul, and bade her and her slave-girls live in the palace and proclaim that she would wed the first man who could find his way through the tunnel and maze to her chamber.</p>
+<p>Now such was Momul’s beauty that all the princes and nobles of Sind, taking with them their treasure and their men-servants, went forth gaily to win the lovely princess.</p>
+<p>A s the wooers came to the outer gate, Momul sent her slave-girls to greet them and invite them to try to win her hand.</p>
+<p>Led by the slave-girls, they one by one entered the tunnel and passed into the maze.</p>
+<p>Then the magic river Kak circled round the maze closi ng all exit, so that the wooers died miserably, one after the other, and the princess’s slaves stripped their bodies and plundered their treasure. A few only, whose hearts failed them in the tunnel or who fled back from the maze before the Kak river surrounded it, wholly escaped; but they found that in their absence Momul’s slaves had taken their tents and their horses.</p>
+<p>Now about this time there ruled in Umatkot, King Amir, a Rajput of the Sumro clan.</p>
+<p>H e had three viziers, all devoted to one another and still more to king Hamir. Nor would the king ever go hunting or to battle unless either Dunar or Shinro or Rano rode at his side.</p>
+<p>All four were as handsome and brave as could be, but the handsomest and bravest was Rano.</p>
+<p>One day the king and his viziers went a-hunting.</p>
+<p>As they came ar to a village, they saw a beggar-man standing by the road-side. His face id bearing were those of a man gently born, but he was covered with rags nd half-dead with want and wretchedness.</p>
+<p>A t first the four young men laughed at his strange appearance.</p>
+<p>Then they went up to him and asked him who he was and whence he came.</p>
+<p>“ You seem to be gently born,’* said king Hamir, “ yet 1 have never seen anyone in such a sorry state.” T he beggar answered courteously, “ My lord king, there was a time when 1 was rich as any one of the three nobles of your side.</p>
+<p>I had horses and lands and a host of attendants.</p>
+<p>But one day, to my sorrow, I heard of the beauty of princess Momul, and with a great store of gold and a troop of companions I set forth to win her.</p>
+<p>But she and her slaves murdered all my friends and plundered me even of my horse, so that 1 am now begging my way back to my own country.</p>
+<p>The king asked who Momul was, and the beggar-man told her story.</p>
+<p>After hearing it, the king and his three viziers vowed that they too would try to win her, or would die in the attempt.</p>
+<p>They asked the beggar-man the way to her palace, and after several days’ journey they reached the outer gate of her garden, just as it was growing dark. They camped there for the night, and next morning one of Momul’s slave-girls came to greet them.</p>
+<p>Her name was Natar, and she was so pretty and graceful that at first the four young men thought that she must be Momul herself.</p>
+<p>But Natar laughed, and said, “ Nay, 1 am not the princess. see her, you must win through to the palace. No man except her father has yet seen her face.</p>
+<p>But she sent me to welcome you and offer you this tray of food.”</p>
+<p>She put down the tray on the ground; and as the young men ate the food, she described to them Momul’s beauty, until they all grew si with love.Then she mocked them, saying, “ Who are you to think of n lovely princess ? The hero who would win her must be cast in a differei mould.</p>
+<p>You had better run back to your villages.</p>
+<p>If not, you will be ton to pieces in the tunnel, or die of hunger and thirst in her maze.”</p>
+<p>In this way Natar excited their desire and their courage, until they all cried together that they feared neither the tunnel nor the maze, but that they would stay by Momul’s gate until they bore off in triumph the beautifu* maiden.</p>
+<p>In answer, the slave-girl threw them a tangled skein of silk and said, “ Test your skill by undoing this, before you try to find your way through the maze.”</p>
+<p>King Hamir took the skein; first he, and then Dunar, and then Shinro tried in vain to unravel it.</p>
+<p>A t last they passed it on to Rano.</p>
+<p>His deft fingers soon solved the knot, and untying it he made the silken skein into a tassel and fastened it as a plume to his horse’s head.</p>
+<p>The slave-girl looked at Rano in wonder; then she went back to her mistress, and said, “ Four beautiful youths have come to win you, but one, Rano by name, is fairer and wiser than the others, or indeed than any wooer who has yet come to your palace-door.</p>
+<p>W by not marry him, my V mistress, at once ?</p>
+<p>Do not kill this gallant as you have killed the others.” The princess felt a moment’s pity.</p>
+<p>Then she hardened her heart and answered, “ If, forsooth, he is as wise as you say, let him win me.</p>
+<p>If he fails, he is but a fool, and I shall add his wealth to my father’s treasure.”</p>
+<p>Then she got ready some tasty dishes, and put a deadly poison in each of them : giving them to the slave-girl, she bade her take them back to the king and his three viziers.</p>
+<p>The slave-girl did so; and setting the tray before them, served each of them with her own hands, saying, “ Fair sirs, y mistress has cooked these dishes with her own hands for you, as she ars that you must be weary after trying to unravel the skein.”</p>
+<p>The mg and Shinro and Dunar would have eaten the food and perished aiserably, had not Rano thrown a piece to astray dog. The dog ate it, and at once rolled over screaming in agony.</p>
+<p>The king rose in wrath and said to his viziers, “ W e will back to our homes and let this murderess be.”</p>
+<p>But Rano replied, " O ! king, to go back now would be the act of cowards. Let us go on with our task; and, with God’s help, we shall win the maiden.”</p>
+<p>In the meantime, Natar went back to the palace and told Momul how Rano had saved his comrades from the poison.</p>
+<p>She again pleaded with her mistress to spare him.</p>
+<p>But the princess rebuked her, saying, “ If I spared him, all men would laugh at me.</p>
+<p>Gp now to the young men, and invite them, one by one, to win through to my chamber.</p>
+<p>When they have entered the maze, they will fall easy victims.”</p>
+<p>Natar did as her mistress ordered. Going to king Hamir, she said, “ Come with me, king Hamir.</p>
+<p>My princess challenges you to win her.<sup id="fnref:p34-1"><a class="footnote-ref" href="#fn:p34-1">5</a></sup> There, in the darkness, she slipped away, leaving the king alone.</p>
+<p>The contrivances created by Somal’s magic began to roar and scream, imitating the cries of wild beasts and the hissing of snakes, and filling the whole air with horror.</p>
+<p>The king all but fainted.</p>
+<p>Had he fainted outright, he would have been lost; for the princess’s slaves were lurking near, and they would have fallen on him and killed and robbed him.</p>
+<p>But he recovered himself; and giving up the quest, made ,his way back to where his comrades sat waiting. H e told them of the horrors of the tunnel and of the awful noises that he had heard there.</p>
+<p>“ Let us stay here no longer he said to his viziers. “ Let us go back to Umarkot.”</p>
+<p>But Rano said: “ My lord king, although you have failed, you ha tried; and so none can blame you. But if we go back without even trying all Umarkot will laugh us to scorn.</p>
+<p>Let us all try. Then if we fail, we can go back together.”</p>
+<p>Just then Natar came to the camp, and said with a mocking smile, “ You stayed in the princess’s garden but a short time, king Hamir.</p>
+<p>You will never win Momul thus.</p>
+<p>Now, who among your viziers will come with me to seek her ?”</p>
+<p>Dunar rose and mounted his horse and followed Natar into the tunnel. There she slipped aw ay; and all round Dunar, Somal’s contrivances began to hiss and roar and scream.</p>
+<p>Dunar’s heart failed him : and turning his horse’s head, he galloped back trembling to the king’s camp, and told his comrades what had befallen him. -</p>
+<p>A few minutes later, Natar came out of the garden and said scorn­ fully, “ King Hamir, your vizier stayed on the quest even less time than you did.</p>
+<p>Hearts so faint will never win so fair a lady.” r i l l I</p>
+<p>MOMUL AND RANO</p>
+<p>Then Shinro rose and donned his armour; and mounting a chestnut horse, he followed Natar into the tunnel.</p>
+<p>But he too lost heart, and galloped back before entering the maze.</p>
+<p>A t last Rano rose to try his fortune.</p>
+<p>While the others in vain sought to dissuade him, Natar came to the cam p; and her lips curled with scorn, as she said,</p>
+<p>It is but waste of time to lead you into my mistress’s garden. You are all cowards, impostors!</p>
+<p>A t the first sound you run away like frightened hares.</p>
+<p>Such cravens will never win Momul and her beauty.”</p>
+<p>Rano donned his armour and mounted a dun horse;</p>
+<p>and praying to Heaven to help him, he followed Natar into the tunnel.</p>
+<p>There he seized her, so that she should not leave him: and he held her firmly, while Momul’s hellish machines roared and screamed all round him, until his ears were deafened with the noise and his eyes blinded with the darkness. The cunning slave-girl, finding that she could not free herself, led Rano to the edge of a pit.</p>
+<p>There she gave his horse a push, so that it fell into the pit, carrying its rider with it.</p>
+<p>As Rano fell, he heard the slave-girl laugh scornfully at him out of the darkness.</p>
+<p>Happily, the horse fell under the youth, so that he was not badly hurt by the fall.</p>
+<p>He clambered out, and made his way from the tunnel into the maze.</p>
+<p>As soon as Rano was inside the maze, the waters of the Kak river closed round it, so that whenever he came to the edge of the maze, he found a raging torrent in front of him.</p>
+<p>To test its force, he threw into it an areca-nut.</p>
+<p>But the nut, instead of floating, bounded along the surface of the stream.</p>
+<p>Then Rano guessed that the Kak river was but an illusion, and that the ground in front of, him was only part of the dry desert.</p>
+<p>So he walked to the edge of the river, and</p>
+<p>T A L E S OF OLD SI ND stepped boldly into it.</p>
+<p>A t once the river vanished; and Rano, walking on, found himself close to M omul's palace.</p>
+<p>The lions in the palace-courtyard crouched as if to spring on the youth, while, from the window, the princess screamed and scolded at him but drawing his sword, he rushed past the lions and through the palace-door.</p>
+<p>Then he ran upstairs into the room where he had seen the princess.</p>
+<p>She no longer screamed or scolded.</p>
+<p>Directly he entered the room, she ran towards him and threw herself into his arms, crying, “ You have won me fairly, bold prince! Take me! I am yours.</p>
+<p>H E N morning broke, Rano took leave of the princess. A t first Momul would not hear of his going.</p>
+<p>Indeed, it was not until he had promised to return every night, that, with many tears and embraces, she let her lover go.</p>
+<p>H e put on his armour, mounted his dun horse, and rode back through the maze and the tunnel until he reached king Hamir s camp. There a cry of joy greeted him from Hamir and his two viziers; for they had made sure that Rano had perished in the tunnel, and they had been grieving for him as for one dead.</p>
+<p>“ W here have you been ?” “ W by did you tarry so long ?” “ Did you win your way to the magic palace?” Such were the questions that met him on his return.</p>
+<p>Rano feared the king’s jealous w rath; so he answered with downcast eyes that he too had failed.</p>
+<p>“ All night,” he said, “ I wandered in that accursed tunnel, and only now I have escaped.</p>
+<p>Shinro and Dunar believed him ; but the king suspected Rano’s words to be false, for his bearing was not that of a man who had failed in a high adventure. “ My comrades,” said the king, “as we have ail failed, let</p>
+<p>V^K fsr ■?' -Mtl:</p>
+<p>••• [lljllll v) Ll'rv 4!SX 'Inv-</p>
+<p>J.'i’JjyRr</p>
+<p>V'flp!' » % ’&gt;' ' 'l® u ' f i V'wiwiifa, , i b</p>
+<p>]nf.tHWMM*” 7-r * lHm</p>
+<p>.■■■’ Aj -wto ijL ^ i * M fi 'rl {] M"'n "r ’ v^'Aj'aV4/i/ ’‘i i N irW ttTulw n * w lffit’ '*1</p>
+<p>'nrifiMl:'1! ,i 1_.) x0KjflBHH|9HMflH|iM|HiHHMBnHHflH^H|H|^n^HH9S^H|J.|...jjjjjn m<sup id="fnref:p38-1"><a class="footnote-ref" href="#fn:p38-1">6</a></sup></p>
+<p>MOMUL AND RANO us go back to Umarkot; but let none of us say aught to any man, or the shame of our failure will resound throughout India.”</p>
+<p>The king and his three viziers rode back silently to Umarkot; for Hamir was angry with Rano, Shinro and Dunar were sad at their ill success, and Rano feared the wrath of his master.</p>
+<p>On reaching Umarkot, Rano at once bethought him of his promise to Momul.</p>
+<p>That very night, and every night afterwards, Rano mounted a wonderful she-camel that he h ad : in an hour’s time she brought him from Umarkot the princess’s palace.</p>
+<p>Before dawn, he rose and bade Momul good-bye: before daylight, he was back in his own house.</p>
+<p>This he did night after night for several weeks; but all the time the king’s anger was burning more and more fiercely, until at last he refused to speak to Rano or acknowledge his salute, and he thought only how he might bring about Rano’s ruin.</p>
+<p>A t last Rano sought a private audience of the king.</p>
+<p>H e confessed to him that he had lied, and begged his mercy.</p>
+<p>“ Tell me what really k happened,” said king Hamir, “ and I will forgive you.”</p>
+<p>Rano told the king the whole truth; how he had won through the tunnel and the maze, how he had crossed the magic river, and how, sword in hand, he had forced his way into Momul’s room.</p>
+<p>Then he described the beauty of Momul with such glowing words, that king Hamir longed to see her more than ever.</p>
+<p>“ Let me see her but on re,” he cried, “ and I will give back to you all my former favour.”</p>
+<p>Rano thought for a moment; then he said, “ She will not see you, king Hamir, if you come as a king; but if you come disguised as my servant, she will suspect nothing, and you will see her.”</p>
+<p>So king Hamir disguised himself as a cowherd.</p>
+<p>H e put on an old garment that reached his feet, he tied a scarf round his head, and he took a stick in his hand.</p>
+<p>Then he got up behind Rano on his swift camel, and in an hour’s time they had reached the outer gate of Momul’s garden, Rano guided the camel through the tunnel and the maze, across the river, and into Momul’s courtyard.</p>
+<p>There he made the camel kneel, and flinging the nose-string to king Hamir, he walked into the palace and up the stairs, into Momul’s room.</p>
+<p>Momul asked who the man was whom he had brought with him.</p>
+<p>“ H e is only a cowherd," said Rano.</p>
+<p>But Momul answered, “ If he is only a cowherd, how comes it that he is so fair? “ H e is the son of a slave-girl," said Rano, “ and he was brought up in my father’s house.” But Momul suspected that the stranger was no herdsman. T o test him, she had a she-buffalo brought into the courtyard and bade him milk it.</p>
+<p>Then she turned into the palace with Rano, and both forgot all else but each other’s love.</p>
+<p>King Hamir milked the she-buffalo as best as he could, but his body itched and his hands grew red with the unwonted labour: and all the time his wrath grew fiercer against Rano, whom he knew to be in the arms of the loyely woman, who had spoken to him so curtly.</p>
+<p>Every minute seemed a month, until at last his growlings and cursings reached the -ears of Rano upstairs.</p>
+<p>H e rose and, bidding Momul farewell, went back to the courtyard and tried to soothe the king.</p>
+<p>B at. Hamir’s anger would not be appeased.</p>
+<p>Sullenly he rode back with Rano to Umarkot, and, as soon as they reached the city, flung him into prison.</p>
+<p>There he remained in a noisome cell for seven days and nights.</p>
+<p>On the eighth day his sister, the most beautiful of king Ham ir’s wives, begged the king to release her</p>
+<p>MOMUL AND R AN 0</p>
+<p>A t first Hamir refused; but at last he said, “ 1 o-morrow I will brother. ask him a riddle. If he guesses it, he shall be a free man. If not, he shall go to the gallows.”</p>
+<p>It was in vain that Rano’s sister tried to make the terms less hard.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0029.jpg" alt="Page 29 of the scan: a picture, a plate or a page with little text." loading="lazy" width="753" height="1003">
+<figcaption><strong>Scan page 29.</strong> Page 29 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 25–40 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tales_of_Old_Sind/nid=242921">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p29-1">
+<p>111</p>
+<p>[Skt.] AND [Skt.]&#160;<a class="footnote-backref" href="#fnref:p29-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-2">
+<p>t 'k J</p>
+<p>^jjilt&gt;V&#160;<a class="footnote-backref" href="#fnref:p29-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-3">
+<p>f jj^b * II liMmt^ll *</p>
+<p>'ISS ’&#160;<a class="footnote-backref" href="#fnref:p29-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p29-4">
+<p>k f i r&#160;<a class="footnote-backref" href="#fnref:p29-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p34-1">
+<p>If you but find your way to her chamber, she is yours.”</p>
+<p>The king rose to his feet and followed the slave-girl into the tunnel.</p>
+<p>4013&#160;<a class="footnote-backref" href="#fnref:p34-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p38-1">
+<p>[Skt.]</p>
+<p>S ' f * [Skt.] * i&gt;*v /■&gt;. i She threw herself into his arms, crying, “ You have won me fairly,</p>
+<p>bold prince! Take m e: I am yours.”&#160;<a class="footnote-backref" href="#fnref:p38-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="punho-and-saswi.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. Punho and Saswi">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. Punho and Saswi
+</div>
+</div>
+</a>
+<a href="momul-and-rano.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. Momul and Rano">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. Momul and Rano
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
