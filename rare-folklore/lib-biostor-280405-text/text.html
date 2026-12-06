@@ -1,0 +1,640 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-biostor-280405-text/text.html">
+<link rel="prev" href="a-note-on-this-edition.html">
+<link rel="next" href="../lib-dli-ernet-237363-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. Text - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#points-in-the-history-of-the-greek-and-indo-scythian-kings-to-bactria-cabul-and-india" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. Text
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Points in the History of the Greek, and Indo-Scythian Kings to Bactria, Cabul, and India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. Text
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="text.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. Text
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#points-in-the-history-of-the-greek-and-indo-scythian-kings-to-bactria-cabul-and-india" class="md-nav__link">
+<span class="md-ellipsis">
+Points in the History of the Greek, and Indo-Scythian Kings to Bactria, Cabul, and India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#points-in-the-history-of-the-greek-and-indo-scythian-kings-to-bactria-cabul-and-india" class="md-nav__link">
+<span class="md-ellipsis">
+Points in the History of the Greek, and Indo-Scythian Kings to Bactria, Cabul, and India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="#11-text" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 Text
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-text">Chapter 1: Text<a class="headerlink" href="#chapter-1-text" title="Permanent link">&para;</a></h1>
+<h2 id="points-in-the-history-of-the-greek-and-indo-scythian-kings-to-bactria-cabul-and-india">Points in the History of the Greek, and Indo-Scythian Kings to Bactria, Cabul, and India<a class="headerlink" href="#points-in-the-history-of-the-greek-and-indo-scythian-kings-to-bactria-cabul-and-india" title="Permanent link">&para;</a></h2>
+<p><em>Scan pages 1–1 of the <a href="https://archive.org/details/biostor-280405">original scan</a>.</em></p>
+<h2 id="11-text">1.1 Text<a class="headerlink" href="#11-text" title="Permanent link">&para;</a></h2>
+<p>251 Points in the History of the Greek, and Indo-Scythian Kings in Bactria, Cabul, and India, as illustrated by decyphering the ancient legends on their coins.</p>
+<p>By Curistian Lassen, Bonn, 1838. The translation of this interesting and erudite work has been undertaken for the Journal by Dr. Roer, of the University of Berlin, a gentleman whom high acquirements, and sound knowledge of general literature, render fully competent for the task.</p>
+<p>The critical nature of much of the work calls for as close a rendering of the original as may be possibly given with reference to ordinary difference of idiom.</p>
+<p>Should the style therefore appear at times too German, it must be remembered that grace of expression has been voluntarily forfeited to secure what is so infinitely more valuable---as indeed it is the only real merit of a translation of this kind,---accuracy and fidelity as respects the original. This work will, it is hoped, be generally welcome to our readers in its present form.</p>
+<p>It is invaluable to the historical student, and numismatist, while the extreme ingenuity exhibited in treating the subjects discussed, is such as to command the attention of the general reader.</p>
+<p>Founded as it is in a great measure on the researches published in this Journal by Jamzs PrinseP, we must receive it with pride, as a tribute to his genius, his singular intelligence, and indomitable zeal for the cause of knowledge, while with a more chastened feeling, we see in it honourably preserved the memory of one, who was for so many years the chief ornament of this Society, the recorder of its transactions, and the most eminent of all its members in many branches of science. The translation will be continued in the Journal till the work is complete, a hundred copies of each paper being struck off above the number re-quired for our circulation in order to supply the whole in the form of a book, to those who may desire a readier means of reference to its contents than the Journal might afford.</p>
+<p>I should mention, that I owe the notes signed H. T. P. to the kindness of Mr. Henry Thoby Prinsep. agree ~— 252</p>
+<p>[No. 99.</p>
+<p>INTRODUCTION. Among the different empires which were formed on the dismemberment of the conquests of Alexander the Great, none were placed in a position more remarkable and peculiar, in a geographical and historical point of view, than the Greco- Bactrian kingdom, and the Indo-Grecian kingdoms, which found their origin in it.</p>
+<p>These were called into existence, when the course of those great historical events was already complete, by which the plastic, and intelligent genius of the Greeks had been united to that of the imaginative and pious, or according to the view of others, superstitious Orientals, and by amalgamation of the west with the east, produced a new formation of historical relations, viz., Hellenism.</p>
+<p>Though the Greek in Bactria proved still the strenuous soldier, inspired with the remembrances of the exploits of Alexander the Great, and his companions, yet he was no longer the rugged Macedonian of the old campaigns, full of local nationalism: for he had become, in the luxurious capitals of the Seleucidan kingdom, already too well accustomed to Oriental manners and modes of worship, and when proceeding from the banks of the Tigris and Orontes he reached the eastern parts of the Greco-Asiatic empire, he met there with natives already in a great degree acquainted with his peculiar customs and institutions. Thus the wounds received in the first fierce shock of jarring contrasts were already beginning to close. Now as by the establishment of the Bactrian empire, the mighty process involving the formation of a new era was roughly completed, elements must have been admitted as agents in that process from the remotest east of Bactria and Sogdiana, congenial to those countries.</p>
+<p>The Bactrian was, as an inhabitant of the highland of Iran, far other than the Oriental of Syria, Egypt, or Asia Minor, and he was, even among the tribes of Iran, of a peculiar stamp.</p>
+<p>If any where, Zoroaster’s doctrine of light must here have been preserved most purely, and thus in the amalgamation of Oriental and Hellenic character, Bactrian Hellenism must have been formed from the beginning in its own way, a smaller circle in the great revolution of the east. 1840.</p>
+<p>Srom Bactrian and Indo-Scythian coins.</p>
+<p>w) RQ</p>
+<p>DID But when the Greek power passed the Indian Caucasus, a new contact of the Greek character with the Oriental was the necessary consequence; there it met with an essentially Indian civilization, seldom affected by any foreign influence. After Alexander had flashed like a radiant meteor through those Indian regions, they soon returned under the sway of Indian rulers, and this happened at a period when the power of a new Indian religious doctrine, viz. the Buddhistic, was about to propagate itself with zeal in this direction, together with political dominion.</p>
+<p>In consequence, the Greek kings of Bactria found in the valley of the Cabul river the peculiar characteristics of India more vigorous and more deep rooted than Alexander did before, and Hellenism* therefore was compelled to begin anew in a narrower circle, and on new ground, the same career it had already run through in a larger one.</p>
+<p>However, time and strength were wanting to carry out this last experiment. For as the Greek character, at such a distance from the reviving influence of its home, could not manifest itself in these remotest regions with the same degree of vigour as in the more western spheres of its activity, so it was here most early overthrown. With the dominion of the Scythians over Bactria and on the borders of the Indus, the political influence of the Greeks was abolished for ever, and in the sphere of art that influence is only obvious in efforts, waning more and more, though it may be traced even among the Scythian Nomades. Thus Bactria and the country to the south of the Caucasus appears as that territory in which Hellenism was first restrained from spreading to the east, and Asia proved here triumphant against the Greeks, but only as destructive of their systems, not as creative of others.</p>
+<p>For a longer period Greek influence continued to prevail in the empire of the Arsacides, the friends of the Greeks, who did not engage in warfare against Greek civilization, but only against the Roman spirit of subjugation, while the Sassanides called in the spiritual power of a revived<sup id="fnref:p3-1"><a class="footnote-ref" href="#fn:p3-1">1</a></sup> 254</p>
+<p>[No. 99. religious doctrine to assist them in general opposition to all attacks from the west. Upon no other ground than the above mentioned, on both sides of the Indian Caucasus, have the various forms of doctrine and life, which antiquity has produced, approached each other so nearly and so immediately, in successions alternately attractive or repulsive, vivifying or annihilatory.</p>
+<p>In Cabul the paths cross, which lead down through regions more and more torrid eastwards to tropical climates, which pass through Arachosia westwards to the mountain-valleys of the Iranians, to the plains of the Semites, and to the coast of the Javanese Sea, which traverse mountains of eternal snow northwards to Bactria, and as they separate, give the caravans a free passage to the pasturing plains of Tartary, to the remote towns of the peaceful Seres, and to the infinitely varied nations of the west; there met the worshippers of Zoroaster and Brahma, the apostles of the Buddhistic quietism, and the artists who opposed the plastic forms of the Hellenic gods, to the grotesque symbols of the east; here came together the cautious Banian with the merchant from China; and in the royal armies, Hindoos upon their elephants and the bowmen of Sacia halted near the serried Macedonian phalanx and the well ordered squadrons of Bactria. On this cross road of historical formations was the Greek placed in Bactria.</p>
+<p>He was privilege at this post, most advanced to the east, as it were, to open with the right hand the Vedas of the Brahmans, and the Nosk of the Mazdajasnes ; with the left, to shake the locks which closed the gates of the great Chinese wall, and the entrance into the empire of the “ Central land.” In our days has the western world first achieved a similar position ; from a far greater distance indeed, yet though with infinitely more increased, and multiplied means, perhaps not with greater success?</p>
+<p>neither has the Chinese empire yet become more accessible, nor has Indian heathenism lost even an inch of ground. These intimations may suffice to bring to mind the importance as respects universal history, which might be claimed for the history of the countries at the borders of the Oxus 1840.</p>
+<p>JSrom Bactrian and Indo-Scythian coins.</p>
+<p>255 and the Cabul river, from the time of the death of Alexander the Great to the expiration of the dominion of the Sassanides on the other hand the succeeding history of these provinces under Mahommedan sway, is as cheerless as the Arabian desert. The interest and importance of the Bactrian history will scarcely be disputed, although it appears far from being possible to trace this history, not in general shifting intimations, but in clear, lively, and distinct outlines; for our information about it is in inverse proportion to the importance which the Bactro-Grecian empire ought to enjoy in history.</p>
+<p>Bayer’s* learned treatise has long ago proved, how little the Greek historians thought it worth while to pay attention to the fate of their own countrymen in the distant east.</p>
+<p>The geographical work of Strabo would be infinitely more valuable for the historian, if he had stated such facts as he knew, instead of giving some few detached, and confused notices on the Bactrian kings. for my part, would willingly resign for this all his discussions on the Curetes, and many similar things. Thus this history was hitherto only the subject of the laborious diligence of the learned collector, not of the narrating historian, and it will probably remain for a long time in this state ; however, every hope of acquiring at a later period a firmer base and a more fertile field of inquiry is not lost.</p>
+<p>This hope rests upon the discoveries of the last few years, as well as upon the supposition, that their mine may not yet be exhausted. Just a hundred years ago Bayer signed the preface of his acute treatise, and during the ensuing eighty years nothing appeared, that could have corrected or enlarged in any essential point his investigations.</p>
+<p>The history of the Bactrian Hellenes continued to be a catalogue of mere names of kings; a catalogue, as destitute of facts as laboriously arranged, and scarcely plausibly complete. The last decad of years, and chiefly its latter half, has brought to light new monuments of that history, so unexpected and so valuable, that the hope above alluded to, seems not to be quite<sup id="fnref:p5-1"><a class="footnote-ref" href="#fn:p5-1">2</a></sup> 256</p>
+<p>[No. 99. fallacious.</p>
+<p>The external outlines of the Bactrian empire, and of those Indian states that originated in it, come out already more distinctly in connection with many detached facts of their internal formation. From things scarcely noticed, while the loss of written accounts on the fate of those empires, viz. the Bactrian, and the Indian, (for more to suppose, there was no reason) was lamented, even from those neglected things we have derived that unexpected benefit, and this from a quarter whence it was least hoped for.</p>
+<p>There have been found coins of those very kings at the seats of their former dominions in Bactria, on the banks of the Cabul river, and in North-western India. These are the most authentic sources we can desire, and what assistance coins may supply, where written accounts do not exist, has long been evident from the history of the Seleucides and Arsacides. It is the design of the following pages to examine those newly acquired relics, in a light under which they have been hitherto looked on as least likely to afford results to the historical investigator. I do not intend to relate here the history of these newly cultivated numismatics, chiefly because my work is not to be a numismatical treatise.</p>
+<p>It is rather for the numismatical inquirer, who may hereafter compare all the coins of the Bactrian and Indian empires, and the Greek kings, to relate that history. Here the following outlines may suffice. Since Bayer wrote, and before the last rich discoveries, some few single coins arrived in Europe by different ways, and were then published.</p>
+<p>Being merely unconnected, and scarcely supplying single deficiencies, they still excited the hope, that by degrees so much might be collected, as in time to yield more important advantages :—thus the coins received through Russia, which Koehler in Petersburg, and Tychsen* at Gottingen have described, and likewise those which were previously collected by Tod in India, and afterwards published in England.t This state of things continued till the year 1834, when<sup id="fnref:p6-1"><a class="footnote-ref" href="#fn:p6-1">3</a></sup><sup id="fnref:p6-2"><a class="footnote-ref" href="#fn:p6-2">4</a></sup> 1840.</p>
+<p>Jrom Bactrian and Indo-Scythian coins.</p>
+<p>257 the celebrated French academician, Mr. Raoul-Rochette, published some new coins of the Greek Bactrian kings, and their Indo-Scythian successors, which were received by way of Russia.* While he was editing that learned work, those investigations and discoveries had been already made, which have so much enlarged our knowledge, and will probably furnish us with still ampler stores. At that period Burnes had already wee i the journey, by which the Indian Caucasus and Bactria were again opened to us.</p>
+<p>Nor had his journey been unprofitable for Bactrian numismatics, as the appendix to his well known work proves. But all these detached acquisitions are inferior to those which were effected at the same, or the immediately ensuing period in India;</p>
+<p>shall briefly mention them.</p>
+<p>Three nations share in them. The generals Ventura and Allard, as well as another officer, M. Court, three Frenchmen in the service of the Raja of the Sikhs, were first favoured with a rich crop by collecting on the spot, but chiefly by digging in the tombs which are called fopes, particularly in the tope of Manikyala.</p>
+<p>An Englishman settled in Cabul, Mr. Masson, made further collections in the ruins of ancient towns of that country, out of hill-tombs, and by zealous inquiries in the bazars ; at the same time a German from Vienna, Dr. Martin Honigberger, who travelled much about in the East, was successful in collecting by the purchasing coins and opening topes.</p>
+<p>‘These rich and surprising discoveries, published at short intervals, have excited among the English in India an increasing ardour of investigation, and the number of collectors is already too great to publish here the names of all.</p>
+<p>Upon these discoveries, and upon the hope of extending the inquiries to yet untouched seats of former civilization, is based the confidence,<sup id="fnref:p7-1"><a class="footnote-ref" href="#fn:p7-1">5</a></sup> 258</p>
+<p>No. 99. oad</p>
+<p>It will be necessary to specify more accurately the writings in which these discoveries are described, and the coins represented. Mr. Masson has described his discoveries in three accounts,* his statements being of singular value, concerning the places of discovery, and the geography of some points in Cabul.</p>
+<p>His collection contains already more than 7000 coins, not all of which, however, refer to the Bactrian Greeks and to their Indo- Scythian successors.</p>
+<p>The interpretation of the coins, and the inferences joined to it, prove indeed, that Mr. Masson has not enjoyed a learned education; he is beside destitute in Cabul of all scientific materials; grateful therefore for such a laudable expenditure of time and labour, and for such a noble zeal, we shall not criticise his deficiencies, and willingly receive from him all that is capable of proof.</p>
+<p>Mr. Masson, I believe, served first in the artillery, and he knows certainly much better how to deal with numismatic inquiries, than most numismatists would know how to serve a gun. The most instructive accounts from India on the newly discovered monuments of the Greco-Bactrian and Indo-Scythian period, we undoubtedly owe to Mr. James Prinsep, Secretary to the Asiatic Society in Calcutta.</p>
+<p>He has communicated to us continued accounts of all new discoveries, has carefully and accurately edited the coins, and has, with great diligence and acuteness, tried to explain them, and by demonstrating the connexion between the Indian and the Indo-Scythian numismatics, first established an entirely unexpected new and important fact. His decypherings of the native medalography, and his interpretations of the native legends in Greek characters, leave to succeeding inquirers only the task of rectifying and defining more precisely a few isolated points.</p>
+<p>He deserves the higher praise, as he is his own teacher in the province of numismatics, originally foreign to his studies.</p>
+<p>His beautiful discoveries in the old Indian paleography, concern, more nearly than he perhaps pre-sumed himself, the explanation of the Bactrian coins, and we are entitled to expect still richer contributions from his ardour.<sup id="fnref:p8-1"><a class="footnote-ref" href="#fn:p8-1">6</a></sup> 1840.</p>
+<p>Srom Bactrian and Indo-Scythian coins.</p>
+<p>259 By his treatises, published in the above-mentioned Journal, we are best able to observe the course, and the gradual increase of those discoveries.* The collection made by Dr. Honigberger, as well as that of General Allard, and a portion of Ventura’s collection, have been brought to Paris, where Mr. Raoul-Rochette edited and described them.ft Mr. Raoul-Rochette is so well known to all European learned men as a solid and acute inquirer into antiquity, as well an experienced and judicious connoisseur of ancient art, that I need hardly declare that the explanation of those coins could not have been intrusted to more skilful hands.</p>
+<p>He who is not a numismatist, will be doubly obliged to him for the exactness with which he exhibits every trace of historical references, preserved in the coins. Though the Germans could not share in editing the coins, yet they have been fellow-labourers, as well in the collecting, in the interpreting of them.</p>
+<p>I have to mention here two learned men,—Mr. K. O. Mueller, at Gottingen, who had already publishedt a detailed account, full of striking remarks, on the newly acquired coins.</p>
+<p>But of much greater importance is his lately published treatise on Indo-Grecian coins.§</p>
+<p>It is an example as clear as solid, of the new results which the history of those countries has gained by those coins.<sup id="fnref:p9-1"><a class="footnote-ref" href="#fn:p9-1">7</a></sup><sup id="fnref:p9-2"><a class="footnote-ref" href="#fn:p9-2">8</a></sup> 260</p>
+<p>[No. 99 Dr. Grotefend, from whom we have since received an excellent essay on the decyphering of the Celtiberic alphabet, had proved already, by his work on the unknown writing of the Bactrian coins,* that he possessed the zeal and talent aspire after the fame his worthy father had acquired in the art of decyphering;—his work having been independent of that of Mr. Prinsep, is a direct recommendation of their labours, as both have obtained almost similar results.</p>
+<p>I shall shortly mention, what still may be amended in them. It is then the design of the following work, to rectify and enlarge the decyphering of the alphabet; to define the language of the native words imprinted on the coins ; and to illustrate the relics of the written history of the Bactro-Indian kingdoms, according to a paleographic and philological view. The author being no numismatist, does not conceal to himself, that he cannot depend upon his own judgment in numismatic investigations.</p>
+<p>However, for this part of the explanation of the Bactrian coins, he was so much prepared by the preceding works, that he was, while at work, but seldom sensible of the insufficiency of his knowledge in this respect.</p>
+<p>Should he sometimes have ventured to recede from the inferences of the numismatists, they will, he hopes, excuse him for this little deviation from their authority if, on the other hand, he may succeed in completing in some instances their inferences by his investigations; for perhaps few of them will be familiar with those authorities by means of which he proposes attempting to advance the whole subject a step further. As the Bactrian empire was placed in the centre of communication, crossing from west and east, from north and south, the modes of research for interpretation of its documents and restoration of its history, must unite from various parts, in order to complete the investigation.</p>
+<p>The Grecian, the old Persian, the old Indian, and the Chinese philologies meeting here, in close contact, must mutually supply their respective deficiencies. I shall now more distinctly define the subject of my work.<sup id="fnref:p10-1"><a class="footnote-ref" href="#fn:p10-1">9</a></sup> 1840.</p>
+<p>From Bactrian and Indo-Scythian coins.</p>
+<p>261 When we meet upon the coins with legends of a twofold writing, viz., a Grecian and another unknown, we dare positively assert, that. the names written on the one side in Grecian characters, must be repeated on the reverse.</p>
+<p>From this point of view Messrs. Prinsep and Grotefend have also found the alphabet, which I have to rectify only in a few points; for in the main point the decyphering of the alphabet is already completed. If I may be allowed to state beforehand, in what respect both have been mistaken, it appears to be the following :—Neither of them has succeeded in the choice of words to explain the appellatives in the native language, in consequence of which, both have adopted some spurious letters. Mr. Grotefend had not at his command coins enough to observe this mistake in the application of these words to proper names;</p>
+<p>besides, the legends have become so indistinct, that without comparing many copies, it is often impossible to find the real shape of some letters, or the proper native orthography.</p>
+<p>Mr. Grotefend appears in general not to have borne in mind, that the native language might be of such a nature as to require an orthography different from the Grecian, and he therefore adapts also the vowels to the latter, though the native writing has its proper system of denoting vowels, from which it is not allowed to depart. Mr. Prinsep has arrived at this system; but as he does not apply it with sufficient exactness, he is mistaken in the reading of an important letter, and obstructs his own way to an accurate knowledge of the native language.</p>
+<p>Though he is quite correct in supposing, that the native orthography must not always copy every Grecian letter, yet, he does not accurately define the nature of those deviations, and is too easily satisfied with a groundless difference in the orthography. With regard to some letters, the proposed alphabets present also differences in shape too great to allow their adoption, without a more careful examination. It would be unjust to mention this censure, without adding at the same time, that my alphabet is entirely grounded upon that of my predecessors, and that the merit of the real decyphering is due to them. 262</p>
+<p>[No. 99.</p>
+<p>FIRST BART.</p>
+<p>DECYPHERING.</p>
+<p>Fundamentals of Decyphering. I first put together a number of letters, about which there cannot be any doubt, and which have been read in the same way by Messrs. Prinsep and Grotefend; to these I shall add some others, concerning which I differ in opinion from one or the other, and I shall state my reasons.</p>
+<p>In connection with this, T shall make some previous inferences, as well on the character of the alphabet, as of the language.</p>
+<p>9, A.</p>
+<p>This is established from the names Apollodotos, Antialkides, Antimachos, Azes, and Amyntas, in which it is the first symbol.</p>
+<p>Mr. Prinsep observes this letter to be written as only initial.*</p>
+<p>This is so far to be limited, that it is only written when the syllable commences with A, just as 3yT in the Indian alphabets;</p>
+<p>for in the name Antialkides, we find 9 in the middle of a word, according to Mr. Prinsep’s own latter remark.t Mr. Grotefend, according to the coins, has stated four varieties of the shape, but they are all really the same, and well preserved copies represent only the foregoing character. After a consonant which has the vowel, A 9 is never met with, from which we infer, that the sound A is accounted inherent in the consonant, and is not represented by an express symbol. On the other hand, we shall find proper symbols of vowels, whenever a consonant is followed by any other letter than A; it appears here, therefore, the same system of orthography as in the Indian alphabets, and in the arrow-headed writing.</p>
+<p>For the omission of A, when the syllable has a final consonant, and for which the Indian alphabet has adopted the symbol of pause (Virdma), there is not found any symbol in our legends, as it does not occur in the arrow-headed writing.</p>
+<p>This symbol occupies always, (with the excep-</p>
+<p>As. Jour. No. vy. p. 722:<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">10</a></sup> 1840.</p>
+<p>Jrom Bactrian and Indo-Scythian coins.</p>
+<p>263 tion of a single word, viz. the name in the native legend upon the coin of Agathokles,) the final place of a word ; all authentic words do also end in P. Hence, because O is the termination of the nominative singular masculine in the Zend, and because an omicron occupies the final place whenever native words are rendered by Grecian letters, as for instance PAO, KOPANO, Mr. Prinsep infers,* that P must be the same with O. Grotefend has arrived at the same result, and has noted eight varieties of the symbol, two of which will prove genuine, (the fourth and fifth), the others, however, are partly mutilations, partly real, but indifferent deviations.</p>
+<p>In accordance with Mr. Prinsep, I can admit only two varieties. P appearst often with a small cross line below, a peculiarity, which, however, will recur in many other letters.</p>
+<p>But whether the round above be closed or not, is quite incidental. To the reasons alleged by Mr. Prinsep, I add also, that the most common dialect of the Pracrit, instead of the A of the Sanscrit, substitutes likewise 6 in the nominative sing. masc. This is indeed the case only with masculine words, ending in A; but they form, as well in Zend, as in Sanscrit and Pracrit, by far the most numerous class of words.</p>
+<p>This nominative, therefore, refers also to India, as the native country of the Zend, and decides nothing about the language upon the coins. Whether P must be read as 6 long, or as short 0, a-+-w, is not easily to be decided. The Sanscrit has but a long 6 (compound of a + u). In the Zend, 6 is likewise a diphthong, to be considered as the coalescence of a and u, though one of both forms of 6 may have been shortened in the pronunciation ; for<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">11</a></sup><sup id="fnref:p13-2"><a class="footnote-ref" href="#fn:p13-2">12</a></sup> 264</p>
+<p>[No. 99. it appears in instances where the Sanscrit renders A by the Greek O for instance, Bharait (Bharét) Zd. Bardit, Gr. péoou. The long 6 of Sanscrit is generally kept in Pracrit,* particularly in the terminations, though the shortening of this vowel must be admitted in some instances. The contiguous languages, (for I scarcely need to say that the language upon the coins must among those three meet with its relation) seem to coincide in proving the Pto be 6. That P cannot be an entirely short O is evident from the fact, that the Greek omicron is never rendered by ®, as for instance in Apollodotos.</p>
+<p>But because for the termination P the Grecian paraphrase puts also an QO, this intimates, undoubtedly, that the pronunciation of FP is at least shortened in the terminations. For the above reading of the letter P I could not plead its use in the legend upon the Agothokleian coins, for the authenticity of the word is not quite settled.</p>
+<p>Mr. Prinsep supposes this legend to consist of two words, both ending in P ; I rather think it a Greek word, in which P would correspond to ». The Parthic name Vononest requires » in the second syllable, according to Grecian orthography ; however, the native representation of this name is matter for discussion, which cannot be entered upon at present, I shall therefore be satisfied now to denote P by 6, and with the above mentioned re-striction, I think it long P.</p>
+<p>The fixing of this letter belongs to both my predecessors, and is confirmed by the names Antimachos, Menandros, Hermaios, Diomedes, and Amyntas. The symbol often has below the small cross line ¥ already alluded to; it may even be connected with the main figure by a perpendicular line ¥ The form w occurs for the syllable ME in Menandros, for MH in Diomedes, for MY in Amyntas. From the name Menandros, and from the application of this symbol to other consonants, followed by the vowel é, Mr. Prinsep has inferred, that the perpendicular line must be the sign of short é.</p>
+<p>This opinion is certainly right, and will be<sup id="fnref:p14-1"><a class="footnote-ref" href="#fn:p14-1">13</a></sup><sup id="fnref:p14-2"><a class="footnote-ref" href="#fn:p14-2">14</a></sup> 1840.</p>
+<p>Srom Bactrian and Indo-Scythian coins.</p>
+<p>265 fully confirmed.</p>
+<p>The i, following consonants, is always represented by this line, which, in favour of the figure of some consonants, is rendered also obliquely.</p>
+<p>In similar manner the e or iin this place is denoted in the old Indian alphabets by a mark above, connected with the consonants.</p>
+<p>Mr. Grotefend, following the Greek alphabet, has incorrectly adopted a as the representative of the vowel in W; if this be so, the same sign must represent y in Amyntas, é in Diomedes, and i, if there is i in the Greek, as for instance, with “ in Antimachos.</p>
+<p>It is evident, that it always is the same vowel, which did not sound differently in different words, but is always i, and that the native language substituted the same one for those four Greek vowels together; this supposition agrees also much better with the nature of those languages.</p>
+<p>They all reject the uv; in consequence, we find wv in Amyntas, as it was the sound, most congenial to the ear.</p>
+<p>When upon the coins Dijamido is written for Diomedes, we ascribe it to the pronunciation of the 7 as an i, which already had stolen in; the vowel, however, in this instance must be long.</p>
+<p>But because we also do not find the long A differing in orthography from the short A, the objection taken, that our line is likewise substituted for a long i, will be of no consequence. The position holds good, when the vowel-line may represent &lt;. Why was é not written for &amp;, seeing that we observed before, that P though really 6, is still sometimes put for 6? Now just, because the language has an 6, I am inclined to infer, that it had also an é.* He who is acquainted with the analogy of languages used in lands contiguous (to Bactria,) will admit of the inference. In the Sanscrit there is no é, but there is ané ; on the other hand, the Zend has even three és (é, €,é,) the first of which is decidedly a short vowel; lastly, there is an é in the Pracrit,+ which is still more frequently shortened than 6, but being shortened, alternates with i.</p>
+<p>In the Zend, the manuscripts give also sometimes i for</p>
+<p>€; but otherwise the é is not related to i.</p>
+<p>Why then was the sign e not written for the Greek «, if that sound was to be *T have above endeavoured to express the German sound of @ by A which it resembles : I shall hereafter leave it as it is. + Vide my Grammar. 266</p>
+<p>[No. 99. met with in that language?</p>
+<p>That this was not the case, the names Philoxenos and Hermaios will hereafter prove.</p>
+<p>The native € must have been considered too grave to be equivalent to the light Greek ¢; the written characters at least had not an é, as evident from its not having been used in the above named instances; consequently there remains scarcely any other course than to write i.</p>
+<p>For the principle of Historical Comparative Grammar, under which in Zend and Greek, é would be produced by shortening an original 4, cannot be applied to words, written down* from merely hearing them pronounced. might rather here apply the analogy of the Pracrit, which seeks to substitute an i for the shortened é, as in shortening the sound é, produced by the coalition of a and i, the element i prevails. Were the language upon the coms Zend, we must expect an é; but if it were the dialect of a country upon the Indian side of the Hindu Koosh, we should not be surprised by falling in with the Indian system of vowels. On the fact, that upon the coins, i only is always substituted for the four Greek vowels ¢, ¢, , v, or for the sounds a, e, ee, y, I ground the proposition, that the mode of writing Greek names was based upon the system of native sounds, according to which the foreign names were changed.</p>
+<p>It is included in this proposition, that it will by no means be necessary to refer in every peculiarity (observable in the native character), to Grecian orthography.</p>
+<p>Should we misapprehend this principle, we should run the risk of thinking we recognized the native characters in incorrect positions.</p>
+<p>Apollodotos is sufficient to establish this letter. Both my predecessors have already adopted it.</p>
+<p>In Philoxenus also occurs the initial P, from which it is evident, that, the Greek ¢ not being in the native language, P was substituted for it; the Zend, and the old Persian have f, the Sanscrit and Pracrit only ph, or P, with a prolonged aspiration.</p>
+<p>By the want of f in the language upon the coins, we may observe an affinity to the character of the Indian languages, and a diversity from that of Iran.</p>
+<p>But because there was no letter corresponding to the Greek ¢, it still does not follow, that f did not<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">15</a></sup> 1840.</p>
+<p>from Bactrian and Indo-Scythian coins.</p>
+<p>267 exist ; this cannot be clearly ascertained, until after the examination of the un-Grecian names Unadpherres and Kadphises ; for the Greek # will be only the representative of an f in them. I observe on this occasion, that thrice in the native legends no vowel sign occurs for the o in Apollodotos, but only the consonant with its inherent a.</p>
+<p>.Though it follows from this, that the language of the coins owned not a pure 6, yet we must also bear in mind, that as now in some Indian dialects, so the a, as pronounced of old, when occurring in middle syllables, approached the pronunciation of o.</p>
+<p>Though we otherwise had to expect to find the Greek rendered by u (00), we nevertheless observe it once only upon these coins, and even there it is not certain.</p>
+<p>On the other hand, in the merely Indian alphabet of the coins of Agathocles omicron is represented by u (00). I maintained, that P was the initial in the name Philoxenos. Where then is the i (ee)? on the copy R. R. II. No. 5 we distinctly observe the trace of i, as the sign + appears there. is therefore to be restored as *. The other copies, R. R. II. No.6 As. Trans. Vol. rv. Pl. xx1. No. 2. have indeed only got hf, pa, but the state of the coins proves, that a part of the character may have been effaced.</p>
+<p>A fourth coin (As. Trans. Vol. tv. Pl. xxt. No. 1) isso much spoiled in its initials, that no use can be made of it.</p>
+<p>for pi will afterwards sufficiently be proved.</p>
+<p>«4 is for lo in Apollodotos, 4 for li in Azilises, and for ly in Lysias.* It is superfluous to repeat here the discussion on ‘ this vowel sign. I likewise adopt the from my predecessors. In the name Antialkides, there occurs an 4, though in Greek 1 is without a vowel. From this circumstance, however, we do not consider ‘as a variety of 4, but here evidently is a transformation of the Greek name according to the rules of native sounds.</p>
+<p>The important consequences on this remark, here only hinted at, will be proved hereafter. On the character itself, I shall only observe, that the small perpendicular line on the left hand is sometimes turned upwards;</p>
+<p>at least, if As. Trans. Vol. rv. Pl. xx1. No. 1. the apparently well preserved word, by which avixnroc is expressed, is faithfully represented by Mr. Prinsep.</p>
+<p>But the form I have 268</p>
+<p>[No. 99. adopted is most prevalent ; we are not yet sufficiently prepared to enter into full’ discussion on the -h, which denotes lo in Philoxenos.</p>
+<p>“1, t and, d.</p>
+<p>It is difficult to distinguish these two symbols, and they are so often confounded, that we might take one for the other.</p>
+<p>We might be even induced to think, that the language of the coins did not distinguish between t and d, that it perhaps always changed an* independent t into d, as the common Pracrit does, or an independent d into t, as the Paizdki dialect of the Pracrit,t assigned (as a spoken tongue) to tracts immediately under the Himalaya, and in the Punjab.{</p>
+<p>But let us cite some facts. The same symbol for t and d occurs in R. R. I. No. 7; there is at least no essential difference, though the i with t is of course represented “1. As. Trans. Vol. tv. Pl. xxv. No. 9, the ti is almost x, while the dis nearly an angle ; at the same place, No. 10, the t is effaced, and indistinct ; we find again upon No. 11, t and d quite similar; d has only got the small cross-line we already observed with + and which never denotes a difference. In t (ti) and d in Antialkides, As. Trans. Vol. rv. Pl. xxv1. No. 9, and No. 10, t is in both instances more crooked, while d appears quite angular ; on No. 11 they are both alike, and the i in ti is effaced.</p>
+<p>The t in Antimachos is likewise more curved, and serpentine.</p>
+<p>As. Trans. Vol. rv. Pl. xx1. No. 3 and No. 4. The t in Amyntas, As. Trans. Vol. Pl.xtvi.No. |.is quite angular,as d in other cases,in Diomedes. As. Trans. Vol. v. Pl. xxxvi. No. 3, the upper part of d has quite disappeared.</p>
+<p>Apollodotos finally puts t and d close together.</p>
+<p>As. Trans. Vol. rv. Pl. xxvi. No. 4. gives to t almost the angular form of d, while d is entirely rounded. No. 5 represents the regular d, but a much distorted t ; in the same manner, No. 7; and No. 6 is of no use as authority ; No. 8 gives t in the angular form with the small cross—besides, there is above at the left<sup id="fnref:p18-1"><a class="footnote-ref" href="#fn:p18-1">16</a></sup><sup id="fnref:p18-2"><a class="footnote-ref" href="#fn:p18-2">17</a></sup> 1840. ]</p>
+<p>Srom Bactrian and Indo-Scythian coins.</p>
+<p>269 angle a small line, turned upwards; the d is here more open than an obtuse angle of 100°. The small line, shooting up to the left, is however met with (R. R. II. No. 14, No. 13) likewise in d, which here completely assumes the form of t, while the t has become more slender, and more like a straight line. This uncertainty in the character does not only occur upon the older coins which represent a.native writing, less carefully executed ; for though, according to Mr. Prinsep’s remark, it becomes more distinct and exact in process of time, still the same difficulty in distinguishing precisely d and t occurs upon the well preserved coins of Azes.</p>
+<p>Thus upon the coin, As. Trans. 1v. Pl. xx11. No. 10, No. 1, where the t of the word mahaté (great) takes in both the angular form of d, once with the cross-line below, the second time with the final stroke above, shooting out (1), while there is upon a third coin (No. 2) a t with a final stroke, turned upwards to the left (1), If therefore a distinction between both letters is to be made, we are at a loss what characters belong to either of them. Since we are now only in search of the language, and the writing gives us no explanation itself, I only know one way to come to a conclusion. It is indeed proper to read, with regard to names, according to the Greek, because there is evidently a tendency to distinguish t and d from one another ; but this tendency may here be attributed to the influence of the foreign names of kings, and it decides therefore nothing about the original rule of sounds in the language.</p>
+<p>For this the analogy of what occurs in other organs would be the strongest criterion; if p and b, k and g, be likewise not distinguished, we can maintain this as being both t and d.</p>
+<p>We therefore shall defer the decision of the question as to whether in the language of our coins, the different grades of consonants were confounded. Mr. Prinsep has explicitly noticed the uncertainty of the characters ; Mr. Grotefend gives evidence of it in his alphabet, and adds to d some entirely deviating forms.</p>
+<p>In order not to copy in printing all those little varieties, I have always put for t, 1, for ti, 4, for d, 1, and for di, 4, when I adopted the one or the other according to Greek, or from internal evidence ; but a final decision must by no means be anticipated, as to this point. 270</p>
+<p>[No. 99. Lastly, in discussing this question, the great similarity of t and d with r must be kept in sight, so that it becomes very difficult to distinguish them ; however, it would lead to an extreme conclusion to throw these three letters in the same mould.</p>
+<p>For this Mr. Prinsep adopts ¢ ; so does Mr. Grotefend, who adds besides five other entirely different characters, as representing n; but they have been produced from mistakes in reading, as will be proved hereafter; s occurs indeed in the syllable na of the name Menandros upon many coins ; As. Trans. Vol. rv. Pl. xxxvi. No. has ¢ ; on the other hand, No.</p>
+<p>2. a. b. has my character. No. 3. likewise has it, only a little distorted; also As. Trans. Vol. v. Pl. xivi. No. 5 and No. 8. particularly the latter, where the curvature is more prominent than in my character, and a point is superadded ({:) At the same place, No. 6 has indeed the character as exhibited by Messrs. Prinsep and Grotefend. At R. R.I. No. 12, the form is quite indistinct, also No. 8. No. 9; at No. 10, the drawer seems to have been incorrect.</p>
+<p>The copy, according to Tod,* is of much less use. Philoxenos, As. Trans. rv. Pl. xx1. No. 1, my symbol occurs; No. 2 has got the other R. R. IT, No. 6 some mixture of both. The cross-line below, being proved to be an unmeaning ornament, we have in fact but to choose between { and ¢ ; and these appear to me varieties only of the same character, according as the middle part of the letter was bent in another way.</p>
+<p>But since the figure ¢ occurs also in instances, where it cannot be n, I preferred the figure { for the type. It might be supposed that, because n appears so often, the distinction was to be easily effected, and the foregoing discussion therefore might be quite superseded.</p>
+<p>For we have also to expect n in Antialkides, in Antimachos, and in Amyntas. But on looking for n in the corresponding places, we find nothing at all, and it must be directly evident to the unprejudiced inquirer, that here the letter n was not expressed, viz. not before t, at least not by a symbol, placed in the line.<sup id="fnref:p20-1"><a class="footnote-ref" href="#fn:p20-1">18</a></sup> 1840. ]</p>
+<p>from Bactrian and Indo-Scythian coins.</p>
+<p>271 recurring in the name of Menandros, might denote the nasal sound, in like manner‘as in the Indian orthography a point, viz. the Anusvara, represents a nasal sound (@ Sanscrit @q:, santah), there are two objections; first, the point is met with in situations, where a nasal sound can by no means be expected, as for instance directly with the following letter in Menandros, where it is placed on the left ¢ (As. Trans. Vol. v. Pl. xiv. No. 8) and secondly, after 1 (at the same place) where it could only denote an 4. The name Menandros never exhibits the second n, and for dr there is but one symbol. Mr. Grotefend seems to be of opinion, that the last half was omitted, and Menan only extant, but the termination 6 is always found, and the name is complete according to the native orthography.</p>
+<p>There must have been therefore, besides the omission of n before d, which is established beyond doubt by the analogous omission before t, a further alteration of the name.</p>
+<p>This may suffice for preparatory observation. 9. For X in Antimachos the figure S&#36; occurs (R.R. II. No. 4. and As. Trans. Vol. rv. Pl. xx1. No. 3): at the same place upon No. 4, the character being a little obliterated, is like a 1. I shall write kh; the fixing of this letter is due to both my predecessors. 10. U is accounted by Mr. Prinsep as a variety of 1, though he likewise was about to explain it by h.*</p>
+<p>He can adduce authority for 1, only in the native word for king, which he proposes to read malakdo, without giving an explanation, as to how this Semitic word may have crept into this place.</p>
+<p>The proposition to read this word as maharaé, he afterwards disapproves of.</p>
+<p>Mr. Grotefend, however, reads it thus, and he is certainly right with reference toh.</p>
+<p>But in order not to be hasty in deciding a point so important (for by reading h we render the language decidedly Indian, and exclude the Zend) let us look fer a name, in which h occurs. Hermaios is most proper for this end, because the h is initial; we only have to premise, that it must also exhibit the symbol of i, i being<sup id="fnref:p21-1"><a class="footnote-ref" href="#fn:p21-1">19</a></sup> 272</p>
+<p>[No. 99. substituted for &lt;. Now the name (R. R.I No. 13) distinctly commences with X ; likewise (As. Trans. Vol. 1v. Pl. xxrv. No. 3) at the same place No. 1 has i quite distinctly, with the reservation, that the lower curve of the h is lost, and if the coin be not put in proper position, the last letter appears too erect, while the real position of h would appear to incline to a slope.</p>
+<p>Upon No. 2 the h is effaced, upon No. 4 distorted, and the i has disappeared. The coin (As. Trans. Vol. v. Pl. xxxv. No. 11) is distinct, but h here also is ina more erect position than it occurs in usually. The 1 often recurs in the title of king, and the beautiful Azes coins define the character, while the native word for great will sufficiently confirm us in reading it h; X as hi is equally evident.</p>
+<p>The symbol, subsequent to hi, and placed before m upon the above named coins of Hermaios, is more or less similar to at; but since it must be an r, the great similarity of both, before already alluded to, is evinced by it.</p>
+<p>Both my predecessors also acknowledge the r in the figure 1; Mr. Grotefend only adds from the name Eukratides, as it appears, a figure (*h) not appertaining to r.</p>
+<p>Mr. Prinsep gives another, which he has adopted from the Hermaios coins, before mentioned ; a more accurate examination, and the comparison of the different copies, however, proves it to be but a form of r on a more extended scale.</p>
+<p>I have adopted the more angular form from the Azes coins, and also kept the sketchy approach to the cross-line below, viz. “1, to distinguish it from d.</p>
+<p>Ican now take another more decisive step. The word for BaciArsve So often met with, which Mr. Prinsep read malakdo, and Mr. Grotefend maharaé, undoubtedly consists in accordance with so many copies, of the following letters, P4alvu.</p>
+<p>We are already acquainted with maharaéd. The character 4 which often has two oblique lines, as upon the Menandros coins, (As. Trans. v. Pl. xuvi. No. 6. No. 8.), but which in others, is defective in the lower cross-line, is read 4 by both my predecessors. Neither of them seem to have been aware, that if 4 be taken in this case as written after r, it also must occur wherever a long a follows a consonant; so that if the first half of the title be maha, the 4 1840.</p>
+<p>from Bactrian and Indo-Seythian coins.</p>
+<p>273 must be also placed after h, as the word is maha; the Semitic word malakaé is indeed a very doubtful interpretation, while, as the second letter is an h, not an 1, and the third not ak, every shadow of identity with it disappears. If then &amp; is not d, it must be a consonant, and this cannot be but g, (dj. Sf)</p>
+<p>The word therefore is mahara-g'é, viz. Great king.</p>
+<p>Against Mr. Prinsep’s* first opinion, that 4 did never occur as an initial, it has been proved by a later discoveryf, that the native translation of the word vikatwp commences with a 4, the two first symbols are AY, and because A is j, we must read g'aja, viz. victory, Sanscrit B@, and if there should remain any doubt, I beg to add, that vixngdpoc is also translated by the same native word, as upon the Archelaos coins (As. Jour. v. pl. xxxv. No. 1.) Let us here only take up the new word, Maharag'é.</p>
+<p>Ra as well as ha have in the Indian language a long vowel; but to denote this there is no symbol extant-in the legend on the coins.</p>
+<p>Upon some copies, as above mentioned, we meet with a point below the h, as upon the Menandros coins (As. Jour. v. pl. xuvi. No. 6. and No. 8;) but m has there also ‘such a point, and even the name Menandros at the last letter before</p>
+<p>In no case can it be taken for a.</p>
+<p>The point must have another meaning. Hence it follows, that the inscription on the coins, does not distinguish between a long and short a, as I have already noticed, when observing on the letter i.</p>
+<p>This proposition is of highest consequence for the reading of indigenous appellatives. I therefore read mahdérdg'6.</p>
+<p>If it be even granted, that this royal title might be introduced from contiguous India, and in consequence of this not sufficient to decide of itself the relationship of the language upon the coins, yet, it serves as an indication of the mode we are to follow in interpreting the other titles. 13. The last syllable in Hermaios is PA (As. Trans. Vol. tv. Pl. xxiv. No. 1 ;) upon No. 3, and No.</p>
+<p>4, the 6 occurs in an un-<sup id="fnref:p23-1"><a class="footnote-ref" href="#fn:p23-1">20</a></sup><sup id="fnref:p23-2"><a class="footnote-ref" href="#fn:p23-2">21</a></sup> 274</p>
+<p>[No. 99. common form, which is perhaps only produced by the sharp accentuation.</p>
+<p>Thus ends likewise the name of Lysias; at the same place (As. Trans. Vol. rv. Pl. xxv. No. 12. R. R. II. No. 8.) Mr. Prinsep inferred, that A was aj}; Mr. Grotefend expresses it by i. But if we restore, according to Mr. Prinsep’s striking remark, the upper line of the penultimate in the name of Diomedes, (As. Trans.</p>
+<p>Pl. xxxv. No. 3.) we shall have PAWAN, in consequence dajamidé, for no body would be inclined to read daimidé; and on the other hand, daimidé must be written Pw, A therefore is a consonant, and PAU x is to be read hirmajé.</p>
+<p>In the same manner PAYA must be accepted as lisajé. Here I must however, remark, that we do not yet know whether “| be not rather written as the initial in Diomedes. Mr. Masson read PA at the end upon the coin of Archelaos, (As. Trans. Vol. rv. Pl. xxxv. No. 1.) but the name upon the coin has become illegible.</p>
+<p>According to the same analogy we must rather expect Lisij6, PAA ; and here also we cannot come to conclusion, but by recommencing the investigation of the same coins, or by discovery of a new one. From these corrected readings some peculiarities of the language become evident. From Hirmajé, being substituted for Hermaios, it follows, that the language did not favour an open diphthong, as ai, and therefore changed the i into the affinative semi-vowel j. probably did likewise reject aw, and it would have been rendered in av, if a vowel followed this diphthong. From Lisajé and Dajamidé or Lisijé and Dijamidé, it follows, that this language was averse to admit the use of i, followed by a vowel, even if a consonant preceded thei; I use the expression “ is averse to” this admission ; for if the three first syllables in Antialkides are expressed by atia, this is probably done only in obedience to the order of a foreign king.</p>
+<p>So much at least is evident, that the language rejected the hiatus in Lysias and Diomedes ; in what manner it was supplied, must be left at present undecided.</p>
+<p>However, the most obvious conjecture is, that a j was evolved from i. Thus the Sanscrit in bhié resolves the long i into i whence bhiyé; in yarti, ij is derived from a 1840. ]</p>
+<p>From Bactrian and Indo-Scythian coins.</p>
+<p>275 short 2 (t-arti) ; likewise, rijadi from ri-ati.</p>
+<p>The Pracrit would admit the hiatus in Lysias, and Diomedes.</p>
+<p>I shall yet add on the orthography of hirmaé the following remarks.</p>
+<p>We can find no affix to the r showing it to be r by itself, and not ra.</p>
+<p>There is indeed no sign of pause, no virdma, any more than is met with in the arrow-headed writing. must then also here decide on purely philological grounds, whether a consonant, having no other vowel sign, is to be read with a or without it.</p>
+<p>The one peculiarity explains the other.* Messrs. Prinsep and Grotefend read, according to the Greek, the symbol 1 in Azes as z, and the symbol A in Azilises as i. Mr. Prinsep is inclined to admit also its denoting g’ (a );T but as we have found 4 as expressive of this letter, we cannot agree in this supposition.</p>
+<p>On the other hand, it is more difficult to decide, whether A be the representative of z (soft s).t I observe, however, that Azes and Azilises are not originally Greek names.</p>
+<p>The Greek orthography may therefore exhibit itself as expressive of permutative pronunciation, and the principal question would be, what sound both kings gave those names in their own tongue?</p>
+<p>Though this be here mere matter of conjecture, yet, I think, I could maintain this one point, viz. that the language, as related to the Sanscrit and Pracrit, had not the sibilant sound z of the Zend and old Persian languages, nor the French and Portuguese j, nor the Persians</p>
+<p>; it must therefore denote such a sound by another letter.</p>
+<p>A French j, very softly pronounced, may indeed sound to the ear as a Y&gt; on the other hand, z as well as the French j, proceed from y- If then those Indo-Scythian names sounded as Azes and Azilises, the Greek representation of them would be, on the one hand, a most proper one, and on the other, that. upon the coins, would serve as helping to give a proximate idea (of the sounds.) That A denotes j, is too much confirmed by the above mentioned Greek names, to be given up; and to adopt two different<sup id="fnref:p25-1"><a class="footnote-ref" href="#fn:p25-1">22</a></sup><sup id="fnref:p25-2"><a class="footnote-ref" href="#fn:p25-2">23</a></sup> 276</p>
+<p>Lassen’s Bactrian and Indo-Scythian coins. — [No. 99. sounds for the same symbol, is foreign to the character of those languages, which write in accordance with prenunciation, and which are hardly acquainted with historical orthography, as the French and English have now got it, (or the mode of writing words arbitrarily, and as not pronounced.)</p>
+<p>I will now observe succinctly on the s in the name of Lysjias.</p>
+<p>In As. Trans. Vol. rv. Pl. xxv1. No. 12, we find X for s; the y which follows it, which Mr. Prinsep believed to be a t, is indistinct ; so also upon the copy, R. R. II. 8: both representations by Mr. Masson (As. Tran. Vol. 111. Pl. rx. No. 15 No. 6) furnish only a scrawl, at which however, nobody will much hesitate ; with R. R. I. is distinctly the character Y, there is here indeed no trace of ani, and we had to read Lisajé. Grotefend renders the y, by reading Lisié, i. But I have already previously stated, that we must here expect an i, and we may indeed take the character in the As. Trans. so, as still to preserve the trace of that letter.</p>
+<p>For by comparing si in the name of Philoxenos, it appears, that in vy the i crosses the triangle; upon the coins, (As. Trans. Vol. rv. Pl. xx1. No. 1 and 2,a x viz. si) twice before no, the difference being, that in course of time the triangular character has taken an open form. R. R. II. No. 5, is well preserved, and has V. I therefore adopt also V as the perfect character upon the coin of Lysias. I must prove hereafter, that vy 1s probably a sh (sch. q.)</p>
+<p>(To be continued.)</p>
+<p><em>Scan pages 1–26 of the <a href="https://archive.org/details/biostor-280405">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p3-1">
+<p>Norz.---It is proper to remark that this word is used in a peculiar sense by German writers, as referring to that moral and social state consequent on the union of Greek and Asiatic character at that period.---Trans.&#160;<a class="footnote-backref" href="#fnref:p3-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p5-1">
+<p>Historia Regni Grecorum Bactriani.</p>
+<p>Auctore Theophilo Sigifredo Bayero.</p>
+<p>Petropoli, mpcexxxvir. 4to.&#160;<a class="footnote-backref" href="#fnref:p5-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p6-1">
+<p>The latter in the Comentt. Recentt. Gottingg. v. vi. ct. phil.; the former in detached little treatises.&#160;<a class="footnote-backref" href="#fnref:p6-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p6-2">
+<p>In the transactions of the Asiatic Society of Great Britain and Ireland, vol. 1. p. 313. that our acquisitions are not yet closed.&#160;<a class="footnote-backref" href="#fnref:p6-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p7-1">
+<p>Notice sur quelques médailles greicques inédites, appartenant a des rois inconnus dela Bactriane et de [Skt.] Inde, in the Journal des Sav. 1834, p. 328, Here are likewise enumerated the numismatic acquisitions made from the time of Bayer up to that period.&#160;<a class="footnote-backref" href="#fnref:p7-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p8-1">
+<p>In the Journal of the Asiatic Society of Bengal, vol. iii p. 152, with engrayings, which leave much to be desired.&#160;<a class="footnote-backref" href="#fnref:p8-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-1">
+<p>They are chiefly the following, vol. 111. p. 313.</p>
+<p>On the coins and relics, discovered by M. le Chevalier Ventura, in the tope of Manikyala. P. 486.</p>
+<p>Continuation of observations on the coins and relics, &amp;c. at the same place, p. 562.</p>
+<p>Notes on the coins, discovered by M. Court, vol. 111. iv. p. 317.</p>
+<p>Further notes and drawings of Bactrian and Indo-Scythic coins; at the same place, p. 621. p. 668.</p>
+<p>On the connection of various ancient Hindoo coins with the Grecian or Indo-Scythic series. vol. v. p. 548. New varieties of Bactrian coins from Mr. Masson’s drawings, and other sources ; at the same place, p. 639.</p>
+<p>New varieties of the Mithraic or Indo- Scythic series of coins and their imitations; at the same place, p. 720. New types of Bactrian and Indo-Scythic coins.&#160;<a class="footnote-backref" href="#fnref:p9-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p9-2">
+<p>Supplément 4 la notice, etc.</p>
+<p>Journ. des Sav. 1835. Deuxiéme supplément 4a la notice, etc. at the same place, 1836.</p>
+<p>Both likewise in a separate edition, after which I shall make the citations. { Goettingen Anzeigen. 1835. No. 177. p. 1761. [Skt.] At the same place, 1838. No. 21. p. 201.&#160;<a class="footnote-backref" href="#fnref:p9-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p10-1">
+<p>Blaetter zur Muenzkunde (leaves on Numismatics) 1836, No. 26.&#160;<a class="footnote-backref" href="#fnref:p10-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p12-1">
+<p>As. Jour. No. tv. p. 329.&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>As. Jour. No. rv. p. 329.&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-2">
+<p>For a long time Mr. James Prinsep, with Mr. Grotefend and the author of this essay, read the character D as a form of the 3 u or 6, but he latterly rejected this reading, and adopted the Sanscrit genitive as Ainstead of the Zend one of O. The character was universal as a final of names, and was evidently an inflection.</p>
+<p>The reasons for his reading ) as an S will be found in pages 642 and 643, vol. vii of the Journal, that is, in the Journal for July, 1838. Mr. Lassen has admitted his preference of the reading of this letter as S, in a letter to Mr. Prinsep we shall presently quote at length.---H. T. P.&#160;<a class="footnote-backref" href="#fnref:p13-2" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-1">
+<p>My Grammar, p. 150.&#160;<a class="footnote-backref" href="#fnref:p14-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p14-2">
+<p>The noting of Vonones has been given up by Mr. Lassen.&#160;<a class="footnote-backref" href="#fnref:p14-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>As they would be in the language under consideration.---TRANs.&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-1">
+<p>Vide my grammar, p. 442.&#160;<a class="footnote-backref" href="#fnref:p18-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p18-2">
+<p>At the same place p. 15. t The reference by Prof. Lassen to his grammar (which I have not) would explain the expression, which I am otherwise unable to gain the force of.---TRANs.&#160;<a class="footnote-backref" href="#fnref:p18-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p20-1">
+<p>As to the supposition, however, that the point ({°) near {, often</p>
+<p>Trans. of the R. A. S. vol. 1. p. xu. No. 2.&#160;<a class="footnote-backref" href="#fnref:p20-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p21-1">
+<p>As. To 31voaol:&#160;<a class="footnote-backref" href="#fnref:p21-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-1">
+<p>As. Trans. tv. 332.&#160;<a class="footnote-backref" href="#fnref:p23-1" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p23-2">
+<p>os. Trans. [Skt.] pl. xivi, NO, 2.&#160;<a class="footnote-backref" href="#fnref:p23-2" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-1">
+<p>In this somewhat obscure passage I understand Prof. Lassen to mean, that the absence of the virdma in the arrow-headed characters explains the similar peculiarity observable [Skt.]&#160;<a class="footnote-backref" href="#fnref:p25-1" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p25-2">
+<p>As. T.iv. 830.</p>
+<p>{ Diez Romanische Grammatik 1, 220.&#160;<a class="footnote-backref" href="#fnref:p25-2" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-note-on-this-edition.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: A Note on This Edition">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+A Note on This Edition
+</div>
+</div>
+</a>
+<a href="../lib-dli-ernet-237363-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

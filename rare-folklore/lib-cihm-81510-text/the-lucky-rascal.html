@@ -1,0 +1,1061 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-cihm-81510-text/the-lucky-rascal.html">
+<link rel="prev" href="the-wily-jackal.html">
+<link rel="next" href="the-triple-theft.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>19. THE LUCKY RASCAL - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#191-the-lucky-rascal" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+19. THE LUCKY RASCAL
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Bengali household tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bengali-household-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+BENGALI HOUSEHOLD TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="abbreviations-used-in-the-notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+ABBREVIATIONS USED IN THE NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="karmasutra.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. KARMASUTRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-the-brahman-and-the-kayastha.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II. THE BRAHMAN AND THE KAYASTHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-the-brahmans-luck.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. III. THE BRAHMAN’S LUCK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-the-brahman-who-swallowed-a-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. IV. THE BRAHMAN WHO SWALLOWED A GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-the-brahmans-verse.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. V. THE BRAHMAN’S VERSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-the-stolen-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. VI. THE STOLEN WIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-nephew-kanai.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. VII. NEPHEW KANAI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-the-goddess-itu.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. VIII. THE GODDESS ITU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix-the-pundits-disputation.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. IX. THE PUNDITS’ DISPUTATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-four-poets.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE FOUR POETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-the-two-footed-cattle.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. XI. THE TWO-FOOTED CATTLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xii-kangala.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. XII. KANGALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiii-what-will-co-operation-not-effect.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. XIII. WHAT WILL CO-OPERATION NOT EFFECT?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiv-the-silence-wager.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. XIV. THE SILENCE WAGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xv-master-and-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. XV. MASTER AND MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xvi-the-foolish-king-and-his-minister.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. XVI. THE FOOLISH KING AND HIS MINISTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xvii-kanai-the-gardener.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. XVII. KANAI, THE GARDENER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wily-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE WILY JACKAL
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+19. THE LUCKY RASCAL
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-lucky-rascal.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+19. THE LUCKY RASCAL
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-the-lucky-rascal" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 THE LUCKY RASCAL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-triple-theft.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE TRIPLE THEFT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxi-the-witchs-dinner.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. XXI. THE WITCH’S DINNER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxii-the-rajas-son-and-the-kotwals-son.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. XXII. THE RAJA’S SON AND THE KOTWAL’S SON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxiii-tilbhushki-and-chalbhushki.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. XXIII. TILBHUSHKI AND CHALBHUSHKI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxiv-the-two-bridegrooms.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. XXIV. THE TWO BRIDEGROOMS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vikramaditya-and-his-bride.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. VIKRAMADITYA AND HIS BRIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xxvi-learning-and-motherwit.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. XXVI. LEARNING AND MOTHERWIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kotwals-daughter.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE KOTWAL’S DAUGHTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="goat-tiger-and-monkey.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. GOAT, TIGER, AND MONKEY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#191-the-lucky-rascal" class="md-nav__link">
+<span class="md-ellipsis">
+19.1 THE LUCKY RASCAL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-19-the-lucky-rascal">Chapter 19: THE LUCKY RASCAL<a class="headerlink" href="#chapter-19-the-lucky-rascal" title="Permanent link">&para;</a></h1>
+<h2 id="191-the-lucky-rascal">19.1 THE LUCKY RASCAL<a class="headerlink" href="#191-the-lucky-rascal" title="Permanent link">&para;</a></h2>
+<p>years old, he was sent to the village school.</p>
+<p>But he made no attempt to learn anything.</p>
+<p>Most days, he played the truant, and rambled about, working all sorts of mischief.</p>
+<p>As he got bigger, his father did everything in his power to make him attend school regularly and learn his lessons properly.</p>
+<p>But it was of no use,</p>
+<p>Seeing this, his father said, “ I'll set him to learn astrology.”</p>
+<p>The youth, for a while, was interested by the new study, and so acquired some proficiency in it. But, once the novelty wore off, he went back to his old ways.</p>
+<p>At this, his father lost patience.</p>
+<p>“ You're a thorough-paced rascal,” said he to the lad.</p>
+<p>“1’]] feed you no longer.</p>
+<p>Here amI, an old man, wearing myself to skin and bone that I may be able to Support you and your brothers, whilst you—from morning to night, you do nothing but mischief.</p>
+<p>I’}] toil no longer for the likes of you. Take yourself off, don’t care where you go.</p>
+<p>You'll get nothing here any longer,”</p>
+<p>With these words,</p>
+<p>152</p>
+<p>158 he chased him out of the house.</p>
+<p>The lad went off at once, without offering any objection.</p>
+<p>He had never in his life before been outside of his native village, and knew nothing about the way to this place or that.</p>
+<p>So he walked on and on, without heeding much in what direction he went.</p>
+<p>By midday, he had travelled a considerable distance, and began to feel very tired as well as hungry and thirsty. So he made up his mind to seek hospitality at the first house he came to.</p>
+<p>Before long, he arrived at one, and halted before the door.</p>
+<p>The master of the house, seeing a Brahman present himself as a guest about midday, received him very kindly and respectfully.</p>
+<p>He gave him a seat, brought him water to wash his feet, filled and lighted the hookah ior him, then went away to see about getting the various things he needed for breakfast.!.</p>
+<p>The Brahman lad, after washing his feet and enjoying a smoke, got up and went to bathe.</p>
+<p>Presently, he returned, and, when he had finished his morning prayers," he began to sing a song, as he sat waiting for his breakfast. He was a rather good singer.</p>
+<p>An old woman, who belonged to the house, hearing him, came out and asked, “ What are you singing, my dear?” chanting a bit of the Rdmdyon,” was the reply. “Oh,” said she, ‘I’ve a copy of the Lonka-Kando. You might kindly chant a bit of it to me.”</p>
+<p>“ Certainly,” answered the Brahman.</p>
+<p>‘ But which would you prefer—to hear the Lonka-Kand¢,' or to see it ?”<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">1</a></sup><sup id="fnref:p170-2"><a class="footnote-ref" href="#fn:p170-2">2</a></sup><sup id="fnref:p170-3"><a class="footnote-ref" href="#fn:p170-3">3</a></sup> 154 “To see it, of course,” said the old woman.</p>
+<p>“ But is a poor creature like me likely to have had such a destiny allotted to her that she should actually see with her eyes the Lonka-Kandd.”</p>
+<p>‘“ Oh, you’ve only to say the word,” was the reply, “ and I’ii show you it.”</p>
+<p>‘Then pray do so.” said she.</p>
+<p>‘ What a vast amount of merit I must have acquired in my previous births, to have been so lucky as to meet with you to-day, and so get an opportunity of seeing the Lonka-Kandé!</p>
+<p>But what things do you need for the purpose?”</p>
+<p>‘Are there any monkeys in this village</p>
+<p>?”’ he asked.</p>
+<p>‘In the village?”</p>
+<p>was the reply.</p>
+<p>“ Why, we keep a tame one in the house.” And she hurried away to fetch it. The Brahman, fiist of all, cooked breakfast for himself, and took a hearty meal.</p>
+<p>Then, laying hold of the monkey, he wrapped some rags firmly round its tail and soaked them thoroughly with oil.</p>
+<p>This done, he set fire to them.</p>
+<p>As soon as it felt the burning oil, the monkey, maddened with the pain, began to jump about all over the place.</p>
+<p>Away it went, bounding from one cottage-roof to another. The dry thatch burned like tinder; soon the whole village was in a blaze, and, in a very short time, nothing was left standing but the blackened earthen walls.</p>
+<p>The villagers, of course, now began to inquire Kanda is the sixth Bk. of the Ramayana, which gives an account of Raéma’s war with Ravana, the Rakshasa or demon King of Ceylon. But, in Bengali, Kanda (pronounced Kdndé) is almost synonymous with our “ great to-do ”’ or “ sensation.’””</p>
+<p>Thus, Lonka-Kando means also “the great affair’ of L., viz., the burning of the capital by the monkey-god, Hanuman, Réma’s ally.</p>
+<p>The Rakshasas, in the course of a fight, greased his tail and set fire to it—to their own undoing.</p>
+<p>155 how the fire had originated, and, hearing the old</p>
+<p>‘‘ What woman’s story, at once seized the Brahman.</p>
+<p>‘* What indignantly.</p>
+<p>he asked</p>
+<p>IJ done?” have</p>
+<p>“ What worse they retorted. have you done?” could anybody do than burn down the whole vil-</p>
+<p>‘And is it my fault that your village has lage?”</p>
+<p>“If people rejoined been burned down?” had not asked me to let them see the Lonka-Kando,</p>
+<p>‘‘ There’s no use this would never have happened.”’</p>
+<p>‘‘ You've got to go to the Raja’s talking,” said they.</p>
+<p>“I’m sure</p>
+<p>‘Come along, then,” said he. court.”</p>
+<p>So, keeping firm hold of him, I’ve no objection.” they led him away. They had a long roe&lt; to go, and the day got hotter</p>
+<p>As they trudged along, the Brahman and hotter. picked up a cowrie that was lying on the road, and when, presently, they came to a tank, he said to his</p>
+<p>I should captors, “ Let me go for a minute or two.</p>
+<p>‘“* Very well,” they</p>
+<p>‘his tank.” like to bathe in</p>
+<p>An old woman was sitting replied, and relea.ci nim.</p>
+<p>*trahman went up to her, and there, selling</p>
+<p>“Go and die, orth of oil. asked for 2 co ric</p>
+<p>+o ever heard of a cowrie’s Bamon,” ssi)</p>
+<p>she.</p>
+<p>“iexse, give me just a little,” worth of «i</p>
+<p>See-</p>
+<p>! the money I have.”</p>
+<p>‘fos he answered.</p>
+<p>While ing he was a Bialsot, sie gave him a little.</p>
+<p>The Brahman said, doing so, she spilt a iew drops. “Though you’ve given me some, you've spilt the</p>
+<p>‘So much the better,” she replied. most cf it.”<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">4</a></sup> 156 “* When oil gets spilt, people’s lifetime is lengthened.” * ‘Oh, my lifetime will be lengthened, will it?” he rejoined, and, forthwith, taking his stick, he struck the old woman’s three oil-pots, one after another, and smashed every one of them, thus destroying her whole stock-in-trade, before anybody had time to interfere.</p>
+<p>In great anger and distress, the old woman cried, “‘ Ah, go and die, you villain!</p>
+<p>What do you mean by breaking my oil-pots?”</p>
+<p>“ Why do you abuse me?” he asked, with an injured air.</p>
+<p>“ And when I’ve done you so great a benefit, too.” and die, Bamon,”’ she cried again.</p>
+<p>‘* You’ve broken all my oil-pots, and yet you’ve the impudence to say you’ve done me a benefit.”</p>
+<p>“And why shouldn’t I say so?” was the reply.</p>
+<p>“If my lifetime was lengthened, when you spilt a few drops of oil—as you, yourself, said—just think how much yours must have been lengthened by my spilling three big potfuls.</p>
+<p>Moreover, as you’re already very, very old, the benefit to you of getting your lifetime lengthened is all the greater.”</p>
+<p>‘‘ Oh, shut up,” said the old woman.</p>
+<p>“ You’ve got to go before the Raja and answer for this.</p>
+<p>That’s what you’ve got to do.” “Very good ; come along,” he replied. As the company, now increased by the addition of the old oil-woman, proceeded on its way, the Brahman noticed two cowries lying in the road, which he picked up.</p>
+<p>Presently, he said to his guards, “ Let me go fora minute.</p>
+<p>I should like to buy some betel.” As before, they agreed, and released him.</p>
+<p>(Close by, § Cf. such superstitions as the Western notion about the inauspiciousness of spilling salt,</p>
+<p>157</p>
+<p>The betel-seller.* there was sitting a Hindustani Brahman, going up to him, held out his two cowries and said, ‘‘ Brother, give me two cowries’ worth of</p>
+<p>At this, the Hindustani fragrant, savoury betel.” flew into a rage and said, “‘ A precious cheek, you</p>
+<p>To come expecting to get betel to eat for have!</p>
+<p>When you see somebody</p>
+<p>Get away! two cowries! whose lips are red with eating betel, rub your mouth</p>
+<p>That’ll be a good two cowries’ on that person’s.</p>
+<p>The Brahman, looking about,</p>
+<p>Clear out!’? worth. saw the Hindustani’s wife sitting in the shop.</p>
+<p>Her</p>
+<p>He went lips were quite scarlet with eating betel. straight up to her, and was on the point of rubbing</p>
+<p>Her husband, fairly infuriated, his lips upon hers.</p>
+<p>“‘ You impudent rascal, would you dare?” cried, ‘“‘ Haven’t you just this moment told me to do so?”</p>
+<p>“I’m only doing what you said the Brahman.</p>
+<p>‘* You'll have to go to court for this, advised.”</p>
+<p>“ Come my fine fellow,” replied the betel-seller.</p>
+<p>“Come</p>
+<p>‘ Very good,” said the Brahman. along.” along.”</p>
+<p>The procession started again—the people from the burnt village, the old oil-woman, and the betel-seller all keeping a grip of the Brahman—and, presently,</p>
+<p>It was just about to rise; they arrived at the court. the Raja, however, sat down again, and, after hearing the statements of the several complainants in order, summarily condemned the Brahman to be impaled. But, as it was already evening, the sentence could</p>
+<p>The Raja, accordingly, not be executed that day. ordered him to be tied up to the stake till next<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">5</a></sup> 158 morning, and the officers of the court at cnce marched him off to the place of execution, and carried out their master’s order.</p>
+<p>Left there to his own reflections, the Brahman began</p>
+<p>RGL</p>
+<p>7 Re t» reproach himself for his mad cautrips.</p>
+<p>“It’s all up with me now,” he said to himself.</p>
+<p>“ After my father had turned me out, I was Jacky enough to get a hospitable reception from the. villager.</p>
+<p>Why did I bring about that Lonka-Kanéé, and why did I spill the oil, and why did I pick a quarrel with that Hindustani rascal?</p>
+<p>Now, I’m. likely to pay for my larks with my life.</p>
+<p>Well. let me see what Fate has in store for me.”</p>
+<p>In the midst of his meditations, he suddenly noticed a hunchback passing along the road.</p>
+<p>Forthwith, he began to shout, “ Brother hunchback!</p>
+<p>Brother hunchback!</p>
+<p>Come this way for a minute.”</p>
+<p>Hearing him calling, the hunchback turned and came up to the stake.</p>
+<p>The Brahman said to him, “ Brother hunchback, kindly feel my back and te)! me whether you find any hump on it or not.”</p>
+<p>Ihe hunchback passed his hand over the Brat:man’s back, and said, “* No, there’s no hump that I can feel.”</p>
+<p>“ Feel again, brother hunchback,” said the Brahman.</p>
+<p>The hunchback carefully passed his hand again and again, up and down and across the Brahman’s back, and then said, “‘ No, brother, there’s not the slightest trace of a hump.”</p>
+<p>The Brahman heaved a great sigh of relief.“ Ah, brother,” he said.</p>
+<p>‘‘ What a deliverance!</p>
+<p>Ihada huge hump on my back, but, through my being bound to this stake, it has suddenly quite disappeared.”</p>
+<p>What wonderful virtue this stake must possess!</p>
+<p>I never<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">6</a></sup></p>
+<p>159 in my life saw or heard of the like.”</p>
+<p>‘Do you really mean to say so?” answered the hunchback. ““ If that’s the case, brother, then kindly tie me up to the stake.</p>
+<p>This hump’s the plague of my life. eer ser I never feel at ease for even a moment, with it.</p>
+<p>Constantly having to carry it about is wearing my life away.</p>
+<p>And none of my friends can bear to look at</p>
+<p>If being tied up to this stake rids one of a hump, then do tie me up, brother.”</p>
+<p>‘‘ How can I?” said the Brahman.</p>
+<p>‘“ Don’t you see my hands and feet are bound fast ? But, if you can manage to loose me, then I'll tie you up, and you'll see how quickly your hump will disappear.”</p>
+<p>It did not take the hunchback long to untie the Brahman, and the latter, as soon as he was free, made the hunchback fast in his place, and ran off with all the speed he could. 160 Presently, he came to a house where a garland-weaver * lived.</p>
+<p>There he went in and said to the woman,</p>
+<p>“ Garland-weaver, you are my aunt.</p>
+<p>I'll make you a grand lady.</p>
+<p>But you must do me one service.</p>
+<p>Let nobody find out that I’m here.” “Very good,” replied the garland-weaver, and she gladly allowed him to take up his abode in her house. Meanwhile, as soon as morning broke, the officers of the court proceeded to the place of execution to impale the Brahman.</p>
+<p>What was their astonishment to find the criminal gone, and a hunchback tied up in his place!</p>
+<p>Away they went to the Raja, and reported the extraordinary occurrence.</p>
+<p>‘ What ?” said the Raja.</p>
+<p>‘ You say that the criminal has escaped?”</p>
+<p>“Yes, Your Majesty,” was the reply. ‘And there’s a hunchback tied up in his place.” The Raja was dumbfounded.</p>
+<p>Without a moment’s delay, he went straight to the spot, and asked the hunchback, “* What’s the meaning of this?”’</p>
+<p>‘ Your Majesty, I’m sure I can’t tell,” was the reply.</p>
+<p>‘* Yesterday evening, I was walking along this road.</p>
+<p>There was a man tied to this stake here.</p>
+<p>He called to me, and, when I went up to him, he said to me, ‘ Brother, look and tell me whether there’s any hump on my back ?’ I said, ‘ No, there isn’t.’</p>
+<p>Hearing that he said, ‘ Oh, brother, this is a most extraordinary stake. The consequence of my being tied up to it, is that the hump I had on my back, has disappeared.’</p>
+<p>Your<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">7</a></sup></p>
+<p>161 Majesty, this hump of mine is an insufferable affliction to me.</p>
+<p>So, hearing his wonderful story, I said to the fellow, ‘ If that’s the case, kindly tie me up.’ ‘I will, if you loose me,’ he replied.</p>
+<p>So I untied him, and he made me fast to the stake, and then ran off, where, I can’t tell.</p>
+<p>Thisisall I know.” “ Bah!” said the Raja.</p>
+<p>“That fellow’s no ordinary scoundrel ”; and he charged the Kotwal to have him arrested without delay. The Kotwal said boastfully, ‘‘ Where can he go?</p>
+<p>TI’ll lay him by the heels this very day.” The garland-weaver was in the habit of supplying flowers to the royal household.</p>
+<p>She had arranged with the Brahman to let him know all that went on in the palace and other public places.</p>
+<p>She was among the crowd beside the stake, and now went straight home and told the Brahman about the Raja’s order to the Kotwal and the Kotwal’s boast. The Brahman said to himself, ‘‘ Oh, the rascal will catch me this very day, will he?</p>
+<p>That remains to be seen.” *</p>
+<p>Questioning the garland-weaver about the Kotwal and his family, he learned that he had a son-in-law, who from time to time came.-to his house to visit his wife.</p>
+<p>He then procured some very fine clothes, and, late at night, going to the Kotwal’s house, he sent in word by a maid-servant that the son-in-law had arrived.</p>
+<p>This news produced no end of excitement in the family.**</p>
+<p>But, when the maid-<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">8</a></sup><sup id="fnref:p178-2"><a class="footnote-ref" href="#fn:p178-2">9</a></sup> 162 servant returned to fetch him in, the sham son-in-law said, “ Don’t trouble to get supper for me.</p>
+<p>Just put a light in the bedroom. I shall come back immediately and go straight to bed.”</p>
+<p>Saying this, he went away, then, returning after a little, made his way to the bedroom, without giving any of the family an opportunity of seeing him.</p>
+<p>Arrived there, he at once put out the light and lay down beside the Kotwal’s daughter.</p>
+<p>He had hardly done so, when he began to complain that her gold ornaments scratched him, and told her to take them off, which she did, laying them beside her.</p>
+<p>The Brahman waited patiently till she was sound asleep, then, picking up her ornaments, he made his way out of the house, without disturbing any of the inmates.” Once in the street, he ran his fastest straight to the garland-weaver’s house, and, giving her the ornaments, said, “‘ The Kotwal is out hunting for me, but nobody has been quick enough to observe that a theft has been committed in his own house.” In the morning, the Kotwal came home, and was fairly astounded when he learned from his family all that had happened there during the past night. Going at once to the Raja, he said, “ Your Majesty, just hear what a mischief that rascal has done me,” and gave him the history of the night.</p>
+<p>The Raja listened in utter amazement, and, when the Kotwal finished, he said, “ By hook or by crook, that fellow faust be got a hold of.</p>
+<p>Let everything else go, until<sup id="fnref:p179-1"><a class="footnote-ref" href="#fn:p179-1">10</a></sup><sup id="fnref:p179-2"><a class="footnote-ref" href="#fn:p179-2">11</a></sup></p>
+<p>168 you have him under lock and key.”</p>
+<p>The Kotwal, summoning his brothers to help him, and sending his police in all directions, devoted himself so zealously to the task that he did not even go home for breakfast.</p>
+<p>The Brahman, sitting in his safe retreat, learned all this from the garland-weaver.</p>
+<p>He now got himself up like a devotee of Siva," with a rosary of Rudraksha™ berries round his neck, ashes rubbed all over his body," a wig of thick matted locks," the three horizontal finger-lines marked with sandal-wood on his forehead,"* tongs and trident ” in his hands—altogether, a gruesome figure.</p>
+<p>Uttering the sound bém-bém as he walked along, he made his way to the Kotwal’s house, where only the women were at home, all the men being away searching for the thief.</p>
+<p>Women always treat devotees of any kind with great reverence, get them to tell their fortunes, procure infallible remedies from them, if any of the family happen to be ill, and so forth.</p>
+<p>Thus, thanks his devotee’s disguise, the</p>
+<p>Kotwal’s womenkind, as a matter of course, gave the Brahman<sup id="fnref:p180-1"><a class="footnote-ref" href="#fn:p180-1">12</a></sup><sup id="fnref:p180-2"><a class="footnote-ref" href="#fn:p180-2">13</a></sup><sup id="fnref:p180-3"><a class="footnote-ref" href="#fn:p180-3">14</a></sup><sup id="fnref:p180-4"><a class="footnote-ref" href="#fn:p180-4">15</a></sup><sup id="fnref:p180-5"><a class="footnote-ref" href="#fn:p180-5">16</a></sup> 164 &amp; most cordial and respectful welcome, begging him to come in and sit down, as soon as they caught sight of him.</p>
+<p>He spread out his tiger-skin, and took his seat upon it with great dignity.</p>
+<p>One woman after another came dropping in, till soon he had quite a crowd about him.</p>
+<p>One consulted him about one thing, another about something else, and the devotee greatly impressed them all by his oracular answers.</p>
+<p>Among them were the wives of the Kotwal and one of his brothers.</p>
+<p>The state of their hair was a standing vexation to the two ladies "—it was so thin and short, and getting grey.</p>
+<p>So, availing themselves of the present opportunity, they asked the devotee whether he coul:in’t tell them of a good hair-restorer.</p>
+<p>‘ Of course I can,” said he.</p>
+<p>‘ What do I not know?</p>
+<p>Making hair grow is a mere trifle. You see that old muddy tank there, near your house ? Well, all you’ve got to do is to have your heads Shaved, and then take a dip over the head in that tank, and you'll get magnificent crops of hair.’ “We'll do so at once,” they joyfully answered. “What sort of hair will it be, Thakur?” finer than anything you can imagine,” said he. ‘Ever so long—reaching down to your ankles—and jet-black.”</p>
+<p>Hearing this, they went off at once, and were back in no time with their heads shaved smooth. The devotee performed a brief puja; then, accompanying them to the side of the tank, he pronounced a charm, and said, ‘‘ Now plunge in.</p>
+<p>And, remember, the longer you keep your heads under water, the<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">17</a></sup></p>
+<p>165 better.”</p>
+<p>The two women at once went down into the tank and ducked their heads under the water. The moment they did so, the sham devotee sneaked away, and made for the garland-weaver’s house, as fast as ever he could.</p>
+<p>The two women, having kept their heads under water as long as was possible, at length stood up again, and, to their great dismay, found their heads covered, not with hair, but with leeches.</p>
+<p>Loudly complaining and bewailing themselves, they went back to the house, where they set to work to detach the leeches—a most painful operation, which made the blood run down from their heads to their very feet. A little after nightfall, the Kotwal came home, having had his labour for his pains that day, and was met by the news of the outrage wrought upon his wife and sister-in-law.</p>
+<p>‘That villain’s spite seems all directed agai: st me,” ** said he to himself, and, feeling utterly nonplussed, he wended his way back to the Raja, and told him about his new misfortune.</p>
+<p>The Raja said, “It’s plain that catching the fellow is too stiff a job for you.</p>
+<p>We must call in the aid of an astrologer.” **</p>
+<p>The most, skilful in</p>
+<p>Cf. the “dead set’’ made by the Minister’s son against the astrologer in No. XX,<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">18</a></sup> 166 the city was sent for, and, in a very short time, he appeared.</p>
+<p>The Raja requested him to let them know as quickly as possible where the formidable rascal then was.</p>
+<p>The astrologer made a reckoning, and said, “* Your Majesty, he is in your garland-weaver’s house, and, at this momert, is sitting playing cards.” ‘* How many persons are playing together ?” asked the Raja.</p>
+<p>Four,” was the reply.</p>
+<p>‘‘ Then how’s one to know which is he ?” said the Raja rather testily. “ Tell us exactly where he is sitting.”</p>
+<p>The astrologer answered, “* He’s the one sitting in such-and-such a place.”</p>
+<p>Hearing this, the Raja at once dispatched his officers, telling them to seize the man sitting in that particular spot in the garland-weaver’s house.</p>
+<p>But, as we have seen, the Brahman, also, knew something about astrology.</p>
+<p>too, had been making a reckoning at this very time, and so come to know that the Raja, in accordance with his astrologer’s advice, had sent to arrest him.</p>
+<p>Forthwith, he got another of the card-players to exchange scats with him.</p>
+<p>Presently, the officers turned up, and marched off the man they found sitting in the place indicated by the astrologer.</p>
+<p>The moment he saw him, the Raja recognized him as the son of one of the most highly-respected people in the town, and, knowing for certain that his being guilty of such devilry was out of the question, began to relieve his feelings by abusing the astrologer.</p>
+<p>‘ Your Majesty,” humbly answered the latter,</p>
+<p>“ I'll make another reckoning.”</p>
+<p>‘“ Very well,” said the Raja, “and let’s have no more of your humbug.”</p>
+<p>Having made his reckoning, the astrologer said, ‘* Your Majesty, I can Say positively, he’s sitting in such-and-such a spot.”</p>
+<p>167 The officers made a bolt for the garland-weaver’s house, and seized the man sitting in the place described.</p>
+<p>But the Brahman had again been beforehand with them, and changed his seat a second time. The man they brought was very well known to the terete raed Raja—was, indeed, a relative of his own.</p>
+<p>The Raja was furious.</p>
+<p>Turning to the unlucky astrologer, he said, ““ You know as much about divination as any bullock.”</p>
+<p>The astrologer begged to be allowed to try just once again, and the Raja consented, but with a very bad grace.</p>
+<p>The Brahman, however, again succeeded in baffling his enemies as completely as on the two previous occasions.</p>
+<p>For this time, too, the man the officers fetched, turned out to be an intimate acquaintance of the Raja’s.</p>
+<p>His Majesty, i ‘tioealibta SUSE the aes in great disgust, sent the astrologer packing, and then, in a very despondent mood, sat down to consider the situation. gree i aA What on earth was he to do?</p>
+<p>How was that mischievous scoundrel to be caught and punished ? After long reflection, he said to himself,</p>
+<p>“* There’s nothing for it but to make an effort to get a hold of him, myself."</p>
+<p>Pretty well everybody else in the kingdom has tried his hand at the job, and nobody has been able to make anything of it.</p>
+<p>Let me see what luck I have, myself.”</p>
+<p>Having come to this ‘Set thetien aieseiy Rar isis. aig resolution, when night fell, he armed himself, mounted his horse, and rode forth on his difficult quest. Meanwhile the Brahman, ascertaining by divination what was afoot, betook himself to an extensive</p>
+<p>Bes: fhe<sup id="fnref:p184-1"><a class="footnote-ref" href="#fn:p184-1">19</a></sup><sup id="fnref:p184-2"><a class="footnote-ref" href="#fn:p184-2">20</a></sup> (ANSI and ISO TEST CHART No. 2) plain outside the town.</p>
+<p>There he roughly fenced in a space and made two or three fire-pits in it," and set up a few Siva-lingas," piling up bel * leaves before them.</p>
+<p>Then, getting himself up as a most fearsome-looking devotee, he sat down in the middle of the fire-pits, and began to mutter prayers in mcst aweinspiring style.</p>
+<p>All this time, the Raja was riding about here, there, and everywhere.</p>
+<p>At last, he lighted on the devotee, and asked whether he had seen anybody pess that way that night.</p>
+<p>“Yes, Your Majesty,” was the reply. “A man passed not long since.</p>
+<p>I’m well aware that, of late, somebody has been up to all sorts of mischief and theft in your kingdom, and that nobody has been able to catch him.</p>
+<p>Sitting still here, I’m nevertheless able to know all that he does.”</p>
+<p>“ Then you know him ?” said the Raja.</p>
+<p>* Well, no,” was the reply.</p>
+<p>‘ That’s to say, I’ve never seen him with my bodily eyes. I’ve only such knowledge of him as my magical power confers.”</p>
+<p>‘Then, is it impossible for him to be caught ?”’ asked the Raja.</p>
+<p>“No, Your Majesty,” answered the devotee.</p>
+<p>“ He’ll be caught.</p>
+<p>Go and try in that direction,” pointing with his hand.</p>
+<p>The Raja galloped off in the direction indicated, but, finding no sign of anybody anywhere, after a while<sup id="fnref:p187-1"><a class="footnote-ref" href="#fn:p187-1">21</a></sup><sup id="fnref:p187-2"><a class="footnote-ref" href="#fn:p187-2">22</a></sup><sup id="fnref:p187-3"><a class="footnote-ref" href="#fn:p187-3">23</a></sup><sup id="fnref:p187-4"><a class="footnote-ref" href="#fn:p187-4">24</a></sup></p>
+<p>169 came back, and said, ‘““No, Thakur.</p>
+<p>That way, SUP EAET there’s nobody to be seen.’</p>
+<p>The devotee answered, ‘Your Majesty, you had barely mounted and ridden away, when that rascal pass’</p>
+<p>this very spot, going in that direction,” again pointing.</p>
+<p>The Raja was off once more, before the devotee had well done speaking, but presently returned as unsuccessful as ever. this way, he kept coming and gcing and never seeing anybody, till he was dead tired.</p>
+<p>Then, dismounting, he said to the devotee, “‘ Thakur, I’m too exhausted to stir another step. But you say, that fellow’s passed here ever so often to-night.</p>
+<p>I can’t understand why you didn’t lay hold of him, seeing you got so many fine chances of doing so.”</p>
+<p>The devotee answered,</p>
+<p>“‘ Your Majesty, how should I seize him ? Am I not a devotee, to whom honest man and thief, Raja and beggar, are all one?**</p>
+<p>It’s only in consideration of the fact that I’m living just now in your kingdom, that I’ve gone so far out of my way to help you as to show you again and again in what direction the fellow went.</p>
+<p>You couldn’t catch him ? How could I catch him, I should like to know—all the more that I can’t on any account leave what I’m doing just now?</p>
+<p>If I once get up, all the fruit of my whole course of penance will be lost.</p>
+<p>All my toil and self-mortification will go for nothing</p>
+<p>And another thing is this that, if I go in this guise to seize a thief, the thief is much more likely to seize me. I don’t look likea Raja’s officer, do 1?</p>
+<p>Then, what’s<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">25</a></sup> the use of talking about my arresting a criminal ? ” Well, what’s to be done?”</p>
+<p>said the Raja. can think of only one plan,” was the reply.</p>
+<p>‘“ You put on my clothes and Stay here for a while, taking care that no harm comes to my hermitage, and give me your clothes and your horse.</p>
+<p>Then I'll go, and I’ve no doubt I shall catch the fellow.</p>
+<p>Of course, this sort of thing is no part of my duty.</p>
+<p>Still, as I’m living in your kingdom, I’m in a sense your subject, and, since a subject should do all he can for his Raja, perhaps my penance won’t be much the worse for my helping you.</p>
+<p>So, if you like to do as I suggest, take your seat here, and I’ll see if I can find the rascal.” “Very good,” said the Raja. can hardly move; I’m so knocked up with rushing about the whole night.</p>
+<p>I shall be very glad to sit down for a bit.”</p>
+<p>So saying, he took off his clothes and arms, and handed them to the devotee, receiving from him in return his tiger-skin and other paraphernalia.</p>
+<p>The devotee arrayed himself in the Raja’s dress and arms, and, mounting his horse, rode off, leaving His Majesty in charge of his hermitage. Disguised now as the Raja, the Brahman made his way straight to the palace.</p>
+<p>The men on guard at the gateway, never doubting that it was their master himself, rose and saluted him respectfully. didn’t stop to speak to them, but passed straight on into the women’s quarters.</p>
+<p>He found the Rani lying sound asleep, and, calling to her, said, “ Take off all your gold ornaments and give them to me to keep.”</p>
+<p>Who knows but what that rascal will be<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">26</a></sup></p>
+<p>171 impudent enough to try to steal from my house Wietialat eile next?”</p>
+<p>The Rani, only half-awaking, took off her ornaments, without very clearly knowing what she was doing.</p>
+<p>Picking them up, the Brahman went vack at once to the gateway, and, calling the durwan, said, “‘ Listen.</p>
+<p>Nobody whatever is to be allowed to enter the palace to-night.</p>
+<p>If anybody tries to enter, no matter who he may be, seize him and shut him up in the lime-dungeon."*</p>
+<p>Be he devotee, family-priest, minister, or even Raja, let nobody go.</p>
+<p>Into the lime-dungeon with him, and to-morrow, at nine emesis o’clock, fetch him before me into the audience-hall.”’ ‘““As Your Majesty commands,” said the durwan. The Brahman mounted his, or, rather, the Raja’s, horse again, and rode away.</p>
+<p>When he had gone some distance, he dismounted, threw off the Raja’s clothes, and, leaving the horse to wander wherever it chose, he returned to the garland-weaver’s house. ““ Here, auntie.</p>
+<p>Take these,” said he, handing her the Rani’s gold ornaments.</p>
+<p>The garland-weaver was overjoyed to receive such a splendid gift. For a long time, the Raja had sat patiently waiting for the devotee to return.</p>
+<p>Still, there was no sign of his coming.</p>
+<p>Beginning to get suspicious at last, he rose and wended his way back to the palace. Though the night was near an end, it was still dark when he reached the gateway.</p>
+<p>The durwan was awake ard called, “‘ What rascal’s that ?”?</p>
+<p>The Raja was du’</p>
+<p>sunded.</p>
+<p>Going nearer, he said, “‘ I’m the Raja.”</p>
+<p>“Oh, you’re the Raja, are you?” replied<sup id="fnref:p190-1"><a class="footnote-ref" href="#fn:p190-1">27</a></sup> the durwan,</p>
+<p>“ Here, guards!</p>
+<p>Off to the lime-dungeon with the rascal!”</p>
+<p>“ What do you mean ?” cried the Raja.</p>
+<p>“ Shut up!” was the retort.</p>
+<p>“ Get along to the dungeon, you rascal.”</p>
+<p>The Raja was fairly flabbergasted, but he began again, “ I’m your Raja”</p>
+<p>“None of your lies here,” broke in the durwan.</p>
+<p>“The Raja was here a little ago, and, after Visiting the Rant’s apartments, rode out, dressed and armed.</p>
+<p>Get along with you at once, you rascal!”</p>
+<p>And the guards, seizing him by the scruff of the neck, walked him off to the lime-dungeon and locked him up.</p>
+<p>The Raja sat down on the ground, feeling utterly bewildered and dismayed. “What terrible disaster can have happened?” he said to himself.</p>
+<p>‘* What could the durwan mean by Saying the Raja had been to the Rani’s apartments ? Ah! now I see it all! That devotee—he’s no devotee, he’s the rascal that has perpetrated all this devilry and theft!</p>
+<p>So clever a rascal I’ve never seen or heard of.</p>
+<p>And, t. crown all, he’s thrown dust in my Own eyes, and so bamboozled me that he could make off with my clothes and horse before my very eyes and with my own consent.</p>
+<p>And what the villain may have done afterwards, when he got into the palace, there’s no Saying.</p>
+<p>What an unheard-of rogue!” The poor Raja was left to such meditations in the lime-dungecn till nine in the morning, when the durwan, in obedience to his supposed master’s orders, came, and, unlocking the door, saw to his horror that the prisoner was in very truth the Raja himself, Almost senseless with fear, as he thought he had only a few minutes to live, he fell down and grovelled</p>
+<p>173 at the Raja’s feet.</p>
+<p>But the Raja said, ‘“ Don’t be afraid.</p>
+<p>Tell me all that has happened.”</p>
+<p>“ It’s not much that I know,” answered the durwan. “ Late last night, a man, wearing your clothes and cine Serie cre. riding your horse, came to the gate.</p>
+<p>Never doubting that it was you, yourself, we let him pass without question.</p>
+<p>He went in, and, presently coming back, he said to us, ‘ If anybody comes to the gate to-night, seize him, and shut him up in the lime-dungeon. no account, let anyone go; no matter who he may Reyes be or what he may say.’</p>
+<p>Your Majesty, we always Aik obey the royal commands.</p>
+<p>Last night, too, we did</p>
+<p>We had no idea you would come in that guise. cea Consequently, in spite of your asserting that you were the Raja, we would not believe you.”</p>
+<p>“ Oh, all that is no matter now,” said the Raja, and, hurrying into the palace, he quickly changed his dress and repaired to the Ran{’s apartments.</p>
+<p>When he questioned her as to what had happened during the night, she said, “ I’m sure I don’t know.</p>
+<p>I was lying in my room.</p>
+<p>The lamp was burning very dimly. More asleep than awake, I saw some one, dressed exactly like you, and whom I took to be you, enter the room.</p>
+<p>He said, ‘Give me your ornaments to keep;</p>
+<p>there’s great danger of thieves.’ Rou ORR, ABs ites Cee</p>
+<p>Still only half-awake, I gave him my ornaments, hardly knowing what I was doing.</p>
+<p>Again cautioning me, he left the room.</p>
+<p>That’s all I know.” Hearing this, the Raja was more than ever astounded.</p>
+<p>For a long time he sat, thinking of one plan after another for catching the clever knave, but he could devise none that seemed at all likely to succeed.</p>
+<p>At last, he issued an order that propea bethS lbthascSiauMdsiats geet sol} eee. babi eke eames eggnog clamation should be made by beat of drum in every quarter of the city, that whoever could catch the rogue, should be rewarded with half the kingdom sie and the princess’s hand in marriage.</p>
+<p>When the Brahman youth heard of the proclamation, he went boldly to the Raja und said, “If Your Majesty gives me permission, I can bring about the arrest of the thief.”</p>
+<p>‘ Haven’t I made proclamation to that effect ?”’ answered the Raja.</p>
+<p>‘ What further permission is required?”</p>
+<p>‘ Your Majesty,” said the Brahman, “I am the man.”</p>
+<p>‘ What proof can you give that your statement is true?” asked the Raja.</p>
+<p>Then the Brahraan told his whole story from first to last.</p>
+<p>Hearing it, the Raja was filled with such admiration of his extraordinary cleverness that he didn’t hesitate to give him his daughter’s hand along with half of the kingdom." Married to a beautiful wife and surrounded by luxury and splendour, the Brahman spent the rest of his life in perfect peace and happiness.<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">28</a></sup></p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0185.jpg" alt="Page 185 of the scan: a picture, a plate or a page with little text." loading="lazy" width="974" height="1218">
+<figcaption><strong>Scan page 185.</strong> Page 185 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 169–193 of the <a href="https://archive.org/details/cihm_81510">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p170-1">
+<p>young Brahman could not, of course, eat the cooked food of a man of lowercaste.</p>
+<p>So his host would give him rice, etc., to prepare for himself.&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-2">
+<p>See [Skt.] pp. 393 and 401 ff.&#160;<a class="footnote-backref" href="#fnref:p170-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-3">
+<p>Sk. Kanda means chapter or section,</p>
+<p>atte:</p>
+<p>pntcpr</p>
+<p>atsoves.vaaleee</p>
+<p>andl</p>
+<p>Diente</p>
+<p>Lanké-Kdnda or Yuddha-&#160;<a class="footnote-backref" href="#fnref:p170-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>One hundred and sixty cowrie shells (Cyprea Moneta) used to equal in value one pice, which, when the rupee was at par, was</p>
+<p>With this part of the tale, worth three-quarters of a halfpenny. ef. No. XII. and [Skt.] I, pp. 18f.&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>In Bengal—especially in the cities—betel-sellers are usually up-country people.&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>Cf. the artifice by means of which the Brahman rescues Hoéridash</p>
+<p>ecko</p>
+<p>rake</p>
+<p>iad</p>
+<p>Aphttaes</p>
+<p>itcaa</p>
+<p>bbe</p>
+<p>naa</p>
+<p>ana</p>
+<p>toi and gulls King Hébachondré and his Minister into getting themselves impaled—No. XVI, p. 141, and Note See, also, the story of Ripiniké, [Skt.] I, pp. 80 ff, with Note on p. 81. Lohajangha fools his mother-in-law by pretending he will take her to heaven. Much better analogues are to be found in [Skt.] e.g., the dodge by which the ‘ Little Peasant ’ gets the shepherd to take his place in the barrel and be rolled into the water—I, pp. 268 f.—and that by which the man in the robber’s sack, in ‘The Turnip,’ induces the student to take his place, pretending that it is a sack of wisdom, inside which everything can be learned in a very short time— II, pp. 214 f. See also the story of ‘Little Fairly ’—‘ Lover's Legends and Tales of Ireland,’ pp. 263 ff. He induces a farmer to release him and take his place in the sack, paying him a thousand guineas for the privilege, by averring that the person inside it is sure to go to heaven. Cf. [Skt.] pp. 31f. A precisely similar incident to that in our story is found in ‘The Beautiful One and the Drakos.’ The hero, who is another ‘Lucky Rascal,’ when tied up to a tree in the forest and abandoned to starve by his elder brother, gets a hunchbacked shepherd to take his place, by assuring him that being bound to the tree had rid him of his hump, and then goes off with the gull’s sheep—HGA, I, pp. 75 f. See also [Skt.] II, pp. 229 ff. and 490, and ‘ Sagas from the Far East,’ p. 103. cathe ald: RRRtoentp bit BERLE bays? eee&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>Or, rather, flower-seller woman, a personage whom we find re-peatedly figuring in Folk-tales.</p>
+<p>See [Skt.]</p>
+<p>p. 115; [Skt.] pp. 11, 35, 78, 147, and 159; SIT, p. 277, latter part of Note 2; No. XXVI, Note 8</p>
+<p>The Méli’s wife is usually very faithful to her guest.</p>
+<p>The last-cited case is the only one I remember in which she plays him false.&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>From this point, the tale belongs for the most part to the ‘Master-Thief’ cycle.</p>
+<p>Cf. [Skt.] pp. 160 ff. ; [Skt.] pp. 104 ff., 297 ff., 338 ff., 139ff.; [Skt.] pp. 37ff.; [Skt.] Il, pp. 166ff, 320ff.; Liebrecht, ‘ Zur Volkskunde,’ pp. 33 f. ; ‘Sagas from the Far East,’ pp. 131 f.; [Skt.] II, pp. 115 ff.; [Skt.] I, pp. 257 ff.&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-2">
+<p>With the fooling of the Kotwal, cf., specially, the tricks played on the three police-officers—KKT, pp. 115 ff,</p>
+<p>it ame&#160;<a class="footnote-backref" href="#fnref:p178-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-1">
+<p>Cf. the theft from the palace in No. XX, the theft of the Queen’s _ ornaments, [Skt.] pp. 175 ff., and [Skt.] II, p. 329—the&#160;<a class="footnote-backref" href="#fnref:p179-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p179-2">
+<p>Master ‘Thief,’ during the night, decoys the Count away, and, personating him, gets his wife’s ring from her.</p>
+<p>Lxa&#160;<a class="footnote-backref" href="#fnref:p179-2" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-1">
+<p>On Siva, see [Skt.] pp. 75 ft.&#160;<a class="footnote-backref" href="#fnref:p180-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-2">
+<p>Kleocarpus Ganitrus.&#160;<a class="footnote-backref" href="#fnref:p180-2" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-3">
+<p>Sk., bhasma-dhadrana,</p>
+<p>See [Skt.] pp. 309 f.&#160;<a class="footnote-backref" href="#fnref:p180-3" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-4">
+<p>Worn by all ascetics—i.e., not, as in this case, a wig, but their own hair, which is never combed or cleaned, though often coiled up fantastically.&#160;<a class="footnote-backref" href="#fnref:p180-4" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p180-5">
+<p>Sk., tripundraka.</p>
+<p>See [Skt.] p. 400.</p>
+<p>The trisila</p>
+<p>is the specially characteristic weapon of Siva. With the account of the whole get-up, cf. [Skt.] p. 179.</p>
+<p>It—tiger - skin included—imitates that of Siva, himself, the arch-ascetic. #8 Vulgar pronunciation of the Sk. om—‘ the most sacred of all Hindu utterances, made up of the three letters A, U, M, and symbolical of the threefold manifestation of the one Supreme Being in the gods, Brahma,</p>
+<p>Vishnu,</p>
+<p>and (Mahdédeva =) Siva.”</p>
+<p>See [Skt.] pp. 402 f.&#160;<a class="footnote-backref" href="#fnref:p180-5" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>On the preciousness of her hair to a Hindu woman, see [Skt.] pp. 375f,</p>
+<p>With the incident, cf. the story of ‘The Bald Wife,’ [Skt.] pp. 280 ff, But nothing supernytural occurs in our tale,&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>In many Hindu tales, the astrologer replaces the ‘‘ Keen-eyo ”’ of stories which, as regards this particular point, are more primitive. E£.g., Lynceus is said to have ‘i: abie to look all over the Peloponnesus from the summii</p>
+<p>of Taygetus, and thus to have seen the</p>
+<p>Ntortammerrtr</p>
+<p>reer</p>
+<p>gene Dioscuri within the hollow cai :rve.</p>
+<p>Long, ‘Homer and the Epic,’ p. 333.</p>
+<p>Cf. [Skt.] I, pp. 281 ff.</p>
+<p>Acivsi X phenomena were, doubtless, the original source of the beef that certain persons were possessed of such powers.</p>
+<p>Sve [Skt.]</p>
+<p>pp. 208 [Skt.] and the very interesting discussion of this wicl9 subjcrt « * ang’s ‘ The Making of Religion.’</p>
+<p>See also, No. [Skt.] Note 10.</p>
+<p>aged</p>
+<p>petaiid</p>
+<p>sist</p>
+<p>&lt;saneainaans&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-1">
+<p>So, when everybody else has failed to catch the thief who is robbing all the citizens, King Viraketu of Ayodhyé, himself, undertakes the task; [Skt.] II, pp. 298 ffi —the 14th tale of the Vetéla,&#160;<a class="footnote-backref" href="#fnref:p184-1" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p184-2">
+<p>bedeeige? jiaey</p>
+<p>onl hese</p>
+<p>captains</p>
+<p>tte FrFFEE F Fe lle Mss [Skt.] IMAGE Inc 1653 East Main Street Rochester, New York 14609 USA (716) 482 - 0300 - Phone (716) 288 - 5989 - Fax&#160;<a class="footnote-backref" href="#fnref:p184-2" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-1">
+<p>Cf. the description of the hermitage of the K4pélik in B. [Skt.] Chatterji’s&#160;<a class="footnote-backref" href="#fnref:p187-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-2">
+<p>Kapélakundalé,’ p. 14.&#160;<a class="footnote-backref" href="#fnref:p187-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-3">
+<p>The phallus, Siva’s chief symbol, to be seen everywhere in India, In Kalna, a small town of Burdwan District in Bengal, one sancto every one of which puja is performed twice dail;’,&#160;<a class="footnote-backref" href="#fnref:p187-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p187-4">
+<p>Sk., vilva, the wood-apple tree.</p>
+<p>The leaf ig &amp; sort of trefoil, hence, probably, its consecration to Siva, regarded as combining in his own person all three divine functions,&#160;<a class="footnote-backref" href="#fnref:p187-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-1">
+<p>That all contraricos—hot and cold, good and bad, etc.—are alike to him, is the mark of the ‘* siddha,”’ the man who has “ attained.” See ‘ Bhagavadgita,’ II, 38, 56 ff.; V,3,12.</p>
+<p>Of course, in literature, indifference to moral distinctions is not much emp -asized,&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>Cf. [Skt.] pp. 177 £.—the theft of the Queen’s gold chain—and [Skt.] p. 120—the theft of jewels and money from the thanadar’s wife.&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p190-1">
+<p>Why “‘lime-dungeon,” the narrator could not satisfactorily explain.</p>
+<p>Cf. No. VIII,</p>
+<p>p. 79, and [Skt.] II, p. 453.</p>
+<p>With the tricking of the Raja, cf. ‘Sagas from the Far East,’ pp. 226 f. [Skt.] jer Sia 8. oto&#160;<a class="footnote-backref" href="#fnref:p190-1" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>Cf. the King’s admiration and munificént rewarding of the thief’s cleverness in [Skt.] p. 43, and in No. XX, and the treatment of Shabrang, and the Day-Thief and the Night-Thief, on their confessions, in [Skt.] pp. 121 and 302.</p>
+<p>This accords with the ending of the story in its most ancient form—Herodotus, II, 121,</p>
+<p>In [Skt.] Pp. 181, the thieves are detected and executed.</p>
+<p>In [Skt.] p. 351, Sharaf is forced to plead guilty, and his hand is cut off.</p>
+<p>But the stories of Sharaf profess to be narratives of facts,&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-wily-jackal.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 18. THE WILY JACKAL">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+18. THE WILY JACKAL
+</div>
+</div>
+</a>
+<a href="the-triple-theft.html" class="md-footer__link md-footer__link--next" aria-label="Next: 20. THE TRIPLE THEFT">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+20. THE TRIPLE THEFT
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
