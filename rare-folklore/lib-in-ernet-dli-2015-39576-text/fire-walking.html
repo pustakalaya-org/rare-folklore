@@ -1,0 +1,757 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-39576-text/fire-walking.html">
+<link rel="prev" href="making-fire-by-friction-flint-and-steel.html">
+<link rel="next" href="hook-swinging.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. FIRE-WALKING - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-fire-walking" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. FIRE-WALKING
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ethnographic Notes In Southern India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ethnographic-notes-in-southern-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+ETHNOGRAPHIC NOTES IN SOUTHERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ethnographic-notes-in-southern-india-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+ETHNOGRAPHIC NOTES IN SOUTHERN INDIA (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="some-marriage-customs-in-southern-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. SOME MARRIAGE CUSTOMS IN SOUTHERN INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="death-ceremonies.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. DEATH CEREMONIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="omens-evil-eye-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. OMENS, EVIL EYE, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="deformity-and-mutilation.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. DEFORMITY AND MUTILATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="torture-in-bygone-days-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TORTURE IN BYGONE DAYS, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="slavery.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SLAVERY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="making-fire-by-friction-flint-and-steel.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. MAKING FIRE BY FRICTION, FLINT AND STEEL
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. FIRE-WALKING
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="fire-walking.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. FIRE-WALKING
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-fire-walking" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 FIRE-WALKING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="hook-swinging.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. HOOK-SWINGING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="infanticide.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. INFANTICIDE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="meriah-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MERIAH SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="on-dress.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. ON DRESS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="names-of-natives.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. NAMES OF NATIVES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="couvade-hatching.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. COUVADE (HATCHING)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="boomerang.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. BOOMERANG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dry-cupping.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. DRY CUPPING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="steel-yards-etc.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. STEEL-YARDS, ETC.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-fire-walking" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 FIRE-WALKING
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-fire-walking">Chapter 8: FIRE-WALKING<a class="headerlink" href="#chapter-8-fire-walking" title="Permanent link">&para;</a></h1>
+<h2 id="81-fire-walking">8.1 FIRE-WALKING<a class="headerlink" href="#81-fire-walking" title="Permanent link">&para;</a></h2>
+<p>account* may be given of the ceremony as it took place at St. Thomas’ Mount, near the city of Madras, in 1901.</p>
+<p>with a connection small festival took place temple the goddess</p>
+<p>Draupati, the polyandedicated to</p>
+<p>Pandavas, who, prove her drous wife five chastity during their absence in exile, submitted to the</p>
+<p>The celebration trial by ordeal of walking through fire.</p>
+<p>believed, secures of the villagers festival, their cattle and protection from dangers crops, and</p>
+<p>An individual, who suffers from any chronic all kinds. complaint makes a vow in the name of the goddess that, will walk over</p>
+<p>If he who takes if he is cured, he fire. the vow poor, he must wait ft celebration takes till</p>
+<p>' But, if he is a man of means, he brings about place.</p>
+<p>his own</p>
+<p>For ten days before the the festival at cost. fire-walking special worship of the goddess was performed</p>
+<p>In the temple was recited the Mababarata thrice daily.<sup id="fnref:p550-1"><a class="footnote-ref" href="#fn:p550-1">1</a></sup> in Tamil hundreds gathered about people premises by a ptijari (priest).</p>
+<p>And, every night, portions of the Mahabarata were acted in primitive village fashion</p>
+<p>A day or two before the to several hundred spectators. last day of the vow-taker, after bathing, festival cloth, and goes to the temple dressed in a saffron-dyed gets the priest to tie a piece of saffron-dyed thread, with right hand (to the a bit of saffron attached to it, to his</p>
+<p>He sleeps in the temple at night, and left in a woman).</p>
+<p>The devotee is denied access to the interior of his house. observes a fast on the day of the fire-walking, and, early temple, and worships the in the morning, goes to the goddess along with others who have taken similar vows. They then bathe in a tank, to secure perfect cleanness of</p>
+<p>Meanwhile, about midday, the temple servants the body. heaped fuel on a permanent platform on an open space</p>
+<p>In this instance the fuel was a Uu of jungle of ground.</p>
+<p>The vow-takers wood, and two cart-loads of charcoal.</p>
+<p>bathing, and returned from to the fuel their set fire</p>
+<p>At the end of the platform a heaped on the platform.</p>
+<p>in which the wood and shallow trench had been dug, whole was a mass were charcoal burnt, until</p>
+<p>These were then racked out of glowing embers. trench, and spread evenly to a depth of three or four inches over a space, some five yards square, marked out</p>
+<p>The trench, when cleared in the centre of the platform. of the embers, was water, and filled with partially all water was round area red-hot cinders freely fire-walking, the vowhour before the sprinkled. takers assembled near the platform with the priest, wjio.</p>
+<p>all was right with the devotees, himself that to satisfy of which consisted of performed three tests, first the rim of %n earthen balancing a sword on tip on its priest put a few</p>
+<p>In the second test the pieces of pot. burning charcoal in a towel saffron-water,</p>
+<p>(lipped</p>
+<p>The third and last test without the cloth being affected. was that a few flowers and limes, thrown into the lap of</p>
+<p>[In some idol a few before, had kept fresh.</p>
+<p>da;ys villages round Madras the pujari used to place a few red hot cinders in the lap of the idol, and it was regarded as if the cloth on which they were a bad sign deposited</p>
+<p>The falling of a flower from the wreath became burnt. of the idol to the right was regarded as a good sign]. procession of the goddess Draupati, followed by images of Krishna and Arjuua, started from the temple a little after its way through the dense crowd to 6 p.m. and wended</p>
+<p>The idols were the scene of the fire-walking ceremony.</p>
+<p>front of the platform, and, after worship had placed in with garlands and clad priest, decked been offered, the in a yellow cloth, walked over the embers with measured</p>
+<p>The other devotees then rushed steps and quite calmly. on to the platform, and walked over the glowing cinders to the other side, where they cooled their feet- in a puddle</p>
+<p>The glowing embers of water (the pal-knli or milk pit). were loose, not beaten down or flattened in any way, and fire- walkers, passed through, feet of the was bed</p>
+<p>This sank loose into actually fire. particularly noticeable in the case of the pujari during his calm and</p>
+<p>Neither nor the deliberate passage.</p>
+<p>They seemed rather to devotees, lifted their feet high. wade through the embers, as through shallow</p>
+<p>Water. The relations of the performers were waiting on the other</p>
+<p>These covered them with new receive them. side cloths, gave them something to drink, and conducted them</p>
+<p>An interesting feature of the ceremony was that home.</p>
+<p>old walked over the embers, a boy about eight years child was over, hanging while a still smaller hurried</p>
+<p>A few performers, too, on to its father’s hand.</p>
+<p>carried</p>
+<p>One young mau, who children across on their shoulders. went through the ordeal, carrying a decorated pot "on his head, took part in a cricket match on the following day. A few of those who took part the ceremony were felt any pain, or whether they whether they questioned feet by rubbing them with the juice of protected their</p>
+<p>The suggestion was some plant.</p>
+<p>with resentreceived common most and ment, considered profane.</p>
+<p>the immunity from burning that a explanation decoction of the Aloe hidica is used.</p>
+<p>is said that fleshy part of the leaves is bruised, and squeezed through</p>
+<p>A glutinous juice is thus extracted, not unlike flannel.</p>
+<p>This is rubbed into the skin consistency. castor-oil and palms of the of the feet, hands.</p>
+<p>beard, hair, and eyebrows thoroughly with are also saturated After a careful and thorough anointing, the devotee</p>
+<p>He is, able to pass over glowing embers without hurt. it is said, even able to drag a red-hot chain through his and to oomb hair and beard with a red-hot hands, his</p>
+<p>Many of those assembled at the ceremony metal comb. took away with them some of the sacred ashes, to be used as a charm to drive away devils and demons.</p>
+<p>As showing the simple faith in the ceremony, the sad evidence, given at the inquest by the mother of a young man who died as the result of tumbling into the fire-pit,</p>
+<p>“ Pakkiri, who is lying here a corpse, is maty be cited.* my son.</p>
+<p>He was attacked with jaundice, and I made a</p>
+<p>He got vow</p>
+<p>So he trod of treading fire for well.</p>
+<p>fire last year and the year before.</p>
+<p>But this year his</p>
+<p>1 am blind of both eyes. fate came upon him.</p>
+<p>I did not</p>
+<p>I went when I heard go with Pakkiri to the fire-treading.</p>
+<p>fire and been burnt. news *that he had into fallen and my daughter</p>
+<p>He died carried him home.</p>
+<p>last</p>
+<p>In commenting on this case, Mr. Andrew Lang, night.”</p>
+<p>“ Mr. Stokes explains that, fire would says f that hardly injure the tough skin of the sole of a labourer’s killed a boy”</p>
+<p>Yet</p>
+<p>But it must be borne in feet.’ mind that, both in this case and the one from Tinnevelly quoted hereafter individuals died as the</p>
+<p>485), result of severe burns on a part of the body where skin is less thick than on the sole of the foot.</p>
+<p>At a fire-walking ceremony</p>
+<p>Mysore a few years</p>
+<p>The god ago, the devotees were clad in wet garments. having been carried thrice round pit, the female devotees were conducted thereto, and several shovelfuls of the glowing embers thrown ovef their heads. men walked over the ashes, and a quantity of ghi and milk</p>
+<p>The priest then proclaimed was then poured over them. that nobody could walk over the ashes without receiving</p>
+<p>The Abbe Dubois notes t that those, whose weak hurt.<sup id="fnref:p554-1"><a class="footnote-ref" href="#fn:p554-1">2</a></sup> limbs do not permit of their running over the hot embers, cover the upper part of the body with a wet cloth, and, holding a chafing dish filled with burning coals, pour</p>
+<p>This feat called the the contents over their heads. fire-bath.</p>
+<p>Some Dombs to have</p>
+<p>Vizagapatam are reputed</p>
+<p>And a been able to pour blazing oil over their bodies. Domb man to have had a miraculous power of said so that any one could have a frCe hardening his skin,</p>
+<p>Some shot at him without hurting</p>
+<p>Dasarig (relihim. gious mendicants) exhibit the Panda servai performance, which consists in affecting to be possessed by the spirit of a deity, and beating themselves all over the body withit probably with some a flaming after covering torch, protecting substance.*</p>
+<p>In Malabar a class of pseudo-Brahmans derive their name of Tlyattunni or Tiyadi (fire-play) from the ceremony of jumping through fire before temples.</p>
+<p>And, on the west coast, when celebrations are held in honour of Chamundi, a much dreaded female divinity, the dandSl who represents, and is supposed to be possessed by her, rolls upon a pile of burning embers without dances and any injury.+</p>
+<p>At the annual fire-walking ceremony of the Badagas of a vow to token deity, of the local</p>
+<p>Nilgiris, whom a long is worn, is propitiated with plait of hair cocoanut, camphor, piece, a and a four-anna incense,</p>
+<p>Prior to walking through the ashes, jasmine flowers.<sup id="fnref:p555-1"><a class="footnote-ref" href="#fn:p555-1">3</a></sup> or rhododendron flowers are thrown thereon, and, if t&amp;e omens are favourable, is said not to be singed.</p>
+<p>Ho too, produce a poured not milk ashes said</p>
+<p>Fortified by their belief, in thfe goodwill hissing noise.</p>
+<p>And, if any of the god, they go through the ceremonial.</p>
+<p>suffers hurt therefrom, he takes one it as a proof of the</p>
+<p>The Harava (jumper) sept of displeasure of the deity. the Badagas is said to be so called from the rite, in which</p>
+<p>It was noted by an eye-witness that they leap over fire. " no preparation, or application of any anti- fire lotion was</p>
+<p>The only suspicious fluid about was the evidence. cocoanut milk flooding the floor, in which all fire-walkers, non-fire-walkers, trampled alike.</p>
+<p>I examined as well as men, and of the women, one one of the feet who went but, beyond through ceremony, black impressions on the soles, there was no marked injury.” Sometimes the Badagas drive cattle, which have their the burning embers recovered from over sickness, performance of a vow.</p>
+<p>of a ceremony</p>
+<p>In a picturesque account of walking at Nuagada</p>
+<p>Nuvagode) through</p>
+<p>Ganjam, fire</p>
+<p>“ A holy man comes Mr. S. P. Rice writes as follows.* is kindled —no small twigs, but a forth, fire fire flames ‘leaping up breastof jungle blaze faggots,</p>
+<p>Through this the inspired one walks unharmed, high. and proceeds to take his seat on a pile of sharp, strong about two feet from ground, and raised thorns, woven in the form of a about two feet stool square.</p>
+<p>Occasional Note* on Native South Indian Life, ltHsl,</p>
+<p>So lightly clad as to be almost This is the crucial test. naked, he takes his seat on the forbidding throne.</p>
+<p>If he will break beneath him, or truly inspired, the thorns will be turned powerless pierce his divinely aside, that man, into whom the</p>
+<p>But woe unto protected skin.</p>
+<p>! Not for him will true god has not entered the thorns fall away harmless</p>
+<p>\: he shall taste to the full the bitter-</p>
+<p>To Mr. J. G.</p>
+<p>D. Partridge I ness of his presumption.”</p>
+<p>of the Ganjam the following account indebted for ceremony, at which he was present as an eye-witness. “In the of Nuvagode, in the Surangi village situated samindary, a fire-walking ceremony is performed once a festival, by the</p>
+<p>Dassara year, during priest of the temple of a village goddess.</p>
+<p>I arrived at this village on and saw the morning</p>
+<p>6th</p>
+<p>October,</p>
+<p>1902, preparations that had been made for the ceremony, which</p>
+<p>A pit, was to take place that night.</p>
+<p>six to nine inches deep, and about nine feet long and four feet broad, had been dug to the temple, and was in a field close filled with the ashes of a wood fire, which had been burning this pit, and separated by</p>
+<p>Alongside during day. about six inches, was another of the same size filled with the Zamindar of Surangi sent word embers.</p>
+<p>9 p.m.</p>
+<p>priest w&amp;s about begin, and that before that, walking over the fire, he would sit on a seat of thorns, was endowed during which time with prophetic</p>
+<p>A most fantastic spectacle, which no European powers.</p>
+<p>fortunate enough had been perhaps ever witness, itself before me.</p>
+<p>villagers, with several presented hundred from neighbourhood, people</p>
+<p>Uriyas all street, and the sound of middle, filled twenty drums and many horns, danced the priest of the goddess, a young man, with a bare sword in^his right</p>
+<p>He was dressed hand.</p>
+<p>as a woman, with rows of silver bells round waist, and a large head-dress covered his with</p>
+<p>I had seen him in the morning in" the feathers. little temple of the goddess called</p>
+<p>Koraisani, and should not have recognised him in the peculiar dress he now</p>
+<p>He seemed perfectly frenzied, and wore.</p>
+<p>leapt about. But hfc was well aware of everything that went on, as, his dancing, he acted addition master of the ceremonies, rushing about in the crowd, talking to the telling me when Zaraindar, and all was ready for his</p>
+<p>The thorn seat was hanging like a swing performances. from a small upright sticks were stand.</p>
+<p>closely interlaced, and the thorns projected two or three inches</p>
+<p>He placed a small cloth on from them.</p>
+<p>thorns, and then jumped holding on to into seat, ropes at the sides, but allowing his whole weight to rest on the seat. When he had done this for several minutes, I found that the thorns had pierced the small cloth, but, as far as see, had could not. hurt the priest clothes were</p>
+<p>His thin, and afforded no from protection the thorns.</p>
+<p>himself by inhaling incense from a constantly stupified small censer, and I presume that he felt no pain inconsequence of this.</p>
+<p>There were no signs of blood, however,</p>
+<p>He claimed no special powers, though his on his body. sensations must have been in some way deadened when sat on the thorns.</p>
+<p>invite any did not of the spectators to follow his example</p>
+<p>; and he would certainly not have found any one anxious to imitate him.</p>
+<p>About this time he thought he could inform me of the contents of my pqcket, but unfortunately prophetic powers his</p>
+<p>I had one rupee and some gold, but I said failed.</p>
+<p>other attempt was five rupees and no had gold.</p>
+<p>He next went to made to test his powers this line.</p>
+<p>which were mass ashes;</p>
+<p>red-hot fire-pits, not more incense, on than handful sprinkled mixture of rice-water and them</p>
+<p>; dipped in a his feet milk; and walked across one pit, leading anothet man. He then dipped his mixture, and feet again the fluid</p>
+<p>The time he took in walking returned by the other pit.</p>
+<p>was not more and across one than four seconds, pit he took about four steps on ashes.</p>
+<p>least fifty in the crowd walked over the persons pits afterwards, but they went a little faster than the priest, and some of them only took two steps on the ashes.</p>
+<p>Their feet were not wash them not hurt, and they did in any mixture before or after they went over the ashes.</p>
+<p>I infer from the way in which the performance was conducted that any one can easily walk rapidly over the ashes, but that, priest, he must dip if he goes like the in the his feet mixture both and walking across them.</p>
+<p>before after tried to convince a gentleman near me, who priest if he it would was not hurt him, that rafther sceptical, walked over the ashes, but this person was quite satisfied</p>
+<p>The priest only walked once with seeing others perform. across the two pits, and he afterwards danced for an hour,</p>
+<p>The performance when</p>
+<p>I thought it time to depart. takes place every year,”</p>
+<p>jgj.</p>
+<p>An observant friend, who witnessed a fire-walking ceremony some ago the southern years districts, informs me that nine-tenths of the performers wefe youngsters, who evidently did it for a larV</p>
+<p>In a note on a fire-walking festival in Travancore follows.* “ We could not</p>
+<p>G. F. D’Penha writes 3Q9 how hot the cinders</p>
+<p>But, judging from the were. look of them when we first arrived on the scone, and the length of time that elapsed the ceremony took before place, I should not think that the walking over the pathway was such a very hazai’dous operation after all. previous market day we met a young man who was to go through the ceremony, and asked him whyhe did it. told me he had been ill, and had promised the god that he would through this performance recovered. He got better, and so was carrying out his part of the contract.</p>
+<p>This was, he said, the third year that he had done it.”</p>
+<p>To Mr. G. H. Bemays I am indebted for the following account of a fire-walking ceremony, which he wit-</p>
+<p>“ During nessed at Sivakasi in the Tinnevelly district. the evening I saw a great glow in the sky, and thought that a tire must have occurred in Sivakasi.</p>
+<p>About 9 p.m., I had to go to the bazar, to preserve ofrder, as the Mohurrum happened to be running concurrently with a .Hindu</p>
+<p>After the close of the latter I went round procession. to the mosque about 11 p.m.</p>
+<p>In front of the mosque was a circular pit with a slightly raised wall about a foot high all round, and with an opening on the east and west.<sup id="fnref:p560-1"><a class="footnote-ref" href="#fn:p560-1">4</a></sup></p>
+<p>speaking about should say, was roughly pit, feet deep, and about 8 foot or diameter.</p>
+<p>feet it a huge wood</p>
+<p>It was the light was blazing.</p>
+<p>fire my bungalow sdme which had seen from this, now hours were allowed die before.</p>
+<p>flames down until the pit was simply a mass of glowing red-hot ashes, the heat of which was prevent so intense one from going within three or four yards of the pit. Soon after a procession came out from the mosque, led</p>
+<p>They formed themselves' round a venerable old man. the pit, and standing east end, old priest, recited various prayers, to which the others responded. Finally a man came out of the crowd, and, entering the east end of the walked through the glowing pit,</p>
+<p>On arriving at the centre of pit he ashes.</p>
+<p>halted, stooped down, and, gathering some of the ashes his hands, threw them up in the allowed them and air,</p>
+<p>He then walked fall in a red rain upon his naked body.</p>
+<p>was slowly out at the other followed side. several others, who all did the same with varying degrees</p>
+<p>Meantime the crowd kept up a continuous pace.</p>
+<p>of “ Din,</p>
+<p>Finally a gosha woman, with a cry</p>
+<p>Din.” child wrapped up, was brought forward and seated near the east end of the 'pit, while someone (I think it was the up handfuls picked glowing old priest)</p>
+<p>ashes, and poured them over her, and a man near by brushed them off the woman at once, to cloth from prevent her</p>
+<p>After this ceremony the usual Mohurrum catching fire. "tamasha’</p>
+<p>took note what place.</p>
+<p>difficult struck me most, but it was perhaps sense of mystio</p>
+<p>483 weirdness which, was given by the dull glow of fire, torches, and the serried ring of faces lit only by a few of the old priest charting his prayers.</p>
+<p>I felt the figure rite which a sense of powerlessness in the presence of a I did not understand, and</p>
+<p>I looked at the think, little of the meaning of faces, I began to understand</p>
+<p>As far as was preparation saw, ‘fanaticism.’</p>
+<p>the fire-walkers, though feet or body of applied it may have been done inside the mosque.</p>
+<p>None of them showed any signs of hurt afterwards.”</p>
+<p>I have often, in former days, wondered at the casual manner in which road coolies walk, with bare feet, over the sharp angular fragments of crystalline rock, when making a macadam</p>
+<p>; and experience in measuring native feet has taught road me how non-ticklish their soles are.</p>
+<p>At Giigiidu the Anantapur district, Mr.</p>
+<p>Francis writes,* the Mohurrum strange relate, entirely the Muhammanaged by the Hindus village, madans taking but a small part in h.</p>
+<p>Hindus, to the number of several thousands, also come in for the ceremony from the adjoining villages.</p>
+<p>At the real Mohurrum, a bonfire made is dug, and it, round which pit lamentations over the death of Hussain and Hasan are made.</p>
+<p>In the Hindu’s version of fho ceremony, as at GfigtLdu, this item is developed into a regular fire-walking ceremony, which takes place twice, during the course of the Mohurrum, on the ninth and eleventh days.</p>
+<p>“First the musicians, who are Mangalas</p>
+<p>(barbers) by caste, walk through fire, and sorts and then follow all</p>
+<p># Gazetter of the Anantapur district, conditions of others, both Hindus and Muhammadans. The same thing on a smaller scale is done at the Mohur-</p>
+<p>The Muhammadan Pirs at Giigiidu rum at Malyavantam. are held in great veneration, and all castes, even Brahmans it is said, make their vows to them, and distribute sugar to the poor if they are successful in obtaining the object of their desires.”</p>
+<p>It was noted some years ago, as a happy reform, by that, since Government set its the Collector of Tanjore face against the ancient practice, the people use flowers instead of fire, and tread on them devoutly in honour of the goddess.</p>
+<p>As bearing on the subject of walking through fire, I may quote extracts from the selections from the records of the Madras Government, * which show, inter alia, that the ceremony is not confined to the Hindu community. In summing up the received from reports officials the Government expressed of the various districts, its opinion that “ the ceremony of walking through fire is and can scarcely be called a occurrence, only of partial religious observance, being performed for the most part vows voluntarily made. in fulfilment practice does not appear to be acceptable to the higher classes.”</p>
+<p>Madras .— The observance is confined to the lowest people, and the same orders of the exhibit individuals annually, like any other class of jugglers ; though there are some few, who go through the supposed ordeal in fulfilment of vows.<sup id="fnref:p563-1"><a class="footnote-ref" href="#fn:p563-1">5</a></sup></p>
+<p>Ganjam .—It has been customary at</p>
+<p>Chieaoole perform ceremony immediately after the hookthis swinging festival, the same parties performing in both. The Muhammadans also, during the Mohumun, are in the habit of passing through the fire.</p>
+<p>Arcot,—On last day festival, a</p>
+<p>North shallow pit, half a foot deep, and several yards broad and</p>
+<p>The only with firewood Igng, fully ignited.</p>
+<p>filled classes who take any part in proceedings are some of the'Sudia classes, and, for the most part, those of the least consideration and of the least range of intelligence. The Brahmans have no concern with them.</p>
+<p>Salem.— The the ceremony on</p>
+<p>Hindus observe last day of some of their festivals, and it is not unusual during the Mohurrum for Muhammadans, in fulfilment of a vow, in and out in which they of the leap pits, ashoorkhanas kindle opposite</p>
+<p>(ten-day bonfires their houses), while the embers are still burning.</p>
+<p>Tinnevelly .—Daring of the Mohurcelebration</p>
+<p>1850, a Muhammadan ruin accidentally into a fell fire-pit prepared for the ceremony of walking through, and died three days afterwards.</p>
+<p>was reported that occurred from the accident the individual being under influence</p>
+<p>Since the occurrence liquor. accident the practice of lighting fires in pits during the Mohurrum festival has been discontinued in that village.</p>
+<p>Godavari.— There is one class, viz., the Iingadharloo, by whom the fire treading is as an efficacious regarded observance for recovering their sanctity if by any chance they lose their lingam (the symbol</p>
+<p>Siva, which they bat, even amongst them, wear);</p>
+<p>it is not considered an essential ceremony.</p>
+<p>Nellore .— In the month Madur (Jamad-ul-aval) the fakirs (Muhammadan) walk on, and roll in fires at two</p>
+<p>This custom does, not appear to be places</p>
+<p>Nellore. enjoined by their religion, but has been observed a long time in memory of their priest named Bundashaw Madar.</p>
+<p>Kistna .—The devotee proceed devotees temple or spot fixed upon with all the pomp and parade</p>
+<p>They are excited by noisy music, and they can muster.</p>
+<p>of stanzas descriptive of the attributes and the recitation miracles of the</p>
+<p>Religious enthusiasm is roused deity. to the highest pitch by the time reached, spot and the devotees run or hop o ver the quickly coals as said by some that the feet and legs possible.</p>
+<p>It is which anointed with are preparation, prevents embers from affecting them.</p>
+<p>Sometimes the performers, or some of their followers, by way of making the ceremony more and imposing, attractive pierce their eyelids, tongues, the fleshy parts of their arms, etc., with narrow to one or both ends of which cotton wicks are nails,</p>
+<p>Among the Muhammadans, attached and ignited. ceremony sometimes</p>
+<p>Mohurrura, observed, before the astanam'or hall where the</p>
+<p>Pirs are installed and exhibited.</p>
+<p>HOOK-SWINGING. In summing up of reports on the* swinging series</p>
+<p><em>Scan pages 550–565 of the <a href="https://archive.org/details/in.ernet.dli.2015.39576">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p550-1">
+<p>H, K&lt; Beauchamp. Wide World Magaiiue</p>
+<p>j and Madras Mail, 1901,&#160;<a class="footnote-backref" href="#fnref:p550-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p554-1">
+<p>B. J, Stokes.</p>
+<p>f Magic and Beligion, 1901, Ind.</p>
+<p>Ant. II, Ibid, J Hindn Manners, Customs and Ceremonies.&#160;<a class="footnote-backref" href="#fnref:p554-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p555-1">
+<p>Manual of tfa« N- Aroot di»triot. t M. J. Walhouae.</p>
+<p>Ind. Ant., VII, 1878.&#160;<a class="footnote-backref" href="#fnref:p555-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p560-1">
+<p>lad. Ant* XXXI, 1908.&#160;<a class="footnote-backref" href="#fnref:p560-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p563-1">
+<p>Reports on the twinging festival and the</p>
+<p>ceremony</p>
+<p>of walking through hre, 1864.&#160;<a class="footnote-backref" href="#fnref:p563-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="making-fire-by-friction-flint-and-steel.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. MAKING FIRE BY FRICTION, FLINT AND STEEL">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. MAKING FIRE BY FRICTION, FLINT AND STEEL
+</div>
+</div>
+</a>
+<a href="hook-swinging.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. HOOK-SWINGING">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. HOOK-SWINGING
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
