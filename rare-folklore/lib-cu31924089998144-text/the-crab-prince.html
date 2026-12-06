@@ -1,0 +1,649 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-cu31924089998144-text/the-crab-prince.html">
+<link rel="prev" href="uncle-tiger.html">
+<link rel="next" href="the-giant-outwitted-by-the-dwarf.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>26. THE CRAB PRINCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#261-the-crab-prince" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+26. THE CRAB PRINCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Orient pearls, Indian folk-lore (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-orient-pearls.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ORIENT PEARLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-orient-pearls-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ORIENT PEARLS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-feast-of-fists.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. A FEAST OF FISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hawk-the-king-maker.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE HAWK THE KING-MAKER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wax-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE WAX PRINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-golden-parrot.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE GOLDEN PARROT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tables-turned.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE TABLES TURNED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-princess-with-the-borrowed-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE PRINCESS WITH THE BORROWED LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hermit-cat.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE HERMIT CAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-crop-of-fried-maize.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE CROP OF FRIED MAIZE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-bridegroom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE MONKEY BRIDEGROOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wooden-maid.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE WOODEN MAID
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lucky-moustache.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE LUCKY MOUSTACHE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flutes-of-fortune-and-misfortune.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE FLUTES OF FORTUNE AND MISFORTUNE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-ferryman.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE MONKEY-FERRYMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-giant-killer.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MONKEY GIANT-KILLER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-golden-calf.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE GOLDEN CALF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wages-of-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE WAGES OF SIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-nose-for-a-nose.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. A NOSE FOR A NOSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-the-complainant-the-goat-and-wolf.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE JACKAL THE COMPLAINANT, THE GOAT AND WOLF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-riddle-of-the-puppets.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE RIDDLE OF THE PUPPETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bride-of-the-sword.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE BRIDE OF THE SWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-foolish-vow.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE FOOLISH VOW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pearl-goose.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE PEARL GOOSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ungrateful-goat.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE UNGRATEFUL GOAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-elephant-wrestler.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE ELEPHANT-WRESTLER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="uncle-tiger.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. UNCLE TIGER
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+26. THE CRAB PRINCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-crab-prince.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+26. THE CRAB PRINCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#261-the-crab-prince" class="md-nav__link">
+<span class="md-ellipsis">
+26.1 THE CRAB PRINCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-giant-outwitted-by-the-dwarf.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE GIANT OUTWITTED BY THE DWARF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hireling-husband.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE HIRELING HUSBAND
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#261-the-crab-prince" class="md-nav__link">
+<span class="md-ellipsis">
+26.1 THE CRAB PRINCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-26-the-crab-prince">Chapter 26: THE CRAB PRINCE<a class="headerlink" href="#chapter-26-the-crab-prince" title="Permanent link">&para;</a></h1>
+<h2 id="261-the-crab-prince">26.1 THE CRAB PRINCE<a class="headerlink" href="#261-the-crab-prince" title="Permanent link">&para;</a></h2>
+<p>herself, so, being forced to beg, she to find shelter for</p>
+<p>One wandered about looking for a deserted she hut. came upon had evidently at one time been the home</p>
+<p>This hut, which stood by of a family of fisher folks.</p>
+<p>was one occupant, deserted save river-side, for vermilion-coloured crab, and, strange say, the woman fond which got quite creature, this soon returned and used her her affection call mother. They and were indeed companions, one strange evening, while the woman sat at her door with the crab</p>
+<p>" Thou callest me mother, her lap, she said but thou canst not relieve my distress as a son crab of my womb would do."</p>
+<p>crab, somewhat mother,"</p>
+<p>moved, replied " thou needst not go</p>
+<p>I will bring thee on a-begging. the morrow enough of everything to last the remainder so cheer up and sweep thy floor clean." of thy life</p>
+<p>The woman got up, pleased with the crab, and swept the hut clean.</p>
+<p>Next morning the crab went out and first visited a sell me as much wheat shop.</p>
+<p>" Brother, thou wilt wheat as I can carry in both my ears ? " said the crab to the shop-keeper.</p>
+<p>! " replied the latter, highly amused, " Hullo, Crabby " thou canst help thyself to as much corn as thou canst</p>
+<p>I make a gift of it to thee." carry in thine ears.</p>
+<p>shop-keeper was while otherwise engaged, the crab crammed his ears full of the corn and walked</p>
+<p>He returned to his hut and poured out coolly away. the corn upon the in a heap, and out he went floor</p>
+<p>In Uke manner he visited shop after shop, and again. carried away enough of everything to last him and his mother for many and many a long day.</p>
+<p>\: "0 mother said to the old woman The crab then</p>
+<p>Thou must can not thy dear, relieve distress upon henceforth look thou hadst borne</p>
+<p>The woman was overjoyed this turn fortune and began to live happily.</p>
+<p>still one more</p>
+<p>Yet she had complaint to make to her son, and that was about their tumble-down hut.</p>
+<p>Out went the crab again, and, going up to a money-lender, asked for a loan of money.</p>
+<p>" Hullo, Crabby money-lender, amused said the at such a request proceeding from a crab, " thou needest money, dost thou ? " and with that he threw a quantity</p>
+<p>" Take these away, of gold coins towards him.</p>
+<p>if thou canst carry them, as a free gift from me," said the money-lender, and of an in the twinkling eye, the crab safely stowed away all these coins in his ears and walked quietly away, to the amazement of everybody. With this money he built a mansion where the hut had formerly stood, and the crab and his mother continued to live happily together. There are no bounds, however, to the vanity of human</p>
+<p>At last came a day when the widow let drop a wishes. tear upon the crab, as she sat fondling him.</p>
+<p>" Why dost thou weep, mother dear ? " said the crab. " What is the matter</p>
+<p>Is there anything else wanting to make thee happy</p>
+<p>Tell me, and thy wiU shall be done."</p>
+<p>more thou done than dear hast son, son could have done for me, yet if thou hadst been a man thou mightest marry and bring a charming bride into this mansion, and thy children would play round my knees and prattle to me." " Is that</p>
+<p>Thou shalt have a Princess for thy all will wed no comdaughter-in-law, I warrant thee. moner so dry thy and mother tears cheer dear."</p>
+<p>the woman rose, dreaming of a daughter-in-law, and went about her household work with a light heart, while the crab made for the palace of the King of the land, to seek for the hand of his daughter.</p>
+<p>" Whither art On the way he was accosted by a cat.</p>
+<p>? " asked the cat. thou going, brother crab</p>
+<p>" I am going to wed the King's daughter," replied the crab.</p>
+<p>" Let me with thy wedding, thee brother," prayed the cat.</p>
+<p>" Shp into my ear,"</p>
+<p>said the crab, and the cat did</p>
+<p>He went along and next met with a as he was bid.<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">1</a></sup><sup id="fnref:p178-2"><a class="footnote-ref" href="#fn:p178-2">2</a></sup><sup id="fnref:p178-3"><a class="footnote-ref" href="#fn:p178-3">3</a></sup> " Slip brother ear, said crab, tiger," and the tiger did as he was bid. Next the crab came to a clump of bamboos not far from the palace. " Whither art thou going, brother crab</p>
+<p>? " asked the bamboos. " I am going to wed the King's daughter,"</p>
+<p>replied the crab. " Do not leave us behind.</p>
+<p>We want to witness thy wedding," prayed the bamboos. " Shp into my ear," said the crab, and they did as they were bid. Thus did the crab continue his journey until he came to a river.</p>
+<p>" Whither art thou going, brother crab</p>
+<p>? " asked the river.</p>
+<p>" I am going to wed the King's daughter," replied the crab.</p>
+<p>" Let me go to thy wedding, brother crab," pleaded the river.</p>
+<p>" Slip into my ear," said the crab, and the river did as she was bid.</p>
+<p>palace and last he kept saying arrived make aloud thy</p>
+<p>Prince son-in-law.</p>
+<p>! make me thy son-in-law." Prince The Prince ordered one of his pages to seize the crab and bring him before him, but, when the page laid his hand upon the crab, the latter snipped fingers his off</p>
+<p>Dropping him like a hot cake, with his sharp claws. the page, bleeding and crying, ran back to the Prince, who gave orders to have the crab caught and brought punishment.</p>
+<p>This being done,</p>
+<p>Prince for addressed him thou saucy crab</p>
+<p>I will torture thee and put thee to</p>
+<p>And, so saying, the Prince ordered the crab to death." be shut up -with his fighting-cocks so that they might riddle him through and through with their beaks and claws. This was done, but, when the cocks began to attack the crab, out came the cat, who, after kiUing and eating them, slipped back into his ear. Next morning the Prince was surprised to find the crab unharmed and heaps of feathers in place of the cocks. Flying into a rage, he ordered the crab to be tied by all his ten legs to the pUlar-hke leg of a huge elephant, so that he might be crushed to death under his heavy feet. This was done, and out came the tiger from his hiding-place and killed the elephant, after which he unbound the crab and slipped back into his ear. Next morning, when the King went to see what had happened to the crab, great was his amazement to find one of his finest elephants lying dead upon the ground. He next ordered a number of soldiers to kiU the crab, and, when they came to seize him, out came the bamboos, which began to belabour them until they mercilessly embraced the earth one by one. The anger of the King now knew no bounds.</p>
+<p>Not knowing how to get rid of the crab, he had him tied to one of the legs of his bedstead for the night, and lo when the King was asleep, the river flowed out of the ear, and away floated the bedstead.</p>
+<p>When the crab's King awoke from his sleep and found himself on the point of drowning, he made his peace with the crab by promising to give him his daughter for a wife, if only he would recall the river into his ear. The crab then bound the King by a three-fold oath, and immediately the river slipped back into his ear. The crab was soon wedded the King's daughter, amidst more sorrow than joy, as one might have expected, and after the wedding the bridegroom returned home with his royal bride in grand procession. The widow, his mother, was now beside herself with joy, and welcomed</p>
+<p>Thus was her bride.</p>
+<p>heart's desire fulfilled. The King, curious to know how daughter was his getting on with her crab husband, paid a visit to her, and was. surprised to find her anything but unhappy.</p>
+<p>secret was now revealed The</p>
+<p>The crab to the King. was a crab by day, but a Prince by night.</p>
+<p>At the her husband suggestion of the King, while was asleep, the Princess had his shell pounded to dust, so, on getting up from bed, he missed his shell and and</p>
+<p>There was now rejoicing could no more disguise himself. at the palace, where before there had been beating of breasts and tearing of hair.</p>
+<p><em>Scan pages 176–181 of the <a href="https://archive.org/details/cu31924089998144">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p178-1">
+<p>Whither</p>
+<p>thou</p>
+<p>art</p>
+<p>brother</p>
+<p>going,</p>
+<p>crab tiger. asked the tiger.&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-2">
+<p>I am going to wed the King's daughter," replied the crab.</p>
+<p>Take me along&#160;<a class="footnote-backref" href="#fnref:p178-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-3">
+<p>I long to taste thy wedding cake. with thee," implored the tiger.&#160;<a class="footnote-backref" href="#fnref:p178-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="uncle-tiger.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 25. UNCLE TIGER">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+25. UNCLE TIGER
+</div>
+</div>
+</a>
+<a href="the-giant-outwitted-by-the-dwarf.html" class="md-footer__link md-footer__link--next" aria-label="Next: 27. THE GIANT OUTWITTED BY THE DWARF">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+27. THE GIANT OUTWITTED BY THE DWARF
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

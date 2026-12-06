@@ -1,0 +1,986 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-cu31924070625805-text/introduction.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="part-i-stories-told-by-the-cultivating-caste-and-vaeddas.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Village folk-tales of Ceylon (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="part-i-stories-told-by-the-cultivating-caste-and-vaeddas.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART I: STORIES TOLD BY THE CULTIVATING CASTE AND VAEDDAS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-ii-stories-told-by-the-lower-castes.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART II: STORIES TOLD BY THE LOWER CASTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="introduction">INTRODUCTION<a class="headerlink" href="#introduction" title="Permanent link">&para;</a></h1>
+<h2 id="introduction_1">INTRODUCTION<a class="headerlink" href="#introduction_1" title="Permanent link">&para;</a></h2>
+<p>is viewed from the upper part of a western Ceylon hill of it has the appearance of a dark green considerable height, any waves which, wind, across there closely sea, resembling those of the ocean roll along in parallel lines as the swaying tree tops bend under the gusts of the breeze.</p>
+<p>it and the sun their shadows clouds pass between darker green follow each other over this seemingly illimitable</p>
+<p>The undulations of the ground are lost all appears ocean.</p>
+<p>level, except that here and there a to be at one general little island is visible where a low rocky mound succeeds in its head above the verdant waves. raising Any hills of lower elevation than our post of observation look Strangely dwarfed, while higher ones behind us stand out more prominently than ever.</p>
+<p>In the immediate neighbourhood, perhaps glimpses may be obtained of one or two contrasting with the darker foliage pale green rice fields, around them, and of the light blue reflection of the sky in but further away there the water of a village tank is no</p>
+<p>No houses are break in the uniformity of the forest sea. to be seen nor sounds heard, and the visible coimtry appears to be an tminhabited silent wilderness of vegetation. Let us descend from such an elevated post, and proceed to examine the depths of the green ocean at closer quarters.</p>
+<p>is accompanying me on a shall assume that the reader village, where we can learn something visit to a Kandian of the mode life and the ideas of the dwellers this and' become acquainted with some of the animals jungle, who stories which they introduced are into relate. We leave the dusty main roads, and follow a winding village path, never straight for a hundred yards except by accident—not such a path as was constantly encountered thirty or more years ago, on which the overhanging thorny to bend low or run often made bushes it necessary risk of having one's clothes torn, but a track flanked with cleared away for a the bushes completely having grass, width of twelve feet.</p>
+<p>distance we journey under an For long exhausting, sun, which during all the middle part pitiless, brazen the day the traveller feels but never sees—never directing</p>
+<p>The heat his gaze towards its blinding glare.</p>
+<p>is reflected from out from</p>
+<p>Shut unsheltered path.</p>
+<p>cooling breath of the wind, we have on each side only closely intera tangled growth, laced jungle, consisting chiefly of leafy thorns and creepers from ten feet high, fifteen interspersed at varying intervals with a few large trees.</p>
+<p>This is the wild growth that has sprung up on the sites of abandoned chenas or jungle clearings, and will be cut down again for them from five to seven years afterwards. An occasional recent example of such a clearing may be passed, having a few trees, and large surviving scorched several smaller ones, interspersed among the growing crop</p>
+<p>Round this a rough fence made by laying of green millet. sticks and blackened sapling trunks horizontally between of crooked posts—part of the unconsumed remains pairs after the cut and dried up bushes had been burnt—protects the crop from the intrusion of deer and pigs and buffaloes. Near the middle of the clearing, where two young trees grow in proximity, two thin posts have been fixed in the ground, and between these four supports a floor of sticks has been constructed at a height of ten or twelve feet above the ground, reached by a rough stick ladder with rungs two feet apart, and having a thatched roof overhead, and a flimsy wall of sticks, interwoven with leafy twigs or grass</p>
+<p>A thin floor of earth, watered and on the windward side.</p>
+<p>it became hard, permits a small beaten until fire of sticks to be made in the shelter if the-nocturnal air be chilly. this soUtary watch-hut a man, or sometimes two, sit or to drive away intruding animals that lie nightly, in order fence, and feed on the crop. In such clearings are cultivated chiefly millet of different sorts, or edible grasses, sesame, and a small pulse called mun some s6il around while scattered richer conical brown anthills are planted maize, pumpkins, or red chillies, and a few small cucumbers kaekiri, bearing yellow called</p>
+<p>CUmbing up two fruit some or reddish six inches long. or three of the smaller trees are to be seen gourds, with their curious, hanging, pale, bottle-shaped fruit. Along the path through the chena jungle there are not</p>
+<p>A Monitor Lizard or " Iguana," about many signs of life. four feet long, which we frighten as it was licking up ants and other insects on the roadside with its extensile thin off quickly, and disappears down a hole tongue, scurries</p>
+<p>Over the jungle come the slow in the side of an anthill.</p>
+<p>" Tok, monotonous tok, tok, tok,"</p>
+<p>small calls, Barbet, perched on the topmost twig of one of the higher trees, jerking its body to the right and left as it repeats its</p>
+<p>A Woodpecker crosses the path with a screamsingle note.</p>
+<p>cry, three times repeated, and a few other birds may ing is not much appear intervals, but otherwise there break the sameness.</p>
+<p>if one be lucky, comes a tract of the original forest Then, that has escaped the chena clearer's destructive bill-hook and fires, in which is immediately experienced the welcome relief afforded by the delightful cool shade cast by the forest trees of many species which stretch high above the lower is the home of the Elephant, traces of which bushes.</p>
+<p>This are observed the wide footprints and occasional broken-down sapling fractured branch.</p>
+<p>slightly leaning tree on the side of the path has tempted one to rub it, and lower down are the scratches left by a his back on Leopard's claws, as he scraped them on it like a cat. As we pass along the leaf-strewn way, the loud hoarse cry, " Ho, ho," of the large grey Monkeys {Semnopithecus priamus) whom we resounds through startle, trees. They succulent young leaves, and feed on cease shake the rustling branches in their bold leaps among the vanishing they mysteriously conceal themselves, though by magic among the denser foliage.</p>
+<p>calls unfamiUar to a stranger are heard, especially Bird the short cry of two rather than the crow, of the notes, Jungle-cock—^the wild game-fowl of Ceylon,—^the sheep-like bleats of the Lesser Hombill, sometimes the rich notes of the Crested Drongo, or the often reiterated whistle, meet charming</p>
+<p>Whistling</p>
+<p>Babbler.</p>
+<p>ye'-ou," Ground Dove that was picking up seeds on the path, flies off quickly down the path, and tm-ns suddenly through the</p>
+<p>A few white or brown or striped Butterflies, and bushes. sometimes the large, dark velvety-green or lovely, steely</p>
+<p>A few sharp notes, uttered blue Omithoptera, flit about. as a small timid creature, bigger than a hare, darts little tell us that we have startled a little off under the bushes, Mouse-deer, Mlminnd.</p>
+<p>These fragile-looking animals always stand on tiptoe, appearing exactly, as Mr. R. A. Stemdale expressed it in his work, The Mammalia of India, " as if a puff of wind would blow them away."</p>
+<p>But as a rule, there is not much animal life noticeable even these forests, unless one can spare time to search for it. Another patch of the chena jungle succeeds the forest, and then the path reaches one end of the embankment of a village tank or reservoir, a shallow sheet of water varjmig in size from two or three acres to more than one himdred, but commonly from twenty area.</p>
+<p>trim, fifty embankment, nearly straight, from earthen, grass-sloped an eighth of a mile to half a mile long, from nine to sixteen high, and feet wide on the rises a few feet feet six top, above the water level.</p>
+<p>parched and contrast with heated ground its along which we have come, the scene always appears strikingly</p>
+<p>There are few fairer spots on the earth beautiful. than some of the village tanks when they are nearly full of</p>
+<p>Here we may sit in the cool shelter of an umbrageous water. tree, and contemplate nature its most idyUic aspect. The busy world, with its turmoil and stress, its noisy factories and clanging machinery, its hurr5dng railway trains it had though unhealthy disappeared, existence, has</p>
+<p>Here been merely a fantastic vision of the night.</p>
+<p>all an uneventful calm that has survived the changes peace of perhaps two thousand years, and that may be unaltered</p>
+<p>One may wonder in another two thousand.</p>
+<p>if the fevered life of the present western civilisation will last as long, or will have burnt itself out, and been swept away like that of the dead civilisations that preceded Abandoning these day dreams, which the seclusion induces, we around us.</p>
+<p>both look sides site the tank and along the outer toe of the embankment grow strengthfened by wide trees, with grey trunks often lofty buttresses, which are thrown out so as to afford their supdirection in which</p>
+<p>If a port in the chiefly needed^ branch become imduly expanded on one side of the tree, always that on which it receives the rays of the sun, so as of gravity, the trunk at once prodisplace the centre ceeds to develop these thin triangular buttresses under wide at the base, and extending ten or fifteen feet upward. As though designed by an engineer, there are usually two which act as struts, and support the trunk below the overand weighted branch broader the opposite side one which acts as a tie, and holding back the assists stem. There is no varied forms animal lack here.</p>
+<p>life Often a party of brown Monkeys who have come to drink at the tank are to be seen in some of the trees, sitting quietly walking along inspecting visitors, leisurely branches, a few of the females carrying under their bodies a young one tightly clutching them. In many tanks, a low grey or dark-stained rock in the water affords a favourite basking ground for the sluggish muddy-brown Crocodiles that make their home in all but</p>
+<p>They he on a few of the smallest of these tanks.</p>
+<p>it Hke stranded logs, exposed to the sun's rays, often with wideopen mouths, as though overcome by the heat, from which, however, they make no effort to escape. A few black Cormorants and a white Egret or two may close to the water even one or two little Black Tank Turtles, edible White Tank Turtle</p>
+<p>{Kiri-ibbd), which but not the is much less common.</p>
+<p>On a stump in the water is usually perched a Darter, a bird that can outswim its fishy prey, with long snake-like neck, drying its expanded wings under</p>
+<p>Its mate will be immersed in the the fiery tropical rays. water, in which it swims with only its head and neck visible above the surface. Near the upper margin the tank wades, with long lanky Great White</p>
+<p>Egret</p>
+<p>{Herodias deliberate strides, alba), its neck outstretched in advance, and head held ready for a rapid spear-hke thrust of its long tapering bill at any fish incautious enough to remain within frog or small its</p>
+<p>Nearer the edge of the shallowest water Lesser fatal reach.</p>
+<p>step more hurriedly frogs, and often Egrets in search chase them as they rush spluttering along its surface. At the larger tanks the hoarse scream of a White-tailed perched on one Fishing Eagle</p>
+<p>(Polioaetus ichthyactus), the higher branches tall tree overhanging the water, of a resounds across the open space, without frightening a flock of reddish-brown Whisthng</p>
+<p>Teal that motionless float the human near some watching lotus leaves, intruders, who monopolise all their attention. As we proceed along the embankment, we disturb some of the large Frogs that were sunning themselves on it, or flies near the edge of the water, and that plunge catching headlong into it with extended hind legs. We now perceive on the low side of the tank a stretch of fields, a couple of hundred yards, a quarter of a mile, or half a mile long, or even more, in which the clear uniform of the paddy or growing light green sheet affords a rice pleasant chena after uninteresting relief jungle. long group of feathery-fronded Coconut trees near the tank, fringing the far side of the field, indicates that we are close to a Kandian</p>
+<p>The thatched grey of some village.</p>
+<p>roofs houses are soon distinguishable below the palms, nearly concealed among the plantain trees and other bushes</p>
+<p>Above these stand out several tall, growing about them. deep green, pointed-leaved Mango trees, and higher few wide-spreading Tamarinds and slender Halmilla trees. Before we reach them, is again arrested our attention by the repeated mewing calls of the light-coloured Jacanas tails and with {Hydrophasianus pheasant-like cMrurgus), enormously lengthened toes, which distribute their weight</p>
+<p>This enables them to walk on the round over a wide area. floating leaves of the lotus plants that cover one portion picking unwary insects out of the water. of the tank, Near the side of the tank are to be seen the upper parts of which the bodies of the dark heads are buffaloes,</p>
+<p>A White Egret lazily chew the immersed, as they cud. is perched on one whose back appears above the water.</p>
+<p>intervals a head disappears quietly below the surface, and the dense crowd of small flies that had settled on it is only to return once more as soon driven to flight, rises again. In the shallower water near them, and nearly stationary, or moving a few feet only at a time, stands a small silent Pond Heron {Ardeola grayi), avoiding observation as much</p>
+<p>Its shoulders are raised, and its head is drawn as possible. down, so that it appears to have no neck its dorsal plumes closed wings and completely hide them. spread over the When it stands is almost still in this, its usual, attitude</p>
+<p>On our approach unnoticeable among the aquatic weeds. flies off with a croak, transformed into a bird displa5dng broad white wings and a long thin neck.</p>
+<p>is far from being the voracious bird that a well-known tale represents it to be. A Chestnut Bittern</p>
+<p>{Ardetta cinnamomed) , that had staof the embankment, flits silently tioned itself at the foot across the water, and a Blue or Pied Kingfisher seen poising itself with down-turned bill, over a shoal of small fishes, on which it droips unexpectedly with a sudden splash, its way to another position where others and then wings have been detected. On a patch of grass at the upper side of the tank we observe a couple of white-necked Black Storks {Ciconia leucocephala) promenading sedately in search of luckless frogs, but maintempted to endeavour to approach within gunshot.</p>
+<p>of the embankment, a party Near this end village women who narrow-mouthed, have brought their large,</p>
+<p>" chatties " brown water, holding earthen for pots them on their hips by passing an arm round the neck, will flight on seeing the white probably take to strangers, off the path as the space permits, otherwise stand as far of rapidly shouted words until they cry pass.</p>
+<p>announcing peated through arrival village, " gentlemen," and soon some of the men emerge, and after saluting us with hands raised to the chest and palms touching each other, guide us into On our way we pass by single houses or groups of two or three, built in the midst of each little paddock, fifty or one hundred feet wide or more, often with a very slight fence around under the coconut palms it, of the scattered area which forms the gardens of the Kandian village.</p>
+<p>Decently clad men and women come out of their mud-walled and whitewashed often dwellings'</p>
+<p>stare strangers, as well as children of all sizes, in varying stages of scanty clothing, from a short piece of white calico which reaches from the waist to the ankles, down to its vanishing point. The men wear a plain white cloth from the waist to the ankles. The women have a white or coloured one about twelve feet long, one end passing from the waist over the front of the corner thrown with over right shoulder^ figure, and hanging down behind as far as the waist the rest of is wrapped twice roimd the lower part cloth of the</p>
+<p>When they visit other figure, from the waist downwards. villages many of the people of both sexes wear white jackets in the women's jackets the sleeves are gathered and puffed out at the shoulder, and reach only to the elbow, and there is a wide, sometimes frilled, double collar. Our guides lead us on until we reach a dwelling possibly little more carefully constructed than the others, close which thatched, open, rectangular about shed, twelve feet long by nine feet wide, with its roof resting on round wooden plain earthen posts.</p>
+<p>raised</p>
+<p>Its floor hastily swept, a heavy wooden mortar cut out of a piece of tree trunk, and used for pounding rice in order to remove the skin, is rolled away, and the shed is then ready for our temporary occupation.</p>
+<p>travellers and is a maduwa, shed erected This for strangers, as well as for the general use of the owner, in which the women may plait mats, or clean paddy or rice in the wooden mortar, with a long wooden pestle having an iron</p>
+<p>Here also the man's friends may ring round the lower end. sit and chat, and chew the leaf of the Betel vine with brokenup bits of the nut of the Areka Palm, and a little lime, and a while they discuss the state of fragment of tobacco leaf, the crops, or the local news. When such a shed is erected on the side of a path for public use, it may have, but rarely, half walls four feet high or the posts may be tenoned into a rectangle of substantial squared logs that are halved into each other at the angles, where they rest upon large stones, so as to be clear of the ground, and thus partly protected from attacks by white</p>
+<p>The squared beams act as seats for the tired passer-by. ants. At the end of the maduwa in the village there is sometimes a very small room of the same width, in which is stored millet or pulse in bags, or ash-pumpkins, together with a few articles required about the house, such as surplus grass mats, and fiat winnowing baskets.</p>
+<p>Under the roof of the maduwa, above the cross-beams and some laid on sticks them, will be the owner's Uttle plough, and board for levelling the' mud of before sowing, and some short rice field coils of rope made from the twisted inner bark of tough creepers, and one or two fish creels. When there is no suitable shed of this kind for the visitor, village headman, usually one belonging hut, swept out and temporarily given up to our use.</p>
+<p>If information of the coming visit had been sent beforehand, the hut or shed would have been provided with a ceiling made of lengths of white calico borrowed from the family washerman, and perhaps also would have been hung the walls with others, sometimes including such coloured ones as he had washed for some of the villagers. While food is being prepared by our servants in a small shed or kitchen dose to the house, we stroll through the all the houses Ue east village, and observe as we go that and west, or north and south, and are thatched with straw</p>
+<p>They are rectangular,</p>
+<p>Coconut leaves.</p>
+<p>all plaited usually eight or nine feet wide and some twelve feet long, and are raised a couple of feet from the ground, on a solid two</p>
+<p>Each one has a low verandah, earthen foundation. feet six inches or three feet wide, along the front side, and one heavy door of adzed or sawn timber near the middle but there is very rarely a window, and even then only one of the smallest size. Near the end of the house, and within sight of the veranda, there are one or two round corn stores, considerably wider at the top than at the base, with conical thatched roofs.</p>
+<p>sticks placed upon four They rest upon horizontal cross adzed logs, which are supported by four small rough blocks</p>
+<p>Their walls are made of a wicker of stone at the corners. frame hung from four or five durable posts set in the ground, heart wood are not trees that which usually the are eaten by white ants.</p>
+<p>The upper part of the wicker frame is firmly tied to the tops of these, and the whole wicker work is then thickly overlaid and stiffened by successive coatings of mixed clay and sand, on which, as on all the walls and is placed a thin surface floor of the dwelling house, there wash of cow-dung. These corn stores contain the household supply of paddy</p>
+<p>They are entered only by raising the loose conical or millet.</p>
+<p>inside by side by a prop, and roof on one long getting means of a rough ladder, at the opening thus made, over the top of the wall, which rises eight or nine feet above the</p>
+<p>Sometimes, but rarely in the northern Kandian ground.</p>
+<p>is used as a com store, districts, a small rectangular hut the entrance in that case being made through a doorway in the middle of one side. The open ground along the front of the house clean, and free from grass and weeds, and is swept every morning. In this space, called the midula, there is a stand of peeled sticks supported on thin posts, and having a stick platform feet from the ground, with width, raised three often</p>
+<p>On these are laid, after another similar platform below it. being washed, the blackened earthenware cooking pots of spoons made of segments of coconut the house, and shell with long wooden handles, which are used with them. In the little kitchen at the end of the house, with a leanto roof, the hearths or fire-places called Ufa are formed three round stones fixed on the ground, about eight inches apart, on which are set the cooking pots, over a fire of dry</p>
+<p>Sometimes shed separate small built sticks. kitchen, but is done often the cooking inside single apartment of the house, at one end of are a number some In each garden</p>
+<p>Coconut trees, trees, and often a Mango thin Halmilla or a darktree, leaved Jak tree, with its enormous light green fruit hanging on pedicles from the trunk or larger branches, as well as a Lime tree, and four or five clumps of Plantain stems nearer</p>
+<p>Round the base of one or two of the the dwelling.</p>
+<p>Coconuts or Halmilla trees are piled on end long bundles of firenearly two thick and wood, six or eight feet feet, long, collected by the the unconsumed sticks from the chena^ carried home on women, tied round with and creepers,</p>
+<p>Climbing up small their heads.</p>
+<p>tree front vine, which day house is a</p>
+<p>Betel watered every fine</p>
+<p>We notice that a bleached skull during the dry weather.</p>
+<p>is fixed among the of a bull leaves to guard the creeper from the unlucky glance of the " Evil Eye," which might</p>
+<p>In the damper ground adjoining cause its premature decay.</p>
+<p>rice field a few slender Areka palms are growing, with their clusters of small fruit hanging below their leafy crowns. On the outer side of the village, near the embankment of the tank, there are the large, rough-stemmed Tamarind</p>
+<p>A nimiber of separate as we came. trees that we noticed the bare ground below them, thin posts fixed are which are tethered a few small Buffalo calves, which will be joined by their mothers at dusk, after their bath in the tank is finished.</p>
+<p>small enclosure protected by a Further there is a stick fence, roirnd which a few thorns are placed. entrance, the halves of a split log, about nine inches wide, and five moveable horizontal bars pass form gate posts easily through holes cut through them, a few loose thorns being rolled against them when the enclosure is shut up at cattle-fold, or gala, into which the is a</p>
+<p>This little night. harmless black humped cattle are driven each evening by some boys, with the repeated long-drawn cry, Gale, " Into</p>
+<p>In some tobacco will fold."</p>
+<p>districts chillies planted on this well-manured plot of ground in the following spring, a new cattle fold being then made. On our return to the shed we see that our host's wife has cooked his evening meal of boiled rice and vegetable curry, with a bit of sun-dried fish as a flavouring, these last being often made burning hot with red</p>
+<p>She serves chillies. in the raised veranda to him and a relative who has come after giving them water for rinsing from a distant village, or " squat "</p>
+<p>Both their mouths. out their heels, sit and convey the food to their mouths with their right hands, out of the shallow, rather wide basins that act as plates. Where the supply of such household articles runs short, leaf plates made of a piece of plantain leaf, or two or three</p>
+<p>When pinned they halmilla leaves together, are used. have finished the meal, and have rinsed their right hands water—which and drunk never taken while eating and have been served with a chew leaf and betel its accompaniments, of the meal remains wife eats</p>
+<p>If she and her husband were alone alone, inside the house. they would take it together, the husband being first served. The men now sit on mats spread in the narrow veranda, oil lamp is perhaps hung, and the woman, where a Uttle after throwing out the remains of the food for the dog, and washing the basins and cooking utensils, and arranging them on party, and shares joins the their stand, in the evening's conversation.</p>
+<p>Sometimes, however, .she finds it necessary to pound some paddy until bed-time, in order to remove the husk, in readiness for the meals of the folrice may require grinding into lowing day or millet flour in the stone quern. be the time when, after discussing the events of the day, or making arrangements for the morrow, a member of the party might finish the evening's chat by relating one of the of which translations appear old familiar stories this book. In the end the woman retires, the visitor stretches himhis grass mat in the veranda, and the host extinself on if one had been lit, and enters the single guishes the lamp,</p>
+<p>On the next night room of his house.</p>
+<p>it will be his turn to occupy the watch-hut at the chena, where his partner sitting now.</p>
+<p>if possible, in an east and west direc- All take care to lie, tion, and on no their heads account with south. This is the abode of Yama, the god of death, while the north demons.</p>
+<p>These quarter inhabited directions are therefore exposed to evil influences which might affect the sleeper, and perhaps cause such unlucky omens as evil dreams.</p>
+<p>The dog curls himself on the ground at the front of the house, the cat wanders off to join some village cronies, and all is silent in the village, except the rustling of the Coconut call, " Wuk fronds overhead, the monotonous chok-chotok," uttered by a small owl in one of the higher trees, and the more distant chorus of the frogs in the adjoining rice field.</p>
+<p>Now and again we' hear at some villages the long-drawn, cry, " H06, hoo, large Wood-Owl human-like hoo," of {Syrnium flsdng round high that in the indranee), air, and answering distant mate.</p>
+<p>is a weird unearthly its sound, which is always firmly believed by the villagers to be uttered by demons, will be noticed in some of the stories.</p>
+<p>The earliest cry of the morning is the deep booming note, of the large Ground Cuckoo three or four times repeated, after dawn rufipennis), which is heard soon {Centrococcyx</p>
+<p>Our host's wife is at work before daylight, scrapappears. ing into shreds the kernel of a half coconut, and preparing milk-rice—rice milk made by some squeezing boiled grated coconut in water until the latter assumes the colour of milk.</p>
+<p>By sun-rise, the Crows of the village are astir, and the Parrakeets, commonly called " Parrots " in the East, which have been sleeping in the coconut trees, fly away in parties in search of food. The notes of the double kettle-drum at a neighbouring wihdra, or Buddhist temple, consisting of three deep-toned strokes at short intervals, followed by five rapid blows on a higher key, once repeated, the whole series being many times sounded, now announce to the villagers within hearing is one of the four Poya days of the month, the that this Buddhist Sabbath, kept at each of the quarters of the moon. About an hour later, our host's wife is joined by a party of eight or ten women, and one or two men, all dressed in</p>
+<p>They proceed white temple, each clean clothes. carrying in a small bowl a present of milk-rice and a few with</p>
+<p>There they chant covered white cakes, cloth.</p>
+<p>after the resident monk, the Buddhist creed, three times, "I go to the Buddha-refuge,</p>
+<p>I go to the Faith-refuge, go to the Community (of Monks)-refuge "</p>
+<p>this is followed by some more stanzas in the ancient language, after</p>
+<p>Pali, return, and resume the ordinary occupations which they of the day. Our host his room is about leave after his night's rest, when the chirp of a little pale-coloured House Lizard on the wall causes him to turn back suddenly, in order to avoid the evil influences against which the wise Lizard had warning uttered voice.</p>
+<p>occupies himself its house for a short time longer, and then, at a luckier moment, makes his appearance afresh, taking care to step over the threshold with the right foot first.</p>
+<p>is cheered by finding that nothing obstructs his way in the least after he comes out, and that we are the first</p>
+<p>To begin the d^y living beings on which his gaze rests. by seeing first a person of superior status is a lucky omen of the favourable character of the rest of the day, and one</p>
+<p>We increase the auswith which he is not often blessed.</p>
+<p>impression by a few picious friendly remarks judicious any of his possessions, since we are aware of his opinion that one never knows if such sayings may not have a reverse</p>
+<p>There effect through the malevolence of jealous evil spirits, is an Evil Mouth, as well as an Evil Eye. A man or two, and a few boys, come from the adjoining houses to watch our doings, from the open space in front but all turn their faces away of the house, or the veranda and ignore us from the moment when we sit down to our " early tea," and until it is finished.</p>
+<p>This is done so as to avoid any risk of our food's affecting us injuriously, owing to a possible glance of the Evil Eye, which a person may possess without being aware of the fact. We notice a little copper tube slung on the right upper arm of our host's wife, by means of a yellow thread which passes through two rings on its under</p>
+<p>In reply to side.</p>
+<p>carefully worded inquiry regarding our it, he informs us that as she had been troubled with evil dreams they had thought it advisable to get a friend of his, a Vedarala or doctor, who was acquainted with astrological and magical lore, to supply her with a magical diagram and spell against dreams, inscribed on a strip of dried palm leaf, which was rolled up and placed in the tube.</p>
+<p>The thread, a triple one, was coloured with saffron, and nine knots were made on it before it was tied on her arm, a magical spell being repeated as each knot was made.</p>
+<p>Thanks this safeguard dreams had ceased, but it was considered advisable not to remove the thread and charm for a few weeks longer. Our eaten some having and host's relative, milk-rice, taken a chew of betel and areka-nut in his mouth, is about to return to his distant village, and now leaves, saying only,</p>
+<p>I am going." " Well, is good having gone come,"</p>
+<p>The latter word must not be omitted, or is the reply. might appear that his return in the future was not desired. So he off on the host accompanying his journey, sets hirri to the garden fence.</p>
+<p>However, in a few minutes he is back again, and explains that he had met with a bad omen which made it necessary to postpone the departure. A dog stood in the path, obstructing his way, and made no attempt to move even when he spoke to it would be most unwise to continue cordially agrees that the journey after such an unfavourable omen on starting, and is settled that he will leave early in the afternoon, it may be, probably will have when the danger, whatever passed away. And perpetual nightmare haunting him like during his whole journey through life, the Kandian villager sees his dreaded portents in the simplest occurrences of his</p>
+<p>A few are prognostications of good luck but daily life.</p>
+<p>in number are those which are to him obvious far more to be disregarded with impunity, of some warnings, not unknown but impending evil that he must avoid if possible. Every evil is directly due to evil spirits, either specially instigated to injure him by inimical magicians, or taking some advantage opportunity.</p>
+<p>accidental evil spirits are innumerable and malevolent, and ever ready to make use of any chance to annoy or injure human beings. Thus it would be the height of foolhardiness to ignore events that appear to be signs of some approaching unfavourable action on their part. One man informed me that in the dusk one evening he was unable exit path from find the chena, his little and was compelled to remain all night there before clearing work was attributed finished.</p>
+<p>entirely this spirit, who had blocked to the malicious action of an evil</p>
+<p>When it up order to annoy him.</p>
+<p>daylight came the path was clear, and so plainly to be seen that he was certain that he could not have missed it at night had it been in a similar state at that time. I knew of one instance in which a man who had arranged to make a lengthy trading journey, and had loaded his cart with produce ready for an early start at daybreak, abandoned the trip because he had a dream in the night which considered indicated unfavourable prospect. reader will find a similar tale included among these stories and foolish men although laugh villagers whom of others who would related, there are scores return home under such circumstances.</p>
+<p>villagers, they can devote themselves congenial occupation rice and the growth of contemplating millet it was preceded by much hard work in the rice but crop field and the chena.</p>
+<p>of the thorny jungle at felling lopping and burning chena, bushes, the ground, and the clearing and hoeing construction were continuously surrounding carried fence, under a scorching sun from morning to night, until work was completed shortly before the first light showers enabled the to be sown, after a further seed clearing the- weeds that had sprung up over the ground. As soon as the heavier rains had softened the hard soil field, baked, where not sandy, by the tropical of the rice it became like stone, the work of ploughing and sun until preparing the land for the paddy crop was one that per-</p>
+<p>Every morning the men little or no intermission. mitted little ploughs on their shoulders, and yoking carried their of them, spent many hours a couple of buffaloes to each in guiding the blunt plough backwards and forwards through the soil, overgrown since the last crop by a covering of grass. It requires no slight labour to convert such an apparently intractable material into a smooth sheet of soft mud, eight</p>
+<p>After earthen inches deep.</p>
+<p>that done, all little ridges that form the raised borders of each of the rectangular plots into which the field is divided, and that are necessary for retaining the sheet of water which is periodically flooded rice, must be repaired and trimmed. over the When the ground must be sown that is accomplished by hand</p>
+<p>. with paddy which has without already delay, sprouted, and being merely scattered lightly on the surface of the thick mud,</p>
+<p>The preparation of will grow at once. the paddy for this purpose is one of the duties of the women, who soak it in water, and spread it a few inches thick on large mats laid on the of the shed or the veranda.</p>
+<p>floor In three days it will be sprouted, and ready for immediate still remains sowing.</p>
+<p>After the sowing is completed, there the repair or reconstruction of the stick fence which jM-otects field from in some cattle, parts, deer.</p>
+<p>is thought to be essential for obtaining a satisfactory crop, that each of the more important operations of these or any other works should be commenced on a day and at an hour that have been selected by the local astrologer</p>
+<p>There must unfavourable aspects auspicious.</p>
+<p>to have a most powerful planets, which are held of the deleterious influence on terrestrial matters and often all planets or no planets, certain days are also recognised by person who a modicum every claims intelligence, being notoriously unlucky. After the time for beginning the ploughing, or commencing the clearing of the jungle at the chena, has been so chosen, a start must be made at that hour, even though it be nothing more than a beginning and usually the plough is once run at that time through each little plot of the field, several days before the real ploughing is undertaken.</p>
+<p>In the case of the chena, a few branches will be lopped off at the lucky moment, and the remainder of the work can then be done when convenient. Without such necessary precautions no village cultivator would be the subsequent astonished or unprofailure ductiveness of the crops, either through excess or deficiency or damage caused by wild animals, of the rainfall, rice, by an excessive irruption of " flies " the case of the or bugs, which suck out the milky juices of the immature</p>
+<p>The surprise would be felt, not at the grains.</p>
+<p>failure the crops under such unfavourable conditions, but at the survival of any crop worth reaping.</p>
+<p>" flies " on case course, rice usual remedy will be forefathers their</p>
+<p>Bali tried.</p>
+<p>priest who makes Tiyanna, offerings to arrest or avert due unpropitious evil influences planets, will summoned.</p>
+<p>After presenting small offering, will march round crop, blowing a perforated chank shell in order to alarm any unfavourable at each side spirits of the field he will formally exorcise the flies, and in a loud voice order them to depart.^ But on the whole, notwithstanding the thorough con-<sup id="fnref:p30-1"><a class="footnote-ref" href="#fn:p30-1">1</a></sup> fidence of the exorcist in the efficacy of this treatment, is felt to be a last resort, which ought to be, but often not, altogether as successful as the owner of the crop might</p>
+<p>Planets and intractable, and are sometimes desire.</p>
+<p>flies not hearken charmer.</p>
+<p>thinks</p>
+<p>Besides, will cultivator, who knows the Bali Tiyanna was so foolish as to speak to some one on his march round the field, and thus break the spell ?</p>
+<p>Now that he comes to consider the matter, the cultivator of a Woodpecker 1 as remembers that he heard the cry was house ploughing.</p>
+<p>leaving for first as the hour had been declared thought at the time that, to be a fortunate one, that warning scream was intended but now he for some other person of opinion that may have been addressed to him.</p>
+<p>is unfortunate must have been settled by Fate that he should neglect</p>
+<p>He feels that but he will exercise more care another time.</p>
+<p>in the House Lizards and he can always place confidence their information from Woodpeckers, because they receive the gods themselves.</p>
+<p>When the chena crop the wives of the owners ripe, a number and and proceed collect friends relatives, with them to the place, each carrying a light sack or two, and a</p>
+<p>With this they cut off the heads diminutive sickle. of the millet, storing them in the sacks the straw left</p>
+<p>All the party are rather gaily dressed, usually as useless. in white, and often have a broad strip of caUco tied over falling down with ends back.</p>
+<p>This head, work is looked upon as a recreation, and is carried on amid a large amotmt of chatter and banter, and the singing of songs by one and then each being another, verse first</p>
+<p>Some repeated by the whole that sung party.</p>
+<p>are are verses from which probably olden simple time, are believed to have a magical influence. At noon and in the evening the bags full of millet are of the owners</p>
+<p>Meals to the houses of the carried crop. are provided for the whole party by them, and nonpayment districts the men never is made</p>
+<p>In most for the work.</p>
+<p>Jataka, No. 206</p>
+<p>1 Cf.</p>
+<p>106).</p>
+<p>(vol. take any part this of them expressed</p>
+<p>As one be thought objectionable. they stay at home and boil water.</p>
+<p>crop, the man to whom For the reaping of the rice the same way, a few assistants belongs collects</p>
+<p>The stems women sometimes work.</p>
+<p>joining also of the plants are cut near the ground, and are tied up in little sheaves, which are collected first at some of the junc-</p>
+<p>The whole earthen of the ridges are tions field. removed and afterwards built into larger stacks field, near a flat threshing-floor of hard earth, side of the surrounded by a fence in which a few trees are planted as a shade. The threshing of the stacks is a business of great impormust which performed tance, according ancient customs that are supposed to have a magical effect, and prevent injurious demoniacal interference with the out-turn.</p>
+<p>floor has been thoroughly cleaned and After the purified, a magical circular diagram, with mystical symbols round is drawn on the ground round a central post, before the threshing can be commenced. The unthreshed rice is laid over the floor in a circle round post, and four in a row central are driven buffaloes it, round and round the post, following the direction over taken by the sun, that is, from the east towards the south and so on through the circle, the stems of the rice being shaken up from time</p>
+<p>After the corn has been time. thus trampled out collected and poured of the ears gradually out of baskets held high in the air, so that the wind may blow away the</p>
+<p>The com is then placed chaff. in sacks and carried to the store. After the crop of the chena or field has been gathered in, a small offering of the first-fruits is made at the local Dewala, or demon temple, and cleaned rice is also presented to the resident monk at the local Buddhist temple. When crop placed household store, supply of food for at least a great part of the year, and commonly for the whole year, has been provided for.</p>
+<p>Such additions as salt, sun-dried fish, and some of the condiments roadside shops which are paddy, or millet, at little estaba few along the main roads throughout lished places</p>
+<p>These are kept by Muhammadan trades the country. commonly termed Tambi, with, in village talk, the honorific brother,"—or</p>
+<p>" elder</p>
+<p>Sinhalese from addition ayiyct, Low Country districts, or Tamils from Jaffna and rarely</p>
+<p>From or never by</p>
+<p>Kandians.</p>
+<p>these shops, clothes also, are procured at long intervals in the same way, or a special journey is made to the nearest town or larger shopping centre. As a general all a matter of in the interior rule, little money barter, and very little indeed that is used, so satisfactory than crops usual villager less often has difficulty in paying the tax of a rupee and a half (two shillings), which is collected by Government each year from adult males, towards the cost of keeping the roads the payment poorer order.</p>
+<p>this, districts, the only direct tax of the villager, is like a recurring annual worries him and nightmare, which for weeks together, charmed xmfortunately cannot away, his other like nightmares, by a magic thread.</p>
+<p>is on the whole a dull one.</p>
+<p>Its excitements Village life are provided by demon-ceremonies for the cure of sickness, law-suits, and more occasional weddings, especially which welcome and opportunity afford for feasting, displajong clothes and jewellery, but sometimes also cause quarrels owing to caste or family jealousies.</p>
+<p>It would be too long a to attempt these digression describe here. Pilgrimages to important Buddhist temples are also underof the pilgrims being women, a taken, about nine-tenths proportion sometimes observable in church attendance in England. One of the pleasantest features of village life is the family re-union at the Sinhalese New Year, April 11 or 12, when their old home all the members meet possible, and make and pay each ceremonial presents other, little visits, dressed in their best clothes, to their relatives and</p>
+<p>The men local headmen, who call on friends.</p>
+<p>also their in the same way visit their superiors.</p>
+<p>I have known condusty roads, with an equally long return journey in prospect, in order to be present at this home gathering. For three weeks before the day, the whole village life</p>
+<p>The houses disorganised by preparations for this festival. are furbished up, plantains and palm sugar are collected, often from places many miles away, new clothes are purchased, and every one's mind is given up to anticipation of the event and provision for it, to the complete exclusion</p>
+<p>It is also a busy time for astrologers, all ordinary work. who fix a statable day and a lucky hour are required to for the first lighting of the New Year's fire, the first cooking of food, and, three or four days later, the hour at which the heads shall be anointed, pending which important all ceremony no work is begun or journey commenced. In many villages the women produce from some dark hiding-place the little board with fourteen little cup-shaped in two rows cups, on hollows, each of seven consisting</p>
+<p>" OUnda "</p>
+<p>ancient game which</p>
+<p>Ceylon called</p>
+<p>Four bright red seeds of the Olinda creeper are played. placed in each cup, and the two players, who sit on opposite sides of the board, " sow " them one by one in the holes. As a rule, only the women play at this game, at which many of them are adepts, carrying it on for hours at a time with the greatest rapidity and</p>
+<p>At the conclusion of the skill. New Year's hohday, or soon after it, the boards are returned hiding-places, and are not used again their often for</p>
+<p>In the villages where Low Country influence another year.</p>
+<p>penetrated, many of the men has find gambling a more attractive amusement, as well as a more one, at exciting this time. About once in a couple of years a party of Gypsies who speak and</p>
+<p>Telugu, broken</p>
+<p>Tamil and come</p>
+<p>Sinhalese, along the high road, and settle down on a patch of open talipat palm leaves with which grass near a tank. their diminutive oblong huts are roofed, and strong creepers or bamboos curved in a semicircle, for making the skeleton framework, are transported on small donkeys, the women and children carrying the other few household goods and about with them large numbers of goats. As soon as they have raised their little huts, each about feet high, and surrounded by a shallow channel for four leave them in charge carrying rain water, the adults off children and old women, and spread through of the all the villages of the neighbourhood in order to collect food</p>
+<p>The man carries in a round, or money.</p>
+<p>flat, black basket slung in a cloth from his shoulder, a cobra or two, which are made to " dance," a term which means merely sitting coiled up</p>
+<p>(the head with the hood expanded being raised about fifteen inches from the ground), and making attempts to strike the moving knee or hand of the crouching exhibitor. The women tell fortunes by the hues on the hands.</p>
+<p>endeavour All village raise requisite girls three halfpence or twopence so as to hear, often for of their past and future experiences, third or fourth time, to be promised handsome husbands and possessing fields and cattle.</p>
+<p>The adults pay a little rice for the exhibition of the cobras. When have</p>
+<p>Gypsies exhausted contributory villages they move on again of the adjoining possibilities</p>
+<p>They have always a number to another camping ground. of dogs which assist in catching animals for the food supply, and is few, whether provided with legs or without legs, are thought includes white that unfit eat.</p>
+<p>diet ants, rat-snakes, owls, and munguses, as well as any stray village fowls that can be acquired surreptitiously.</p>
+<p>race, and These Gypsies of Ceylon are an interesting may be permitted a furnish some digression order</p>
+<p>I am not aware how long they details regarding them.</p>
+<p>are permanent have in Ceylon they dwellers settled island, and especially found in the northern half are and the eastern districts, but also in the south and in the</p>
+<p>In the Sinhalese districts they have developed hill districts. a dialect which appears to be a curious compound of Telugu</p>
+<p>Thus are termed and fowls, which in Telugu</p>
+<p>Sinhalese. Kollu, are known by them as Guglu, the Sinhalese Kukuhi. From a Gypsy with whom, by pecuniary aid by my presenting him one day with a fine newly-caught</p>
+<p>I learnt that they enjoy general good health, notcobra,</p>
+<p>They the apparent hardships their withstanding life. attribute this to their constant changes of drinking-water and camping-sites, no camp being maintained in one place for more than seven days in the Sinhalese districts.</p>
+<p>In the where very</p>
+<p>Gypsies possess Eastern</p>
+<p>Province, large cattle, amounting sometimes to four or five hunherds of dred, they camp in one spot for a month if the grazing be sufficiently good.</p>
+<p>They do not keep their cobras for more than a month.</p>
+<p>they not only become After being kept for that period,</p>
+<p>" dance," too tame but, what is far more important, poison fangs grow afresh, and it would be dangerous their</p>
+<p>They them.</p>
+<p>always retain are therefore released</p>
+<p>They are fed regularly the end of that time, if not earlier. upon fowls' eggs and occasional rats.</p>
+<p>as nonsense characterised idea friend their handling and using cobras which have not had their fangs reader may remember excised.</p>
+<p>Bartle</p>
+<p>Frere's</p>
+<p>Sir a boy who</p>
+<p>Old, Deccan Days, note regarding</p>
+<p>329, continued to handle with impunity poisonous snakes with unremoved fangs, until at last one killed him.</p>
+<p>The reader to Drummond</p>
+<p>Hay's</p>
+<p>Western</p>
+<p>Barbary, also referred 1844, pp. 105-108, in which an account is given x)f a snakehim.- A charmer who deadly snake allowed bite bit immediately afterwards died in a minute, fowl that while the man did not suffer from the bite.</p>
+<p>Hay saw the</p>
+<p>He mentions another instance at Tangier, snake's fangs. in which a youth who was sceptical regarding the poison allowed the snake to bite him, and died from the effect of it. I saw this Gypsy cut off -the fangs of the cobra that</p>
+<p>This was done with a common pen-knife which gave him. he kept for the purpose.</p>
+<p>The head being held sideways on a thick stick, so that the upper jaw lay on it, the fang was</p>
+<p>The head was then turned, and the ofE at the base. cut</p>
+<p>The man then passed his fore-finger other fang removed. ?.long the jaw, and finding a slight roughness or projection, released the cobra, which followed him and sprang at him timfe, and had first lesson on the furiously, time after its</p>
+<p>When ease with which he evaded it became strokes.</p>
+<p>its tired of attempting the impossible, he consigned it to his basket—another cobra ready for exhibition. .Some of these men are extraordinarily expert in making pretended of cobras which they apparently fascaptures cinate by attract them from their pipes, their</p>
+<p>They perform this feat so cleverly holes or hiding-places. as to deceive many people, who insist that it is a real capture.</p>
+<p>it for me—in the Southern I have twice got them to do and the North-western Provinces—and although I watched them from a very short distance, I was unable to see whence</p>
+<p>On both occasions the cobra was produced.</p>
+<p>I examined the mouth of the cobra immediately after it was captured, and the fangs had been in both</p>
+<p>I found instances that</p>
+<p>My Gypsy friend also assured me that removed.</p>
+<p>it was a mere trick which only a few learn.</p>
+<p>In each case, the man, who was dressed only in a cloth extending from the waist to the calf, after piping for some time at the edge of the bushes in which the snake might possibly be found, bent down suddenly, half entering the bush, and apparently endeavoured to seize a cobra which</p>
+<p>After resuming the piping for a few seconds eluded him.</p>
+<p>he bent down the same spot, and drew more, again out a large cobra—one was nearly six feet long it extended outstretched hands—holding length full his by the other hand rapidly along then slipping his tail its body he grasped it tightly behind the jaws.</p>
+<p>Probably when first bending down he placed a cobra on the ground, afterwards seizing it by the tail as it was moving off.</p>
+<p>bitten on the thumb In one a pretence at being case, on the way back from the bush was very effective.</p>
+<p>There nail and were two between bleeding punctures at the right distance apart, and the expressions knuckle, of pain no doubt were not altogether simulated.</p>
+<p>extracted by means supposed poison was agents—a charmed and usual remedial piece spells of the poison along the arm, and the former to progress and two " snake stones " draw it down to the wounds horn hollowed slightly nearly rectangular pieces on one side—^which were placed on the wounds to extract flat</p>
+<p>" stones "</p>
+<p>These adhere atmospheric poison. pressure when wetted and pressed on skin with the downwards.</p>
+<p>have been informed hollowed that side the wounds are made by pressing on the thumb a thorny capsule which has two seed sharp at a spikes suitable distance apart. One of these men afterwards proceeded to a large village about a mile away, and appeared to capture three more cobras in the same manner at houses where the residents denied that any were to be found but in the end I was told by the villagers that he had only two cobras in his basket, this being the number that I saw in his possession last pretended captures were made. before these These people are said to better, indeed, than well, live</p>
+<p>The women the majority are given villagers. lavish personal adornment of an inexpensive kind, chiefly</p>
+<p>On one lady, perhaps considered articles of brass and glass. a beauty,</p>
+<p>I counted sixteen bead necklaces twenty-four of common bangles, black wrists chiefly glass, and six rings on four silver armlets on the upper arms each finger and thumb, excepting only the middle finger of each hand. The Kandian village is a self-contained unit, producing everything that the inhabitants require, with the exception of the few articles previously mentioned.</p>
+<p>It hears a faint echo of the news of the great outer world, without feeling that this has any connexion with its own would</p>
+<p>Ufe. listen with almost equal indifference to a statement that the sky was blue, or that England was at war with a European</p>
+<p>When power, or that a new Governor had been appointed.</p>
+<p>asked a of a opinion regarding transfer villager's Government Agent who had for some ruled a</p>
+<p>Province</p>
+<p>" They one Agent and years, say has gone replied, another Agent has come</p>
+<p>; that all." the embankment of the village reservoir or " tank," upon which the rice crops depend, as well as of the fencing of is in the hands of the Gamarala, now termed the rice field, in other parts than the North-central Province, the Vidane.</p>
+<p>is not recognised in any of the folk-tales, latter title in which the Gamarala</p>
+<p>(with one is the only exception) headman jurisdiction extends over two</p>
+<p>His represented.</p>
+<p>villages, or sometimes over one or three closely adjoining only. Of a higher rank and different functions is the Aracci (pronounced Aratchy), who rules over five or six villages, and who is responsible for the maintenance of order, arrests and and factotum prosecutes general offenders, acts for seeing that the orders received from superior headmen are promulgated and obeyed. Of much more important</p>
+<p>Koraleauthority are Aracci and Korala, the latter being the head of a considerable</p>
+<p>Ratemahatmaya, and above these again district, who is the supreme and very of a large influential chief</p>
+<p>By successive steps in promotion the part of a Province.</p>
+<p>families may members respectable influential rise to any</p>
+<p>Though all but the highest one of these of&amp;ces. are unsalaried, they are competed for with a good deal of eagerness on account of the power which they confer, the possibility of further promotion, and also for the opportunities</p>
+<p>" presents," which flow in which they afford for receiving a pleasing though invisible, but not therefore less remuneraand Gamastream towards but</p>
+<p>Vidanes five, all ralas. A few words may be added regarding the castes of the Kandian districts whose given this work, are stories or who are referred The Smiths come next to the cultivating caste, sometimes living in the same occupying separate hamlets, but often it by caste, though divided from as the village superior an impassable gulf, of which only the women preserve the outward</p>
+<p>Those alone cultivating caste are sign. permitted by social custom to dress in one outer robe in from the waist upward.</p>
+<p>The Smiths highest class are considered</p>
+<p>There are said called Nayide, their artificers.</p>
+<p>caste,</p>
+<p>Acari</p>
+<p>(pronoimced</p>
+<p>Nayides classes five</p>
+<p>Painters, and Sculp- Atchary), which includes the Smiths,</p>
+<p>(3) Mukkara or Kardwa,</p>
+<p>Potters</p>
+<p>Badahaela, tors</p>
+<p>{" toddy "</p>
+<p>(4) Madinna, Toddy-drawers Fishers is fresh</p>
+<p>" Moormen,"</p>
+<p>descendants palm-juice)</p>
+<p>all Muhammadan and low</p>
+<p>All these, other settlers. castes, except the Rodiyas, cultivate rice and millet.</p>
+<p>live by making local forms</p>
+<p>Potters of earthen all</p>
+<p>They build up pottery, and tiles and bricks if required. large temporary filled with alternate layers of pots kilns and and</p>
+<p>Some men.</p>
+<p>firerwood, are often intelligent them are priests or conductors of services for the propitiation of planets and other evil astronomical bodies, as well as astrologers. Next come the Washermen</p>
+<p>{Radawd, villages or Henawalayd), who or Henayd, possess great power the arbiters regarding cases of the violation of social eti-</p>
+<p>The disgrace of a refusal on their part quette or custom. to wash the clothes of objectionable persons is a form social ostracism, and the offender soon has sad experience of the Maha Bharata that of the truth of the statement is nothing there</p>
+<p>(except that is so purifying as gold fire)</p>
+<p>Some of the washermen value).</p>
+<p>are of&amp;ciators at its demon</p>
+<p>They ceremonies.</p>
+<p>paid are for their services washermen in produce of various kinds, each family giving an annual subvention in paddy, etc., in return for its washing. One whom</p>
+<p>I knew could improvise four-line stanzas for an indefinite time, on the spur of the moment, each verse being composed while the audience dianted the refrain after the preceding one. The Tom-tom</p>
+<p>Beaters</p>
+<p>(Berawayd)</p>
+<p>peculiar and are who combined interesting formerly caste, present their duties with the weaving of cotton fabrics in frames.</p>
+<p>profession—often though work arduous their or tom-toming—leads whole night's hard dancing time consumption considerable distilled from palm that few believe spirit juice, them take much liquor at other times. In their own work many of them are very expert, the result of many years</p>
+<p>On one occasion three of training. tom-tom beaters requested permission to give me an exhi-</p>
+<p>The leader first played a short simple bition of their skill. tune, which was repeated in turn by the second and third</p>
+<p>They continued to play in this way, in turn, the players. tunes becoming increasingly difficult and rapid whatever impromptu changes the leader introduced were all repeated</p>
+<p>A number of villagers in the same manner by the others. who were present, and listening stated that critically, was a clever performance it was also a noisy one. The boys are taught to learn thoroughly, without using a tom-tom, the whole complicated that are airs played, repeating a series of sounds such as ting, tang, etc., which with varying emphasis represent the various notes</p>
+<p>Not to be played on the tom-tom.</p>
+<p>until they can give this manner the whole of an as regards air correctly, to know time, and emphasis, are they considered notes, tonic system.</p>
+<p>these sol-fa professionals, its name and meaning, every air has often' expressed so that when a very few notes words which fit the notes have been heard they can state what is being said.</p>
+<p>will find one or two references to this in the folk-tales. reader The Durayds are the carriers of baggage for the higher caste, and nearly always have tanks and fields of more than to them</p>
+<p>These have been average quality.</p>
+<p>granted former times by the in return for their cultivating caste services, which could be claimed at any time if a man were about to pi-oceed on a journey, and required himself or his</p>
+<p>They occupy very low luggage carr5dng.</p>
+<p>social still</p>
+<p>Formerly the women were not allowed to wear position.</p>
+<p>waist more above the clothing than strip calico about hand's breadth, across breast coloured handkerchief now generally takes its place.</p>
+<p>They may Much has been written about the Rodiyds.</p>
+<p>descent from</p>
+<p>Sinhalese^ but of partly different Their hamlets are never called guma, " village," but kuppd-</p>
+<p>I am not aware that any of them cultivate rice yama.'^ chenas and they make and guard cattle ropes, fields subsist by begging,</p>
+<p>They also partly and, for others.</p>
+<p>The women some are gamblers said, by theft also. usually wear no clothing above the</p>
+<p>Their waist.</p>
+<p>dialect differs from Sinhalese to some extent.</p>
+<p>is known regarding the origin of the Kinnards, Nothing in whose case there lowest caste are several all,</p>
+<p>They do not hunt anomalies that deserve investigation.</p>
+<p>They have village tanks and rice as a profession.</p>
+<p>fields, own cattle, and have good houses and neat villages.</p>
+<p>Their is mat weaving in frames, with Niyanda caste occupation fibre alone or combined with grass. Some have their heads covered with a mass thick, short, very curly hair, being the only people in the island possessing this distinctive characteristic.</p>
+<p>features and the colour of the skin are of the ordinary type of the lower castes, and would not enable them to be recognised from forbid the growth others.</p>
+<p>Social rules hair of the women beyond the neck.</p>
+<p>dress restricted</p>
+<p>Though they can never enter of the Durayas. like that Buddhist temples, or the enclosures round them, they are</p>
+<p>I was informed that their social ceremonies, all Buddhists. as well as the religious ones, that is, those for propitiating whether demoniacal planetary, evil closely spirits, and that they, as well resemble those of the other castes own have</p>
+<p>Rodiyas, medical their practitioners, and kapuwds soothsayers, astrologers, officiators demon ceremonies. The men of the Chetti caste, or Hettiyds, who are menin some tioned of the are either</p>
+<p>Indians, or the stories, descendants of Indian is one</p>
+<p>Chetti caste settlers. of great importance, and many of its members are persons respectability and highest often great wealth. The persons referred to in these tales are only some of the<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">2</a></sup><sup id="fnref:p42-2"><a class="footnote-ref" href="#fn:p42-2">3</a></sup></p>
+<p>of the little road-side shops or cultivate small fields and gardens.</p>
+<p>I may quote Coming at last to the stories themselves,</p>
+<p>Mr. W. the words</p>
+<p>Goonetilleke, the learned late of The a journal published during the editor</p>
+<p>Orientalist, years 1884-1892, in which many folk-tales of Ceylon were</p>
+<p>" What given.</p>
+<p>Goonetilleke said</p>
+<p>(vol. really wanted are the genuine stories of the Sinhalese those which free from [and other are quite races also], existed among and have people foreign influences,</p>
+<p>These can only be gathered from from time immemorial. the inhabitants of villages and of the remoter parts of the island into which western civilization has not yet pene-</p>
+<p>It is an adherence to this advice, and, I may say trated." also, the complete absence of all attempts to give the tales literary appearance originals do not that possess, which present constitute features special work. Though all have been collected by myself,</p>
+<p>I have only myself written down a very limited number from dictation. All the rest have been written for me in Sinhalese by the or by other villagers employed by narrators themselves, collect them, who wrote them as they were just</p>
+<p>I preferred this latter method as being free from dictated. any</p>
+<p>Only three very disturbing short foreign influence. stories were written down by me in English two of them were related in English by a Sinhalese gentleman, and the other, a variant of another story, was written immediately after a Buddhist monk had related it to me in Sinhalese.</p>
+<p>as they now appear, are practically stories, literal translations of the written</p>
+<p>Sinhalese perhaps originals,</p>
+<p>My aim has may be thought in some respects too literal.</p>
+<p>to present them as nearly as possible in the words been</p>
+<p>The only liberty in which they are related in the villages. of any importance that I have taken has been the insertion occasional word or phrase where of an it was evidently omitted by or was necessary narrator, order elucidate the meaning, or complete the sense. It was unavoidable that many expressions, such as " afterwards," "after that," "at that time," "then,"</p>
+<p>"again,','</p>
+<p>repeatedly begins with which his story-teller village</p>
+<p>Many past participles which sentences, should be deleted. Sinhalese grammar requires have been transformed into tense, and most errors have been of the tense the past corrected, and in rare instances an unmanageable sentence</p>
+<p>Such a word as " came," when has been cut in two.</p>
+<p>"came sometimes expressed back,"</p>
+<p>translated and " said," where it referred to an answer, turned " occasionally turned into " replied."</p>
+<p>The word translated as " behead,"</p>
+<p>is merely " cut "</p>
+<p>but the in the original context sometimes shows that the other meaning is to be understood.</p>
+<p>respects, the reader may rely on having here In other the tales in their true village forms, and expressed in the same simple manner.</p>
+<p>I have even left one peculiar idiom is often used, according to which a question that described as being asked, or a statement made, " at the hand " of a person but I do not follow the village story-teller in using this form in conversations carried on with the lower usual</p>
+<p>Sinhalese that animals.</p>
+<p>quite state</p>
+<p>{lit. " from question was asked by a person " at the hand " the hand," the same word meaning also " fore-paw ") of a will be seen that</p>
+<p>I have jackal, a deer, or a reptile. not attempted to translate the interjections into English. It will be noticed that in the majority of the tales the tense, which characters are introduced in the present</p>
+<p>The narrators sometimes relapse into then abandoned. afterwards, but as a rule, unless action is being emphasised, I have adhered to the past tense in such instances, excepting in the stories told by the Village Vaeddas and the lowest castes, in which it.seemed advisable to make as little change possible. Attention may be invited to the tales told by the lowest castes, probably the only stories of theirs that have ever</p>
+<p>From the Tom-tom been collected</p>
+<p>Ceylon.</p>
+<p>Beaters considerable number were some of which obtained, will appear in a</p>
+<p>The few tales that have been later volume. told by the Rodiyas and Kinnaras are very simple chief fact is that they have any to tell. It appeared to be hkely that some of the Sindbad series of adventures might be found, in Ceylon, but inquiries made in different districts, including part of the west coast, failed</p>
+<p>" Arabian reveal any tales belonging</p>
+<p>Nights,"</p>
+<p>of one which probably was with exception derived from a printed work, and orally transmitted from one of possible that some may be found, the towns.</p>
+<p>still as the Rukh is included in the Sinhalese tales, and the ogre called Rakshasa, who is a familiar personage in them, form, one correctly described his folk-tale Sindbad voyages.</p>
+<p>In one story, which not included is the incident of the demon who was in this work, there</p>
+<p>The demon was</p>
+<p>Mara, Death imprisoned in a bottle.</p>
+<p>and captor was a Vedarala, medical personified, his</p>
+<p>The age of the tale is uncertain. practitioner.</p>
+<p>is evident that many of the stories belong to distant times, but there is little to indicate their age more definitely. In one tale only, of this volume, the money mentioned the kahawanuwa, in old Sinhalese kahawana, the Pali kahcicurrent by the tenth or fana, a coin that ceased to be</p>
+<p>Comeleventh century if not considerably earher. monly, we find that the coinage is the masurama, plural masuran, which came into use in the eleventh century and was not coined after the thirteenth but of course this far from proving that the stories in which it occurs are not of much earlier date.</p>
+<p>There are no references to the Portuguese, who arrived in Ceylon at the beginning of the six-but a Tamil teenth century, or to later foreign residents king is mentioned. Although a large number of the stories relate the adven-</p>
+<p>Princes and Princesses, it will be tures of Kings, Queens, observed sometimes behave that personages tiaese like</p>
+<p>The Queen or Princess often cooks the ordinary villagers. rice for the family meal</p>
+<p>Sir Bartle Frere has stated in the at the end of Old Deccan Days, notes that this</p>
+<p>324, " would be nothing unusual in the house of a Rajah.</p>
+<p>tjje most natural precaution, he can take against still poison, to eat nothing but what has been prepared by his own wife or daughter, or under their eye in his own zenana, there are few accomplishmenta on which an and</p>
+<p>Indian herself more than on her cook- Princess prides skill ery."</p>
+<p>to be luiderstood that such persons is not these stories are supposed to be members of the family of the</p>
+<p>" kings,"</p>
+<p>monarch</p>
+<p>These</p>
+<p>Ceylon. ruling so-called ruling over a small district or even a single city, are in reality some the more important parumahas feudal chiefs of the inscriptions of pre-Christian or early post-Christian title does not make</p>
+<p>This old its appearance in the years. stories, however. Vaedda rulers who are termed " kings "</p>
+<p>receive notice</p>
+<p>In one which was given in Ancient Ceylon, in three stories. p. 93, a Vaedda youth was appointed the king of a Sinhalese district, which is stated to have prospered under his rule. In a tale in the present volume (No. 4) reference is made to a Vaedda " king " who dwelt in a forest, and who arrested some travellers and imprisoned them in what is termed a</p>
+<p>In another story, which is not included here, there house. is an account of another Vaedda " king " who lived in a forest, and who ordered his archers to kill a prince who had succeeded sovereignty neighbouring district on the death of his father, and was proceeding there in order to assume travelling through the</p>
+<p>His offence lay forest without first obtaining the permission of the Vaedda references to Vaeddas who were also find ruler.</p>
+<p>; one of them laid a complaint customed to enter the towns before a Sinhalese " king " that a person had threatened to all these instances we kill him in the forest.</p>
+<p>Probably in have a true picture of the actual in early times, position, of some of the Vaeddas who had not yet adopted, or had abandoned, the</p>
+<p>Their chiefs were practically vijljlage' life. independent in their wild forests. The Rakshasas (in village spelling Rasayd, Rdsl) who are introduced into many tales are ogres like those of Europe. The Yakas are always demons or evil spirits, of little intellia human gence, having but often appearance black</p>
+<p>They live chiefly upon human flesh, like the ogres, colour. and possess like them some supernatural powers. With regard to the animals mentioned, is strange to such prominence which has accorded</p>
+<p>Lion, find never existed in a wild state in Ceylon.</p>
+<p>Its characteristics are correctly described, even including its ear-splitting roar. The place taken by the Fox of European tales is filled by craft and but sometimes</p>
+<p>Jackal, stratagems, full</p>
+<p>The Hare and over-reaching himself.</p>
+<p>Turtle are represented all the animals surpassing cleverness, African and American Negro stories. Of all the animals, the poor Leopard is relegated to the regards want and both lowest place, intelligence and in only one adventure does he come cowardice off</p>
+<p>Even better than that one position</p>
+<p>Jackal.</p>
+<p>his the is a despicable one, and he is completely cowed by a little Mouse-deer, the clever animal of Malay stories.</p>
+<p>In Ceylon the Leopard occupies the place taken in India by the foolish Tiger.</p>
+<p>stories, and is perhaps the chief merit of these certainly a feature which gives them a permanent value, that we have in them the only existing picture of the village life of ancient times, painted by the villagers themselves. From the histories we can learn practically nothing regard-</p>
+<p>Ceylon ing the life of those of the ancient inhabitants of who were not monks or connected with or the royalty, under which they here alone conditions existed. that the reader finds the daily experiences and the ideas and beliefs of the villagers gradually unfolded before him. In some of the stories we may see how the village Ufe went on in the early centuries after Christ, and how little it has changed</p>
+<p>Others doubtless since that time.</p>
+<p>contain particulars which belong to a much later period, and in some there is an incongruous mixture of the old and the new, as when the slates of school children are introduced into what is evidently a tale of considerable age. In the case of stories like these, composed for the amusement only, and related by villagers to other villagers it might be expected that a considerable number villagers, expressions would from occur.</p>
+<p>far objectionable this being the fact, I am able to state with much satisfaction that in only three or four instances in this volume has been thought desirable to slightly modify any part of the</p>
+<p>It is to be remembered that it is not the function of stories.</p>
+<p>morality general inculcate ideas these tales propriety, although kindness of heart is always represented meeting with some adequate reward and success, the wicked and in most</p>
+<p>But punished cruel are cases. successful trickery and clever stratagems are always quoted tales which approvingly, and are favourite themes in the are most evidently of entirely local origin.</p>
+<p>In this respect they do not differ from many Indian stories.</p>
+<p>Undaunted self-abnegation and deep bravery, and are also affection, characteristics which are displayed by many of the heroes but untruthfulness is practised, and is never and heroines condemned.</p>
+<p>of polygamy The instances are almost confined to the members of the royal families</p>
+<p>; there is one case of polyandry in which both the husbands were brothers.</p>
+<p>Infanticide</p>
+<p>; in one tale a woman is recommended to kill was practised her infant son because his horoscope was said to be unpropitious, and in another the parents abandoned their newlyborn infant in order to carry home some fruit.</p>
+<p>In a story is not included in this volume, a king is described as that his female to be killed immediately ordering children all</p>
+<p>In another tale which is not given here, another after birth.</p>
+<p>is stated to have sold his children during a time of king scarcity.</p>
+<p>" kings,"</p>
+<p>These however, almost always are depicted</p>
+<p>They are represented as cowardly, in an unfavourable light.</p>
+<p>unintelligent, and headstrong, ordering licentious, selfish, their sons or others to be executed for very slight faults, in sudden</p>
+<p>Murders are referred to as being fits of anger. commonly committed with impunity, and by no means of</p>
+<p>One man unusual occurrence.</p>
+<p>is said to have exchanged his wife for a bullock.</p>
+<p>Yet although the story-tellers do not relate social events which were not within the range of the common experience or traditions of the people at the time when the tales were invented, it may be doubted if the great mass of the villagers differed much as regards crime and moraUty from those of</p>
+<p>The htmidrum life of the ordinary villager the present day. did not appeal to the story-teller, who required more stirring</p>
+<p>It is not necessary to assume that such events incidents. were of everyday occurrence. Considering the situation of Ceylon and the Indian origin it was certain that numerous tales would of the people, if not identical with them be similar to those of India, but, with the exception of the story of the Creation, there are merely bare references to the Indian deities in about tales in this volume. four of the collected by me, great majority folk-tales and almost the whole of those given in this volume, come from districts of the far interior of the island, where storybooks in Sinhalese, Tamil, ^ or Arabic do not appear to have penetrated, and English is unknown by the villagers.</p>
+<p>Such tales are therefore nearly free from modem extraneous influences, and must be looked upon as often of genuine Sinhalese origin, even when they utiUse the usual stock incidents</p>
+<p>A very few which resemble Jataka of Indian folk-stories. stories may owe their dissemination to Buddhist teaching, and doubtless some also were orally transmitted by imminationality—as grants who were of South often</p>
+<p>Indian their similarity to South Indian stories shows—or in some instances may have been settlers from the Ganges valley, or near With regard to the is not probable that they latter, early immigrants only pre-Christian consisted</p>
+<p>Nissanka-Malla, who</p>
+<p>King reigned from</p>
+<p>1198 tim«s.</p>
+<p>he was 1207 A.D., has recorded in inscriptions that his a native</p>
+<p>Sinhapura, then apparently the capital the Kalinga kingdom, which extended far down the east coast of India, southward from the lower part of the Ganges and he and his Chief Queen Subhadra, a Kalinga valley into Ceylon many Princess, must have brought their » The Tamil stories of Mariyada Raman, or some of them, are known in one is unknown.</p>
+<p>Arabic district. fellow-countrymen.</p>
+<p>earlier Kings of Ceylon were also Princesses from Kalinga. In the Galpota inscription at Polannaruwa (Prof. E. Miiller's</p>
+<p>Ceylon, No.</p>
+<p>148), he Ancient stated that</p>
+<p>Inscriptions</p>
+<p>I], who was " invited by the King [Parakrama-Bahu his come and kinsman, reign over hereditary his senior kingdom of Lakdiva [Ceylon], Vira Nissa^ka-Malla landed with a great retinue in La^ka " [Ceylon].</p>
+<p>Further on in the same inscription he stated that " he sent to the coimtry of caused many the Soma and Kalinga, and</p>
+<p>Princesses Surya races to be brought hither." A connexion with the Kalinga kingdom seems to have been maintained from early times.</p>
+<p>In his inscriptions the same king claimed that the sovereignty of Ceylon belonged the Kalinga dynasty.</p>
+<p>described himself right in his DambuUa inscription [Ancient Inscriptions, No. 143), as " the liege lord of Lakdiva by right of birth, deriving descent from the race of King Wijaya," the first king Ceylon, who historical works according</p>
+<p>Sinhalese was also bom at a town called Sinhapura, which is stated to have been founded by his father.</p>
+<p>In the Galpota inscription we read of " Princes of the Kalinga race to whom the island of La^ka has been pecuUarly appropriate since the reign of Wijaya." Nissanka-Malla was succeeded by his elder half-brother, Sahasa-Malla, who remarked his Polannaruwa inscrip-</p>
+<p>[Anc. Inscriptions, No. 156) that he also was bom at tion too, claimed that Wijaya was a member Sinhapura.</p>
+<p>He said, " Because King Wijaya, having of their family. destroyed the Yakshas, established Lanka like a field made by rooting out the stumps, it is a place much protected by Kings from this very family." Thus will be seen that stories which current are Central India, or the lower part of the Ganges Valley, or even the Panjab, tales of Indian animals such as well as as the Lion, may have been brought direct to Ceylon by immigrants from Kalinga, or Magadha, or Bengal.</p>
+<p>Appathis manner rently that evident connexion between the tales of Ceylon and Kashmir is to be explained. the stories passing from Magadha or neighbouring districts, to Kashmir on the one side, and from Magadha or KaUnga to Ceylon on the other. To show the stories with connexion the Sinhalese those of India, the outlines of some Indian parallels have been appended after each tale, as well as a very few from but no European variants, the interior of Western Africa in two instances, where they are for the except inserted benefit of readers in Ceylon.</p>
+<p>stories have been arranged in two</p>
+<p>In the parts. first one are those told by members of the Cultivating Caste and Village Vaeddas in the second one those related of or by members of lower</p>
+<p>Those of each caste are castes. given consecutively, the animal stories in each case coming last.</p>
+<p>is advised to pay no general reader attention diacritical marks dots which indicate separate letters in the Sinhalese alphabet, or to note only the long vowels.</p>
+<p>all cases ae is to be pronounced as a diphthong, like a in " hat," and not to rhyme with " me."</p>
+<p>It is short where not marked long.</p>
+<p>Enough material has been collected for a second volume, which it is hoped may be published next year.</p>
+<p>As reference has been made to the subject in the foregoing lines may be extracts from Sinhalese a few inscriptions, which Wijaya added from came, regarding district and his journey to Ceylon.</p>
+<p>The sentences that have been quoted prove that at the beginning of the thirteenth century it was claimed by two kings of Ceylon who came from they were of Sinhapura in the Kalinga country that same family as Wijaya.</p>
+<p>At a very early date the lands along the southern bank of the Ganges were divided into a series of states that once were independent.</p>
+<p>Proceeding eastward lower part of the valley, these were Magadha, occupying southern Bihar, with its capital Rajagaha (called also Rajagriha and Girivraja), afterwards abandoned in favour of Pataliputta, it by the river CampS near Patna</p>
+<p>Anga, separated from its Vanga or Banga, probably extending on both sides of the the modern and</p>
+<p>Bengal;</p>
+<p>and forming Ganges, part Tamalitta, or Tamralipta, with a capital of the same name at Tamluk, near the southern mouth of the Ganges. tending along the east coast was Kalinga and between and Magadha and Anga came the Pun^a and Odra states, latter occupying part of Orissa. An old legend recorded that several of these states had a common of a Yadava</p>
+<p>It was said that the wife origin. king Vali or Bali had five sons, Anga, Vanga, Kalinga, Pundra of whom founded a and Odra</p>
+<p>Sunga, each separate</p>
+<p>The names first four are grouped together of the state.</p>
+<p>in the Maha Bharata, as taking part with several times Kosala and Magadha in the great legendary fight against the Pandavas, and on one day the troops from Magadha and Kalinga are said to have formed, with atoother people, one wing of the Kuru army. Regarding Kalinga, Pliny gives the name of a race called</p>
+<p>Mac'cocalingse, who have been thought to belong to Orissa, and he wrote that the Modogalingse occupied a very is, apparently part of the large island in the Ganges, that delta. At a later date there were said to be three districts called</p>
+<p>Whether these were portions collectively</p>
+<p>Trikalinga. the more southern part of the Kalinga country only, included the land of the Modogalingse, is not clear.</p>
+<p>If the Kalinga kingdom once included the territory of the Modogalingse, the Tamalitta district would be part of the Kalinga but apparently Vanga was unconcountry at that time nected with Kalinga, the two being mentioned as separate kingdoms. Divested story</p>
+<p>Wijaya's impossibilities, its ancestry which contained in the</p>
+<p>Sinhalese histories that a king of Vanga, who had married the daughter of a king of Kalinga, had a daughter who joined a caravan that</p>
+<p>On the way, either a robber was proceeding to Magadha.</p>
+<p>" Lion,"</p>
+<p>and chief attacked plundered called</p>
+<p>Siha, caravan, and carried</p>
+<p>Princess, she joined off down in a wild tract of country termed Lala, near the western border of the Vanga</p>
+<p>There she had two territory.</p>
+<p>children—the eldest being Siha-Bahu—with whom she afterwards returned to the Vanga capital, where her cousin Anura, who became King of Vanga, is said to have married her. Her</p>
+<p>Siha-Bahu went back son father's his district, Laia, founded a town called Sihapura or Sinhapura, and lived there as the ruler of the country around.</p>
+<p>Evidently to Vanga it was a subordinate district belonging stated that the Vanga king granted it to him {Mah. i. p. 31).</p>
+<p>is not mentioned in the Ramayana, the Maha Bharata, the Jataka stories, or in the lists of countries given in the but the people of Lata Puranas to which</p>
+<p>I have access are referred to in a tenth century grant from Bhagalpur, a town on once formed the part territory that eastern Magadha</p>
+<p>{Indo-Aryans , by Dr. R.</p>
+<p>Mitra,</p>
+<p>273). The first marriage or elopement of the Princess does not appear to have affected her son Siha-Bahu.</p>
+<p>the status of According to the histories, his eldest son, Wijaya, eventually married the daughter of the Pancjiyan king of the southern Madura, and his second son, Sumitta, who succeeded him, married the daughter of the King of Madda or Madra, probably a small eastern state of that name, rather thaft the distant Madda in the Panjab.</p>
+<p>record that Wijaya was</p>
+<p>Sinhalese histories exiled on account of his lawless behaviour, but the truth of this statement may be doubted, and it is a suspicious fact that this part of the story resembles folk-tales from Kashmir.^ We are informed in those works not only that he was exiled, but that he was forcibly deported by together also sea, with seven hundred followers, and their wives and children, is, two or three thousand persons. that All that is actually credible in this incident is that for a reason which is unknown, perhaps a adventure, love solicitation of traders who had settled or possibly at the there, he proceeded by sea to Ceylon, where he became the ^ Folk-Tales df Kashmir, Knowles, 2nd ed., pp. 258 and 331.</p>
+<p>Sinhalese king. first party of Magadhese or other merchants.</p>
+<p>is recorded that from an early period vessels sailed across the Bay of Bengal from various ports on the Ganges. In the Jataka stories some are mentioned as passing down the Ganges from Benares with traders, and being far out at sea for several days, and even going to Suvanna Bhiinii (Bur-</p>
+<p>Tamalitta was a famous port in early times ma) and back. and for many centuries</p>
+<p>; and there is a definite and credible statement that vessels sailed direct from it to Ceylon in the</p>
+<p>Asoka,</p>
+<p>There is no century reign third reason to suppose that similar voyages were not undertaken the period during which the Jatakas were long prior mentioned being composed.</p>
+<p>they not are earlier Buddhist works, this may have been merely owing to the fact that their authors felt no interest in the trade of the countries near the mouth of the Ganges.</p>
+<p>In the presence of such evidence of the sea-going capavessels which sailed from the ports on the of the bilities Ganges, the statement of the Sinhalese histories that Wijaya embarked at Baroach, on the western coast, whether accompanied by a large party of followers and numerous women and children or not, cannot be credited.</p>
+<p>is impossible travellers who wished to believe that any to proceed Ceylon in the fifth century B.C., from a district Is^ng between Anga and Vanga, and probably within a few miles of a port from which vessels sailed, would not step on board a ship at their own doors, so to speak, rather than undertake an arduous journey other order across several countries, to embark at a port more than eight hundred miles away in a line, which when reached was still no nearer direct their destination.</p>
+<p>In any case, there is no likelihood that a large number of women and children were taken, unless we are prepared to accept the improbable hypothesis that a fleet of ships was expressly chartered voyage.</p>
+<p>In the for case of the small vessels which ventured on such long trading expeditions, every foot of storage space would be required for the goods that were carried, and for the accommodation of the merchants who went to exchange these for the products of at which they is most unlikely that the ports called. many other passengers were ever carried so far in Indian ships notwithstanding early times, fanciful tales imaginary ships with hundreds on in the Jataka board, stories. Nissanka-Malla and his brother do not claim that the Sinhapura at which they were born ,was the city founded by Wijaya's father.</p>
+<p>is possible, however, that they could</p>
+<p>Lala family, and trace some distant connexion with it has been noted already that</p>
+<p>Wijaya's great-great-grandfather was said to be a king of Kalinga.</p>
+<p>Note. With regard to the exorcism of the</p>
+<p>I give a relation of the flies, similar treatment of locusts in Abyssinia, by Father Francis Alvarez, who of a Portuguese visited that country</p>
+<p>1520, in the ^^suite</p>
+<p>The account is appended in Pory's Ambassador.</p>
+<p>translation of the</p>
+<p>An appeal having History of Africa, by Leo Africanus, 1600, p. 352. been made to Alvarez to drive away an enormous flight of locusts,<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">4</a></sup> and eate vp their bodies to them locusts, making this admonition present, in the behalf absent,' and so giuing them of them</p>
+<p>I suffered</p>
+<p>Ubertie, likewise</p>
+<p>It pleased God to heare us sinners, for in our re-them to depart. turne home, they came so thicke vpon our backes, as it seemed that they woulde haue broken our heads, so hard they or shoulders, strooke against vs, as if we had beene beaten with stones and cud-</p>
+<p>\: The men, women, gels, and in this sort they went towards the sea and children remaining at home, were gotten vpon the tops, tarrasses of their houses, giuing God thankes that the locusts were</p>
+<p>In the meane while going away, some afore, and others followed. towardes the sea, there arose a great cloude with thunder, which met them full in the teeth, and continued for the space of three howers with much raine, and tempest, that filled all the riuers, and when the raine ceased, it was a fearefuU thing to behold the dead which were more then two Locustes, yardes</p>
+<p>[marginal note, riuers, and in some in height vpon the bankes fathomes]</p>
+<p>of the riuers there were mightie heapes of them, so that the morning following there was not one of them found aliue vpon the earth."<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">5</a></sup></p>
+<p>Part</p>
+<p><em>Scan pages 13–56 of the <a href="https://archive.org/details/cu31924070625805">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p30-1">
+<p>See note at the end of the Introduction.&#160;<a class="footnote-backref" href="#fnref:p30-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>From the Tamil kufpam,</p>
+<p>of small houses, perhaps</p>
+<p>village&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-2">
+<p>ayam, ground.&#160;<a class="footnote-backref" href="#fnref:p42-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>which to our iudgement couered fower and twentie miles of lande,"</p>
+<p>is his own record of the proceedings the following "[And so I went to the Ambassadour, and told him, that it would be very good to goe on procession, beseeching God that hee woulde deliuer the countrie, who peraduenture in his great mercie might</p>
+<p>This liked the Ambassadour very well</p>
+<p>and the day heare following we gathered togither the people of the land, with all the priests, and taking the consecrated stone, and the crosse, according to their custome, aU we Portugals sung the Letanie, and appointed those of the land, that they should lift vp their voices aloud as we did, saying in their language Zio marina Christos, which is as much to say, as Lord God haue mercy vpon vs</p>
+<p>\: and with this manner of inuocation we went ouer a peece</p>
+<p>grounde, where</p>
+<p>there were fieldes of wheate, for the space of a mile, euen to a little hill</p>
+<p>and</p>
+<p>I caused many of these</p>
+<p>locustes to be taken, pronouncing heere ouer them a certaine coniuration, which I had about me in writing, hauing made</p>
+<p>requesting, admonishing, and excom-</p>
+<p>it that night, municating them, enioining them within the space of three howers to depart towards the sea, or the lande of the Moores, or the desert mountaines, and</p>
+<p>and they not per-</p>
+<p>let the Christians alone</p>
+<p>I summoned and forming this,</p>
+<p>charged the birdes of</p>
+<p>heauen, the beasts of the earth, and</p>
+<p>all sorts of tempests, to scatter, destroy.&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>Agata anagata, as the early cave inscriptions say.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="part-i-stories-told-by-the-cultivating-caste-and-vaeddas.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. PART I: STORIES TOLD BY THE CULTIVATING CASTE AND VAEDDAS">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. PART I: STORIES TOLD BY THE CULTIVATING CASTE AND VAEDDAS
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

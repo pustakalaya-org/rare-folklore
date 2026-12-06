@@ -1,0 +1,720 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-cu31924089998144-text/the-wax-prince.html">
+<link rel="prev" href="the-hawk-the-king-maker.html">
+<link rel="next" href="the-golden-parrot.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. THE WAX PRINCE - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-the-wax-prince" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. THE WAX PRINCE
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Orient pearls, Indian folk-lore (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-orient-pearls.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ORIENT PEARLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-orient-pearls-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE ORIENT PEARLS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prefatory-note.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFATORY NOTE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-feast-of-fists.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. A FEAST OF FISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hawk-the-king-maker.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE HAWK THE KING-MAKER
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. THE WAX PRINCE
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-wax-prince.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. THE WAX PRINCE
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-wax-prince" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE WAX PRINCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-golden-parrot.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE GOLDEN PARROT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tables-turned.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE TABLES TURNED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-princess-with-the-borrowed-life.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE PRINCESS WITH THE BORROWED LIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hermit-cat.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE HERMIT CAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-crop-of-fried-maize.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE CROP OF FRIED MAIZE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-bridegroom.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE MONKEY BRIDEGROOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wooden-maid.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE WOODEN MAID
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lucky-moustache.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE LUCKY MOUSTACHE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flutes-of-fortune-and-misfortune.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE FLUTES OF FORTUNE AND MISFORTUNE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-ferryman.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE MONKEY-FERRYMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-giant-killer.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE MONKEY GIANT-KILLER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-golden-calf.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE GOLDEN CALF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wages-of-sin.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE WAGES OF SIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-nose-for-a-nose.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. A NOSE FOR A NOSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-the-complainant-the-goat-and-wolf.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE JACKAL THE COMPLAINANT, THE GOAT AND WOLF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-riddle-of-the-puppets.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE RIDDLE OF THE PUPPETS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bride-of-the-sword.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE BRIDE OF THE SWORD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-foolish-vow.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE FOOLISH VOW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-pearl-goose.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE PEARL GOOSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ungrateful-goat.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. THE UNGRATEFUL GOAT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-elephant-wrestler.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. THE ELEPHANT-WRESTLER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="uncle-tiger.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. UNCLE TIGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-crab-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. THE CRAB PRINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-giant-outwitted-by-the-dwarf.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE GIANT OUTWITTED BY THE DWARF
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-hireling-husband.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE HIRELING HUSBAND
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-wax-prince" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE WAX PRINCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-the-wax-prince">Chapter 3: THE WAX PRINCE<a class="headerlink" href="#chapter-3-the-wax-prince" title="Permanent link">&para;</a></h1>
+<h2 id="31-the-wax-prince">3.1 THE WAX PRINCE<a class="headerlink" href="#31-the-wax-prince" title="Permanent link">&para;</a></h2>
+<p>will," he thought to himself, " carry on my name and line, and, by a chain of descendants, invest me with a</p>
+<p>Who will offer oblations sort of immortality on earth to my ancestors and to me after my death One day the King looked more than usually gloomy, and the Queen, for the first time, mustered up sufficient courage to ask him the reason of his sadness, you have</p>
+<p>King,"</p>
+<p>often seen said she,</p>
+<p>I put it down to the cares and worries of thoughtful.</p>
+<p>but I think that this time I am mistaken. State day you look unusually gloomy and depressed in spirits. What can be the matter</p>
+<p>Do let me know the cause</p>
+<p>I may be able of your mysterious</p>
+<p>Perhaps sadness. to relieve your mind of</p>
+<p>At least, sorrow shared sorrow half relieved, as they say." " My dear Queen," replied the King with a sigh, " I am myself most unhappy.</p>
+<p>Why. should</p>
+<p>I make you unhappy too by disclosing the cause of my sorrow The Queen, however, persisted, and at last he spoke as follows</p>
+<p>Queen," said he, " I am getting older and older</p>
+<p>What is troubling me most is the thought every day. of dying -without an heir to inherit my throne.</p>
+<p>Who</p>
+<p>What kingdom would succeed vast this of me and my ancestors become</p>
+<p>Deprived filial offerings to our souls, we shall fall headlong into hell."</p>
+<p>The Queen took in the</p>
+<p>She situation at a glance. was herself the cause of all his ulihappiness, for she had borne him any not yet</p>
+<p>Indeed, what wonder, heir. thought she, if he should some day take to wife another princess and so introduce a rival into the palace, since he was so desirous of having an heir ?</p>
+<p>This was not, however, the worst thing she had to fear.</p>
+<p>Should he have a son by his new wife, the boy would, of course, succeed to the throne, and his mother would be supreme in the nobody she would palace, while she all. called her mother-wit assistance, and with to her significant smile, which removed all his fears, she said</p>
+<p>" Is that, indeed, what is troubling you, to the King O King</p>
+<p>Let your mind be set at ease once and for</p>
+<p>I shall soon present you with an heir." all.</p>
+<p>if he had the moon The King leaped up with joy as already</p>
+<p>Quite beside himself with grasp.</p>
+<p>his joy,</p>
+<p>" Fie, he said to the Queen, half in earnest, half in jest</p>
+<p>How could you have kept Queen this happy news so long to yourself The Queen, putting on a grave face, repUed</p>
+<p>I am not altogether to blame for that. Kjng</p>
+<p>I was warned by a dream to keep the news from you, lest should make you unhappy." " How could the news really make me unhappy</p>
+<p>" Surely, you exclaimed with</p>
+<p>King.</p>
+<p>are joking me, O Queen " Joking with you</p>
+<p>By no means," said the Queen. " Someone in a dream told me I should be the mother of a fair Prince, but that directly you looked upon the child it should die." Nevertheless, the King felt most happy at the early</p>
+<p>He went of an prospect court straight heir. and proclaimed the happy news there. There was great rejoicing and merry-making through-</p>
+<p>The Queen had already settled in her out the State. mind her plan the King</p>
+<p>She of campaign.</p>
+<p>sent for</p>
+<p>"0 King to him</p>
+<p>I do not know and thus said when, but I may at any moment present you with an</p>
+<p>Lest you should, by chance, look on the heir.</p>
+<p>child, I should like to live quietly by myself in a house away</p>
+<p>You should at once make arrangefrom the palace. ments for my removal there." The King thereupon fitted up a house in a quiet neighbourhood for the residence of the Queen.</p>
+<p>until one day the Queen sent the Time passed on King news of the " birth " of a Prince. The King could course, come and not, see new-bom babe</p>
+<p>Queen himself, sent quantity large gold coins gift for child. The Queen made full use of the gold, as you may well the nurse was won</p>
+<p>With some imagine.</p>
+<p>over by her.</p>
+<p>This very nurse had a few days before been of a boy, and used to bring delivered child with this</p>
+<p>Whenever the King visited her into the Queen's room. the Queen, the nurse would pinch the ears of the child so as to make it cry with pain.</p>
+<p>Then she would try to quiet the child by singing lullabies to course, the foolish King thought it was his own child, and so the fraud remained undetected. In the fifth year the King sent a tutor to teach the and him supposed</p>
+<p>Prince, too over with part of the money she still had.</p>
+<p>He might have exposed The tutor was in a dilemma. the fraud of the Queen, but he dared not, lest he might displeasure, and thereby incur her her venpossibly</p>
+<p>For aught he knew, the King might not believe geance. him, and in the first flash of anger might order him to be</p>
+<p>On the other hand, thus he argued with put to death.</p>
+<p>if he all would fell in with the Queen's plans himself,</p>
+<p>For one thing, he would not be well with him.</p>
+<p>in the way troubled with any work teaching, and would get his salary month by month just the same. Then there might be gifts for him into the bargain, and discovered he would the fraud could be before take good care to leave the State, and so be out of the reach of the King. Thus reasoning with himself, the tutor made up his</p>
+<p>He used mind</p>
+<p>Queen's further the get plans.</p>
+<p>to supply him with specimens other children caliof which he would represent to the graphy, the best King as the work of the Prince, and thus he received valuable gifts for himself. The King lived on paradise until this fool's</p>
+<p>The wedding day was time to get the Prince married. was fixed.</p>
+<p>There were great rejoicings throughout the State, and everybody was happy except</p>
+<p>Queen, who had a very good reason to be otherwise. She was in great fear and trembling, for she felt sure that the fraud was now bound</p>
+<p>She to be detected. did not know what to do to prevent its leaking out. However, once more mother-wit came to her assistance. She made a wax figure of a Prince, so beautiful and life-</p>
+<p>When like as to make one mistake it for a living person.</p>
+<p>the wax everything was ready she put</p>
+<p>Prince inside</p>
+<p>"I have the palanquin, and thus said to the King put the Prince into the palanquin care to keep take</p>
+<p>But close to arrives at the bride's house.</p>
+<p>it until you must on no account open the door of the palanquin and peep in, or the Prince will fare ill." The King promised to do as he was bid, and started a grand for the bride's house, where with procession</p>
+<p>On the way, however, the wedding was to take place. they halted by the bank of a river for a little while, and the palanquin was set down on the bank, with the door</p>
+<p>While it stood there, slightly ajar to let the breeze in. a snake, which had its abode in the crept into river, the palanquin unobserved, and seeing the wax Prince, got inside the figure and made it aUve. Nothing being noticed, the procession started again, and reached the house of the bride just at the hour</p>
+<p>There was quite a large number fixed for the wedding. of guests present, and amongst them there were not a few Princes.</p>
+<p>These, accompanied by the father of the bride, came up to the door of the palanquin to receive the bridegroom.</p>
+<p>Directly the door was pushed open, lo and behold out stepped a young prince, as beautiful as if he were made of wax, and bowed his head gracefully, with a</p>
+<p>For the first time, the King smile to every one present.</p>
+<p>notwithstanding looked</p>
+<p>Prince,</p>
+<p>Queen's and no sooner had he beheld him than he warning flung himself on his neck and kissed him.</p>
+<p>he was</p>
+<p>Soon seized with lest some remorse after, misfortune might befall the Prince, but it was too late. The wedding passed off without anything happening to mar it, and the following day the King started back his kingdom with the and</p>
+<p>Prince for his wife. sooner did the Queen hear their coming than she swooned away for very</p>
+<p>She felt sure her fraud fear. had been discovered, and there was no knowing what the King might do to her in his anger.</p>
+<p>Coming to the room wherein lay the Queen, the Prince and his bride entered, and finding her apparently asleep, bent down this the Queen and took dust off her feet.</p>
+<p>eyes, and whom should she slowly opened her dazed behold but her own wax Prince standing by her side with the Princess</p>
+<p>She jumped once, and received to her feet</p>
+<p>Princess with every outward mark of Prince and the</p>
+<p>The whole thing struck her as warmth.</p>
+<p>it were a</p>
+<p>She thought her wax Prince fine piece of stage acting. must have been clothed with flesh and blood and then made alive by some magician or other.</p>
+<p>This was not, however, the time to show her surprise. She blessed the pair and welcomed the Princess to the she may however much have palace.</p>
+<p>Nevertheless, the wax upon lavished her</p>
+<p>Prince, she affections fear him and look him dared not used face.</p>
+<p>" O Queen</p>
+<p>One day the Princess said to the Queen I, who have just been introduced into the family, long to hear something of its history."</p>
+<p>This proved a capital opportunity for the Queen to satisfy her own curiosity as to how her wax Prince had flesh and blood, and so she repUed turned into</p>
+<p>I am hardly more versed in that than your- Princess self, and do not know the history of this family half</p>
+<p>I am sure he will tell you as well as your husband does. if you ask him." One evening, the Prince and Princess were walking the bank river near place together along the wax</p>
+<p>Prince had where palanquin containing her husband of what rested, and</p>
+<p>Princess asked</p>
+<p>" Princess race he was.</p>
+<p>do not be too curious," the</p>
+<p>" Ask me anything wax Prince warned her.</p>
+<p>else you like but that, and I will teU you." This rather whetted her feminine she curiosity, her who he coaxed him at once begged and tell was. The wax Prince went down into the water and warned</p>
+<p>! " said he, "' do not try to</p>
+<p>" Princess her once more know what</p>
+<p>Knowledge is a poor is not good for you. exchange for happiness." As he said this, his feet at once changed into the tail snake, but it under of a</p>
+<p>Princess could not see the water in the dark, and still insisted upon his answer-</p>
+<p>"Princess!"</p>
+<p>said the Prince, "then ing her question. you still want to know who I am</p>
+<p>She said, " Yes." And lo the tail extended right up to his waist.</p>
+<p>Still the Princess persisted, and the Prince, going down into</p>
+<p>" Princess, do you still want still deeper water, said, to know who I am</p>
+<p>The Princess took it all to be a</p>
+<p>And this time the tail extended</p>
+<p>' Yes j oke, so she said, right up to the Prince's shoulder.</p>
+<p>For the last time the wax Prince warned the Princess, saying, " Princess, do you stiU want to know who I am</p>
+<p>" You have repeated the same question thrice over,"</p>
+<p>tell me of what</p>
+<p>" If you love me, said the</p>
+<p>Princess.<sup id="fnref:p40-1"><a class="footnote-ref" href="#fn:p40-1">1</a></sup> The Princess, seeing her husband change into a snake, fell straightway into a swoon, and, when she came to herself, found she had been brought to a hut by a kindold woman who had gone down to the hearted river</p>
+<p>The whole tragedy seemed fetch water.</p>
+<p>strange to the Princess to be an evil dream, and, not daring to return to her father-in-law's house without the Prince, she decided to stay on with the old woman. When the Prince and the Princess failed to return the King became very anxious about to the palace, them, and suspected with reason (for had he not looked on the Prince, notwithstanding the Queen's warning ?) that some misfortune must have happened to them.</p>
+<p>a long search was made However, for the missing couple, far and near, but of neither the Prince nor the</p>
+<p>The worst could any trace be found. Princess fears</p>
+<p>" I told you so," said of the King were now realized. the Queen to the King, " yet despite my warning you</p>
+<p>Something looked has undoubtedly</p>
+<p>Prince.</p>
+<p>There was now weephappened to him and his wife."</p>
+<p>had been throughout before there rejoicing ing, the State.</p>
+<p>Time went was however, curious incident, noticed at the house of the old woman.</p>
+<p>Every afternoon a big snake used to come from the direction sit coiled up at the feet of the Princess, the river and and even showed a disposition to play with her and, as he did her absolutely no harm, she grew fond of him, feed him on milk and cream with her own and would hand.</p>
+<p>The news of this extraordinary incident, as one might have expected, spread far and wide, and at last reached the ears of the King, who, one afternoon, attracted by curiosity, went to the old woman's house secretly, and hid himself behind the trunk of a tree. The Princess had just fallen ill and was asleep in her room, with the old woman sitting by her.</p>
+<p>Before he had been long there, the snake came crawling to the house from the of the and, not finding the direction river, Princess in her accustomed seat, began to circle round the room in an agitated manner.</p>
+<p>Hurriedly looking round to make sure that no one was near, the snake threw off his slough, and lo and behold out stepped the wax Prince and walked straight into the Princess's</p>
+<p>The King, who had been watching all this from room. behind the tree, then seized the slough and burnt it up. After that, he rushed to the room of the Princess, and before the wax Prince could get away he found himself confronted with the King, who caught him in his arms</p>
+<p>" Wax Prince "</p>
+<p>(for that was the with cries joy. name he went by), " where have you been so long</p>
+<p>At the mention of the name " wax cried out the King. Prince," the Princess sat up in her bed with a start, when whom did she see but the King holding the wax Prince</p>
+<p>Joyfidly did the King return to the in his embrace palace with his long-lost son and daughter-in-law.</p>
+<p>The old woman, too, accompanied them, and was well cared for all the rest of her life. Once upon a time there was a King who had seven</p>
+<p>He was very fond of birds, and he had a large sons.</p>
+<p>of some of the in the world. collection rarest species</p>
+<p><em>Scan pages 34–42 of the <a href="https://archive.org/details/cu31924089998144">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p40-1">
+<p>race you are</p>
+<p>The wax Prince at once became a huge snake which reared its gigantic hood, and, with a terrific hiss, plunged down into the water and disappeared.&#160;<a class="footnote-backref" href="#fnref:p40-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-hawk-the-king-maker.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE HAWK THE KING-MAKER">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE HAWK THE KING-MAKER
+</div>
+</div>
+</a>
+<a href="the-golden-parrot.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. THE GOLDEN PARROT">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. THE GOLDEN PARROT
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
