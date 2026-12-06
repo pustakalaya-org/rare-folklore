@@ -1,0 +1,857 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-173698-text/notes.html">
+<link rel="prev" href="the-great-journey.html">
+<link rel="next" href="bibliography-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Myths And Legends Of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="myths-and-legends-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+MYTHS AND LEGENDS OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. PART ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-churning-of-the-ocean.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE CHURNING OF THE OCEAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-churning-of-indra.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE CHURNING OF INDRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-wonderful-cow.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. A WONDERFUL COW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-who-was-made-a-brahmin.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE KING WHO WAS MADE A BRAHMIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-outcaste-who-was-raised-to-the-skies.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE OUTCASTE WHO WAS RAISED TO THE SKIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-man-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. A MAN SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-holy-man-drinks-up-the-ocean.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. A HOLY MAN DRINKS UP THE OCEAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sagaras-sixty-thousand-sons.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SAGARA’S SIXTY THOUSAND SONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ganges-descends-from-heaven.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE GANGES DESCENDS FROM HEAVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-flood.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE FLOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-man-who-was-made-a-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE MAN WHO WAS MADE A GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-boy-who-was-changed-into-a-star.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. THE BOY WHO WAS CHANGED INTO A STAR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-who-became-a-lizard.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. THE KING WHO BECAME A LIZARD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-marriage-of-earth-and-heaven.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE MARRIAGE OF EARTH AND HEAVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meeting-of-the-ages.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE MEETING OF THE AGES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-god-shiva.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE GREAT GOD SHIVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-god-indra-kills-a-brahmin.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE GOD INDRA KILLS A BRAHMIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pride-goes-before-a-fall.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. PRIDE GOES BEFORE A FALL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnus-incarnation-as-the-man-lion.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. VISHNU’S INCARNATION AS THE MAN-LION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnus-incarnation-as-rama.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. VISHNU’S INCARNATION AS RAMA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ramas-loyalty-to-truth.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. RAMA’S LOYALTY TO TRUTH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rama-and-sita.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. RAMA AND SITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ramas-ascent-to-heaven.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. RAMA’S ASCENT TO HEAVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnus-incarnation-as-krishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. VISHNU’S INCARNATION AS KRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="krishna-on-the-battlefield.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. KRISHNA ON THE BATTLEFIELD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-power-of-sacrifice.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. THE POWER OF SACRIFICE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-of-krishna.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. THE DEATH OF KRISHNA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vishnus-incarnation-as-buddha.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. VISHNU’S INCARNATION AS BUDDHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sin-of-speaking-to-a-heretic.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. THE SIN OF SPEAKING TO A HERETIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-two.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. PART TWO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shakuntala.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. SHAKUNTALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="love-conquers-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LOVE CONQUERS DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-nala-and-damayanti.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. THE STORY OF NALA AND DAMAYANTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fowler-and-the-pigeons.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE FOWLER AND THE PIGEONS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-indian-job-and-his-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. AN INDIAN JOB AND HIS WIFE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="fifty-sisters-married-to-one-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. FIFTY SISTERS MARRIED TO ONE MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bird-catcher.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. THE BIRD-CATCHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-and-the-pigeon.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE KING AND THE PIGEON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fear-of-life-and-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. THE FEAR OF LIFE AND DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-old-and-the-new.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE OLD AND THE NEW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-friend-of-all-the-world.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. THE FRIEND OF ALL THE WORLD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-and-thou.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. I AND THOU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="striving-after-unity.html" class="md-nav__link">
+<span class="md-ellipsis">
+44. STRIVING AFTER UNITY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-happens-after-death.html" class="md-nav__link">
+<span class="md-ellipsis">
+45. WHAT HAPPENS AFTER DEATH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-to-please-god.html" class="md-nav__link">
+<span class="md-ellipsis">
+46. HOW TO PLEASE GOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-true-heaven.html" class="md-nav__link">
+<span class="md-ellipsis">
+47. THE TRUE HEAVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-great-journey.html" class="md-nav__link">
+<span class="md-ellipsis">
+48. THE GREAT JOURNEY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="bibliography-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+BIBLIOGRAPHY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes">NOTES<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h1>
+<h2 id="notes_1">NOTES<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h2>
+<p>NOTE A.</p>
+<p>THE SACEED BOOKS OF INDIA Vedas — TMs general name is made to include three very distinct component parts very far removed from one another m time as well as m thought. 1 There are first the Hymns, the Vedas proper. These hymns also vary greatly m age and purpose. They are — (a) The R^g-Ve^, the oldest, and to a very large extent the source from which the later collections of hymns are drawn It is essentially a book of praise addressed to the nature gods of the early Aryans (6) The Sama-Veda, almost entirely composed of hymns drawn from the Rig- Veda. It was compiled for the use of priests at the great Soma sacrifice (c) The Yajw-Veda. It also, though not to so great an extent, is based on the Rig-Veda, and was used by the priests who performed not only the Soma sacrifice, but others as well. These are the three Vedas of which the Mahdhharata so often speaks They were in existence and recognised as “revelation” long before (d) the Atharva-Veda had been recognised or compiled. The Atharva-Veda, says Professor Macdonell, “ only attained its present position after a long stru^le In spirit it is not only entirely different from the J^-Veda, but though a later compilation, it represents a much more piimitive stage of thought ” It is a handbook of spells and cursings. It has to do with the gods of the lower world, and not with the kindly gods of the Rig-Veda, who are expected to bless their worshippers with children and cattle, health and happiness and length of days. Tie Vedic period is beieved to iave begun as early as 1500 B c , and tie R'lg-'Veda SanJiita to have taken its present shape by 1000 b.o. 2 The second portion of the Vedas are the Brahmams^ written in prose Their purpose is to explain the significance of the sacrificial ritual These explanations, however, do not stand alone The Brahmanas also contain a large number of legends, and for that reason are of great value as showmg the changes which took place in the religious beliefs of the people of India. It should be noted that the four sets of hymns have their corresponding Brahmams^ while the dates assigned to them range from 800 to 500 b o</p>
+<p>The Ummshads are reckoned as the third and final portion of the Vedas, hence the name which is sometimes given to them • Vedanta^ or end of the Vedas, The pantheistic groundwork of their doctrines was later developed into the Vedanta System, which is still the favourite philosophy of the modern Hindus. . They reaUy repiesent a new religion. Their aim is no longer the obtaining of earthly happiness and afterwards bliss in the abode of Yama by sacrificing correctly to the gods, but release from mundane existence by the absorption of the individual soul in the world-soul through correct know-</p>
+<p>(Macdonell’s Scmhni Lueratwe, p. 218). With the acceptance of pantheism and the behef that correct knowledge was the key to union with the world soul, went the theory of transmigration, which, according to the above-quoted authority, is to be found in the oldest Ufanishais. The TJfamshads probably began to be written about 600 B 0. Some of them are very late. There is even a Mohammedan treatise which claims the name 1 The three portions of the Vedas are all declared to be Revelation (Sktvi%)^ in contrast to other and later books which are termed Tradition {Smnti) Hymns of the Vedas</p>
+<p>. 1600 B.O.-</p>
+<p>. 800 B.O.-600 B o Tne Brdhmcmas.<sup id="fnref:p314-1"><a class="footnote-ref" href="#fn:p314-1">1</a></sup></p>
+<p>291</p>
+<p>TlLOugh the later literature, which is detailed below in so far as it afEects the subject-matter of this book, is only spoken of as tradition, these works claim for themselves verbal inspiration of the most emphatic kmd Valmiki, the author of the Rdmayana, was told by Brahma that it would not contam one single word of falsehood The creator also intervened m connection with the Mahdbhdrata, and arranged that the god Ganesha should act as scribe to its author As for the Laws of Manu, it is said that the creator himself taught it to Manu alone at the beginning. In the case of the V^shnu Purdna, a mmd-bom son of Brahma undertook to make its author acquainted with the true nature of the deities, with the result that he produced a book equal m sanctity to the Vedas The Mahdhhdrata is spoken of as the jBfth Veda. Approximate dates are given for this post-Vedic literature:</p>
+<p>Rdmdyam</p>
+<p>600 B 0.-</p>
+<p>Mahdhhdrata.</p>
+<p>600 B 0 -400 A.D</p>
+<p>200 B 0 -200 A B.</p>
+<p>Lems of Manu</p>
+<p>The Pwdnas.</p>
+<p>400 a*d.-800 a X).</p>
+<p>NOTE B.</p>
+<p>OTHER VIEWS ON WOMEN. The god Knslma said, “ Women, gambling, bunting and dnnk are the four evils by which people are deprived of prosperity” (M lu 13. 7) He also advises the forcible abduction of bis own sister, defends such action by quoting men learned in tbc precepts of religion, and says, “ Wbo knows what may happen if it is left to the maiden’s choice ” (M 1. 221. 23) Another individual held in high honour for his wisdom says you should never trust a woman, a thief or an atheist, which he varies in another chapter by adding serpents and kings {M v. 37. 39) But the lowest opinions are expressed by the dying warrior Bhishma To enhance the value of his observations it is said that Krishna entered lus body and gave him the knowledge of the Past, the Present and the Future, and said that when he died Imowledge of every kmd would disappear from the earth. Some of these opinions have already been given in the Introduction, others are so frank that they caimot be quoted, but here are some In the Vedas themselves one may read that women are false There is nothing more sinful than women. They are the root of all evils and, even when of noble birth and possessed of protectors, are alwa^ seeking to transgress the restraints laid upon them. The creator himself is unable to keep them within proper limits. How can you expect that men can do so. When the world was first created there was no sin of any Mnd, with the result that men began to attam the rank of gods. This circumstance alarmed the celestials, and they mvited the grandfather (BrahmS.) to do something that would teheve such a grievous situation. In obedience to their</p>
+<p>S92 request Brahma created women of a sinful disposition and with one object in life (if. xin 19, 38-40) The Laws of Manu have equally diverse teaching They say in one chapter, “Day and night women must be kept m dependence by the males of their families. They must be carefully guarded Even weak husbands must strive to guard their wives It is a good plan to see to it that their time is fuUy occupied,’’ though it is recognised that better than placmg them under the supervision of servants, is when a wife keeps guard over heiself. iitei another drop into base suspicions, the same chapter goes on to say that between wives who are destined to bear children, who secure many blessings, who are worthy of worship and irradiate their dwellings, and the goddess of fortune, there is no difference whatever (ix 1, 26). This is a somewhat utilitarian note, but farthei on we come to another passage which must not be ignoied. It breathes that lofty moiahty which m place after place bieaks through the teachings of Manu and illuminates the darkness. “ Let mutual fidelity continue until death • this may be considered as the summary of the highest law for husband and wife Let men and women umted in maniage constantly exert themselves that they may not be disunited and may not violate their mutual fidelity ” (ix. 101, 102) Manu, of course, repeats the tcachmg of the epics, that a woman’s husband is her highest god, that apart from him she needs no rites, no vows, no fasts By obeying her husband, and by that alone, she is raised to heaven. If she wishes to go to heaven, then she must never offend him, whether be be ahve or dead. He may be devoid of every virtue He may follow after other women, a faithful wife must continue to worship her lord. And when he dies she must never so much as mention another man’s name. A virtuous woman never marries a second time, but it IS lawful for a man to marry again (v 147-169)</p>
+<p>NOTES ON THE LEGENDS</p>
+<p>Note to Legend I The Golden Age waa tke first of the four ages We are living m the louith or evil age. Taken together, they amount to more than four million yoais The Sea op Milk — ^Beyond our earth and its surrounding ocean there are said to bo six other encircling continents with then coiiesponding oceans , making in all seven island continents and seven seas The Sea of Milk IS the sixth ocean Eight in the centre of our earth stands Mount Moru, the home of the gods. Brahma, the creator, had a number of mind-bom sons, called Piajapatis or loids of creatures Kashyapa was one of them, lie had eight wives One of them, Ad^(^, became the mother of the Ihvrty-ikree gods (twelve Adityas, eight Vasus, eleven Eudras and two Ashwins) ; another, IHti, was the mother of the demons (Daityas) , a third, Mmm, was the mother of men; while the rest were the mothers of beasts, birds and trees {Ramayam, m 14.). Another tradition, while saymg that Kashyapa was the lather of all creatures, makes him the grandson, and not the son of Brahma, and ascribes to his uncles, the mmd-bom sons of the creator, a share in populating the worlds; thus one of them was the father of demons, another of tigers and so on {Mahabharata, i. 66). Brahma, the creator, 18 frequently called grandfather or great father {PM mdha), because he was the father of Kashyapa and the others, and tWefore the OTandfather of gods, demons, beasts and men. In the Br&amp;nomas, which are earher than the epic poems, Prajapati (in the singular), or lord of creatures, afterwards identified with Brahma, is himself the father</p>
+<p>2B4 of gods, demons and men Tieie are thirty-three gods, and Prajapati is tte thirty-fourti ” {Shatapatha Brdh7mna, IV. 6. 7) It adds, ‘‘ Prajapati is everytlung Vishnu was the youngest of the twelve Adityas , the youngest and the best,’’ says a later admirer He eventually rose to an equality with the creator and ranked as the preserver god The tortmse 'b'nmrvwi'ion {avatdra, or descent) IS only one of ten mam incarnations attributed to Vishnu. Shiva was originally one of the eleven Rudras. He also was raised above Lis fellows, and, along with Vishnu and Brahma, came to form the Hindu triad (trimurti) Another explanation of Shiva’s blue throat is given in the Mahdbhdrata (xu 343),wheie it is said that Vishnu quanelled with Shiva and seized him by the throat, with the result that it has had a blue mark ever since. When the fight took place the other gods were greatly alarmed, and Brahma fell off his chair In the sectarian hteiature devoted to Shiva, his adherents magnify the service he rendered by dnnkmg the poison “Thou mad’st me Thme, didst fieiy poison eat, pitymg poor souls That I might thine ambrosia taste— 1, meanest one The epics, that is, the Bdmdyana and the Mahabhdrata^ which contain the origins of the story, however, place all the emphasis on Vishnu. The Thirty-three goes are frequently referred to in the Big-Veda, but that work does not suggest that Kashyapa was their father. A later mythology is responsible for this idea Ananta (without end) is the great snake {Shesha) on which the world rests. He is a manifestation of Vishnu. Lakshim, originally used to indicate good fortune {Rtg-Veda)y became the wife of Vishnu. Amrita (undying) ; compare the passage m Genesis m. 24, ''And he placed at the east of the garden of Eden Cherubims, and a flaming sword which turned every way, to keep the way of the tree of life.” CMsher passages show that the Amnta did not save the gods from death. The time came when they too had to die and to be reborn. Rahu. — The behef that he tries to swallow the sun and moon at seasons of eclipse still prevails in India, and the multitudes manifest their aimety by beating drums and bathing while the struggle is taking place</p>
+<p>Note to Legend II. Indra — One of the twelve Adityas Origmally standing m the front rank of deities {It%g-Veda)^ he had to give place to the triad Brahma, Vishnu and Shiva, but both the Rdmayana and the Mahdhhdrata recognise him as king of heaven. Many unsavoury stones are told about him and also about Shiva This is one of the most presentable. The epics, however, record such legends without disapproval , though Brahma on one occasion told Indra that ccrtam trying experiences through which he had passed were due to his adultery with the wife of an eminent sage By the time of Tulsidas (sixteenth century), from whom our headline is taken, the Vedic gods had ceased to bo of any real interest to Hindus, and the poet could express himself freely. She pot her feet where her head should have BEEN — ^To make the slightest blunder in the ritual of a sacrifice was sufficient to bring about results the very opposite of what was desired The most striking illustration of this IS in SL jBr i 6 3, when, owing to the misplacing of an accent, an enemy of Indra produced from a sacrifice a son who became not the slayer of Ind/ra^ but the slatn of Indra.</p>
+<p>Maruts —Sanskrit, rm rod/ih^ weep not.</p>
+<p>Note to Legend III.</p>
+<p>Vasishtha, according to the Laws of Manu, was one of the seven great nshis or sages, and also one of the Prajapatis, or lords of creatures (Note I.) He is also spoken of as havmg two fathers, the gods Yaruna and JSxtra, Many of the Rtg-Veda hymns are attributed to him. He appears as a minister of E-ama and Hs royal house for at feast twenty-seven generations.</p>
+<p>There are pour primary castes : the Brahmins or priests, the Bushatriyas pr warriors, the Yaishyas or agricultural and iiading clasheH, and the Shudras or servile, class According to the strange statement m B m 14, they were the ofEspring of Manu, wife of Kashyapa The Brahmms were born from her mouth, the warriors fiom her breast, the Vaishyas fiom her thighs and the Shudras from her feet The more usual ciqilanation is that they originated from those portions of the creator’s body (M. xii 297) This legend is also referred to m the creation hymn, Rtg- Veda, X 90, in which the universe, including gods, animals and men, as well as the Vedas, are reckoned as parts oi Purusha, the primeval male. “ When they divided Puiusha, how many portions did they make * What did they call his mouth, his arms ^ What did they call his thighs and feet * The Brahmin was his mouth, of both his arms was the Rajanya made His thighs became the Vaishya, fiom his feet the Shudra was produced” (Griffith’s translation) The Greeks (Yamm) no doubt refer to the Bactnan Greeks, descendants of those whom Alexander the Great left behmd him and who carved out for themselves kingdoms on the borders of India. Barbara is the Greek word harbarm The Huns {Hum) and Soythtans (Sha^) also established themselves in India The Chinese (Cmnas) probably refer to a tnbe on the north-east of India The JPaethians had control of Baluchistan and Khfindahar in the first century a d Their prince, Gondophares, is said to have been baptized by St Thomas Yama. — The god of the lower world and judge of the dead. In the Vedas, spoken of as the first man who died, he had nothing to do with the punishment of the wicked. In the epics and Pwrams the souls of the dead appear before him and receive reward or pumshmont according to their deeds.</p>
+<p>Note to Legend IV. The nymph Menaka became the mother of Shakuntala, whoso subsequent career is desenbed in Legend XXX. This incident is supposed to have taken place in the first ago of the world. We shall find Vishvamitra acting as counsellor to Rama (H i -vii ) at the end of the second age, one million years later But his age was nothing to that of another of Rama's ministers, who had witnessed many dissolutions of the universe, and yet looked like a young man of twenty-five {M m 183). PusHKAE, India's most sacred lake, is a few miles distant from Ajmer, Rajputana Many thousands of pilgrims bathe there at full moon in the month of November, when the waters are supposed to be particularly efiS.cacious There are only two temples to Biahma m all India, and one of them is at Pushkar. To so low a depth has the creator fallen, while Vishnu and Shiva are eveiywhere supreme The theory, that a man is bom into a particular caste as a reward or as a punishment for what he did in a former life, accounts for the rigidity of the caste system Human equality and democracy are impossible so long as belief in caste and transmigration pievails m India.</p>
+<p>Note to Legend V. Tbihhanku was an ancestoi of Rama, the incarnation of the god Vishnu The solar race claims descent from Manu, who after the Flood repeopled heaven, earth and hell with gods, men and demons. Manu was the ofisprmg of the Sun (see Note X ). His son, Ikshvaku, built Ayodhya (Oudh) The jCaw of Manu, ascribed to this individual, are still quoted in the law courts of India Tnshanku is identified with OT%on The nmiTH are the Prajapatis oi mind-born sons of Brahma (Note L), and the piogemtors of gods and demons, men, animals and trees They are referred to very frequently. The different hsts do not always agree. We even get lists of eight and mne. In the Laws of Manu again we read not oF mh%s, but of PrajapaHs, ten in number, while the Bdmayana speaks of seventeen and the Mahahhd/ra^a of twenty-one. In addition to these great fish^, there are many other r%shw or sages ; e.g. the authors of the hymns of the Vedas are so referred to. Mixed mareiagbs — In the tenth chapter of the Lam of Manu, mamage between memheis of different castes IS condemned, and the Chandala is spoken of with special opprobrium. But in chapters three and nine it is said that a Brahmin may marry, in addition to a wife from his own caste, one from each of the castes below. Another law-book says that, while a Brahmin may marry wives from his own and from the second and third castes which are reckoned as twice-bom, he may not marry a Shudra. In the Mahabhdraia we have the general statement that in addition to marrying a wife in his own caste a man can also marry in the castes below Ins own. That means that the Shudra or lowest caste can only marry from his own caste. It is always reckoned as a great sin for a man to approach a woman of a higher caste. Hence the objection to the Chandala. The epic recognises that there aie many such outcastes It also says that the sons of wives belonmng to a lower caste are reckoned as members of their father’s caste. As to marriage with a Shudra woman, it says the practice is common, but scripture does not sanction it (xiu. 44). The laxity of the epics and the law-books filled the commentators of later days with pained amazement. Marriage is now only permitted within one’s own caste And there are several hundred castes and sub-castes.</p>
+<p>Note to Legend VI. There are a number of references in the R%g-Veda (i. 24. 6. 2) to the efficacy of Shunashepha’s prayers. Vardna was one of the most prominent and powerful of the Vedic gods. There was a distinctly moral element in his character which was lacking in his brother deities. By the time of the epics he had fallen from his high estate. He is often spoken of in association with Mitra, and sometimes m wa^ not to his credit, as in the legends of Crvasi, the celestial nym]^, and of Menu’s daughter. The AUa^eya mahmema is an earlier work than the Mmayoma If the reader wiU compare the names of the gods which appear in the two narratives, he wiU see how the situation had changed. Prajapati the lord of creatures, (Brahma’s predecessor), Agni the god of fire, Savitar the sun, Varuna, Vishvadevas (all the gods), Indra, the Ashtous (harbingers of daira.) and Ushas (the dawn) appear in the former narrative In the later, only Agm and Indra remain, while the name of Vishnu is new. The sacnfioial post to which the youth was bound is spoken of as Vishnu’s Man sacrifice — ^In Shatapatha BiShmcma, i. 2, 3, C, we read that at first the gods offered up a man When he was offered up, the sacrificial essence went out of him and entered into a horse They offered up the horse, and the sacrificial essence entered into the ox. When the ox was offered up, the essence went out of it and entered the sheep. The same process was again gone through, a goat beoommg the substitute of the sheep From the sacrifice of the goat the essence entered into the earth. When the gods dug for it there, they found it m nee and barley. The comment is • “As much efficacy as all these sacrificial victims would have for him, so much efficacy has this oblation (of nco, etc.) for him who knows this ’’ Here, no doubt, is the history of the process when less cruel and less costly sacrifices were shown to be as efficacious as those fomorly practised</p>
+<p>Note to Legend VIl. Agastya is credited with having two fathers, the gods Mitra and Vanina, and the story of his birth is one of the most repulsive in Hmdu legend. Further reference to his miraculous power will be found in Legend XVIII Mention is made of Vishnu’s incarnation as a Boar, as a Man-lion and as a Dwarf. (1) In the MaMbhwrata (m 142) it is said that, owing to the neglect of BrahmS, no deaths took place among men or beasts, while births went on as usual. As a result of such a great increase in the population, the earth sank down to a distance of seven thousand miles. When the earth appealed to Vishnu for help, he assumed the form of a boar and raised up the earth to its place with a single tusk This deliverance is attributed to Brahma in the earlier literature, e,g. in one of the two accounts, and presumably the older, that are recorded m the Ramayana. Bralima’s (or Prajapati’s) feats are in this way transferred to Vishnu. (2) For Vishnu’s appearance as a man-Kon, see Legend (3) In the Ramayana (i. 31) it is said that a demon called Bali had by the might of his asceticism secured control of the three worlds The gods appealed to Vishnu to take the form of a dwarf and by stratagem get the better of Bah, who was so generous to suppliants that he granted the prayer of every one who came before him According to their request, Vishnu appeared before Bah in the form of a dwarf, and made the apparently simple request that he be granted as much earth as he could cover in three steps When the demon had acceded to his petition, the dwarf at once enlarged himself to so great a size that in three steps he traversed the whole expanse of earth and heaven Bah was thus deprived of lordship over everything but the lower regions, to which he was immediately hurled. The germ of this legend appears m the Rig- Veda (i. 22), where we read • “ Vishnu strode over tins universe : in three places he planted his steps ” Indian commentators explam that Vishnu is the Sun (AdUya), and that he plants one foot on the place of rising, another in the meridian sky, and the third on the hill of setting (see Muir, OS T , vol iv pp. 63, 66) In the Shata^ha Brahnuma, i. 2, 5, the legend has begun to grow, and telle of one of the many battles between the demons (Asuras) and the gods, in which the latter had sustained defeat It says that when the demons began to divide the earth among themselves the gods asked for a share. The demons replied that they would give as much as Vishnu, who was a dwarf, could lie on. Once they had got so much the celestials gradually recovered the earth.</p>
+<p>Note to Leoend Vin. SoNLESS MEN — “ Nothing IS more noteworthy in comparing Hinduism with other religions than the elaborate nature of its funeral rites and the extraordinary importance attached to mamage with a view to providing sons for the due performance of those rites/’ These rites supply the departed spirit '' with a kind of intermediate body, and were it not for this intermediate frame — ^believed to be created by the offerings made durmg funeral ceremonies — ^the spirit would remain ... in the condition of an impure and unquiet ghost wandering about the earth, or in the air among demons and evil spirits, and condemned itself to become an evil spirit ” (Momer Williams) A son is called p'utra because he delivers {trahyate) his father fiom hell (piU) by the ceremonies he alone is able to perform. Rama, the incarnation of Vishnu, is made to quote an ancient saying</p>
+<p>“A son IS bom his sue to free</p>
+<p>From Pufa infernal pains</p>
+<p>Hence saviour of his father ho</p>
+<p>The name of puira gains ”</p>
+<p>(Gnfeh’s translation, p 216 )</p>
+<p>Note to Legend IX. The WATER OBLATION foims an important part of the ceremonies for the dead. Balls of rice or flour are also offered Garuda, the vehicle of Vishnu, on which that god always appears nding, was a great bird. He was a son of Kashyapa, bom to him by one of his numerous wives. He was thus a grandson of Brahma. His mother was a daughter of one of the lords of creatures. He was a virment enemy of his half-brothers of the serpent race.</p>
+<p>The reverence for the Ganges as a sacred stream is shown in both the epics In the Rig-Veda it is only mentioned twice, and that quite casually. But the river Saraswati (now disappeared) appears to have been to the earlier Indians what the Ganges became to their descendants (Muir, 0. 8. T,, vol. v, p 338).</p>
+<p>Note to Legend X.</p>
+<p>Mavtt. — ^The references to Father Manu in the Rig-Veda are ven numerous, and show that the authors oif these hymns looked to him as the progenitor of their race, or the first Manu. But the legend in the Shatajpatha Brahmana presents him as the sole survivor of an earher race. It will also be noticed that he and the wife, whom he secured by means of his sacrifices, became the parents of a new race of human beings, and not of gods, demons, beasts and men, as the epic declares. Another point to be noted is that the Fish in the earlier story says nothing about himself ; the later fish says that he IS Brahma The followers of Vishnu were not content to allow this manifestation to Brahma, and eventually claimed that the Fish was an incarnation of Vishnu. Father Manu of the Veda and Brahmana becomes Manu, the son of Vivasvat, or the Sun in the Mahabhdrata; and this Manu is not the first, but the seventh Manu of Hmdu chronology, which says that our universe will last for one thousand cycles of four ages — a period of 4320 miUion years — durmg which time there will exist or reign fourteen Manus, one succeeding the other The Rdmdyana knows nothing of this vast chronology, but it exists in the MaJidbhdrata and m the Puranas^ where it is set forth in great detail. The Laws of Manu sometimes claim that the first and sometimes the seventh or present Manu is their author. It will also be observed that there is no mention of the seven nshis in the earlier legend.</p>
+<p>Note to Lmmi) XI. In view of this inordinate glorifying of the Brahmin, it IS only fair to add that he sometimes receives wammgs against the dangers of pnde, ignorance and greed, e.g. As an elephant made of wood, as an antelope made of leather, such is an unlearned Brahmin ; those three have nothing but the names. Let not a Brahmin, even though in pain, speak words cutting others to the quick ; let lam not injure others in thought or deed ; let him not utter speeches wbch make others afraid of him, smee that will prevent him gaining heaven. A Brahmin should always fear homage as if it were poison.'" He is also reminded that the receiving of gifts is dangerous, because through his accepting many presents ‘‘the divine light is soon extingoisied^’’ (Xaw 0/ Manu, u. 167, 161, 162, iv 186) In the Mahabharata also, Yudhisthira declared that the true Brahmin was he in whom truthfulness, good conduct and mercy were found, and that the Shudra who possessed these qualities was not a Shudra but a Brahmin, while the Brahmin who had them not was a Shudra (m 180) But both the Lmvs and the epic are remarkable tor the variety and the inconsistency of their teaching, as a further study of this book will reveal The GayatrI verse, also called Savitri, is to be found in the Rig-Veda^ iii 62. 10. It is as follows in Enghsh. Let us meditate on that excellent glory of the divine vivifying sun (Savitar) , may he enlighten our understanding/’ The Brahmin who repeats this verse, the sacred syllable Om, and the three words Bhur, Bhuvah and Swar (Earth, Atmosphere, Heaven), both morning and evening, need do no more Ho acquires as much merit as if ho had repeated the three Vedas. Any twice-bom man (that is, a member of any of the first three castes, excluding the servile Shudra) repeating them one thousand times outside the village, will be freed from even a great sin They are the portal of the Veda and the gate leading to Brahm. ‘‘ Nothing surpasses the Gayatrl verse ” [Laws of Manu, ii. 78-83) Yoga — The word yoga is interpreted to mean the act of fixing or concentrating the mind in abstract meditation The repetition of the syllable Om is supposed to have marvellous results in achieving this end, and emphasis is laid on suppression of the breath, the adoption of certain postures, the restraint of the senses, and fixing the eyes intently and incessantly on the tip of the nose. Monier Williams, from whom I quote, sajrs that yoga appears to be a contrivance for concentrating the mind with the utmost intensity upon nothing in particular, and is a strange compound of mental and bodily exercises. As taught by its founder, it aims at union witjh the universal Spmt, but m practice its methods, often of a distorted and exaggerated character, have been employed by the Yogis, followers of the god Shiva, in his more tomfic aspect. (^See Indian p. 94.) The Yoga, which is commomy regarded</p>
+<p>306 as a branch of the Sankhya school, is scarcely worthy, says the same wnter, of the name of a system of philosophy, but it always appears among India’s Six Systems of Philosophy.</p>
+<p>Note to Legend XIL This legend is taken from the Vishnu Purdna As its name implies, it was written by the sectarian followers of that god, and they always seek to exalt their own particular deity at the expense of the others. But there are other Purdnas which similarly sing the praises of Brahma and Shiva It IS only the MahdbMrata which is tolerant enough to give room to all classes, and is prepared in succeeding chapters of the same book to emphasise the uniqueness and superiority of different gods. But it will also be noted that the Purdna has developed, what already exists in the Mahdhhdratay the declaration that the three gods, Brahma the creator, Vishnu the preserver and Shiva the destroyer, are merely manifestations of Brahm the Supreme Soul of the universe. It is not, however, content with that, and insists on identifying with Brahm its own particular deity, who has just been said to be a manifestation of Brahm But this is merely an introduction to the still more complete pantheism with which the legend ends.</p>
+<p>The statement that the four castes sprang from Vishnu and not from Brahma is another illustration of the way m which the sects appropriate to their own god attributes and works that had formerly belonged to other gods. (See Note III.)</p>
+<p>Note to Legend XIII.</p>
+<p>“ The dread of continued rebirth is the one haunting thought which colours the whole texture of Indian philosophy,” says Momer WiUiams, and it is the burden of the common man as well, whose constant question is how shall I get nd of the eighty-four, or the eighty-four lakhs of births (8,400,000) through which each soul has to pass. But it IS the deeds, the actions (hirrm) of his former life wbch are responsible for what each one is now He comes not trailing clouds of glory, but burdened with his accumulated load of harma. To their added sorrow, the characters in the epic were exposed to the most arbitrary and unjust cuismgs of those they happened to ofiend. But this also was explained as due to karma or Destmy. As other legends show, both Providence and Destmy are spoken of m ways difficult to reconcile either with one another or with karma.</p>
+<p>Note to Legend XIV. The Lunar race of kings claims descent from the moon god. The Nymphs oe heaven were produced at the chunung of the ocean (I.) The Gandharvas, the offspring of Kashyapa according to the orthodox view, are also said to have ongmated from Brahma’s nose Divided it into three. — “ The god of fixe was sometimes held to possess a kind of tnple essence in himself ” (Momer Wilhams, p. 10) , and the kmg was told to divide the fi.re into three, in accordance with the precepts of the Vedas. PuBURAVAS was a grandson of the moon B%g-Yeda, X. 96, consists of a malogue, “sometimes almost unintelligible,” between him and Urvasi The legend also appears in the Shatapatha Brahmma, xi. 5. 1, and the Md^Mrata, i 76. Max Muller considers that the story IS one of the myths of the Vedas which express the correlation of the dawn and the sun But he also observes “ We must certainly admit that even in the Veda the poets . . . were ignorant of the ongmal meaning of Urvasi and Pururavas, To them they were heroes, inde^ite beings; men, yet not men; gods, yet not gods.” (Chips from a Oernum Workshop, vol. ii p 105).</p>
+<p>Urvasi. — ^When the pure-nunded Atjuna went to heaven, he declined to associate with Urvasi, despite the fact that the god Indra wished him to do so. In her anger the nymph cursed him to become a eunuch (M. iii. 46).</p>
+<p>Note to Legend XV. The Purdna irom which this legend is taken says that this king was a great-grandson of Manu, the secondary creator of the present universe, and that during his absence in heaven twenty-seven revolutions of the four ages had passed away Twenty-seven cycles of the foui ages means more than one hundied million years When the end of a cycle approaches, accoiding to the Mahablimata, the inhabitants grow more and more evil Wicked kings like the Yavanas or Greeks secure sovereignty In the fourth age even the Brahmins abstain from sacrifice and the study of the Vedas they desert the ascetic life of the forest, and are willing to eat anything. Shudras (i e the fourth or servile caste) become prayerful, while the Brahmins neglect the gods Traders use false weights, and kmgs oppress their subjects famine and disease cover the earth {M. iii. 188). See also the quotation at the head of this legend. When the fourth age has come to an end a new cycle begins. The first age, called Knta, lasts . 1,728,000 years The second age, called Treta, lasts . 1,296,000 „ The third age, called Dwapara, lasts . 864,000 „ The fourth age, called Kali, lasts . 432,000 „</p>
+<p>Total . . 4,320,000 „ One thousand cycles of the four ages equals a day of Brahma, At the end of a day of Braima the dissolution of the universe takes place It is first consumed with fire, and then the fire is extinguished by torrents of water gods and demons, beasts and men have all perished Brahma is left alone in the universe, and when he is thus left alone he falls asleep, and he remains asleep for what is called a mght of Brahma, which is equal in length to one of his days {M. in 188). Later legends say wiat it is Vishnu, not Brahma, wno thus falls asleep, and in sayi^ so they identify him with Brahm, the supreme rairit ; and when the night of Brahma has expired and Vishnu awakes, a lotus springs forth from Vishnu’s navel., Brahma the creator emerges from the lotus, and, as the agent of Vishnu, hegms to create the muverse and its inhabitants, gods and demons, beasts and men, once more (B YU 72 , itf lii 12), Markandeya, the nshi, who was a friend of both Eama and Krishna, is said to have hved through many dissolutions of the universe. During one of the mghts of Brahma he spent some time in Vislmu’s stomach, where he saw gods and demons, beasts and men, nvers and mountains and seas (M. ui 188). Vishnu is pictorially represented as reclining during this period on the great serpent Shesha, which IS also a manifestation of himself The serpent again rests on the waters with his many-headed hood suspended over Vishnu, while the lotus sprmgs from his navel and the four-headed Brahma is seen emerging therefrom. It is a very common picture in Indian homes</p>
+<p>Note to Legend XVI, The story of Shiva’s intervention at the sacrifice of Daksha is frequently referred to in the literature of India Sec also Legend XXVI , which probably contains the earlier form of the legend. The begmmngs of it, however,, appear in the Y&lt;yw-Veda, and there we may suppose it is the assertion of Rudra’s supenoiity over the other Vedic gods. But as recorded in the epics we must see m it a struggle between the worshippers of Vishnu and Shiva. In a stron^y sectarian work like the Han-vema such a situation could not be tolerated, and there we read that it is Vishnu and not Brahma who intervenes, and much more drastically. According to that work, when the sacrifice was destroyed and the gods fled in dismay, Vishnu seized Shiva by the throat and compelled hun to desist and to acknowledge his master (Dowson).</p>
+<p>The MaMhM/rata, with its usual impartiality, finds room for the exclusive praise of both deities. In the thirteenth book, for instance, Krishna, the incarnation of Vishnu, says that the go(^, including Brahma and Indra, find Shiva beyond their comprehension It was Shiva, and Shiva alone, whom the gods worshipped. In a previous birth Krishna had worshipped Shiva for millions of years, and Krishna himself declared that it did not matter what sins a man committed — ^he might be the destroyer of the whole universe and be stained with every sort of evil — if he worshipped Shiva these sms would all be wiped away. Despite the fact that no one was so dear to Shiva as Krishna, Krishna had not been able to look at Shiva, He received, however, a number of boons, one of which was that he should have sixteen thousand wives , he was made acquainted with Shiva’s one thousand and eight names, and told that Shiva was the original cause of all things, the Supreme Soul of the universe. Some of these names are as follows : You are existent, you are non-existent, you are eternal time, you are the soul of all creatures, you have big nails, you have a big stomach, you have a large nose, you cover infinite space, you have bloody eyes ; you are attainable by knowledge alone, you aie the supreme phallic emblem, which is worshipped by both gods and demons ; you are the greatest of the gods and an object of veneration even to Vishnu ” {M. xui 14-18), On the other hand, a later chapter says that Krishna, the mcamation of Vishnu, is the lord of the universe, the god of gods, the infinite, the foremost of all beings and the highest Brahm. Uma, the wife of Shiva, because of a quarrel between her husband and her father, cast herself into the sacrificial fire and became the first Sati (Suttee). The word SaU means the true or virtuous woman, and was applied to those wives who mounted the funeral pyre of their dead husbands. The more terrific forms of Shiva’s consorts are Dwga and KaU. ‘‘Kali is represented as a black woman with four arms ; in one hand she has a sword, m another the head of a giant she has slam, with the other two she IS encouraging her worshippers. For ear-nngs she has two dead bodies, and wears a necklace of skulls ; her only clothing is a girdle made of dead men’s skulls, and her tongue protrudes from her mouth* Her eyes are red as those of a drunkard, and her face and breasts are smeared with blood” (Wilkins’ Hindu Mythology, p. 318). Rough-coloured drawings of Kali, as thus described, are sold in the bazaars and bung up in Hindu homes.</p>
+<p>Note to Legend XTII The legend not only shows the exalted rank of Brahmins as greater even than the gods, but the power of asceticism. A very sorry tale, it was told to the lofty-minded monarch to show that even the gods had sometimes to go into exile and hide themselves, ]ust as he had to do. The narrator adds that this story is of the same rank as the Veda in sanctity</p>
+<p>Note to Legend XVIII. Every hymn they uttered added to Indea’s STRENGTH — Compare with this the statement m the ShcOapatha Brahmana (3 1, 4. 3). “ By means of the sacrifice the gods obtained that supreme authority which they now wield ” Agartya does not usually appear in the list of the seven m/m, who are supposed to be the nund-bom sons of Brahma. The hsts given in the Brahrumas differ from those given m the epics</p>
+<p>Note to Legend XIX. Vishnu’s incarnations as the Tortoise (I.) and the Ksh (X.) have been ^ven already. His chief incarnations are spoken of as ten in number (1) the Tortoise ; (2) the Fish; (3) the Boar (see Note VII )</p>
+<p>, (4) the Man-Lion , (6) the Dwarf, to circumvent the demon Bah, a grandson of the hero of this legend (Note VII ) , (6) Parashurama, to slay the warrior caste {M iii 117) , (7) Rama (XX.); (8) Krishna (XXIV.) ; (9) Buddha, to deceive the demons (XXVIII.) , and (10) Kalki, which is yet to take place, to destroy the wicked at the close of the present evil age, and re-establish righteousness (F. P iv. 24)</p>
+<p>Learn to adobe Vishnu.— This legend is taken from the Pwamas, which are some centuries later than the RamSyam and the MaJiabTmata. In the interval the doctrine of hhalctt, already patent in the Bhagamd^, had had time to develop This doctrine taught the duty of devotion and faith towards the object of one’s worship. Later centuries were to develop that idea still further, as in the Bamayan of Tuls%das (1532-1623 ad) Students of Hinduism, such as Professor Weber, think that the introduction of faith and devotion into the Hindu system is due to the influence of Chnstiamty. Whether that be so or not, there is no doubt that the presence of these elements IS the highest and most refining influence that exists in Hmdmsm to-day. The Yishm Pwra/na also elaborates, in a way that neither of the epic poems does, the view that Vishnu is not merely one of the Hmdu triad (Brahma, Vishnu and Shiva), but that he is the eternal spirit Brahm, with whom the individual spirit also must seek to be identified The reader will not fail to contrast this lofty language with the gruesome narrative of how the man-lion tore to pieces the demon kmg. Sama-Vbda is the third Veda, but it is almost entirely drawn from the Rig-Yeda^ the earhest of the four. It was specially arranged for musical purposes. Brahm is my name. — As this book is for the general reader, it has been thought best to read Brahm for the eternal Soul of the Umverse, i e Brahma (final “ a ” short) to avoid confusion with Brahma (final “ a ” long), the creator god. In the second part of this book the reader will obtain many illustrations of the central doctrine of philosophic Hinduism : “ I am all things, all things are in me, Brahm is my Mme ”</p>
+<p>; the way of knowledge which leads to emancipation and saves from the burden of rebirth. Such a belief, however, does not abolish the gods It merely recognises their temporary and subordinate nature. In the BJiagavadpta, Krishna, while declaring himself to be the Supreme ^int, says, “ Those who worship the gods go to the gods, and my worshippers likewise go to mo ”</p>
+<p>(vii. 23, ix. 26), and “ even the gods are always desiring to see this form of mme ”</p>
+<p>(xi. 62)</p>
+<p>Note to Legend XX. Ravana saw the thbee worlds in the stomach of Vishnu. — This is a very common conceit In the Bhagavad^ta, when Atjnna was favoured with a vision of Krishna in his divme form, he cried out, “ 0 god t I see within thy body the gods, as also all the groups of various beings ; and the lord Brahma seated on his lotus seat, and all the sages and celestial snakes ”</p>
+<p>(xi 15). The golden phallus — The Padma Purana says that the employment of the male and female reproductive organs as the emblems of Shiva and his wife was due to a curse pronounced by the sage Bhngu, when the god, owing to being immersed in pleasure, failed to grant him an interview (Wilkins’ H%ndu Mythology,</p>
+<p>288) Garuda, the vehicle of Vishnu See Note IX RiVANA, great-grandson of Brahma, his grandfather was Piilastya, one of Brahma’s mmd-born sons and one of the seven r%sh'is According to one narrative, Pulastya was the father of the demon race.</p>
+<p>Note to Legend XXI Dasharatha’s age. — ^Another version says he was sixty thousand years old.</p>
+<p>Ayodhya, the capital of Koshala, the modem Oudh, in the United Provinces, probably not far from the present Pyzabad.</p>
+<p>The white umbrella was the emblem of sovereignty</p>
+<p>The thirty-three gods — See Note I</p>
+<p>There is no heaven for a sonlbss man — See Note VIII.</p>
+<p>The Buddhist as a thief — Por Hinduism’s attitude to Buddhism, see Legend XXVIII.</p>
+<p>Note to Legend XXII.</p>
+<p>The reader is referred to Legends XXX. and XXXIV. for other pictures of Indian womanhood, and also to Note B,</p>
+<p>ValmIki, the author of the Pim&amp;yam, was, according</p>
+<p>313 to 1. 2, commanded by Brahma to compose that work, with the promise that it would not contam a single untruth. By virtue of his yoga powers the poet 1786 able to see the characters of his poem “ laughing, talking and beanng themselyes as in real life.” SiTA’s SECOND BEP0DIATION — It IS difficult to Understand why the poet should attiibute such base and callous conduct to his hero Happily fox Rama’s fame, there is reason ior believing that a latei and meaner hand IS responsible for malang this futile addition to the original poem. Tulsidas, in his work, ignores this second repudiation Laksumana’h character is almost consistently of a high order. It is all the more wonderful that he should be represented as feeling comforted by this story. The duty of giving sheltei to a sujipliant is lecognised as always binding on inortials The sage who cursed Vishnu was llhrign, who cursed Hliiva on another occasion. See Note XX</p>
+<p>Note to Legend XXIII.</p>
+<p>ShUdra.— The members of the fourth caste were not allowed to practise asceticism, to read or listen to the Vedas. The Biahnim who explained the law to a Shudra or cUctated to him a penance, was told that ho would go down with his pupil to the hell that had no bounds. His name had to be one expressive of contempt. It was no Seat matter to kill a Shudra. The penance for killing m was the same as that appointed for killing a dog, a lizard or a crow. But no penance could expiate the killing of a Brahmin (see JLaws of Mam, i. 91, u. 31, XI. 90 and xi. 132). The eariier books of the E^myana do not indicate such contempt for the low caste, or even for the outcaste.</p>
+<p>Hurvasa. — We shall find in another le^nd (XXVII.) that this fil-natured nsA* again interfered with equally disastrous results. Durvasa’s asceticism had apparently no effect on his moral character. Unfortunately, asceticism and morals were not often related. “ Such an poetic,” says Hopkins, “ has no ordinary rules of morality. In fact, Lis practices are most peculiar, for to seduce young women is one of lus commonest occupations , and m las anger, to cause an injury to his foes is one of the ends for which he tods. The gods are nothing to him They are puppets whom he makes shake and tremble at will As portrayed m the epic m terms of common sense, the Mum (silent samt) is a morose and very vulgai-minded old man, who seelcs to intimidate others by a show of miiaculoiis power ” Mr. Hopldns recognises, of course, that there were others of a different type, and it should be remembered that Vishvamitia’s asceticism did not prevail tdl he had conquered both anger and lust. Lakshmi, the goddess of prosperity, was supposed to have appealed m the form of Sita OM (aum) — ^Monier WiUiams suggests that the three letters adm were ongmally the imtial letters of the names of Fire, Wind and Sun, that is, Agni, Vayu and Mitra. In later times they were taken to typify Brahma, Vishnu and Shiva “ The syllable om is the supreme Brahm and can never be destroyed ” {L of M n 83, 84) Gayatiu vbbse. — See Note XI. Even the most degraded — See also the passage m the BhagamdgUa. “ Even those who are of sinful birth, women, members of the third caste and the fourth caste, likewise resorting to me, attain the supreme goal. What then need be said of holy Brahmins and royal saints who axe my devotees ”</p>
+<p>(ix 32).</p>
+<p>Ip they see all things in Vishnu. — The reader will not find such a pantheistic statement m the earlier books of the Rainayana.</p>
+<p>Note to Legend XXIV</p>
+<p>Muttra (Mathura), on the banks of the Jumna River. As the birthplace of Krishna, it is stiU a place of pdgnmage.</p>
+<p>Sea op Milk —See Legend I.</p>
+<p>NiiuDA, known as the monkey-faced or mischief-maker, because of the satisfaction he found in causing strife. He travelled constantly between earth and heaven. In a quarrel he had with the creator, Brahma condemned him to a life of sensuality. In reply, he cursed Brahm?.</p>
+<p>316 to commit the sm of mcest and to be unworthy of the worship of men. Balarama — See Legend XV for the story of his bride. Cow DUNU is still reckoned as very holy The snake was merely fuljtlling the law op its BEING. — See Bhagamilgltd (xvm. 47), where it says “ One’s duty though defective is better than auothoi’s duty well ])priormed Performing the duty prescribed by nature, on(5 does not commit sin. One should not abandon a natural duty —though tamted with evil ” The wives and daughters op the cowherds.— -The best comment on these incidents is to quote from the Pretn Sdqar, c. 31, which is the Hindi version of the, tenth book of the BimgavaUi Putarm “ Then taking the cowherdesses, Krishna went to the banks of the Jumna, entered the water, and having relieved fatigue and come out and satisfied the desiie of all, he said, ‘Now four gharis of the night remain, do you all go home ’<sup id="fnref:p339-1"><a class="footnote-ref" href="#fn:p339-1">2</a></sup></p>
+<p>Note to Legend XXVI. Saceihce oe Daksha. — See Legend XVI. Bhaga, Savitar and Pushan were all Vedic deities. It IS to Savitar as the Sun that the Gayatri verse was addressed. The story gives hints of the time when the other Vedic gods were bemg pushed aside by the Eudra, who ultimately became the great god Shiva Shiva — See also Note XVI. When Kiishna and Ai]una, in the hope o£ obtaining Shiva’s assistance m battle, paid a visit to Shiva’s heaven, Krishna sang his praises as the creator of the universe and the highest Brahm, the source of all. Shiva addressed Krishna and his companion as the foremost of men, while Arjuna to his great amazement saw lying beside Shiva the offerings he had mghtly presented to Vishnu (M. vii. 80). After the battle a soit of reconciliation of opposites was achieved when Krishna said, I am the soul of the worlds , Eudra (Shiva) again IS my soul. It is for this that I always worship him If that god of gods be adored, then is Vishnu always adored If 1 do not worship him, nobody would worship my own self ” (M xii. 342). Hopkins remarks that Brahma never had a strong sect to push his claims as the two other deities had But it is worth noting that both 2?. (vi. 106) and M. (m. 3) have hymns m praise of the Sun, which not only say that he is all the other gods, who arc duly named, but assert that the other gods obtained their lofty state as a reward of worshipping him Condemned his proposal as immoral. — ^Despite the recognition of this fact, the sacrifice! was able by the power of his sacrifice to secure the assistance of the god in the performance of a wicked deed No legend shows more clearly the divorce between religion and morals</p>
+<p>Note to Legend XXVII Yoga.— See Note XL Balarama —For his manifestation as Shesha, see Legend XXIV. It is on Shesha that Vishnu reclines during the intervals of creation. It was Shesha, or Va.suki, whom the gods made use of at the chummg of the ocean Naeayana — This name was originally an epithet of Brahma and was appropriated by Vishnu ; so called because the waters (warn) weio ms JBist dwelling-place {aifcma) {L. of M. 1. 10). 'Sati —See Note XVI.</p>
+<p>Note to Legend XXVIII. That demons as well as gods, bad men as well as good, read the Vedas and practised asceticism and other religious ntes, is clear from both the epics and the Purams. Jains. — ^This sect stiU exists m Western India. Buddhists. — For many centuries there have been no Buddtusts m India. They stiH prevail in Burmah and Ceylon. The Bhagavata Purana cleverly brmgs m a reference to both heresies by saying : “ Vishnu will become incarnate under the name of Buddha, the son of Jina, for the pur]pse of deluding the enemy of the gods.” The /Sibiwa Purana also refers to the delusive instructions of Buddha, who spoke “ with a low, sweet and affectionate voice ” (Wilkins’ Mythology, p. 230) It was the atheistic implications of the Buddha’s teaching, “ this world exists without support,” which ollonded India as much as his criticism of the Vedas and his abuse of Brahmins.</p>
+<p>Note to Legend XXIX. SvAYAMVABA WES the maiden’s choice of her husband. This practice was not uncommon among the warrior caste at least. Vtdeha was the country of Sita, the wife of E&amp;ma. It corresponds with Northern Bihar. Vaidisha is the modern BMsa in Central India. Changed into a dog — It is usually assumed that the soul spends lor^ periods in heaven or heE between each life on earth. The PBiNOBss caused the peacock to be bathed. —<sup id="fnref:p341-1"><a class="footnote-ref" href="#fn:p341-1">3</a></sup> the close of a horse sacrifice is freed from guilt ” (L of M XI. 83)</p>
+<p>Note to Legend XXXI When his daughter reached puberty - This passage indicates that early mamage was not approved of It is spoken of as the characteristic of the fourth oi evil age, that girls of seven years of age give birth to children {M 111. 188), while in M. 1 64, it is said that in the first or golden age marriage never took place till womanhood was reached On the other hand, it is distinctly laid down as a law that a man of thirty should marry a girl of ten and a man of twenty-one a girl of seven {M xm 14) Manu says that a father may give his daughter in marriage even before the proper age n the bndegioom is good-looking and worthy. He does not say what the proper age is, but some commentators say that the proper age is eight years (ix. 88).</p>
+<p>Note to Legend XXXII. Nala neglected to wash his feet —See Diti’s blunder. Legend H</p>
+<p>Kali-Yuga. — See Note XV Tune itself is peisorufied in Legend XXIIl. Yuga means “ age ”</p>
+<p>Note to Legend XXXTV. Five brothers had one wife. — ^The authors of the epic try to excuse the polyandry by saying that Draupadi on five separate occasions asked Shiva to give her a husband, and the god granted her prayer literally.</p>
+<p>The father of the race — Kashyapa. See Note I.</p>
+<p>Eighteousnbss cares for the righteous.— Shortly before this incident Balarama, the incarnation of Vishnu, said to Draupadi “I do not find that the piactioe of virtue leads to any good, or that sinful practices cause any evil. The great-souled Yudhisthira wanders in the forest and his wicked cousins rule the earth.”</p>
+<p>The creator. — Commenting on this incident. Professor Hopkins remarks : “ The theological position taken, the absence of Visluiu, the appeal to the creator as the highest power, takes one back to a former age ” One of the words employed for God is Ishana, which means master, lord, an epithet of Shiva primarily, but also of Vishnu. Tbdb great law-giver Manu. — ^In L. of M. vii. 205, we read that “ aU undertakings m this world depend both on the ordering of fate and human exertion.”</p>
+<p>Note to Leobot) XXX. VI. Eating aeter a husband — ^This, the rule m ancient India, stiU prevails to-day</p>
+<p>Ratnidbva used to 1ml twenty-one thousand cows on one mght to feed his Brahmin guests His cooks, who numbered two hundred thousand, were so anxious there would not bo enough of moat that they urged the guests to dnnk a lot of soup (M vn 67) Animals saombtoed go to heaven.— See the scornful references to this by the Ohdrmkas (XXVIII.) In the Btg- Veda, 1, 162, it is said that the horse when sacrificed goes to the gods “ No &gt; here thou diest not , thou art not injured. By easy paths unto the gods thou goest.” Stick to the precepts and practices op your own CASTE.— See quotation from BhagavadgUd in Note XXIV ■Repentance purges the heart — There are so few references to repentance m this or any other Indian book that one would like to quote in full from the Laws of Mawu (xi 229, 231) the fine utterance : “ In proportion as a man who has done wrong himself confesses it, even so far IS ho freed from his guilt as a snake is freed from its slough. In proportion as his heart loathes his evil deeds, even so far IS his body freed from that guilt. He who has committed a sin and has repented, is freed from that sin, but he is purified only by the resolution of ceasing to sin and thinking, ' I will do SO no more ’ ’’ In the Mah^Jiarcda, xiii. 112. 4, we have a statement similar to that of the fowler “ A man who feels the pangs of repentance and sets his heart on meditation has not to suffer the consequences of his sm. A man becomes freed from his sms inasmuch as he repents of them.” It is vbey diemoult for a man of low birth to ACQUIRE DIVINE MYSTERIES — “ Never give advice to a Shudra, and never explain the sacied law to him. If you do, you will go to hell ”</p>
+<p>{L. of M. iv. 80, 81)</p>
+<p>Note to Legend XXXVII. Striking a Brahmin — See headmg to Legend III SiRiBaNG A cow. — Strange to say, the Laws of Ma/nu, much of whose material is drawn from the same source as the MaMhharata, speaks of killing a cow as one of the minor sms, and presonhes a penance of three months’ duration. It includes bathmg in the mine of cows, servmg and worshippmg them (xi 60, 109) Sanskrit. — ^From a number of references we infer that at the time the epics were written the common people did not speak Sanskrit, but dialects derived therefrom, Prakrits.</p>
+<p>Note to Legend XXXVIII The BhagavadgUa, which has been intioduced into the Mahabharata, is professedly the argument of the god Knshna to persuade Arjuna, one of the Pandu princes, to fight, when he also was reluctant to slay his fellowcountrymen. The gods most worshipped are all destroyers and REMORSELESS. — In the Baimycma, Rama says that people m their ignorance pay no heed to Brahma when he shows himself compassionate, although he is the best of all the gods (m 64). Liberation and annihilation.— In M. xii. 302, Yudhisthira asked Bhlshma to say plainly if there was consciousness in hh&amp;ratton. If there was not, then he thought that the reliaon of works was superior. If consciousness disappeared with liberation, then the liberated person was like a person sunk in dieamless slumber. Bhlshma confessed that even learned people were stupefied in answering this question. He insisted, however, that liberation and knowledge were best, presumably because the soul would come back no more. “ Freed from both merit and dement, the individual soul, entering the Supreme Soul which is shorn of all attributes, . . . does not return” (verse 97).</p>
+<p>Note to Legend XXXIX The Veda says we are to perform acts, it also SAYS WE ARE TO REFRAIN FROM ACTS. — See BJiagomd^, V. 1, where Arjuna says, “ 0 Krishna, you praise renunciation of actions and also the pursuit of them , tell me determinately which one of these two is superior ”</p>
+<p>; and he gets no very distinct answer Religion of harmlessness — ^Ahinsa, or non-injury. Vashat — ^An exclamation used m makmg an oblation to a deity with fire. For OM, see Note XI. In R i. 66, Vishvamitra says, “Let OMkai and Vashatkar crown me ” They are both personified in R. vii 122, and attend Rama on Ids way to heaven in company with the four Vedas and the Gayatri verse. The saorifioee and the animal sacrificed go to HEAVEN TOGETHER. — See Legends XXVIIL and XXXVI. Performance of acts only secures a temporary REWARD. — ^When they have exhausted then stock of merit they return to this world. “ Those who wish for objects of desire and resort to the ordinances of the three Vedas, obtain as the fruit going and coming ”</p>
+<p>{i.e. transmigration or rebirth) {Shag. ix. 20) " Kapila appears in this story as a teacW of unorthodox non-injury, and maintains to the end (so that his view is presented as really correct) that not the sacrifice of animals, but the sacrifice (worship) of knowledge is the best. Elsewhere also, we find the same antithesis between the old orthodoxy and the new science of thought which not only disregards Vedio ceremonies, but condemns them” (Hopkins, The Great of InMa, p. 99). It will be remembered that to the disciples of yoga the ordinary heaven is little better than h^. It IS at best a temporary state of happiness, and does not save from rebirth.</p>
+<p>Note to Legend XL. A OLOD OF EAETH, A STONE AND A PIECE OF GOLD ABE ALL THE SAME TO ME — ^This IS a commoH phrase ; see Bhag VI. 8, and Legend XLV The teaching of the Vedas —The Vedas were appealed to on behalf of the most conflicting teaching &amp;ow6e, the translator of Tulsidas’ Ramayan, says “Though Tulsidas constantly appeals to the authoiity of the Vedas, it IS clear that, like mne hundred and ninety-nine out of a thousand of the most educated of his countrymen at the present day, he had not the faintest idea of their contents ” (p 399) Faith — Shraddha is not the same as hhakti, devotion, though some wnteis are inclined to translate hhaJcti as faith. The birds said “ Those acts that injure others destroy faith, and faith bemg destroyed brmgs rum on the destroyer Only one person in the world, viz., he who has no faith, is unfit to make offerings to the gods Want of faith is a great sm. Faith is a punfiei of sms The religion of abstention (from m]ury) is superior to all sacred thmgs ” {M xii. 264).</p>
+<p>Note to Legend XLI.</p>
+<p>The Three Qualities or gmm are : goodness or purity; passion or activity; and darkness or ignorance; aattva, rajas, and tamos. According to the Laws of Mam, all existences are pervaded by the three qualities at all tunes. The character of each soul depends on which of these dominates the body, xii. 24-60. The Supreme Soul is quality-less, mr-gwm.</p>
+<p>Note to Legend XLIII.</p>
+<p>By the geaob of the obeatob — “ This is an important passage,” says Hume, “ as being the first e:^licit statement of the doctrine of grace (wasada). . . . This method of salvation is directly opposed to the general X^anishadic doctrine of salvation through knowledge ”</p>
+<p>(p, 350).</p>
+<p>323</p>
+<p>Note to Legeind XLV. Dubvasa. — ^Here is Durvasa once more , see legends XXIII and XXVII Even at the bissolotion of the tjniveese they OONTINHE TO EXIST — ^It IS usually Said that all creatures, t.e gods, demons, men and beasts, perish at the dissolution of the universe except Brahma, who hves for one hundred years — ^years whose days each constitute the duration of a universe Nirvana. — “ Blown out, gone out, put out, extinguished (as a fire), lost, disappeared, liberated from existence (literally havmg the fire of life extinguished) dead, deceased, defunct, set (as a planet), calmed, quieted .. dissolution, liberation, eternal bliss, emancipation from matter and reumon with the deity, union with the supreme spirit,” etc. (see Momer Williams’ Ihctimary, p. 600).</p>
+<p>Note to Legend XLVI.</p>
+<p>There were five brothers. — These are the five Fandus referred to so often in previous legends.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0348.jpg" alt="Page 348 of the scan: a picture, a plate or a page with little text." loading="lazy" width="698" height="965">
+<figcaption><strong>Scan page 348.</strong> Page 348 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 313–348 of the <a href="https://archive.org/details/in.ernet.dli.2015.173698">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p314-1">
+<p>600 B.o,-"&#160;<a class="footnote-backref" href="#fnref:p314-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p339-1">
+<p>On hearing this remark . . . each went to her own home; and no one of the families knew the secret that they had not lieeu there.” The listener to this statement interrogated the narrator as follows “ Why did Krishna dance and s])ort with the wives of others * This, indeed, is the act of a libertine, who enjoys the wife of another ” And the answer he received was, “ Revere the actions of Hari, but do not give your mmd to the doing of them ”</p>
+<p>Note to Legend XXV,</p>
+<p>BhIma --In other parts of the epic he shows himself of a lower type than his brothers (iccdv.). On Krishna’s conduct here also, wo have the MalmhSrata’s own observa-</p>
+<p>tion ; ” As to those acts of the gods and the ascetics, a pious man should never imitate them, or when he hears of thorn should never censure them ”</p>
+<p>(xii, 292. 18b Un-</p>
+<p>fortunate] v there have always been others who, like BhIma, thought there could be no harm in copying the example of the gods. Krishna himself was of that opinion.</p>
+<p>The gods had used deobit,— -See Legend I,&#160;<a class="footnote-backref" href="#fnref:p339-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p341-1">
+<p>Tho man who, after oonfessii^ his crime, . . . bathes at&#160;<a class="footnote-backref" href="#fnref:p341-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-great-journey.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 48. THE GREAT JOURNEY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+48. THE GREAT JOURNEY
+</div>
+</div>
+</a>
+<a href="bibliography-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: BIBLIOGRAPHY">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+BIBLIOGRAPHY
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,602 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-172856-text/the-monkey.html">
+<link rel="prev" href="the-snake-prince.html">
+<link rel="next" href="sabar-karo.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. THE MONKEY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-the-monkey" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. THE MONKEY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Indian Fairy Tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="indian-fairy-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDIAN FAIRY TALES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-needle-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE NEEDLE PRINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-snake-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SNAKE PRINCE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. THE MONKEY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-monkey.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. THE MONKEY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-monkey" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE MONKEY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="sabar-karo.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SABAR KARO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dup-raj.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. DUP RAJ
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dead-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE DEAD PRINCE
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-monkey" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 THE MONKEY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-the-monkey">Chapter 3: THE MONKEY<a class="headerlink" href="#chapter-3-the-monkey" title="Permanent link">&para;</a></h1>
+<h2 id="31-the-monkey">3.1 THE MONKEY<a class="headerlink" href="#31-the-monkey" title="Permanent link">&para;</a></h2>
+<p>married the second time, he thought he would be the happy husband of two loving wives, but he found that the young wife was very jealous of the first Maharani and was always leave him, threatening kill if the elder Maharani continued to live in the herself, same house.</p>
+<p>the Maharajah was</p>
+<p>After a time, compelled send the elder and good Maharani away from the palace. This good Maharani lived in a little house just outside her husband’s kingdom so that the young Maharani soon forgot all about her.</p>
+<p>In course of time she thought her rival was long dead</p>
+<p>; but the Maharajah loved his first wife just the same, although she was turned out of his palace, and he often visited her.</p>
+<p>One day made</p>
+<p>Maharajah mind the his undertake a long sea voyage, and he ordered hundreds take him of ships to be got ready his travels. Just before he left, he asked the young Maharani what she would like him to bring from the distant shores to which he was going; and she answered, in her proud way</p>
+<p>“Emeralds rubies the valuable all jewels that you find.”</p>
+<p>Then he bade her</p>
+<p>Quietly he went farewell.</p>
+<p>“I am the elder Maharani’s house at night and said</p>
+<p>Won’t you have me bring going on a long voyage.</p>
+<p>I am going to you something from the new countries visit?”</p>
+<p>She touched his feet, and</p>
+<p>‘‘Maharajah, said want nothing, but I wish you luck and a safe journey back.”</p>
+<p>“My wife,” said the Maharajah, “I should like to bring something for you, so ask for it.”</p>
+<p>The Maharani thought for a little while and then</p>
+<p>“If you are said kind,</p>
+<p>I should to have like little monkey.”</p>
+<p>a monkey?” laughed the Maharajah, and</p>
+<p>“Only he thought, “I wonder why she is so stupid.”</p>
+<p>The Maharajah the following day, left</p>
+<p>He bought grand jewels for travelled for a long time. his young Maharani and on the last day, when he was on his way back, he thought of the monkey, and he</p>
+<p>‘ ‘I must take a monkey for my elder said to himself</p>
+<p>Suddenly he saw a monkey on the branch Maharani.’4 of a tree and he ordered his men to catch</p>
+<p>On hearthe monkey came down from the ing tree and this, walked up to the Maharajah.</p>
+<p>They returned home and the Maharajah went to the young Maharani straight gave her the</p>
+<p>She was beautiful jewels.</p>
+<p>all delighted with them, and, when everything was quiet</p>
+<p>Maharajah the walked, with within night, the monkey, to the elder Maharani’s house.</p>
+<p>The Maharani looked most hap]Dy to see her hus-</p>
+<p>The Maharajah gave her monkey and she band back. did not know how to thank him.</p>
+<p>With clasped hands,</p>
+<p>“Maharajah,</p>
+<p>I have no children, no comshe said</p>
+<p>1 hope the monkey panions, no friends in this world. will prove to be all this to me.”</p>
+<p>This remark got known, and also the fact that the elder Maharani was still alive, and that the Maharajah</p>
+<p>The young had brought a monkey as a present for her.</p>
+<p>it, was much pleased Maharani, when she heard about elder Maharani She thought people would dislike the the more, now that she had shown herself to have no brains, by asking for the present of a monkey.</p>
+<p>The elder Maharani treated the monkey ju.st like</p>
+<p>She bathed and dressed and fed him if he a son. were a human being and often sent messages by him to the Maharajah, who began to like the monkey.</p>
+<p>for the monkey could speak and could was wonderful,</p>
+<p>Since the monkey ride and was extraordinarily clever. had come to the Maharani ’s place wore house, the from used bring things the different look. Maharajah for her comfort and would never let her think that she was forsaken or sent away.</p>
+<p>After a time, the young Maharani had a son and</p>
+<p>This hurt the there were great rejoicings in the State. monkey much.</p>
+<p>“Why should my mother out such left happiness^’’ said the monkey, who addressed the elder Maharani as “mother.”</p>
+<p>After a few days he went to</p>
+<p>“My mother has a beautiful the Maharajah and said baby boy.”</p>
+<p>“Really?”</p>
+<p>said the Maharajah, “I must come and see him.”</p>
+<p>cried the monkey, no, no,”</p>
+<p>“not just yet.</p>
+<p>tell Your Majesty when you can see my shall little brother.”</p>
+<p>On the eighth day after the child’s birth, the young Maharani celebrated the great festival called Atkaora,</p>
+<p>The was everybody grand given presents. monkey went to the Maharajah after eight days and</p>
+<p>“Your Majesty, will there not be any Atkaora said for my little brother?”</p>
+<p>The Maharajah said;</p>
+<p>“Certainly,” and ordered some money to be given to the monkey, who sent for musicians and gave away small presents, and thus the</p>
+<p>One after another, birth of ‘the prince’ was celebrated. many ceremonies took place at the young Maharani’s the monkey had similar ceremonies palace performed at his little house also, and the Maharajah each time helped him with money.</p>
+<p>Every time the monkey went to the Maharajah for money, the elder Maharani when him both the shall killed said to Maharajah comes to know that this is all false and that there is no prince here,” and she begged the monkey not to do it, but her words had no effect on the queer animal.</p>
+<p>monkey the</p>
+<p>Years heard that passed, the</p>
+<p>Maharani ’s was married. young son about the kingdom, There poured were guests presents into the young Maharani ’s house and everybody thought the young Maharani ’s son was thereafter that distressed the monkey placed upon the throne.</p>
+<p>This</p>
+<p>He took leave of his ‘mother’ and walked very much. miles and miles, and at last he came to another kingdom</p>
+<p>The and obtained an interview with the ruler there. monkey told him that he had come from the kingdom of his own Maharajah, who had a fine-looking boy by the first Maharani, and that .such a handsome prince was</p>
+<p>Would not he nowhere else to be found in the world. like to marry his daughter to this young prince?</p>
+<p>This Maharajah was delighted with the idea. had and he was trying lovely daughter, find suitable bridegroom for her. When he and the monkey settled the terms, the monkey arranged everything for</p>
+<p>Then he returned the wedding and fixed the date for it. to his mother and said</p>
+<p>\: “Mother, I have done it all,”</p>
+<p>Maliarani asked surprised tone</p>
+<p>Tlie “What ‘air have you done?”</p>
+<p>to be your</p>
+<p>I have found a lovely Princess daughter-m-law ”</p>
+<p>“But where is my son?” exclaimed the Maharani. “How can I have a daughter-in-law without a son?”</p>
+<p>“Never mind about a son, mother, it will be all right.”</p>
+<p>“Oh monkey, monkey, after all you are a monkey. How can you talk like that of serious things ?</p>
+<p>“I am going to the Maharajah,” said the monkey, “to tell him of the wedding.”</p>
+<p>The poor Maharani burst into tears, and said wish you would not trifle with this matter any longer. The Maharajah has been very kind to me, but if he gets to hear of this, I shall be beheaded.”</p>
+<p>The monkey tried her, by telling her to console he had a definite object in view, and he said</p>
+<p>“Mother, I am going to get a lot of milk.</p>
+<p>Will you cook it well and make it into khir, and make a doll of the khirV</p>
+<p>The Maharani cried bitterly, and said</p>
+<p>“Monkey, monkey, save me from this.</p>
+<p>I shall be killed, and you</p>
+<p>Do stop your child’s play.” will be killed.</p>
+<p>“Have courage, mother, have strength of mind,”</p>
+<p>“You are the first Maharani; why said the monkey. should you not have your proper position?”</p>
+<p>“But you are doing everything which goes against my interest,” said the Maharani.</p>
+<p>But the monkey had vanished the meantime. Presently he brought many seers of milk and asked the Maharani to thicken it by boiling and make the doll. Then he left her and went to the Maharajah.</p>
+<p>Everyyoung body was wedding talking the the Maharani’s son and people were very busy in the city.</p>
+<p>This prince, however, was married to a girl neither</p>
+<p>The bride came to the State and all pretty nor clever.</p>
+<p>“Why began to enquire did our Maharajah bring</p>
+<p>\: “The</p>
+<p>Some such ugly daughter-in-law?”</p>
+<p>said young Maharani is ugly, and that is why she has chosen a daughter-in-law like herself.”</p>
+<p>Her son’s one idea was that when the Maharajah</p>
+<p>The poor Maharajah died he would become Maharajah. felt very miserable about it all, and now that the monkey prevented his visiting his elder wife, the Maharajah had no peace of mind, for the elder Maharani was so good and loving that, whenever he had been to see her, he had found happiness and peace.</p>
+<p>The monkey found the Maharajah seated on the</p>
+<p>After doing homage to him, the monkey said throne. “Maharajah, my little brother is going to get married to a beautiful little princess.</p>
+<p>Will you not hold a grand wedding-feast on his account as well ?”</p>
+<p>By that time the Maharajah had been rather displeased with the monkey, because he would not let him</p>
+<p>His</p>
+<p>Maharani’s the elder courtiers see son.</p>
+<p>the monkey</p>
+<p>So, when servants had found this out. spoke of the wedding, they all laughed at him.</p>
+<p>; “May</p>
+<p>The Maharajah answered the boy see to-day?”</p>
+<p>When my brother</p>
+<p>“Not to-day. Your Majesty. brings his bride you shall see the bride and the bridegroom together.</p>
+<p>This I promise faithfully.”</p>
+<p>The Maharajah ordered a palki and a few servants for the elder Maharani’s son.</p>
+<p>When the monkey returned home he found that the elder Maharani had cooked the milk and made some khir, and with it had made a beautiful big doll, which she now dressed in a red silk costume.</p>
+<p>The musicians were playing outside, and the palki was ready for the</p>
+<p>The monkey bridegroom.</p>
+<p>shut the doors of the all house and had the palki placed in the inner courtyard. There were only two people who saw the bridegroom, and they were elder Maharani and the monkey.</p>
+<p>the The khir doll was carried into the palki and the monkey</p>
+<p>He asked the Maharani to open closed the doors of it. the front door and call in the palki-hearers, and they</p>
+<p>The musicians carried the palki out.</p>
+<p>played, as the procession set forth, and in the middle of the procession the monkey palki and walked by was the the side</p>
+<p>They walked</p>
+<p>They miles and miles miles. all got tired and hungry, and, one by one, almost all</p>
+<p>One day, the bearers put the the escort left the palki. palkt down, as they wanted a rest, and the monkey fell</p>
+<p>While they asleep under a tree.</p>
+<p>a big cat rested, all</p>
+<p>The monkey into the palki and ate up the doll. got woke up and went to the palki and the big cat jumped</p>
+<p>The cat was frightened, seeing the monkey, out of and the monkey got furious, seeing the</p>
+<p>The cat cat. ran, and the monkey followed.</p>
+<p>The cat climbed up a tree, and the monkey went up after it.</p>
+<p>For a long time the monkey chased the cat, till both got tired.</p>
+<p>Then the monkey said</p>
+<p>“As you have eaten up my khtr doll,</p>
+<p>I want you to replace it at once.”</p>
+<p>said the cat, “how can I give</p>
+<p>“I have eaten back to you ?”</p>
+<p>“I will have no excuse,” said the monkey, “I just want my doll back.”</p>
+<p>Cats are supposed to be the earners of the goddess is the goddess who brings children into</p>
+<p>She Shashti. this earth.</p>
+<p>So this cat, frightened at the monkey’s threat that unless she replaced the he would fe/nr doll, her, kill</p>
+<p>“Oh, monkey, monkey, don’t kill me. said</p>
+<p>I’ll give</p>
+<p>My goddess has plenty of lovely children. you a boy. Follow me.”</p>
+<p>led him through</p>
+<p>She the jungle cave, through the cave the monkey went underground, where</p>
+<p>The he found hundreds of boys, all ages, playing.</p>
+<p>“Choose whom you the monkey whispered cat like ”</p>
+<p>The monkey chose the finest youth in the hall and took him by the hand and walked back to the palki. The monkey looked very happy now.</p>
+<p>After a few days bride, where great pre-they entered the house of the</p>
+<p>The bridegroom parations were made for the wedding.</p>
+<p>The Maharajah was greatly had hearty welcome. rejoiced to see such a handsome bridegroom come to wed his beautiful daughter.</p>
+<p>at home the elder Maharani,</p>
+<p>Meanwhile, after the monkey had left, threw herself on the floor and began to cry.</p>
+<p>I bring this monkey into my house?”</p>
+<p>“Why did</p>
+<p>“What made me think of a monkey, when she cried.</p>
+<p>asked me</p>
+<p>Maharajah choose the pr-^sent? monkey is a monkey, after all, an animal of the jungle. The Maharajah will get to know the truth, and I shall be beheaded.”</p>
+<p>She had no food and no all the time the sleep,</p>
+<p>The Maharajah heard that most of monkey was away.</p>
+<p>servants, .who had gone monkey, with had the the returned, and he began to suspect that something was</p>
+<p>But a few days later, a great procession entered wrong. the kingdom, consisting of elephants, camels, out-riders and palkis, and, in a gold mahapaya (bridal palki) were</p>
+<p>The the bride and the bridegroom.</p>
+<p>citizens thought they had never seen more beautiful</p>
+<p>Trumpets faces. and conch-shells were sounded, and at the small house of the elder Maharani the procession stopped.</p>
+<p>\: “The Maharajah has</p>
+<p>The Maharani cried aloud sent for me and I am to go in a procession to be killed To be killed,</p>
+<p>To be killed, because for the monkey I am in disgrace</p>
+<p>Oh, why have I no son ?</p>
+<p>I had</p>
+<p>I would have been saved from but a son to-day, this disgrace.”</p>
+<p>While she was crying thus, she heard the voice of the monkey, calling her, “Mother, mother, open the door, and welcome the bride and bridegroom.”</p>
+<p>He began to knock loudly at the door, and at Jast</p>
+<p>To her great the Maharani opened she surprise, saw a grand, gold mahapaya waiting at her door, with</p>
+<p>The monkey opened the bride and the bridegroom in it. the door of the mahapaya, and the newly-married couple</p>
+<p>The Maharani kissed them, and while she stepped out. was doing varan</p>
+<p>(the welcoming ceremony)</p>
+<p>to them in the Maharajah came and was the courtyard, greatly with the beauty pleased supposed his son daughter-in-law</p>
+<p>After the marriage the Maharajah frequently came to the elder Maharani’s house, and the more he saw of her son the more pleased he was and the more did he love the youth.</p>
+<p>\: “You are</p>
+<p>One day he said to the elder Maharani my first wife and your son is my rightful heir,” and he made over to him his kingdom his throne.</p>
+<p>the young</p>
+<p>Maharani, turned out with her son from daughter-in-law, the palace the elder Maharani lived happily there for the rest of her life, with her son and daughter-in-law.</p>
+<p>The new prince was loved by his father, and all</p>
+<p>State, and the Monkey proved to be the people of the of friends the Maharajah and the Maharani the best ever had.</p>
+<p>SABAR KARO A Maharajah had but no three son.</p>
+<p>girls</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0049.jpg" alt="Page 49 of the scan: a picture, a plate or a page with little text." loading="lazy" width="55" height="972">
+<figcaption><strong>Scan page 49.</strong> Page 49 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0050.jpg" alt="Page 50 of the scan: a picture, a plate or a page with little text." loading="lazy" width="566" height="815">
+<figcaption><strong>Scan page 50.</strong> Page 50 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0053.jpg" alt="Page 53 of the scan: a picture, a plate or a page with little text." loading="lazy" width="505" height="758">
+<figcaption><strong>Scan page 53.</strong> Page 53 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0054.jpg" alt="Page 54 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="1001">
+<figcaption><strong>Scan page 54.</strong> Page 54 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0057.jpg" alt="Page 57 of the scan: a picture, a plate or a page with little text." loading="lazy" width="505" height="763">
+<figcaption><strong>Scan page 57.</strong> Page 57 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0058.jpg" alt="Page 58 of the scan: a picture, a plate or a page with little text." loading="lazy" width="641" height="308">
+<figcaption><strong>Scan page 58.</strong> Page 58 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 41–58 of the <a href="https://archive.org/details/in.ernet.dli.2015.172856">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-snake-prince.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE SNAKE PRINCE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE SNAKE PRINCE
+</div>
+</div>
+</a>
+<a href="sabar-karo.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. SABAR KARO">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. SABAR KARO
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
