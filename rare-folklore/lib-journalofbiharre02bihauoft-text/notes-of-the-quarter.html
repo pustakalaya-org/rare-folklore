@@ -1,0 +1,969 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-journalofbiharre02bihauoft-text/notes-of-the-quarter.html">
+<link rel="prev" href="miscellaneous-contributions.html">
+<link rel="next" href="i-temple-types-in-tirhut.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=c4cf051cf3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES OF THE QUARTER. - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-of-the-quarter_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES OF THE QUARTER.
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The journal of the Bihar research society (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-annual-presidential-address.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Annual Presidential Address.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="leading-articles.html" class="md-nav__link">
+<span class="md-ellipsis">
+LEADING ARTICLES.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-kalidasa-2-his-age.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. II —Kalidasa (2).—His age.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-maranja-mura-charter-of-maha-siva-gupta-alias-yayati.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. III.—Maranja-Mura Charter of Maha Siva Gupta alias Yayati.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-note-on-some-prehistoric-stone-implements-found-in-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. IV.—Note on some Prehistoric Stone Implements found in the Ranchi District.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-the-empire-of-bindusara.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. v.—The Empire of Bindusara.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-contributions.html" class="md-nav__link">
+<span class="md-ellipsis">
+MISCELLANEOUS CONTRIBUTIONS.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES OF THE QUARTER.
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-of-the-quarter.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES OF THE QUARTER.
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-of-the-quarter_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES OF THE QUARTER.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="i-temple-types-in-tirhut.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. I.—Temple Types in Tirhut.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-house-building-and-sanitation-in-ancient-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. II.—House-building and Sanitation in Ancient India.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-the-history-of-orissa-in-the-seventeen-years-16551667.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. III.—The History of Orissa in the Seventeen Years (1655—1667), and put this collection
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-tasapaikera-charter-of-ranaka-rana-bhanja-deva.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. IV.—Tasapaikera Charter of Ranaka Rana Bhanja Deva.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-kalidasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. V.-KALIDASA.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-santal-legends.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. VI.—Santal Legends.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-the-divine-myths-of-the-mundas.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. VII.—The Divine Myths of the Mundas.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vlii-some-north-indian-charms-for-the-cure-of-ailments.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. VlII.—Some North Indian Charms for the Cure of Ailments.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="journal-of-the-bihar-and-orissa-research-society.html" class="md-nav__link">
+<span class="md-ellipsis">
+JOURNAL OF THE BIHAR AND ORISSA RESEARCH SOCIETY.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="position-of-women-among-the-santals.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. POSITION OF WOMEN AMONG THE SANTALS.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-totemism-amongst-the-birhors.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. II.-—Totemism Amongst the Birhors.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-the-bhumij-of-chota-nagpur.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. III.—The Bhumij of Chota Nagpur.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-ho-folk-lore.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. IV.—Ho Folk-lore.*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-santal-marriage-customs.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. v.—Santal Marriage Customs.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="17-i-the-history-of-orissa-in-the-seventeenth-century.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. 17"I,—The History of Orissa in the Seventeenth Century, reconstructed
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-ho-riddles.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. VII -Ho Riddles.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-the-baud-charter-of-kanaka-bhanja-deva-circa-1475-ad.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. VIII.—The Baud Charter of Kanaka-bhanja Deva (Circa 1475 AD.)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-contributions-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+MISCELLANEOUS CONTRIBUTIONS. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="leading-articles-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+LEADING ARTICLES. (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="i-seven-copper-plate-records-of-land-grants.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. I.—-Seven Copper-plate Records of Land Grants.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii-kumurukela-charter-of-kanaka-satru-bhanja-deva.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. II.—Kumurukela Charter of Kanaka Satru Bhanja Deva.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii-an-oriya-copperplate-inscription-of-ramachandra-deva.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. III.-—An Oriya Copperplate Inscription of Ramachandra Deva, Saka 1728.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv-maner-copperplate-of-king-govinda-chandra-dev-of-kanouj.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. IV.—Maner Copperplate of King Govinda Chandra Dev of Kanouj.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v-death-and-cremation-ceremonies-among-the-santals.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. v.—Death and Cremation Ceremonies Among the Santals.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi-a-general-account-of-the-birhbrs.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. VI.—A General Account of the Birhbrs.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vii-a-persian-poet-of-the-shahabad-district.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. VII.—A Persian Poet of the Shahabad district.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii-a-lepcha-funeral.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. VIII.—A Lepcha Funeral.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="miscellaneous-contributions-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+MISCELLANEOUS CONTRIBUTIONS. (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-of-the-quarter_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES OF THE QUARTER.
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-of-the-quarter">NOTES OF THE QUARTER.<a class="headerlink" href="#notes-of-the-quarter" title="Permanent link">&para;</a></h1>
+<h2 id="notes-of-the-quarter_1">NOTES OF THE QUARTER.<a class="headerlink" href="#notes-of-the-quarter_1" title="Permanent link">&para;</a></h2>
+<p>I.—Minutes of</p>
+<p>General the</p>
+<p>Meeting held on the 24th January,</p>
+<p>1916, at Government House, Bankipore.</p>
+<p>His Honour Sir Edward Gait, c.i.e., President, in the Chair.</p>
+<p>1. The</p>
+<p>Vice-President the the</p>
+<p>Hon^ble</p>
+<p>Council, Mr. C. E. A. W. Oldham, i.cs., read the report of the Council, which was accepted.</p>
+<p>2. His Honour then delivered the</p>
+<p>President his address.*</p>
+<p>3. The following articles of antiquarian interest collected by the Society were exhibited</p>
+<p>(1) Twelve ancient copper disspecimens axe-heads, covered in Chota Nagpur.</p>
+<p>(2) Eighty Palaeolithic and Neolithic stone axe-heads, hammers, chisels, stools, polishers, etc., collected in Chota</p>
+<p>Nagpur.</p>
+<p>(3) A number out ancient dug ornaments, copper from Asura graves in the Ranchi district.</p>
+<p>(4) An old with a three set seal copper plates</p>
+<p>(11th century), found in the Sonpur</p>
+<p>Yayati Gupta</p>
+<p>State in Orissa*</p>
+<p>(5) One gold coin of Huvishka, of</p>
+<p>Imperial Kushan the dynasty, found in the Eanchi district.</p>
+<p>(6) One gold coin of Anantha Varma Chola Gupta (11th century), found in the Sambalpur district.<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">1</a></sup></p>
+<p>ANNUAL GENERAL UEETINa 106</p>
+<p>MINtJTES.</p>
+<p>[j.B.U.B.S.</p>
+<p>and coins silver</p>
+<p>Twentj-four seventy eight copper coins of the Hindu and Muhammadan periods, found in the Patna and Gaya districts.</p>
+<p>(8) A number beads^ found in</p>
+<p>Chota of ancient stone</p>
+<p>Nagpur and in the Santal Parganas.</p>
+<p>(9) One ancient Cinerary urn, found in the Ranchi district.</p>
+<p>Fragments of ancient pottery, found</p>
+<p>Ranchi in the district-</p>
+<p>Ancient brick, found in the Ranchi district.</p>
+<p>Ancient stone of a deity carrying a bow, sculpture found in the Ranchi district.</p>
+<p>Carved parts of an ancient temple, found in the Ranchi district.</p>
+<p>(1 4) One ancient Siva-llngam, found in the Ranchi district.</p>
+<p>4. His Honour the President then moved the formal adoption by the Society of the Rules framed by the Council.</p>
+<p>In doing so</p>
+<p>" It was decided His Honour said the inaugural meeting that the Council should draw up a set of regulations.</p>
+<p>Nothing said about submitting them to was</p>
+<p>General the</p>
+<p>Meeting for think, be well if this meeting were confirmation, but it would^ I to confirm the rules the framed, following already subject changes which were agreed upon at the</p>
+<p>Council meeting, last viz.</p>
+<p>Rules 5, 6 and 7 be amended so to confer on that the Council the power and members, electing twice a one held</p>
+<p>(2) that ordinary meetings year, at the beginning and one towards the end of the laid down cold season, instead of once a quarter as in Rule 33."</p>
+<p>The motion was duly seconded and unanimously adopted.</p>
+<p>6. The Hon'ble Maharaja Bahadur</p>
+<p>Sir Ravaneswar</p>
+<p>Prasad</p>
+<p>His</p>
+<p>Honour that</p>
+<p>Sir</p>
+<p>Gidhour, Singh, proposed Edward Gait, k.c.8,1., c.i.e., be elected Patron of the Society in place of the Hon'ble</p>
+<p>Sir Charles Bayley, G.ce.i country, and that the Hon'ble</p>
+<p>Sir William has the •who left Vincent, kt., bo elected Vice-Patron.</p>
+<p>ANNUAL</p>
+<p>GBNERAL MEETINO</p>
+<p>MINCTBS. VOL. n,PT. I.]</p>
+<p>Nawab Saiyld Nasir-ud-din Ahmad of Bihar seconded the proposal, which was unanimously carried.</p>
+<p>6. Kai</p>
+<p>Bahadur Jwala</p>
+<p>Prasad proposed a vote of thanks</p>
+<p>Mr. S. Sinha secoDded the proposal, which was to the Chair. carried with acclamation. II.—Annual Report of Council for 1915.</p>
+<p>At a meeting held at Government House, Bankipore, on the number was attended by a large 20th January</p>
+<p>19l3,which presided over by the then province and of the leading gentry Lieutenant-Governor, the Hon'ble Sir Charles Stuart Bayley,</p>
+<p>" The</p>
+<p>Bihar was decided to establish a</p>
+<p>Society to called, of the Society was</p>
+<p>The object and Orissa Research</p>
+<p>Society/^ somewhat to promote research in this province on similar lines and in India other to other established societies already was of the Society decided that the activities countries.</p>
+<p>the present to four for should limited subjects, namely,</p>
+<p>Archaeology and Numismatics,</p>
+<p>(3) Anthropology, History, and</p>
+<p>(4) Philology.</p>
+<p>At this inaugural meeting, a Council of the Society was constituted, and one patron, vice-patrons, and five office-bearers</p>
+<p>The the same time the So -iety were</p>
+<p>Council were elected.</p>
+<p>Sub-Committee to draw up a requested to appoint a special set for the Society, and to form four</p>
+<p>Sub-section regulations Committees for the four</p>
+<p>These</p>
+<p>Sub-subjects specified above. Committees were duly constituted, and draft regulations were considered by the special Sub-Committee at its meeting of the 14th March 1915, and passed at a meeting of the Council on the</p>
+<p>At the same meeting of the Council it was decided— 6th April.</p>
+<p>to move the Local Government to construct for the purpose</p>
+<p>Provincial Museum and Library of a a suitable</p>
+<p>Bankipore building, of which two rooms might, for the present, be occupied ask Government</p>
+<p>100 the</p>
+<p>(2) to to subscribe for</p>
+<p>Society;</p>
+<p>a year; copies of the Society's at a cost of</p>
+<p>Rs. 2,000 journal</p>
+<p>Government to make (3) to ask contribution of Rs,</p>
+<p>3,000 per annum in of ethnographic the aid research, analogy grant made by</p>
+<p>Government of a similar the the</p>
+<p>Bengal</p>
+<p>COUNCIL ANNUAL EEPOBT. 110</p>
+<p>[j.B.O.B.8.</p>
+<p>and Asiatic and invite</p>
+<p>Bengal;</p>
+<p>Society patrons gentlen-en interest:ed in thi success o£ the Society to assist with of books for or donations the for the gifts purchase library of books^ or for housing and equipment.</p>
+<p>The Local Government in their letter No. 1102-E</p>
+<p>, dated the 11th June 1915, informed the Society that the application for the purchase copies the journal had been granted^ and in</p>
+<p>No. 1318-E., their letter dated the 7th July 1915^ accorded their to an annual sanction grant of Rs. 3,000 in aid of while</p>
+<p>Ethnographic Research, their letter No. 1531-E., the 16th August dated</p>
+<p>1915, they informed the Society that a Committee had been appointed to work out a scheme for the establishment of a Provincial Museum and'</p>
+<p>We are deeply grateful the Local Govern- Public Library. ment for the generous encouragem3nt ajcorded to the</p>
+<p>Society.</p>
+<p>Copies of the Rules of the Society and of the proceedings of the inaugural were circulated in all the districts of meetin'^ and the thanks to the active taken in the interest</p>
+<p>Province,</p>
+<p>Commissioners and District Society by the</p>
+<p>Divisional</p>
+<p>Officers, applications for membership began to come from all parts of a meeting the Council held on the</p>
+<p>Province.</p>
+<p>the l8th August 1915, as many as 152 applications for membership were considered and approved, and at subsequent held on meetings</p>
+<p>November and the</p>
+<p>27th</p>
+<p>80th the the</p>
+<p>Council</p>
+<p>September</p>
+<p>15 new members, of 33 and approved</p>
+<p>These, respectively. together with the members who took part or were elected to office in the inaugural meeting, make up a total of exclusive</p>
+<p>2'37,</p>
+<p>Of these, 1 Patron and 5</p>
+<p>Vice-Patrons.</p>
+<p>are non-resident members, of whom 7 reside in the province of</p>
+<p>Bengal, % in the United Provinces, 1 in Madras, and 1 in Cochin.</p>
+<p>is to be regretted that we have not yet received more than one more for application life-membership.</p>
+<p>still regretted that we have up t.j date received one donation, vit., of Bs. 100, for the purchase of books, the given by proprietor to whom the Aul Estate in Orlssa, the thanks the</p>
+<p>Council</p>
+<p>The Council desire have been conveyed.</p>
+<p>record also their appreotation of Mr,</p>
+<p>S. Sinha^s generous oifer of his collection o£</p>
+<p>COUNCIL XXNCAL BEPOBT.</p>
+<p>Ill VOL.</p>
+<p>II, PT.I.]</p>
+<p>We trust that before long many ot^er books to the Society.</p>
+<p>the province will come forward with noblemen and gentlemen of donations towards the objects the prospectus of</p>
+<p>Society.</p>
+<p>with for donations the the for together appeal</p>
+<p>Society purchase of books or for housing and equipment, and gifts books or MSS., has been printed, and circulated in the copies several districts of the province. • The report of the Committee appointed by Government regarding the scheme for aiMuseum and Public Library will be shortly considered by Government.</p>
+<p>During this the first year of our existence we have necessarily had to occupy ourselves more with the work of organization and</p>
+<p>Still we the settling of preliminaries than with actual research. have made a promising start, and have already issued two numbers of our Journal.</p>
+<p>To form the nucleus of a Museum, we have secured already a number of implements, and other of the ornaments, articles Stone Age and Copper Age besides few ancient in this province, coins and other</p>
+<p>It will interest.</p>
+<p>antiquarian objects not, to form on a svstematised plan however, be possible collections until the necessary accommodation and for arrangement super-have been provided. vision</p>
+<p>Thanks the Local Govto the prompt asMstance given by ernment, the Society has been in a position to meet all expenses larger sums year, but will be incurred the during required for its objects.</p>
+<p>An abstract statement of accounts is appended to this report. The proceedings of the inaugural meeting of the Society as well as the proceedings of the meetings the Council hitherto held have been published in the Society's Journal. 112</p>
+<p>POUNCIL ANNUAL REPOBT.</p>
+<p>[j.B.D.B.S. ABSTRACT OF ACCOUNTS POIl THE YEAR 1915.</p>
+<p>Income, Government grant for Ethnographic Research</p>
+<p>3,000 Government grant for Journal</p>
+<p>1,000 Subscription from members up to 31st December</p>
+<p>477 1915.</p>
+<p>Donation for Library</p>
+<p>100</p>
+<p>Total</p>
+<p>4,577</p>
+<p>Expenditure. Establishment One Typewriting machine</p>
+<p>350 Cost of blocks and</p>
+<p>545 paper, etc.</p>
+<p>printing,<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">2</a></sup><sup id="fnref:p140-2"><a class="footnote-ref" href="#fn:p140-2">3</a></sup><sup id="fnref:p140-3"><a class="footnote-ref" href="#fn:p140-3">4</a></sup> Ill,—Minutes of a meeting of the Council held on Tuesday, the 30th Novem-</p>
+<p>Commissioner's the ber,</p>
+<p>1915,</p>
+<p>House at Bankipore.</p>
+<p>Present</p>
+<p>Hon'ble Mr. C. E. A. W. Oldbara, i.cs.;</p>
+<p>1. The</p>
+<p>Vice-</p>
+<p>Presideutj in the Chair.</p>
+<p>Raja, Esq.</p>
+<p>3. K.</p>
+<p>Esq., m.a., Bar.-at-Law.</p>
+<p>Jayaswal,</p>
+<p>J. N. Sarkar, m.a.</p>
+<p>Prof.</p>
+<p>J. N. Samaddar, b.a.</p>
+<p>6. Babu</p>
+<p>S. C. Roy, m.a, b.l.</p>
+<p>1. The Muiutes of the last meeting wer 3 road and confirmed.</p>
+<p>2. Pending were for membership applications considered, and 15 ordinary members were duly</p>
+<p>Their' names elected.</p>
+<p>are noted below</p>
+<p>1. Babu Indi-a Bilash Mukerjee, Sambalpur.</p>
+<p>2- A. J. Ollenbach, Esq., Khondmals.</p>
+<p>, Ranchi.</p>
+<p>3. Lieut.-Col.</p>
+<p>Matldox, i.ji.s ji.b.,</p>
+<p>Lieut. F. S. McXamara, Ranchi.</p>
+<p>5. Babu</p>
+<p>Manmath Nath Mukerji, B.A.,</p>
+<p>Ranchi.</p>
+<p>C, Babu</p>
+<p>Nabendu</p>
+<p>Bhushan</p>
+<p>Khunti&gt;</p>
+<p>Mukerji, district Ranchi.</p>
+<p>7. Babu Nagendra</p>
+<p>Nath</p>
+<p>BIswakosa Lane,</p>
+<p>Basu,</p>
+<p>Bagbazar, Calcutta.</p>
+<p>C. J. B. Wight Boycott, U.dtcnganj.</p>
+<p>S. Mr.</p>
+<p>W. O. MaoGregor, Hazaribagh.</p>
+<p>A. M. Walter</p>
+<p>10. „</p>
+<p>E. A. Oakley</p>
+<p>MEETING</p>
+<p>CODNCIL</p>
+<p>MINUTES. 114</p>
+<p>[j.B.O.B.S.</p>
+<p>13. Mr.</p>
+<p>Ananthakrishana Iyer, b.a.,</p>
+<p>Trichur,</p>
+<p>Cochin.</p>
+<p>13. Babu Thakar Brijnandan, Bankipore.</p>
+<p>14. Khan Sahib</p>
+<p>Abdul Muqtadir,</p>
+<p>Cal-</p>
+<p>Imperial</p>
+<p>Library, cutta.</p>
+<p>Rev.</p>
+<p>Millman,</p>
+<p>Udayagiri,</p>
+<p>Ghumsar, Madras.</p>
+<p>the appointment of a peon be</p>
+<p>3. Resolved that sanctioned on a salary of Rs. 8 a month. for the General Secretary's ofBce</p>
+<p>10th November 1915, from the</p>
+<p>4. Read a letter, dated the Manager of the Aul Estate, intimating that Babu Braja</p>
+<p>Sunder Deb, Proprietor of the Aul Estate in the Cuttack</p>
+<p>District, has to make a donation of Rs. 100 to been pleased the Society for the purchase of books for the library.</p>
+<p>Resolved that the Secretary be asked to convey the thanks of the Council to him. IV.—Minutes the meeting</p>
+<p>Council of the Bihar and Orissa</p>
+<p>Research Society held at the Commissioner's House, Bankipore, on the 4th January 1916.</p>
+<p>Present</p>
+<p>Hon'ble Mr. C. E. A. W. Oldham,</p>
+<p>1. The i. c. s., Vlce-</p>
+<p>Presldentj in the Chair.</p>
+<p>2. V. H. Jackson,</p>
+<p>Esq., m.a.</p>
+<p>3. D. B. Spooner, Esq., b.a., ph.d.</p>
+<p>4. Professor Jadunath Sarkar, m.a.</p>
+<p>Professor J. N. Samaddar, b.a.</p>
+<p>1. Read and the proceedings of the last meeting confirmed of the Council held on the 30th November, 1915.</p>
+<p>2. Eead and of agenda the the for list passed proposed to be held on the 2ith January the Society ordinary meeting of</p>
+<p>In this connection the Council are 1916.</p>
+<p>of opinion that rules 5, 6 and 7 of the rules of the Society may suitably be amended confer on the Council the power of election of members, so as to in view of the delay involved by the procedure prescribed in the existing rules.</p>
+<p>3. Read the annexed list of</p>
+<p>7 candidates for membership</p>
+<p>Resolved that the names be approved :— the Society.</p>
+<p>Names</p>
+<p>1. Lady Holmwood.</p>
+<p>R. D. Banerji, Esq., m.a.</p>
+<p>T. A. Gopinatha Rao, Esq., m.a.</p>
+<p>4. G. E. Fawcus, Esq., m.a.</p>
+<p>5. Babu Haranandan Panday, B.i,</p>
+<p>6. Babu Krishna Govlnda Tewari</p>
+<p>7. Babu Bidya Binod Singh. 116</p>
+<p>COUNCIL MEETING MINUTES.</p>
+<p>[J.B,0.B.S.</p>
+<p>the rough draft</p>
+<p>Considered of the annual report of the CouQcll for</p>
+<p>1915 prepared by the General the year</p>
+<p>Secretary. After draft, it was discussion of the resolved that it should be passed as amended by the Council.</p>
+<p>annual</p>
+<p>5. Considered a for the suggestion that invitations selected non-meeting of the Society should also issued</p>
+<p>The Council are of opinion that the General Secretary, members. when issuing the members of the Society for the invitation to on the 24th January annual meeting to be held should</p>
+<p>1916, request each member to state whether he will be able to at' end, to bring with him any and also to state whether he would like and if so, to give the names one or two non-members as visitors, invitation may issue and addresses of the latter, so that cards of to them so far as space permits.</p>
+<p>6. The Council desire that part of Rule suggest that which the Society shall be that meetings of ordinary provides held once a quarter might suitably be modified so as to prescribe that at least two ordinary meetings of the Society shall be held each year, one in the beginning, and one towards the end, of the the Sub-Committees may cold season, so that papers passed by</p>
+<p>The Council make this read and discussed.</p>
+<p>sugg?stion view of the fact that under present provincial conditions it^ will probably be found impracticable to hold a meeting of the Society every quarter, and also because they feel that many papers might for reading and discussion, be offered which would be suitable though not ripe for publication in the Journal, v.—Minutes of a meeting of the Council held at Government House, Bankipore, on the 24th January, 1916.</p>
+<p>Pkesent</p>
+<p>E. A. W. Oldham, 1. The Hon'ble Mr.</p>
+<p>Vice-</p>
+<p>President, in the Chair. 2. The Hon'ble Mr. E. H. C.</p>
+<p>Walsh, c.s.i., i.c.s. 3. Mahainahopadhyaya Pandit H. P. Shastri, m.a., c.i.e.</p>
+<p>S. Sinha, Esq., Bar-at-Law. 5. K. P. Jayaswal, Esq., m.a., Bar.-at-Law. 6. P. Kennedy, Esq.,</p>
+<p>Principal V. H. Jackson,</p>
+<p>Esq., m.a. 8. D.</p>
+<p>Spooner, Esq., b.a., ph.d.</p>
+<p>Professor Jadu Nath Sarkar^ m.a., p.r.s. 10. Babu Sarat Chandra Boy, m.a., b.l. 1. The minutes of the last meeting were read and confirmed. 2. Pending applications for membership were considered, and 19 ordinary members were duly elected.</p>
+<p>Their names are noted below 1. Babu Baidya Binod</p>
+<p>Zamindar of Icha,</p>
+<p>Singh</p>
+<p>Deo, district Singhbhum. 2. R.</p>
+<p>Assistant Si:perintendent,</p>
+<p>Banerjee,</p>
+<p>Esq.,</p>
+<p>Indian</p>
+<p>Survey</p>
+<p>Museum,</p>
+<p>Archssological</p>
+<p>India,</p>
+<p>Calcutta. 3. T.</p>
+<p>A. Gopinath</p>
+<p>Rao,</p>
+<p>Esq.,</p>
+<p>Superintendent</p>
+<p>Archaeology, Travancore State, Trivandrum (Madras). 4. G. E. Fawcus, Esq.,</p>
+<p>Inspector of Schools, Chota</p>
+<p>Nagpur Division, Ranchi. 118</p>
+<p>COUNCIL MEETING</p>
+<p>MINUTES.-</p>
+<p>[j.B.O.E.S. 5. Babu Krishna Gobinda Tewari, Pleader, Khunti, district</p>
+<p>Ranchi. 6. Lady Holmwood, 17, Harington Mansions,</p>
+<p>Calcutta. 7. Babu</p>
+<p>Harnandan</p>
+<p>Excavation</p>
+<p>Assistant</p>
+<p>Pande, the</p>
+<p>Director- General</p>
+<p>India,</p>
+<p>Archaeology</p>
+<p>Simla.</p>
+<p>Cob den-Ramsay, 8. L.</p>
+<p>Poli-</p>
+<p>Esq., tical Agent, Sambalpur. 9. The Right Revd. F. Westcott, Bishop of Chota Nagpar,</p>
+<p>Ranchi. 10. Maulvi S.</p>
+<p>Deputy Magistrate</p>
+<p>Fazl-i-Haqq, and Deputy Collector, Chaibassa. 11. Rai Bahadur Janki Prasad</p>
+<p>Tewari, Retired Superintendent of Police, Ranchi. 12. Babu Jagat Pal Sahay, Pleader, Ranchi. 13. Babu</p>
+<p>Nirmal</p>
+<p>Chandra</p>
+<p>Ghose,</p>
+<p>Pleader,</p>
+<p>Bankipore. 14. Khan Bahadur Saiyld Sarfaraz</p>
+<p>Husain Khan, Honorary Magistrate, Patna. 15. Rai Bahadur Lai</p>
+<p>Bariha of Barasam-</p>
+<p>Rajendra</p>
+<p>Sing bar, district Sambalpur 16. Babu Haran Chandra Chakladar, m.a.,</p>
+<p>Professor, B. N.</p>
+<p>College, Bankipore.</p>
+<p>and</p>
+<p>District</p>
+<p>Macpherson,</p>
+<p>Esq.,</p>
+<p>Sessions Judge, Arrah. 18. H. N.</p>
+<p>L. Nandkeolyar, Esq., m.a., Bar.-at-Law, Bankipore. 19. Rev. Angarika H. Dharaiapala,</p>
+<p>College</p>
+<p>Square,</p>
+<p>Calcutta.</p>
+<p>OF THE BIHAR AND ORISSA RESEARCH SOCIETY. VOL. II.]</p>
+<p>[PART II.</p>
+<p>I.—Temple Types in Tirhut.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0136.jpg" alt="Page 136 of the scan: a picture, a plate or a page with little text." loading="lazy" width="564" height="943">
+<figcaption><strong>Scan page 136.</strong> Page 136 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 133–146 of the <a href="https://archive.org/details/journalofbiharre02bihauoft">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p133-1">
+<p>Printed at pages 1—18, iante.&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-1">
+<p>12</p>
+<p>for</p>
+<p>Journal Eailway</p>
+<p>freight Furniture&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-2">
+<p>12&#160;<a class="footnote-backref" href="#fnref:p140-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p140-3">
+<p>12 Stationery Allowance of Anthropological Secretary</p>
+<p>2,500</p>
+<p>341 Stamps Museum</p>
+<p>Total</p>
+<p>3,614</p>
+<p>Balance</p>
+<p>962 15&#160;<a class="footnote-backref" href="#fnref:p140-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="miscellaneous-contributions.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: MISCELLANEOUS CONTRIBUTIONS.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+MISCELLANEOUS CONTRIBUTIONS.
+</div>
+</div>
+</a>
+<a href="i-temple-types-in-tirhut.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. I.—Temple Types in Tirhut.">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. I.—Temple Types in Tirhut.
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
