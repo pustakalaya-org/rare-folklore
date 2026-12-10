@@ -1,0 +1,1116 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-in-ernet-dli-2015-110243-text/the-development-of-sunya-vada.html">
+<link rel="prev" href="art-and-education.html">
+<link rel="next" href="the-kota.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8834bbfac6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>28. THE DEVELOPMENT OF SUNYA-VADA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#281-the-development-of-sunya-vada" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+28. THE DEVELOPMENT OF SUNYA-VADA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Visva-bharati Quarterly (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-visva-bharati-quarterly.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE VISVA-BHARATI QUARTERLY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-meaning-of-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE MEANING OF ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-dynamic-element-in-indian-religious-development.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE DYNAMIC ELEMENT IN INDIAN RELIGIOUS DEVELOPMENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folk-lore-of-garhwal.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. FOLK-LORE OF GARHWAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-italian-epics.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE ITALIAN EPICS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bauls-of-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE BAULS OF BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="india-and-africa.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. INDIA AND AFRICA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-role-of-fear-in-primitive-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE ROLE OF FEAR IN PRIMITIVE RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-muhammadan-poets-of-hindi.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE MUHAMMADAN POETS OF HINDI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="song.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SONG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="last-poem.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. LAST POEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-letter-from-jawaharlal-nehru.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. A LETTER FROM JAWAHARLAL NEHRU
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-students-memories-of-gurudev.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. A STUDENT’S MEMORIES OF GURUDEV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="last-days-with-gurudeva.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. LAST DAYS WITH GURUDEVA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rabindranath-as-an-inspirer-of-modern-hindi-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. RABINDRANATH AS AN INSPIRER OF MODERN HINDI LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tagore-and-marathi-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. TAGORE AND MARATHI LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tagore-and-telugu-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. TAGORE AND TELUGU LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="we-birds-in-the-cage.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. WE, BIRDS IN THE CAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="modernist-poetry.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. MODERNIST POETRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tolstoy-on-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. TOLSTOY ON ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="last-writings.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. LAST WRITINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="poem.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. POEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rabindranaths-literary-criticism.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. RABINDRANATH’S LITERARY CRITICISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-pre-historic-cry.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. A PRE-HISTORIC CRY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="when-the-master-wept.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. WHEN THE MASTER WEPT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-last-writings.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. A NOTE ON “LAST WRITINGS”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="art-and-tradition.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. ART AND TRADITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="art-and-education.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. ART AND EDUCATION
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+28. THE DEVELOPMENT OF SUNYA-VADA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-development-of-sunya-vada.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+28. THE DEVELOPMENT OF SUNYA-VADA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#281-the-development-of-sunya-vada" class="md-nav__link">
+<span class="md-ellipsis">
+28.1 THE DEVELOPMENT OF SUNYA-VADA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-kota.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. THE KOTA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="maarafi-the-ereethineer.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. MA’ARAFI THE EREETHINEER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gandhi-and-lenin.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. GANDHI AND LENIN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dolls.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. DOLLS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-doll-from-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. A DOLL FROM BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="is-art-two-or-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. IS ART TWO OR ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-similes-of-dharmadasa.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. THE SIMILES OF DHARMADASA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-santal-woman.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. THE SANTAL WOMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-function-of-literature.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. THE FUNCTION OF LITERATURE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-ornamental-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. NOTES ON ORNAMENTAL ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-santiniketan-school-of-art.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. THE SANTINIKETAN SCHOOL OF ART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-notable-book-on-hindusthani-music.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. A NOTABLE BOOK ON HINDUSTHANI MUSIC
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-intellectual.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. THE INTELLECTUAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ganapati.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. GANAPATI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-on-laia-and-pandita.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. NOTES ON LAIA AND PANDITA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reviews-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+REVIEWS (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="acknowledgments.html" class="md-nav__link">
+<span class="md-ellipsis">
+ACKNOWLEDGMENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#281-the-development-of-sunya-vada" class="md-nav__link">
+<span class="md-ellipsis">
+28.1 THE DEVELOPMENT OF SUNYA-VADA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-28-the-development-of-sunya-vada">Chapter 28: THE DEVELOPMENT OF SUNYA-VADA<a class="headerlink" href="#chapter-28-the-development-of-sunya-vada" title="Permanent link">&para;</a></h1>
+<h2 id="281-the-development-of-sunya-vada">28.1 THE DEVELOPMENT OF SUNYA-VADA<a class="headerlink" href="#281-the-development-of-sunya-vada" title="Permanent link">&para;</a></h2>
+<p>in Medieval India</p>
+<p>Kshiti Mohan Sen</p>
+<p>Men have exhausted all intellectual to express resources the</p>
+<p>They have tried to express Supreme Truth.</p>
+<p>the Ultimate Reality through affirmation, through negation, through all other possible means ; but have failed to give adequate expression to it.</p>
+<p>If we try to define the Supreme Truth through affirmation, if we this universe ; and it gets limited by the material facts try to express it by negation, no positive clue can be given.</p>
+<p>Therefore some sages have attempted to express it through absolute negation. This paper is a historical study of this great endeavour.</p>
+<p>) Doctrine in the Rig Veda</p>
+<p>Sunya (</p>
+<p>A striking example of such an endeavour we find in the Rig</p>
+<p>The seer describes the state before creation and existence Veda. with these wonderful words neither existence ( ^ )</p>
+<p>“Then there was nor non-existence ( 3wq)</p>
+<p>(RV. X, 129, 1).</p>
+<p>“Then there was neither death nor immortality” (ibid., 2).</p>
+<p>“Then there was nothing besides Him”</p>
+<p>(ibid., 1).</p>
+<p>“Who can know, who can declare, whence has come what is the source of this wonderful creation?”</p>
+<p>(ibid., 6).</p>
+<p>In the Upanidiads</p>
+<p>Then comes the gathered wisdom of the Upanishads.</p>
+<p>Isha Upanishad says : “He pervaded because He is incorporeal ( «i%n ) (Isha Up. 8).</p>
+<p>provides for because all colourless (Svet. Up. IV, 1).</p>
+<p>“This great Atnidn is without birth, without decay, without death” (Br. Up. IV, 4, 26).'</p>
+<p>“The being source all-pervading all</p>
+<p>^ Doctrine of Voldnets. (friqv);</p>
+<p>same the time devoid qualifications”</p>
+<p>all (Mu. Up. 1, 1, 6).</p>
+<p>“That Unalterable, they say, is the negation of all attributes” (Br. Up. Ill, 8, 9).</p>
+<p>“But the entire world is together by held the law of that Unalterable” (Br. Up. Ill, 8, 8).</p>
+<p>“Our senses, our knowledge, fail to reach that Primal</p>
+<p>Source of all” (Kena Up. 1, 3).</p>
+<p>“That Primal Cause is devoid of all attributes, has no beginning, no end ; is supremely great and permanent.</p>
+<p>“By knowing Him one becomes free from death” (Katha Up. I, 3, 15).</p>
+<p>“He, the Self, is to be described as not so, not (Br. Up. IV, 4, 22).</p>
+<p>Here we see how the sages are driven to the way of negation</p>
+<p>Absolute ; and how in their anxiety to express the quality of the very inadequate even that way</p>
+<p>In Buddhism (Mahayana UgniM</p>
+<p>This intellectual formula ( %%^ ) gradually evolved into a of a definite assertion state of positive spiritual consciousness,</p>
+<p>). The fundamental truth of the Budhists was non- Nirvana ( permanence, soullessness, and peace in Nirvana.</p>
+<p>The doctrine of Sunyata (’voidness) in Budhism has been studied and surveyed by eminent scholars, that elaborately its development would be superfluous discuss paper.</p>
+<p>this The Mahayana has done fair it : in literature, justice itself, poetic vein by Ashvaghosa, in philosophic dignity by Nagarjuna</p>
+<p>This much is clear that, as defined by Nagarjuna, Sunya is not mere negation.</p>
+<p>“This Sunya is neither existent nor non-existent, neither both of them nor non-both of them.”</p>
+<p>Rather the existence of everything has been made possible because of this Sunyata (</p>
+<p>“He that is allied to Sttnya is allied to all that is; he that removed from Sunya is removed from all that is”</p>
+<p>(Nagarjuna, Madhyamika Sutra ( tQ( ), 24, 14).</p>
+<p>by some medieval</p>
+<p>This doctrine was wonderfully expounded thinkers : Everything is transient and subject to change, therefore ouiMMM tIiIa ftvMvn</p>
+<p>Atone is truth, the highest this reality. Aryadeva has very surveyed also successfully this doctrine. Neither the Yogacharis, nor the Vajrayanis, could proceed with their philosophies without drawing upon it.</p>
+<p>Philosophers, like Maitreyanatha and Asanga, were Yogacharis. In fact, the Para~ marthalaksana of Asanga is the Sunya doctrine of Nagarjuna</p>
+<p>“Not existent (hql) nor non-existent not thiswise</p>
+<p>( wwr )“</p>
+<p>( Mahayana ( EVT ), nor</p>
+<p>Sutralankara otherwise ( HflHPT tlSlWVK ), (Levi), VI, I. p. 22).</p>
+<p>Tantrac the</p>
+<p>According</p>
+<p>Tanlra,</p>
+<p>Sunya-vforahip the</p>
+<p>Gayatri alone, or pranayama (Mwwm breath-control), sanctiwithout any nyasa^ fies everything (pariccheda</p>
+<p>Kamadhenu</p>
+<p>The</p>
+<p>Tantra</p>
+<p>-knowledge affirms:</p>
+<p>pure, without any beyond all Sunya, it absolute Sunya, stain or falsehood;</p>
+<p>its brightness is like unto that of ten million suns" (patala XI).</p>
+<p>( ev ritual of meditation) of Sunya,</p>
+<p>“One should do the japa which the firmament the heart"</p>
+<p>(patala illuminated XXI).</p>
+<p>; “Para-</p>
+<p>While the Jnanasankalini Tantra (</p>
+<p>) says matma is Sunya where mind gets merged" (33).</p>
+<p>“Sunya element is life" (ibid., 34).</p>
+<p>the mind in</p>
+<p>Again process of merging</p>
+<p>“Meditation is the Sunya, no other meditation is worth the name"</p>
+<p>(ibid., 54).</p>
+<p>Sunya is thus made the repository consciousness.</p>
+<p>all</p>
+<p>“I am Rvdra, ( EV ) too, the Supreme God, Mahadeva, affirms am Sunya, I am all-pervading, and unqualified"</p>
+<p>(ibid., 86).</p>
+<p>Sunya in the Dharma Cult of Bengal</p>
+<p>\:—The worship of Sunya</p>
+<p>Sunya-Purana Cllth century A.D. ?)</p>
+<p>the Dharma Cult came to be in Bengal with established fully According to the S^unyo-Purana, the Supreme God is Sunya-rupa (ed. by Charu Chandra Banerji, p. 152). This Siunya has been worshipped by Haricandra (ibid., Ill, 1).</p>
+<p>is a lake which is filled up with The Sunya Purana says : “Sunya the water of bhakti“<sup id="fnref:p262-1"><a class="footnote-ref" href="#fn:p262-1">1</a></sup></p>
+<p>In the Dharma Puja Vidhana of Ramai</p>
+<p>Pandit of Bengal (11th century A. D.?), we see very clearly how this Sunya, being Niranjana (stainless),cameto be identified with Dharina. Through Niranjan Cult, Sunya underwent a very interesting transformation it came to be identified with sahajai, in which form it is to be found</p>
+<p>(We find 5«nya, its pure form in the age of Ramananda.</p>
+<p>identified with sahaja, in Kabir and many post-Kabir well medieval saints, none of whom was an idolater.</p>
+<p>However, we shall discuss them later on.)</p>
+<p>In the Dharma Puja Vidhana occurs the following question</p>
+<p>Dvar Bheta ceremony and its answer, as part of "O pandita, where is your abode, whom do you worship, what form</p>
+<p>(ibid.—Bengal Sahitya Parishat—p. 165). do you meditate upon?"</p>
+<p>"My abode is in Balluka,a</p>
+<p>I adore God without form, I meditate on Sunya form, and I worship image with form" (ibid.,p. 165).</p>
+<p>In the same work (p. 70) we find this beautiful dhyana ('mm)</p>
+<p>"He that has no beginning, nor end ; no figure nor form; birth nor death; who is all pervading and unlimited by purpose; who is stainless and immortal; who is to be realised only-, through yoga—may that Sunya-murti be my saviour !"</p>
+<p>be^nning there was nothing: darkness was the every-</p>
+<p>Sunya was</p>
+<p>Then where and there was only all-pervading. Brahma and no second" (ibid., pp. 199—203).</p>
+<p>the beginning was only Sunya; creation came</p>
+<p>Again:</p>
+<p>of Brahma with Sunya meditation" (ibid., out of the activity pp. 200—201).</p>
+<p>Dharma, who is Sunya-rupa, has</p>
+<p>"no form, no body, no ninad cause), no birth, no image. Salutathink, nidan, that Sunya!" tion to</p>
+<p>(ibid., p. 90, v. 146).</p>
+<p>is without beginning, wi^ut</p>
+<p>He is Sunya-</p>
+<p>*‘Dharma end.</p>
+<p>to DharmaV*</p>
+<p>Divine Niranjana. rupa,</p>
+<p>Salutation</p>
+<p>(ibid., p. 91, V. 162).</p>
+<p>This Sunya Dharma is not a negative for entity, everywhere, and</p>
+<p>Primal</p>
+<p>Cause"</p>
+<p>the</p>
+<p>( ibid., 157). And though He is Sunyakara (^WR) yet He is the "Fulflller</p>
+<p>Therefore Sunya-niranjana was of all desires"</p>
+<p>(ibid, 75, v. 26). regularly invoked.</p>
+<p>( fipi ) literally, "iDborn”,</p>
+<p>"natural’*,</p>
+<p>NaaM of a river in the aouth-wevt ef BengaL the Dharma-mangaJa of Ghanarama by Gurudas is Stmya, Dharma again we see that Dharma Chatterji,</p>
+<p>1902)</p>
+<p>He is Hari and He is Vishnu is Niranjana</p>
+<p>(ibid., pp.</p>
+<p>169).</p>
+<p>save His comes to pp. 112, 125, 138, 151,</p>
+<p>157, 244). (ibid.,</p>
+<p>Golaka; He the form of Narayana.</p>
+<p>His abode devotee is Pandava-sarathi (</p>
+<p>) (ibid., pp. 233, 234).</p>
+<p>So, too, in the Dharma-mangala of Mayurabhatta (which one of the earliest books of that kind), Dharmasila ( 'SsJsftEI ) has</p>
+<p>Manik been called</p>
+<p>Vishnusila (</p>
+<p>Ganguli, in his too, Dharma-mangala (1467 A. D.), calls Kailasa, the abode of Sunya.</p>
+<p>In Natha Seel</p>
+<p>The medieval mystics accepted Sunya in their own way</p>
+<p>\: with the idolaters it became sanctified in various kinds of idols or sacred stones ; with the ndn-idolators it remained as a way of expressing</p>
+<p>It also got mixed up with their own docthe idea of the infinite.</p>
+<p>samarasa (mRH), ekarasa (^WEi), etc., etc. trines of sahaja</p>
+<p>We have no space here to deal in detail with Natha-pantha. Those who are familiar with this school, know that Goraksanatha (12th century A. D.?) was deeply touched with Sunya doctrine. In the Gorakaa-samhita we find:</p>
+<p>devotee, sanctified ecstasy in sunya'* (ed. by Prasanna Kumar samarata remains in Kaviratna, 1st edition, p. 183, panchama amsa, 105).</p>
+<p>the Goraksna Vijaya by Sheikh</p>
+<p>(15th century</p>
+<p>Faizulla is mention of Sunya-</p>
+<p>Dr. D. C. Sen ), there according mantra.</p>
+<p>Sunya-^nana has also been mentioned ( p. 162 ).</p>
+<p>as published by the Bengali songs of Gopichand, the</p>
+<p>Calcutta, we find Dharma-raj called, Sunya-raja University (pp. 475, 485, 497 ).</p>
+<p>Wherever we see prevalence of Dharma also we there</p>
+<p>Cult, come across the predominance</p>
+<p>Orissa the of this doctrine. Dharma Gita of Mahadeva Das is regarded as a sacred book. There we read that Sunya-Purusa was occupying infinite maka-simya. He was Nirguna mahorsunya-murti</p>
+<p>Becoming</p>
+<p>(Bllfsi</p>
+<p>From him came out saguna, he was transformed into Brahma.</p>
+<p>)&gt; the mother of Brahma, Visnu and Siva. Adya-Sakti (</p>
+<p>In the Brakmanda Bhugola Gita of Balaram Das of Orissa, we read' that Gpd</p>
+<p>SunytM'upa in the beginning.</p>
+<p>In the was. Saraswat Gita of the same the Creator has been author, called Maha-sunya,</p>
+<p>(1170 A. D.?) and Ramanaada</p>
+<p>Jayadeva</p>
+<p>( 14th Century A. D.? )</p>
+<p>In Northern the time of Ramananda, during</p>
+<p>India, the Sunya doctrine got mixed up with the Sahaja</p>
+<p>According cult. to the Grantha Sahib of the Sikhs, both Jayadeva and Ramananda were worshippers of sahaja.</p>
+<p>Says</p>
+<p>Jayadev:</p>
+<p>“I have become in Him, and absorbed in His</p>
+<p>I have myself obliterated love,</p>
+<p>(Grantha Sahib, Rag Maru). have</p>
+<p>Brahma-Nirvana** acquired The Grantha Sahib has preserved for us the famous vani ( awft ) of Ramananda:</p>
+<p>The sport ( tiHor ) is going on</p>
+<p>'*Where shall</p>
+<p>I go? within me. My mind likes not to move:</p>
+<p>it has grown immobile Iwas going the temple of Brahma:</p>
+<p>Guru sa&gt;s to worship the Brahma is within” (Grantha Sahib, Rag Basanta).</p>
+<p>Ramananda here against ceremonialism.</p>
+<p>is a all sahaja devotee.</p>
+<p>the Sahajananda Grantha of Bhakta Sundar-</p>
+<p>(born 1596 A. D. ), we read these interesting</p>
+<p>“That das verses: Sahaja Niranjana we everywhere.</p>
+<p>In that sahaja are find all and Saint Pipa are immersed</p>
+<p>. Saint Soja saints held together.</p>
+<p>Dhanna</p>
+<p>Saints Sena and are drinking the in Sahaja', delight</p>
+<p>Of Sahaja was Ravidasa a in Sahaja (ras) of Sahaja, devotee; alone was the delight of Guru Dadu.”</p>
+<p>the vanis these all medieval saints and mystics, we find Sahaja and Sunya blending into each other.</p>
+<p>Kabir (1398 A. D. 7 )</p>
+<p>particular, we</p>
+<p>In the vanis of Kabir, this blending find</p>
+<p>Kabir's genius was prolific, and a good reaching its full synthesis. deal of his writings are only imperfectly known.</p>
+<p>To collect all his utterances on Sunya and Sahaja would need a volume in itself.</p>
+<p>handy volume to one references coniine therefore, shall, was</p>
+<p>Nagri</p>
+<p>Sabha</p>
+<p>Pracharini which published the only, in 1928.</p>
+<p>That Kabir’s synthetic genius could not get satisfied with the merely negative significance of Sunya, is well brought out by his</p>
+<p>“Where to the question he asks in the padavali No. 164 answer reside, 0 Niranjana, is there anything you positive, oris there only SunyaY’</p>
+<p>&lt;Ri|Mb</p>
+<p>"A devotee loses his own self if</p>
+<p>In reply he warns himself</p>
+<p>God and places he forgets in Sunya"</p>
+<p>his astapadi love</p>
+<p>(ibid., ramaini p. 239).</p>
+<p>“What is caste? He has created by mixing water and</p>
+<p>Again</p>
+<p>With Sdbda ( logos ) has Sunya been filled up" (ibid.). air.</p>
+<p>Within our body “is the firmammit resounding with anahada (infinite) music; there the mind is merged in Sunya" (ibid., pad 7). “Within our heart are the Ganga and the Yamuna:</p>
+<p>SahajaSunya is the ghata (^ ) where they meet" (ibid., lai anga, 3).i</p>
+<p>"Sahaja-Sunya the ever-growing tree which can absorb the whole universe of land and water" (ibid., parisista-pada, 108).</p>
+<p>"Sunya is the infinite which is beyond all limitations"</p>
+<p>(ibid., Parcha Anga, 11).</p>
+<p>This Sunya is not void or empty ; for here the dwelling of the “man</p>
+<p>Gurusikha Hera Anga, 7).</p>
+<p>of heart" place</p>
+<p>(ibid.,</p>
+<p>KamalakantA here on “Sri resides the twelve-petaled lotus" (ibid., parisista pada, 17).</p>
+<p>“Music is going on in the Sunya sphere, and to that music is my mind dancing"</p>
+<p>( ibid., pad, 72).</p>
+<p>“That rasa ( ?^ ) is available to him who has been initiated by a sat-guru"</p>
+<p>(ibid., pad, 74).</p>
+<p>“In that sunya sphere have I taken my dwelling-place, that may ever remain immersed in that rasa"</p>
+<p>(ibid., pad, 154).</p>
+<p>is sunya that no room is</p>
+<p>“Such a reality there for imaginings" ( ibid., parisista pada, 211 ).^</p>
+<p>“The illusion of life and death ceases if one while living can remain immersed in sunya" ( ibid., 73 ).3 limitations and</p>
+<p>But “Says Kabir, break, and the illusions while living our mind enters into sunya" (ibid., 63).</p>
+<p>“When the personal sunya embraces the universal sunya, I will become samadarsi</p>
+<p>( one whose synthetic vision takes in all</p>
+<p>) and will be like wind" ( ibid., 24 ). alike</p>
+<p>“To break the unending chain of life and death, one should enter into sunya"</p>
+<p>( ibid., 91 ).</p>
+<p>&gt; «hi sQpr E7 inft</p>
+<p>;r«r hH WRm 9m am MSm dvr</p>
+<p>3 91^ 9Rlf Iff m</p>
+<p>D«du (1644-1603 A. D.)</p>
+<p>Though bom several generations later, Dadu was the disciple of Kabir. He, too, has thrown considerable light on Sunya. To him, as to Kabir, Sunya as a negation was unacceptable.</p>
+<p>cries “What mean you by giving name to nothingness, which has no</p>
+<p>( Dadu, Scteha Anga, 795 ).&gt; reality at all?"</p>
+<p>“The whole world is deluding itself by accepting non-existence as a reality” (ibid., 796).</p>
+<p>He accepted that subtle sahaja infinity which has no form nor the ordinary man any limitation, and which iBhesa repudiates Anga, 26).</p>
+<p>He says</p>
+<p>“He who reduces passions his ashes, lives sahaja and meditates on Sunya, attains universal receptiveness and becomes unconquerable for ever” (Raga Bitawal, 849).</p>
+<p>soul, everywhere sahaja</p>
+<p>“In every form, in every is that the field of the sport of Niranjana. No guna immanent.</p>
+<p>There is (qualification) can have access there” (Pareha Anga, 66).</p>
+<p>In the Pareha Anga of Dadu there are fourteen vanite (66-68), as a dealing with sahaja-sunya or an ocean, which is the lake</p>
+<p>Here, however, we shall quote of the supreme repository rasa. from only two of them.</p>
+<p>“By the brink of that sahaja lake, 1 brought my heart at His</p>
+<p>There I found my primal Niranjana" Lotus-feet.</p>
+<p>beloved, the (No. 60).</p>
+<p>“Filled with fulfilment is that ocean</p>
+<p>Its waters are of bliss.</p>
+<p>thirsty may bright and pure.</p>
+<p>Dadu says, none but drink the therefrom” (63).-»</p>
+<p>"Sunya mind the ocean of sahaja:</p>
+<p>is the pearl-diver”</p>
+<p>that Sunya lake: mind is the Lotus the bee”</p>
+<p>“(Sod</p>
+<p>Considering the difficulty of attaining to that reservoir of bliss by any external means, Dadu asks</p>
+<p>“This is a way where no foot how can any there?” (Dadu, Lot •may tread:</p>
+<p>being reach Anga,</p>
+<p>TET d</p>
+<p>&lt; VI 411^ «r</p>
+<p>«&lt;« 1iip4p iAt I</p>
+<p>3 64 the way</p>
+<p>**Para-Brahma has given</p>
+<p>Later on, he answers sahaja meditation on love is the thing essential" (ibid., 74).</p>
+<p>"Let the mind dwell in sahajasunya, which lies between yogasamad^iand premananda” (ibid., 9).</p>
+<p>The Dharma Puja Vidhana</p>
+<p>(p. 93) of Bengal describes three</p>
+<p>(i) Mahasunya,</p>
+<p>(ii) Pnrama-sunya, (iii) Anilakinds of aunya:</p>
+<p>Dadu also has mentioned</p>
+<p>Kayasunya, aunya.</p>
+<p>three kinds:</p>
+<p>Atam-aunya,</p>
+<p>Parama-sunya.</p>
+<p>knya-aunya the five (iii)</p>
+<p>(iii)</p>
+<p>(senses^ reside; in atam-aunya elements gets its expression life in parama-aunya, there is union with Brahma {Parcha Anga, 63).</p>
+<p>of Brahma-sunya, where resides the find mention also infinite, unlimited Brahma, devoid of form.</p>
+<p>In rani No. 50, of the Parcha Anga, we learn that the first three aunyaa are concerned with the world of form, whilst the fourth aunya nirguna. that aahaja-aunya is going on the sport of love.</p>
+<p>In vanis, 64 and 65, Dadu sings the moon and</p>
+<p>“Sahaja-aunya is the source of all the sun, water, wind the firmament.</p>
+<p>their expression, earth, find</p>
+<p>'Time, passion, soul, mind and its illusion, and form and and fire. breath—all have their source in it; that also is the abode of God. That aahaja-aunya is with everyone" (Parcha Anga, 54—65).</p>
+<p>Sundaradasa, who was a disciple of Dadu, also says</p>
+<p>"There is no dhyana (meditation) like that of aunya it is the best of all</p>
+<p>"By the dhyanaa"</p>
+<p>Dhyana,</p>
+<p>(Jnanaaamudra,</p>
+<p>Rupatita grace of God, let your aamadhi in aunya"</p>
+<p>(ibid., Gurusisya rest Laksana Nirupana, 12).</p>
+<p>Among the disciples of Dado was one,</p>
+<p>Rajjab</p>
+<p>(16th century A. D.), a deeply spiritual man.</p>
+<p>His principal dictum was</p>
+<p>"Out of</p>
+<p>'Nay’, nothing alone can come:</p>
+<p>reality can only come of ‘Yea’."</p>
+<p>What</p>
+<p>Sunya of aunyal then the use asks.</p>
+<p>is the space where life finds its expression and its possibility of growth. Life has been only is surrounded with the possible because freedom of akaaa could have existed, had this</p>
+<p>(ether).</p>
+<p>life</p>
+<p>And</p>
+<p>(teacher) who eJeaaa been something less ethereal.</p>
+<p>the guru has to open and disciple, must also unfold the inner life of his be like this aunya (Rajjab, Gurudeva Anga, 56).</p>
+<p>"Sunya is sunk five elements (and senses), and is at the the same time free of them" (Sakhibhuta Anga, 8).</p>
+<p>"Both aunya and the Lord are without beginning, without</p>
+<p>FJJI.Iff</p>
+<p>"The devotee and the cloud are they both take alike their</p>
+<p>( Sadha Anga, 1 ). sunya-nectar"</p>
+<p>“Sunya filled up with consciousness and there sahaja</p>
+<p>( Gurvdeva Anga, 85 ). abides"</p>
+<p>"Like the cloud gaining the background of colour against whilst resting against sunya the ego gains its colour infinity, and the Lord"</p>
+<p>( Sakhibhuta Anga, 10 wind, and cloud, they are</p>
+<p>Svnya</p>
+<p>"Lighting, inconstant.</p>
+<p>( Prasidhha Sadhaka Anga, 11 ever steady"</p>
+<p>"The highest of the personal consciousness to be bliss merged in personal sunya has the</p>
+<p>Consciousness:</p>
+<p>the</p>
+<p>Infinite its fulfilment in the infinite Sunya’* ( Sajivani Anga, 4</p>
+<p>Guru Nanak (Born 1469 A.D.)</p>
+<p>In the vanis of Guru Nanak, too, we find numerous references to sunya and sahaja, though here we shall quote only a few.</p>
+<p>When</p>
+<p>Pandit Brahmadas the Guru what there was asked before Creation, the Guru replied</p>
+<p>"Then there was neither day samadhi was nor moon.</p>
+<p>His in sunya” nor night; nor sun ( Grantha Sahib, Raga Maru</p>
+<p>"He is Sunya-kala”</p>
+<p>( ibid.</p>
+<p>( ibid., Asa Astapadi</p>
+<p>"The Yogis meditate on sunya”</p>
+<p>The Prana-Sangali (uivMhnh), according to the Sikhs, contains Guru Nanak’s authoritative statements on yoga.</p>
+<p>It is supposed to be the recoi'd of his conversations with the yogis he met in Ceylon, when he went there to give spiritual instruction to Raja Sivanabha, written by his disciples Gheto and Saido, from memory;</p>
+<p>although many that the book was written a long time scholars maintain</p>
+<p>Anyhow, after Nanak.</p>
+<p>the book us a great deal about the tells yoga doctrines of the Sikhs.</p>
+<p>chapter, how "the Lord unfolded the the first tells, universe in many colours out of sunya”</p>
+<p>Supreme</p>
+<p>The second chapter is about meditation on the Thatness. We read how Nanak had his entry in the sunya palace and how he got the priceless jewels therefrom of Life and Form emerging out of</p>
+<p>The third chapter talks sunya</p>
+<p>“Everyone sunya, sunya.</p>
+<p>( p. 17</p>
+<p>It says saying,</p>
+<p>When He, The Lord, is engaged in sunya meditation.</p>
+<p>Himself, in sunya meditation, alone is, then who is the guru and who the ehe/af •lilu4nlp^r&gt;/n ta</p>
+<p>“When the Lord was alone in that darkness, then He, Himself, was the guru, He, Himself, the chela” ( ibid.</p>
+<p>“In smya alone is the unfailing aahaja*’ ( ibid., p. 6, 36 ).</p>
+<p>“He alone is a aannyaai who comprehends simya"</p>
+<p>“Let the muezzin make us hear that anahada music of the call</p>
+<p>Let him bow for prayer!</p>
+<p>head sunya mosque?”</p>
+<p>his the (p. 10, 64).</p>
+<p>“In the sunya chamber within, the door is made of vajra"i (p. 11, 69).</p>
+<p>Besides these saints named above, there were more than two hundred celebrated saints and thinkers in</p>
+<p>India, during a period of about four centuries, of whom we know.</p>
+<p>Most of them have talked of sunya and sahaja.</p>
+<p>Here we shall give only a few specimens, which will show us that, in tracing the development of our doctrine, we cannot ignore their vanis.</p>
+<p>Of them was Saint Akha.</p>
+<p>He says : “Sunya is not light, nor water, nor earth, nor air.</p>
+<p>It is beyond firmament. There is only Not That.</p>
+<p>That sunya is without the three gunas has no concern.with virtue and vice.</p>
+<p>not</p>
+<p>It is red, white, black yellow, or blue.</p>
+<p>There neither movement nor</p>
+<p>How then can fixity.</p>
+<p>0 Akha ! recognise that God who one describe the sunya t like akasa in the heart of the guru” {Anubkava Bindu, Chappai 6 ).</p>
+<p>Again : “The way-farer is sunya, ether is sunya, the shadow of the devotee is sunya"</p>
+<p>(Akha-krta-kavya, II, p. 202).</p>
+<p>“That sunya is beyond ether it has neither form nor name. When I looked out for sahaja'Sunya,</p>
+<p>I discovered the region of fulfilment” (ibid., p. 202).</p>
+<p>"Sahaja-sunya is not only not negative is a thing to be courted and loved” (ibid., p. 202).</p>
+<p>So also Khimji has said : “The intoxicated yogi sat on sunya. What sport was going on</p>
+<p>What around!</p>
+<p>was all subjective became and everywhere was sport”</p>
+<p>objective,</p>
+<p>(Khimji</p>
+<p>Sahib, Yoga Vedanta Bhajana Bkandara, p. 43, pada, 2).</p>
+<p>Among the Auls, Bauls, Natha-panthis and the Niranjans of Bengal, we find an abundance of relevant matter which, however, is quite beyond the ambition of this paper</p>
+<p>Here we to exhaust. must be content with a few references: “Sunya free, like free</p>
+<p>No seed can sprout, no life can move unless infinite space.</p>
+<p>there</p>
+<p>Afccwaisthe isfreedkasa.</p>
+<p>indispensable space;</p>
+<p>the refuge of the life of movement.</p>
+<p>It is also the indispensable receptacle of the life of consciousness.”</p>
+<p>“There is aunya within ourselves: there eternal freedom</p>
+<p>In that sunga-chamber, we may meet our Beloved.</p>
+<p>That is there. the only fit place for union with the Beloved and for eternal love.”</p>
+<p>Bauls sing : “Guru must be aunya, for he never crushes down the potential life and the spiritual individuality his disciple. Guru inspires and fosters : never smothers.”'</p>
+<p>“Brahma is aunya ; mukii and nirvana are also aunya."</p>
+<p>"Parabrahma may be realised only in aahaja-aunya within.”</p>
+<p>“You may realise Him,”</p>
+<p>says Gangarama,</p>
+<p>“in your aunyachamber, otherwise all is darkness.”</p>
+<p>Says Baul</p>
+<p>Bisa : “Alas !</p>
+<p>the raaa which wells up between rupa and a-rupa has not been realised by you.</p>
+<p>If you could cominebriated and prehend</p>
+<p>Thatness, you would be the wonderful would realise your aunya ( void ) as puma (full).”.:</p>
+<p>A Baul vani of North Bengal says : “We can realise our aunya if we properly aadhana by uniting Siva and balance our</p>
+<p>Sakti within<sup id="fnref:p271-1"><a class="footnote-ref" href="#fn:p271-1">2</a></sup><sup id="fnref:p271-2"><a class="footnote-ref" href="#fn:p271-2">3</a></sup></p>
+<p>THE KOPAl*</p>
+<p>Rabindranath Tagore</p>
+<p>Idly my mind follows the sinuous sweep of the Padma t roam-</p>
+<p>On the further ing under a distant sky.</p>
+<p>side of hers stretches the living world, sand-bank, the its sublime insensitive defiant in inutility.</p>
+<p><em>Scan pages 260–271 of the <a href="https://archive.org/details/in.ernet.dli.2015.110243">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p262-1">
+<p>(ibid., 177, v. 10).</p>
+<p>) Asstgninent of the various parts of the body to different ddties, which in usually accompanied with prayer and corresponding gesticulations.&#160;<a class="footnote-backref" href="#fnref:p262-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-1">
+<p>W [Skt.]</p>
+<p>C*fCT srI</p>
+<p>^*11 [Skt.] fapfl</p>
+<p>m ntw vi,</p>
+<p>fsrc*! Tg</p>
+<p>piiblicatiofi hj the All&#160;<a class="footnote-backref" href="#fnref:p271-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p271-2">
+<p>This article in a more complete form has bean accepted for India OrientsJ Conference at their laet Baroda SaaaioiM.&#160;<a class="footnote-backref" href="#fnref:p271-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="art-and-education.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 27. ART AND EDUCATION">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+27. ART AND EDUCATION
+</div>
+</div>
+</a>
+<a href="the-kota.html" class="md-footer__link md-footer__link--next" aria-label="Next: 29. THE KOTA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+29. THE KOTA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
