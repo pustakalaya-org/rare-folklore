@@ -1,0 +1,631 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-241754-text/a-difficult-position.html">
+<link rel="prev" href="the-lalpahar-well.html">
+<link rel="next" href="a-simple-expedient.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8834bbfac6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. A DIFFICULT POSITION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-a-difficult-position" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. A DIFFICULT POSITION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Real Indian People (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-real-indian-people.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Real Indian People
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="early-history-and-religion.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. EARLY HISTORY AND RELIGION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-private-feud.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. A PRIVATE FEUD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lalpahar-well.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE LALPAHAR WELL
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. A DIFFICULT POSITION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="a-difficult-position.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. A DIFFICULT POSITION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-a-difficult-position" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 A DIFFICULT POSITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="a-simple-expedient.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. A SIMPLE EXPEDIENT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-simple-expedient-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. A SIMPLE EXPEDIENT (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-himalayan-tragedy.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. A HIMALAYAN TRAGEDY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CONCLUSION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-a-difficult-position" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 A DIFFICULT POSITION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-a-difficult-position">Chapter 4: A DIFFICULT POSITION<a class="headerlink" href="#chapter-4-a-difficult-position" title="Permanent link">&para;</a></h1>
+<h2 id="41-a-difficult-position">4.1 A DIFFICULT POSITION<a class="headerlink" href="#41-a-difficult-position" title="Permanent link">&para;</a></h2>
+<p>a place as Hard war, threatens the whole of Northern India.</p>
+<p>The time had been when these immense concourses of people had surged with no control or method through the densely packed streets and crowded into the fetid stagnant pool, with consequences even now tenable to think of. Hundreds had been crushed to death; robbery and violence had been rampant; year after year the routes taken by the returning pilgrims had been mapped out by the festering corpses of those who had fallen and died by the way— and the infected people, fleeing to their homes, had sown the disease broadcast over the whole of the country.</p>
+<p>The interference of Govern­ ment in the ordering of such gatherings was at first much resented, but it may be fairly claimed that a great change of opinion has occurred in this lespect, and that to-day all classes have come to recognise the necessity and advantage of such control.</p>
+<p>It may, however, be readily conceived that an unusual combination of firmness, tact and consideration on the part of those in command, is imperatively demanded to secure the success of such operations without offending the religious and social sentiments of the worshippers gathered at the spot; especially as now and again it happens</p>
+<p>THE KEAL INDIAN PEOPLE that a question of such magnitude and difficulty presents itself, that an excessive respect for sus­ ceptibilities and an undue tolerance of dangerous conditions, may amount, not only to cruel kindness to the pilgrims themselves, but also to little less than criminal neglect of the welfare and safety of the population of the country at large.</p>
+<p>And such a question arose in the present instance.</p>
+<p>W ith a capable railway staff and adequate roll­ ing stock, the satisfactory transport of pilgrims to and from these great fairs presents no extra­ ordinary difficulties.</p>
+<p>W ith experienced and energetic police officers supported by a sufficient force, the people, quiet and law-abiding, can be “ personally conducted ” safely and comfortably to and from the pool, and also protected from violence and robbery.</p>
+<p>Above all, with a capable and tactful Magistrate acting in concert with his superior officer the Commissioner, the whole organisation can be welded together and effectively directed as a working machine.</p>
+<p>But there is one thing beyond the power of man to ensure— and that is the absence of epidemic disease, especially cholera. Much can be accomplished no doubt by intelligent and thorough sanitary measures, to reduce the probability of its appearance; much can be done to arrest its spread by careful patrolling, watch­ ing, and early separation of sufferers should it be</p>
+<p>A DIFFICULT POSITION</p>
+<p>241 present— and indeed the history of these great gatherings in late years attests these facts— but nevertheless, when all is said and done, invasion by the disease and its subsequent diffusion, awful in its virulence and rapidity, must be always con­ templated as more than a contingency; and its jwevention or stamping out consequently present the most anxious and urgent problems to be faced in connection with the management of these great fairs.</p>
+<p>Happily the measures will generally be successful— but sometimes not.</p>
+<p>This is not the place to enter into bacteriological questions in connection with the matter.</p>
+<p>The hard practical fact is that at the right time of the year for its appearance, cholera is always threatening, and it can very well be conceived that a community gathered from an immense area of which the medical history is imperfectly known, must be frequently pelted with disease germs— some to alight on favourable soil and develop in numbers and malignancy, and others to fall on stony ground and providentially perish.</p>
+<p>Sanitation can only multiply these sterile and unproductive tracts— patrolling and segregation can only (and that but imperfectly) localise and restrict the action of the microscopic enemy;</p>
+<p>carried too often, unfortunately, quite innocently on the person or raiment of the unsuspecting host. 242</p>
+<p>THE REAL INDIAN PEOPLE</p>
+<p>It was the fate of the writer, as chief sanitary adviser of the Government, to be the officer in charge of the sanitary procedure at the Mahabarni fair now described.</p>
+<p>Early in February 1892, a meeting was held at Hardwar at which the Magistrate, the Sanitary Commissioner, and the Civil Surgeon were present; when the plan of campaign was settled and the necessary measures decided upon and initiated.</p>
+<p>Space will not permit of an extended description of them.</p>
+<p>They included a thorough cleaning up of the town and its surroundings; the organisation of extensive conservancy arrangements;</p>
+<p>the prevention of overcrowding in houses; the patrolling of the site ; the watching of arrivals by rail and road or of pilgrims already gathered on the spot, in order to detect and immediately isolate cases of disease; the examination of the origin and quality of the food sold in the bazaars; and the construc­ tion and staffing of hospitals both for the treatment of the actually sick, or for the isolation of suspected persons.</p>
+<p>Suffice to say that they were modelled on the lines of a system which had proved com­ pletely succf3ssful at an immense fair held at the same place the year before, and, indeed if any­ thing, were more extended in scope, and elaborate in particulars.</p>
+<p>Some notion of their size may be gathered from the fact that nearly seven hundred</p>
+<p>A DIFFICULT POSITION</p>
+<p>243 conservancy, and over two hundred patrolling, officials were employed; and, moreover, to be on the safe side, large reserves were held ready in the neighbouring districts to be called up at once if the necessity arose.</p>
+<p>This last arrangement proved most useful later.</p>
+<p>The drinking-water supply, always a great possible source of disease at such gatherings, was here above suspicion; for all pilgrims drank from the clean rapid river flow­ ing direct from its source in the Eternal Snows.</p>
+<p>Irom the 4th of March onwards, the respon­ sible officers made their headquarters at Hardwar. Very busy, but very pleasant, were those earlier days ; giving no hint of the darker ones to come. A large and commodious camp was pitched on the bank of the river just outside the town.</p>
+<p>Every tent was a centre of hospitality.</p>
+<p>Guests came down by rail to see the arrangements, visit the temples, feed the fish in the sacred pool, float down the river on strange rafts constructed of inflated skins of animals, or wander through the bazaars of the town in search of old brass ornaments and implements, curious rosaries used by the pilgrims, and quaint lacquered toys beloved of children.</p>
+<p>All officials were out all day on their horses, inspecting and directing operations, and the memory lingers gratefully of the many happy, cheery evenings spent enjoying the generous</p>
+<p>THE REAL INDIAN PEOPLE hospitality of the genial Commissioner and the Magistrate.</p>
+<p>But it was hot— much too hot for the time of year— flies were very abundant, and the water in the sacred pool was terribly low. The engineers did their best, by constructingtemporary training works, to improve matters in the last respect; but the level of the water in the river rendered their efforts of but small avail. These things worried, for they portended trouble; but still all did their utmost and hoped for the best.</p>
+<p>Then again the recent history of Hardwar excited misgivings.</p>
+<p>During the last hot weather there had been a good deal of cholera there, and cases had occurred as late as September.</p>
+<p>It was the opinion of the writer at the time that no relation existed between these previous cases and the subsequent outbreak at the fair in the follow­ ing March ; but looking back with the experience gained in later years, he is not now so sure of this.</p>
+<p>But in any case, were fairs to be inter­ dicted under such circumstances, very few would be held in India at all; and such an extensive prohibition of religious gatherings is, for political reasons, unthinkable. The risk of such a causation, however, was not overlooked, and all localities in which the disease had formerly occurred, were carefully cleaned up and disinfected.</p>
+<p>A satis­ factory feature of the situation was that the areas</p>
+<p>A DIFFICULT POSITION</p>
+<p>245 from which the pilgrims were coming were apparently free from disease, and the danger of importation of infection therefore much diminished. Upon the whole, although there were light clouds on the horizon, the outlook was fairly clear.</p>
+<p>A small fair, the Holi, occurred on the 13th, and passed off without sickness— which was re­ assuring.</p>
+<p>But it immediately became obviohs that great numbers of the pilgrims intended to stay on for the far more important ones, the Somwati and Mahabarni, eleven and thirteen days later.</p>
+<p>Comparatively few left, and the flow of new arrivals to the spot set in about the middle of the month — growing greater day by day. They came by rail, in carts, and on foot, in their thousands: the sturdy Hindu residents of the Punjab, the manly Sikhs, the people of Rohilkhund and the North-Western Provinces, the inhabitants of distant Rajputana, the Bengalees, the Mahrattas— all India seemed to be contribut­ ing its quota to the great gathering.</p>
+<p>And with them came great swarms of wild semi-nude figures, clustering together in weird encampments— the roaming, irresponsible, religious mendicants of the East.</p>
+<p>All day and all night were heard the whistles of the numerous special trains, the tinkling of bells on the plodding oxen drawing the rough country carts, and the noise of a great 246</p>
+<p>THE REAL IN D IA N PEOPLE multitude moving along the highways on foot, laughing, chatting, and occasionally joining in a great shout of religious import.</p>
+<p>All t^as gaiety and enjoyment.</p>
+<p>The old folk, the young men and maidens decked in their simple linery, the children, the big village dogs running beside the strange vehicles, the well-to-do tradesman, the “ sadhu” in his ashes and waist-cloth, the itinerant proprietor of bovine monstrosities, and many other curious specimens of humanity all wandered along in the great stream of pilgiims flowing towards their goal, the sacred Har-ki-pairi. They accommodated themselves in the lodginghouses and rest-houses, or formed little encamp­ ments on the numerous vacant spaces in the jungle round the tow n; and at night this was* ringed with a cordon of brightly burning fires, at which the pilgrims sat, talked, and cooked their modest meals, well into the warm darkness.</p>
+<p>All went well until the morning of the 22ndwhen two cases of cholera were reported in the heart of the settlement, and close to the sacred pool.</p>
+<p>One was that of a shopkeeper who had not left Ilardwar except on one occasion fifteen da}?s before his attack, when he had been to Delhi and remained there for twenty-four hours. Inquiries showed that there had been no cholera in that city at the time.</p>
+<p>The other was that of</p>
+<p>A DIFFICULT POSITION</p>
+<p>247 a resident of far-away Dera Ghazi Khan, who had been in Hardwar for five days.</p>
+<p>Here again it was ascertained that no cholera had existed in the place he had come from.</p>
+<p>The relatives of both cases could assign no possible explanation of the seizures.</p>
+<p>The sufferers wore taken to hospital and died.</p>
+<p>Their relations and friends were isolated, and the houses occupied by the victims thoroughly disinfected and evacuated. Next day, the 23rd, two more cases occurred in quite another part of the settlement, and under circumstances which quite precluded the idea that they had brought the disease with them.</p>
+<p>It was hut too clearly apparent, therefore, that the source of infection lay in Hardwar itself, and, alter con­ sultation with the Civil Surgeon (who had also inspected and inquired into the cases), a letter to this effect was sent to the Magistrate, ■ advising that, if the outbreak extended, the fair should not be held.</p>
+<p>All pleasure-seekers fled, and those responsible for the conduct of affairs settled down to wrestle with a serious emergency. was not long in declaring itself. It was a very anxious collection of men— the Commissioner, the Magistrate, the Sanitary Com­ missioner, and the Civil Surgeon—which met immediately in committee to discuss the situation. There were perhaps some seventy thousand pil- S--: 248</p>
+<p>THE REAL INDIAN PEOPLE grims then on the spot, and only four cases of cholera were known to have occurred, feo far, although disturbing, there was nothing alarming about the position.</p>
+<p>But it wanted three days to the date of the great Mahabarni bathing festival, and during this interval some two to three hundred thousand people would be hurrying to the spot.</p>
+<p>What would happen during those three days?</p>
+<p>All evidence and knowledge pointed to the probability of a great extension of the out­ break during this time, and if this occurred the results would be appalling; for, without consider­ ing the mortality in Ilardwar itself, the infected pilgrims returning to their homes would spread the disease broadcast over the land.</p>
+<p>Still, the gravity of such a procedure as that of breaking up a religious gathering was fully recognised, and it was determined at first to send telegrams to all neighbouring districts urging intending visitors not to come; while at the same time indian gentlemen of position went among the people, endeavouring to persuade those already on the spot to abandon the pilgrimage and to depart while there was yet time to avoid the danger.</p>
+<p>These measures were perfectly futile, nor indeed was much expectation formed of their success. Practically nobody left, and the wave of devotees,</p>
+<p>A DIFFICULT POSITION</p>
+<p>249 men, women, and children, rolled into the town higher than ever.</p>
+<p>By the evening of th9 23rd more cases had occurred, and, worse still, scattered about all over the town, and even upon its out­ skirts.</p>
+<p>Telegrams were sent to the headquarters of all railways to stop booking to Hardwarand it was an interesting instance of the power of the telegraph to see how the traffic to the locality immediately stopp.ed.</p>
+<p>This, though a valuable, was, however, but a palliative, measure, for the roads and jungle paths wrere still open. The fair site was evidently hopelessly infected, and, a fresh roll of victims having been received next morning, a long telegram was sent to the Government describing the situation, and request­ ing authority to break up the fair.</p>
+<p>Sanction being accorded, the necessary orders were at once issued by the Magistrate.</p>
+<p>It was one thing, however, to promulgate such orders, and another thing to carfy them into effect. They were proclaimed with much beating of drums all over the town and neighbourhood, but were totally ignored by the people.</p>
+<p>Trains had, of course, been running from Hardwar, but departed almost empty.</p>
+<p>It was soon obviops that more strenuous action was required, and the police were accordingly instructed to clear the streets. active opposition was offered, but the passive 250</p>
+<p>THE REAL INDIAN PEOPLE resistance of the crowds proved most troublesome. Again and again were the thoroughfares denuded; the people merely moved into the adjacent jungles, which, as was said before, almost encircled the town, and, if swept away in one direction, the obstinately determined worshippers only sought circuitous paths in the vicinity and re-entered the place at another point.</p>
+<p>Despite the state­ ments which later on appeared in the vernacular press, the police discharged their duties with great consideration ; but it is idle to pretend that much hardship was not caused by these operations. Persons in front of the mob could not move on account of the pressure behind, and were con­ sequently subjected to considerable hustling and often roughly repulsed ; and when the crowds broke up and dispersed down the side streets, the jostled, frightened people fled in all direc­ tions— husbands were separated from their wives, and wives from their children.</p>
+<p>It was wonderful, however, how orderly the people were.</p>
+<p>Doubtless furious indignation existed, but the men were hampered by the presence of their families and attempted little real resistance.</p>
+<p>There were happily but few casualties, and very little actual violence.</p>
+<p>For four whole days and nights did the struggle last.</p>
+<p>At any point where pressure was in the least degree relaxed, the persistently</p>
+<p>A DIFFICULT POSITION</p>
+<p>251 determined pilgrims continued to swarm in. strong guard had to be kept on the Har-ki-pairi itself; for, in at least twro instances, bathers totter­ ing out of the pool fell down upon the steps, and, when lifted up, were found to he actually suffering from the fell disease.</p>
+<p>It was not until the evening of the 28th that the fair site was really evacuated.</p>
+<p>The arduous and uncongenial duty of dispersing the gathering, fell, of course, upon the Com­ missioner, the Magistrate, and the Superintendent of Police, who were day and night toiling at then posts; but it is doubtful whether the work of the writer was less exacting.</p>
+<p>After all these years, he cannot think of those four days without a shudder.</p>
+<p>Cholera w7as raging, and with a panic-stricken population of some seventy to one hun­ dred thousand, strange to the place and constantly on the move, it was no light task to hold the organisation together, and to keep up some semblance of sanitary method and medical relief. More than a hundred of the conservancy men bolted one morning; but fortunately this w'as an isolated incident, and the whole of the staff, both European and Indian, worked with the greatest devotion and industry all through these trying times.</p>
+<p>Over seventy people had been admitted into the hospitals, of whom fifty-three had sue-</p>
+<p>THE EEAL INDIAN PEOPLE cumbed ; and over thirty had been taken out, dead or dying, from the returning trains.</p>
+<p>Moreover, this by no means represented the total mortality. It was impossible to ride with search-parties round the outskirts of the town without the horse frequently shying at inert, gruesome objects; and the clouds of vultures hovering over the neighbour­ ing jungles told their own repulsive tale. columns of smoke rose day and night from the “ burning gh&amp;ts ” on the river banks.</p>
+<p>And pres­ ently telegraphic reports of outbreaks from the surrounding districts, added one more trouble, for they indicated that the regrettable delay in the dispersal of the gathering had to a considerable extent defeated the principal object of the proceedings. With the departure of the pilgrims ended the work of the local authorities; though the writer and the Civil Surgeon were detained for some time treating the surviving sick, and conducting operations for cleaning up and disinfecting the site and roads leading therefrom.</p>
+<p>It was a depressing task, cheered however by the generous recognition by the Government of the more or less abortive efforts of all the officials and subordinates con­ cerned.</p>
+<p>It was not, however, for some while after that they heard of the aftermath of their proceedings.</p>
+<p>The Government of India, it was</p>
+<p>A DIFFICULT POSITION</p>
+<p>253 understood, had been bombarded from all sides with complaints, accusations, protests and repre­ sentations, more or less based on fact, but in most cases so obviously exaggerated and distorted as to completely destroy any confidence in the accuracy of the information or the good faith of their authors.</p>
+<p>The police were charged with gross inhumanity — nor did the</p>
+<p>Commissioner and Magistrate, despite their former popularity, escape without censure.</p>
+<p>The writer (who is fond of angling) was described as sitting during the whole of the proceedings upon a projection of the temple, hauling out the tame sacred fish from the holy pool—absolutely callous and indifferent to the suffering and misery all around!</p>
+<p>Perhaps the most scathing criticism, however, reached him many years later, when a faquir, in discussing the affair and quite ignorant of his hearer’s iden­ tity, exonerated the Government of any culpability in the matter beyond that of having carelessly placed the control of the fair in the hands of three<sup id="fnref:p281-1"><a class="footnote-ref" href="#fn:p281-1">1</a></sup> ^ ^ 2 5 4</p>
+<p>THE REAL INDIAN PEOPLE flushing of the bathing place under all conditions of the level of water in the river.</p>
+<p>These measures proved subsequently of the greatest utility. invitation was sent to the principal Hindu Chiefs and leading citizens to join in furthering this costly and beneficent work, but an inspection of the tablet on which the names of the subscribers are engraved, does not convey the impression that the appeal was particularly successful.</p>
+<p>This is the story of an outbreak of disease at one of the great Indian fairs, which is related at some length because it is a good example of the diffi­ culties encountered by the Anglo-Indian official in carrying out procedure which is unquestionably expedient, but which is either not understood, or the necessity for which is entirely unappreciated, by the people.</p>
+<p>It is but right, however, to look at such questions from the Hindu point of view in order to obtain a proper sense of proportion in forming an opinion concerning the apparently irrational attitude of the Indian peasant with regard to such matters.</p>
+<p>In the first place, sanitary procedure is an entirely new thing to him ; he has not the slightest belief in its utility, and is perfectly sure that its adoption often be­ comes an intolerable nuisance.</p>
+<p>It may be all very well, be thinks, for “ sahibs” — men of quite different constitutions and habits, and believers</p>
+<p>A DIFFICULT POSITION</p>
+<p>255 in a theological system for which he has no particular respect.</p>
+<p>He holds himself the simple creed that epidemics are God-sent, and that to attempt to interfere with their progress may very possibly bring about a greater evil than the one which it is sought to avoid.</p>
+<p>This has always been found a great difficulty in introducing vaccination as a protection against smallpox ; a disease which is held to be a manifestation of a particular goddess. He accepts his fate with resignation.</p>
+<p>The manner and circumstances of his death may have terrors for him, but of death itself he has little fear. is but the termination of one existence, and the commencement of another which itself is only one of a long series of future states—each of which will be better or worse, more elevated or degraded, according to the manner in which he has passed the preceding state of being.</p>
+<p>These views may not be universally prevalent among the educated Hindu residents of towns, but then this element is comparatively very small, and much water vill run under the bridge before the dweller in the rural areas will change his mental attitude or alter his beliefs on such subjects.</p>
+<p>Since the occurrence of the events recorded, it has been the lot of the writer to organise and control the sanitary procedure at many very large and important festivals; but the memory of this 256</p>
+<p>THE REAL INDIAN PEOPLE ill - fated gathering looms larger than that of them all, and has caused him many searchings of heart.</p>
+<p>His arrangements completely failed, and the measures subsequently adopted were, polit­ ically speaking, extremely unwise.</p>
+<p>But, from the standpoint of the philanthropist, they were un­ doubtedly demanded, and unquestionably saved many thousands of lives.</p>
+<p>It was a difficult position, and one of many which the Anglo- Indian official is called upon to face — where prompt and effective action is unexpectedly called for, and where those responsible for the lives and welfare of the people have to take their courage in both hands.</p>
+<p>Happily however, in recent times, the authorities have been rarely called upon to face such staggering conditions as those which suddenly presented themselves at the Mahabarni fair in 1892.</p>
+<p>A SIM PLE EXPEDIENT. There is a Muhammadan festival in India, held once a year and known as the Muharram, which is a fertile source of anxiety to the officials.</p>
+<p>Its origin is this.</p>
+<p>When the Prophet Muhammad died, his first three successors were selected demo­ cratically by the faithful.</p>
+<p>But there were many who considered that the Caliphate should have descended to his son-in-law Ali.</p>
+<p>Ali became the fourth Caliph, but, as tradition has it, his two sons Hassan and Hussain, attacked by a rival, died bravely fighting at the battle of Kerbela. They were regarded by the believers in the heredi­ tary principle as the highest of martyrs.</p>
+<p>Thus a great schism developed, and Islam became more or less divided into these, the Shiahs—and the Sunnis, who were quite content that the succession should be settled by the people.</p>
+<p>The former are much less numerous in India than the latter, but still, in some localities such as Lucknow, Hydera­ bad, and other smaller centres of population, they 258</p>
+<p>THE REAL INDIAN PEOPLE are very numerous and strong.</p>
+<p>Most places contain a certain number of them, and here the Muharram is not only regularly kept, but is also the occasion of much excitement—often fanatical and turbulent.</p>
+<p>When the Shiahs thus commemo­ rate the death of Hassan and Hussain, large models of their tombs or shrines, called “ tazias, are con­ structed of bamboo, coloured paper, and tinsel, and are borne out of the city by a great concourse of excited mourners with bands of music, and buried or disposed of in a selected place well away from the inhabited area.</p>
+<p>At such times the air is electrical, and there is always a great risk of collisions between Muhammadans and Hindusespecially if a religious festival of the latter, such as the Dasehra, should chance to occur at the same time.</p>
+<p>The feelings of the believers in the two faiths differ greatly on such occasions. Hindu festivals are usually cheerful and even joyous gatherings, but this particular Muhammadan one commemorates a lamentable and gloomy incident.</p>
+<p>But even when there is not such an unfortunate conjunction of dates for such assem­ blages, no one is ever quite sure whether the Muharram will pass off quietly or not.</p>
+<p>And it was about to be observed in the city of Jelalabad, where the</p>
+<p>Shiahs were both numerous and powerful. Nsv^? 'tm/mL, i^,!ly«gdp</p>
+<p>; jHKJM ^ F w rfjtrm &amp; fV ^ &gt; ~ ■i i^5Bm*A'!jI^^^B BjBk</p>
+<p>Jte*m, AL:<sup id="fnref:p287-1"><a class="footnote-ref" href="#fn:p287-1">2</a></sup></p>
+<p>A SIMPLE EXPEDIENT</p>
+<p>259</p>
+<p>The trouble commenced in this wise.</p>
+<p>Kishen Lall, “ bunneah ” or tradesman, journeying back to his shop in Jelalabad after a visit to a neigh­ bouring village, where he had gone to purchase “ ghi,” or clarified butter, for sale in the course of his business, was very much struck by the way in which a branch of a “ peepul ” (Ficus religiosa, a tree of the fig tribe very, sacred to Hindus), which overhung the roadway, had grown during the past year.</p>
+<p>He remarked on this to his com­ panion, one Balchund, his assistant in his business; who was guiding the patient buffalo with its load of the commodity referred to bestowed in brass vessels in a sort of sack on its back, and occa­ sionally accelerating its movement by exclama­ tions of indignant abuse.</p>
+<p>Balchund’s attention being drawn to the tree, he also expressed his surprise, and added in a casual way that the “ tazias” could not now pass under the branch as they had done the year before.</p>
+<p>Exchanging the “ hookah ” or country pipe, by occasional pulls at which they were relieving the tedium of the journey, they then both relapsed into silence, and duly reached home without any further incident. The “ bunneah,” after eating his food that evening, narrated the rather commonplace details of the expedition to his wife, and incidentally re­ peated Balchund’s observation.<sup id="fnref:p288-1"><a class="footnote-ref" href="#fn:p288-1">3</a></sup> 260</p>
+<p>THE REAL INDIAN PEOPLE go that way,” said she, “ what will they do now the road is blocked by the tree ? ”</p>
+<p>He had no reply ready, and fell back upon the safe re­ mark, “ Khuda jan ta” (God knows), the usual pious formula of Indians on such occasions; and settled himself to repose.</p>
+<p>He thought, however, a little about the diffi­ culty, and next morning mentioned the matter to his “ parohit,” or family priest.</p>
+<p>He had no intention of making mischief by so doing, but members o f the Hindu community just outside the pale of the venerated Brahman caste are always the most punctilious about details of religious observance, and he well knew that no good Hindu would tolerate any mutilation of the sacred tree.</p>
+<p>The “ parohit” went off and told the “ pujari,” or sacerdotal custodian of the principal shrine, who mentioned the position of the branch to a good many of the devotees who came to the place of worship during the day. Several of them went down to look at it, and it was not very long before the matter was being very thoroughly discussed in the bazaar (business portion of the town).</p>
+<p>Muhammadans said the branch must come down— Hindus said it should not, and that the followers of the Prophet must take another route.</p>
+<p>A great deal of animosity between the members of the two religions sprang</p>
+<p>A SIMPLE EXPEDIENT</p>
+<p>261 up as if by magic; for even the Sunnis were ready to side with their co-religionists where any ques­ tion of a conflict of faiths was concerned.</p>
+<p>All normally lived together harmoniously enough, but now the population of the city quickly ranged itself into two different and hostile camps.</p>
+<p>There is always a good deal of latent antagonism be­ tween Hindus and Muhammadans, but this seldom appears on the surface, unless, as in the present case, some infringement of privileges as regards religious observances suspected or occurs. Then all the fat is in the fire in a moment.</p>
+<p>The Indian “ Tehsildar ” (a Government official with magisterial powers, and commonly the right hand of the principal European authority in the district), was one Wazir Ali, a Muhammadan, and a shrewd capable man.</p>
+<p>Whatever his own senti­ ments were regarding the controversy, ho did not let them appear; and indeed had always kept up an appearance of impartiality in the discharge of his duties which had not only rendered him a very efficient officer, but had also earned him the respect of the people generally.</p>
+<p>He w'as very soon aware of the excited state of feeling m Jelalabad, and sent off a confidential letter by a trusted messenger to the Magistrate at head­ quarters.</p>
+<p>It wanted five days to the date when the “ tazias” were to be carried out. 262</p>
+<p>THE REAL INDIAN PEOPLE</p>
+<p>Swain Sahib, the civilian who held this appoint­ ment, was also fortunately an excellent officer; courteous, firm and tactful, and moreover had been some years in his district.</p>
+<p>He was a little disturbed, but not much surprised, at the news he had received.</p>
+<p>Jelalabad had never been a troublesome place, and its inhabitants, as a body, were law-abiding and respectable.</p>
+<p>But he knew that, contrary to the rule, the members of the two faiths were, numerically and effectively, nearly eqUal__the followers of the Prophet mostly Shiahs __and that, if rioting set in, the contest would probably be long and well-sustained.</p>
+<p>He recog­ nised how easily a few fanatics— most likely more or less intoxicated with Indian hemp, or some other similar and easily procurable drug produc­ ing violent temporary insanity— might precipitate a collision; and he knew also that in all Indian towns there is invariably a considerable section of the population, the “ have nots ” of the community, always ready for any looting and mis­ chief.</p>
+<p>He did not suspect the agitator; this was an affair o f rival faiths, and it could only be dis­ torted into a cause of offence against the Govern­ ment by some injudicious act on the part of the authorities.</p>
+<p>He looked upon the circumstances indeed as he would have done upon an unfortunate, and rather natural, squabble among children</p>
+<p>A SIM PLE EXPED IEN T</p>
+<p>263 — likely enough, however, when occurring among grown men, to prove sufficiently dangerous. sent for Norris, the police officer, showed him the “ Tehsildar’s ” letter, and ordered him to proceed at once to Jelalabad with a sufficient force of armed police and mounted men, but to confine himself strictly to merely maintaining order until further developments occurred.</p>
+<p>Two days later, he put the headquarters station in charge of the Joint Magistrate, and proceeded himself to the spot.</p>
+<p>His reception by the principal residents was most satisfactory on the surface, but he noticed a good many cries of “ dohai, sahib ” (justice, sahib) from the back of the crowd, and that, although it was broad daylight, several persons were carrying lighted torches— a time-honoured custom and method of drawing attention to the darkness of the situation — as he rode to the Sessions House where he intended to stay until the festival was over.</p>
+<p>Very early next morning, he and Wazir Ali rode out to inspect the tree, the position of which formed the bone of conten­ tion.</p>
+<p>It stood about half a mile from the city, in the centre of an open plain through which the road ran.</p>
+<p>This road, was a metalled one, with rough, slightly raised, ground on either side, and ran directly under the offending branch. ^ ^ ^ 264</p>
+<p>THE REAL INDIAN PEOPLE had a tape with him and carefully measured the distance of this from the ground, and, turning to the “ Tehsildar,” asked him what he thought would be the height of the largest “ tazia ” likely to be brought out.</p>
+<p>The latter had thought of this, and as nearly all were constructed and ready, he had made inquiries and was able to give a very close estimate in reply.</p>
+<p>Obviously any structures of this size could not pass under the obstruction.</p>
+<p>Swain Sahib lit a cheroot and walked up and down cogitating for a time, and then turned abruptly to his companion standing silently by.</p>
+<p>“ Tehsildar sahib,” said he, “ ap­ parently this limb must come off or the ‘ tazias ’ must take another route, and in either case there is sure to be a disturbance.”</p>
+<p>“ This is surely a true word,” was the answer, “ and yet it may be that Allah in his mercy will suggest a way to the sahib that this evil may be averted.” 1 he Magistrate, disappointed, frowned at what he regarded as merely a polite phrase, and, re­ mounting, rode back to the Sessions H ouse; followed by the “ Tehsildar ” and a few people who had collected round them. Now he had caused a notice to be sent to the principal Muhammadan and Hindu residents, that he would receive deputations from both sides at noon that day to hear their grievances and de-</p>
+<p>A SIMPLE EXPEDIENT</p>
+<p>265 liver his judgment, and he knew perfectly well that upon the nature of his utterance would depend whether there was to be a riot or not. It would of course be fairly easy to quell this with the aid of the police, but there was almost sure to be bloodshed, which he was extremely anxious to avoid, and the only method of doing so was to find some way out of the difficulty which would satisfy both parties— and this seemed impossible.</p>
+<p>He was racking his brains altei breakfast to think of some scheme, when the “ Tehsildar” was again announced and was at once given permission to enter.</p>
+<p>Invited to be seated, he took a chair, and, to Swain Sahib s irritation, commenced a series of questions re­ garding the “ sahib’s ” health, and the tolls he would like imposed at a small ferry some distance off.</p>
+<p>But the latter soon saw the official’s eye travelling in the direction of the clerk and orderly in the room, and, grasping the situation, he dis­ missed these officials and turned to Wazir Ali with a gleam of hope.</p>
+<p>“ dehsildar sahib, said quickly, “ this is a ‘ mushkil-ke-bat ’ (difficult matter).</p>
+<p>What can be done?”</p>
+<p>Wazir Ali shrugged his shoulders respectfully, and scratched one unshod foot with the other for a minute or two.</p>
+<p>A thought, it seemed, had come to him last night which might not have occurred to even</p>
+<p>THE HEAL INDIAN PEOPLE a wise “ sahib ” like his own.</p>
+<p>And in a low voice he made his suggestion— at the same time counselling secrecy lest the scheme should be thwarted if known to the people beforehand.</p>
+<p>When the Magistrate met the deputations an hour later, bis manner was cheerful and confident. He greeted the embarrassed delegates in a friendly tone, and when they were seated, after much shuf­ fling of unshod feet, round the big table in the Sessions House committee-room, he invited the spokesman of the Muhammadans to state the grievance of his co-religionists.</p>
+<p>This was at first difficult to discover, for Muhamad Jan, their representative, devoted at least ten minutes to a description of the relief and joy experienced by all the followers of the Prophet in Jelalabad, at the fortunate occurrence of such a wise and beneficent “ sahib ” as Swain Sahib having come himself to do justice to the quiet and frightened Muhammadans at a time when they were about to be subjected to much heartless tyranny, and to have their most sacred religious feelings ruthlessly trampled upon.</p>
+<p>But, having delivered himself of these complimentary and reassuring remarks, he went on to say that the “ tazias ” had Irom remote ages been always permitted to go out by one road, and that the Hindus were intend­ ing to deprive them of this time-honoured privi-</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0287.jpg" alt="Page 287 of the scan: a picture, a plate or a page with little text." loading="lazy" width="566" height="898">
+<figcaption><strong>Scan page 287.</strong> Page 287 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 267–295 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Real_Indian_People:_Being_More_Tales_and_Sk.../nid=241754">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p281-1">
+<p>sahibs” who were unfortunately mad ! As a result, however, of these representations, a full inquiry was instituted which bore good fruit, for a very large sum was granted to improve the general sanitation of the town, and especially of the vicinity of the Har-ki-pairi; while extensive training works were constructed so as to ensure a good and ample&#160;<a class="footnote-backref" href="#fnref:p281-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p287-1">
+<p>Miaking cart - wheels.&#160;<a class="footnote-backref" href="#fnref:p287-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p288-1">
+<p>But they always&#160;<a class="footnote-backref" href="#fnref:p288-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-lalpahar-well.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. THE LALPAHAR WELL">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. THE LALPAHAR WELL
+</div>
+</div>
+</a>
+<a href="a-simple-expedient.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. A SIMPLE EXPEDIENT">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. A SIMPLE EXPEDIENT
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

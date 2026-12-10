@@ -1,0 +1,556 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-241517-text/an-analysis-2.html">
+<link rel="prev" href="an-analysis.html">
+<link rel="next" href="an-analysis-3.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8834bbfac6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>An Analysis (2) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#an-analysis-2_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+An Analysis (2)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales of the Punjab (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-the-punjab.html" class="md-nav__link">
+<span class="md-ellipsis">
+Tales of the Punjab
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-little-reader.html" class="md-nav__link">
+<span class="md-ellipsis">
+To the Little Reader
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bear-s-bad-bargain.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Bear's Bad Bargain
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-lionheart-and-his-three-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Prince Lionheart and His Three Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lambikin.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Lambikin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bopoluchi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Bopoluchi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="princess-aubergine.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Princess Aubergine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-of-the-crocodiles.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The King of the Crocodiles
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Two Brothers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-and-burial-of-boor-hen-sparrow.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Death and Burial of Boor Hen-Sparrow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-snake-woman-and-king-ali-mardan.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Snake-Woman and King Ali Mardan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wrestlers.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Wrestlers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-barber-s-clever-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Barber's Clever Wife
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rasalu-s-game-of-chaupur.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Rasalu's Game of Chaupur
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sun-worshippers.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Sun Worshippers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ruby-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Ruby Prince
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+An Analysis
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+An Analysis (2)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="an-analysis-2.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+An Analysis (2)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#an-analysis-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+An Analysis (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="an-analysis-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+An Analysis (3)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incidents-in-modern-indian-folk-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Incidents in Modern Indian Folk-Tales
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incidents-in-modern-indian-folk-tales-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Incidents in Modern Indian Folk-Tales (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incidents-in-modern-indian-folk-tales-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Incidents in Modern Indian Folk-Tales (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#an-analysis-2_1" class="md-nav__link">
+<span class="md-ellipsis">
+An Analysis (2)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="an-analysis-2">An Analysis (2)<a class="headerlink" href="#an-analysis-2" title="Permanent link">&para;</a></h1>
+<h2 id="an-analysis-2_1">An Analysis (2)<a class="headerlink" href="#an-analysis-2_1" title="Permanent link">&para;</a></h2>
+<p>he follows up and recognises as the daughter of the house in cottage on the road,4 marries her on his love being tested by first blind­ ing the seven queens and imprisoning them, she is a witch and gives the eyes to her mother to wear as a necklace, the seven queens eat up their children from starvation except the youngest,0 whose child thus becomes the son of seven mothers and hero, hero helps them to live,0 hero shoots<sup id="fnref:p349-1"><a class="footnote-ref" href="#fn:p349-1">1</a></sup> xN..:; ■ '"l-i, " " plan of the king’s and invites king to see her husband, king does so .r f r meets the seven blind queens and his son, the whole story is thus explained; (15) she is put to death and her grave ploughed over. Where published, Indian Antiquary, vol. x. p. 147 ff. Nature of collec­ tion: (1) O riginal or translation; original, collected by F. A. Steel; (2) Narrator's name, not given; a Purbia boy living at Firozpur; Other particulars, nil. ' *’^.. be-cannot comprehend the Brahman’s story. and the tiger from irritation at his denseness jumps into the cage to show him how matters were at the commencement, jackal shuts the door.</p>
+<p>Where published', Indian Antiquary, vol. xii. p. 170 ft.</p>
+<p>Nature o f collection: (1) O riginal or translation, original, collected by F. A. Steel; (2) N arrators name, not given, a Jatt boy of Chfihar-khana in the Gujranwala district; (3)<sup id="fnref:p351-1"><a class="footnote-ref" href="#fn:p351-1">2</a></sup></p>
+<p>Phases ankleBone, and when he catches him finds him to be a mkxJ A. J . ^ jAanklebone and so lets him go ; his piping, however, is still to be heard in the wilds.</p>
+<p>Incidental circumstances: (i) anklebone has an aunt, and his aunt decides that the wolf is to eat the shepherd instead of the sheep, the child always piped while tending the sheep ; (2) a bad omen, and hence the robbers’ fright; (3) does, tigresses, and she-wolves come to­ gether to hear him play and he milks them ; (4) she asks for water and '^~-'a-S(Mling anti a parrot arc talking in the tree,2 eldest son eats parrot and is thus destined to be a king, the younger eats the starling and is destined to be a minister.</p>
+<p>They journey on but miss their whip, elder goes on on foot, younger goes back with pony to find whip under the tree, the snake-demon of the tree bites and kills him, elder reaches a city and is proclaimed king,3 and hearing nothing of his brother appoints .^ f--''' him her father gets the merchants to lake them out to, sea and drop the hero overboard, but he climbs in by a rope to his wife’s cabin, who brings him home disguised as a maid ; (9) he personates the gardener’s daughter and makes up a bouquet for his brother the king in the fashion in vogue in their own country, king recognises this, goes to see the gardener’s daughter and finally is sure of his brother by the latter’s rela­ ’ ‘A; 7 atyHakes her home in his beak, on arrival at the nest old hen jeers and the sparrow in his wrath opens his month to abuse her and so drops the young hen who is drowned in the stream beneath him, he then mourns her by losing his feathers and is joined in the mourning in a comic way successively by a ptpal tree, a buffalo, a cuckoo, a tradesman, a maid, the queen, the prince, and the king.</p>
+<p>Incidental circumstances: and narcissus, her soul a sheldrake and his mate; { 11) her husband arrives out hunting, overhears sheldrake say that if he will kill them both at one blow he will recover his wife, he does so, and Pepperina appears in her garden ; (12) jinn, having awakened, joins them, builds them a palace and lives with him, then Pepperina never leaves the</p>
+<p>343</p>
+<p>AN ALYSIS and so makes him laugh; (2) sets a hunter and his dogs to worry the jackal,2 and so makes him cry ; (3) gets some women to chase her,3 while the jackal eats the dinner; (4) prevents a crocodile from drowning the jackal, and so saves his life.4 Incidental circumstances: one is going in front of the other, she settles gently on the former’s stick over his</p>
+<p>T A LES OF TH E PUNJAB parrot, snake, princess, witch.</p>
+<p>Thread of story, spendthrift hero starts with four rupees,1 spends one each on a cat, a dog, a parrot, and a snake, and then starves, on this the snake in gratitude2 obtains for him the wonderful ring,3 which will procure whatever is wanted instantly fc-r its possessor,4 by means of this ring hero builds a golden palace in the .HgS/ they will grow into trees, whereon jackal buries his bones, pea-htn’s stones come and jackal’s do not, whereon pea-hen jeers at him and he in his anger eats her.</p>
+<p>Moral, ‘ Don’t be wiser than your friends.’ Incidental circumstances, nil.</p>
+<p>Where published, new.</p>
+<p>Nature o f collec­ tion : (i) O riginal or translation, original, collected by F. A. Steel;</p>
+<p>TALES OF TH E PUNJAB k J - L J</p>
+<p>XXVII A umber in collection, 27.</p>
+<p>Reference to pages, 207 to 210.</p>
+<p>Specific name, The Lord of Death.</p>
+<p>Dramatis persona:: old man, Lord of Death in his metamorphosed forms of scorpion, snake, buffalo, ox, maiden, old man.</p>
+<p>Thread of story, every traveller on a certain road</p>
+<p>ANALYSIS</p>
+<p>347 takes 10,000 lbs. of flour, mixes it in a pond as gruel, and eats up the result as a meal; an elephant comes to drink, finds no water and tries to kill the wrestler, but he takes the elephant up by the trunk, flings him over his shoulder and goes on ; (2) he chucks the elephant over the house wall, hut the rival’s daughter sweeps it over the wall back again as a mouse; (3) finds him dragging along 160 carts laden, pulls at the mt4-jytime get their noses cut off,6 fourth lime the chief gets his tongue bitten off,6 fifth time lose their suit in court,7 all by the sharpness of the barber’s wife.</p>
+<p>Incidental circumstances: (i) the man though starving is such a fool that he accepts anything offered ; (2) she and her husband go look­ ing about the field all day as if something was there, and she confides to the thieves that a pot of gold is buried somewhere in it, at night they</p>
+<p>X XX II</p>
+<p>Number in collection, 32.</p>
+<p>Reference to pages, 234 to 237.</p>
+<p>Specific name, How Rdjd Rasdlu was born. Dramatis personce': Raja Salbahan, 'Rani Londn, Puran Bhagat, Gurd Gorakhnath.</p>
+<p>Thread of story, king has two wives, has a son by the elder with whom the younger falls in loye and accuses to the father from jealousy*1 fie cuts off his hands and Raja Rasalu, carpenter, goldsmith.</p>
+<p>Thread o f story, hero starts with two friends1 to seek fortune, first night he and his friends keep watch, friends kill serpents, hero kills a horror which so frightened the friends that they turn back, hero goes on alone.</p>
+<p>Incidental circumstances: (t) They are a goldsmith and a carpenter.</p>
+<p>Where published, Legends X % ?^tw ^eais; (2) she sends maids out first, but they faint at his beauty, so she goes to see him herself; (3) for fear lie should be found out and killed now that he has told his name ; (4) out of revenge for her show­ ing herself to hero, though she would never see him.</p>
+<p>Where published,</p>
+<p>Legends of the I’anjab, vol. i. p. 31. Nature o f collection: (1) O riginal or translation, translated by R. C. Temple; (2) N arrator s name, not visitors; (4) he gives the food to dogs that die.</p>
+<p>Where published, Legends of the Panjab, vol. i. p. 43; Nature of collection: (1) Original or translation, translated by ft. C. -Temple; (2) Narrators name, not given, a village accountant from Rawal Pindl; (3) Other particulars, translated from original MSS. in possession of Mr. J. G. Delmerick.</p>
+<p><em>Scan pages 349–366 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tales_of_the_Punjab:_Told_by_the_People/nid=241517">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p349-1">
+<p>one of the white-hind queen’s pigeons,7 white hind recognises him and promises to show him where his mothers’ eyes are, sends him to her mother with instructions8 to kill him, on the road hero is forcibly married to a princess9 who reads instructions and alters the contents into instructions to give him the seven queens’ eyes,10 gets the eyes, again shoots one of the white hind’s pigeons who sends him off to her mother with instructions to kill him on pretence of getting him the wonderful cow,11 lie gets the cow,12 shoots a third pigeon and the white hind sends him a third time to her mother on pretence of getting him the million-fold rice, gets the rice,13 brings home his bride, who informs his father of the doings of the white hind,14 white hind is killed,11* and all goes well.</p>
+<p>Incidental circumstances: (l) by simple word of mouth; (2) north, the seven queens had dreams that some evil would come of his hunting to the north; (3) the golden horns and silver hoof; (4) king follows her up till she disappears, he then goes into a hovel for a drink, and in the daughter of the house I10 recognises the white hind, she is white-skinned and golden-haired; (5) she would not eat her share and so returned the others her share of their children and saved her own child ; (6) by going out of the prison and procuring sweets, etc. ; (7) and thus becomes introduced to the white hind; (8) written on a potsherd ; (9) princess having power to choose a husband says she will only choose the ‘ son of seven mothers,’ hero as a stranger is dragged into her presence and is chosen by her; (10) he finds the old mother wearing the necklace of eyes, but she has eaten one, so the youngest queen, hero’s own mother, gets only one back ; (11) the j&amp;gi s wonderiul cow’s milk flows all day and makes a pond as big as a kingdom, it is guarded by iS,000 demons; (12) he goes on the road to look up his princess, whp again alters the instructions, and white hind’s mother shows him how to get the cow, viz. by telling the jdgi that his skin was wanted for a new drum for the jt g f i master, Raja Indra, and taking the cow'as a bribe to let the j 5g i oft ; he was not to look right or left while going there to the demons ; (13) in the same way the white hind s mother tells him how to get the rice guarded by 18,000,000 demons, he plucks it, and on his way back turns round, whereon he is reduced to ashes, the old mother finds him, makes them into a paste and the paste into his image, puts a drop of blood from her little finger into his mouth, blows on it and so re-tores him; (H ) she gets a palace built on the Number in collection, 11. Reference to pages, 102 to 106. Specific name, The Sparrow and the Crow. Dramatis persona: sparrow, crow, pond, deer, cow, grass, blacksmith. Thread of story, sparrow makes some khichrt for herself and the crow', tells crow he is too dirty to eat it without washing. Crow goes to the pond and asks for water, who sends him to the deer for the use of his horn to dig a place for the water to flow into, who sends him to the cow for milk to console him for the pain of losing a horn, who sends him to the grass to get food in order to make milk, who sends him to the blacksmith for a sickle to cut the blades with, who tells him to light a fire that he may forge a sickle, and in doing so the crow falls into the fire and is killed, and the sparrow gets the khichrt. Incidental circumstances, nil. Where published, Indian Antiquary, vol. ix. p. 207 ff. Nature o f collection: (1) Original or translation, original, collectecFby F. A. Steel; (2) Narrator s name, not given ; (3) Other particulars, very common tale in the Firuzpfir, Sialkot, and Lahore districts. XII Number in collection, 12. Reference to pages, 107 to no. Specific Dramatis persona: name, The Tiger, the Brahman, and the Jackal. tiger, Brahman, pipal tree, buffalo, the road, jackal. Thread of story, tiger caught in a trap, gets Brahman to let him out, proceeds to eat him on being released, but gives Brahman leave to ask three things if the tiger was just, he asks a ptpal tree,1 a buffalo,0 and the road,3 who tell him that in their own cases ingratitude is shown in a very strong light, and that he cannot expect anything else, he then consults a jackal, who, by a trick,4 releases him and shuts tiger up in the cage again. Incidental circumstances: (l) /f/a/complains that in return for the shelter he gives to mankind they tear down his branches for food for their cattle; (2) buffalo complains that while she gave milk she was well fed, but now that she is dry they yoke her to the oil-press; (3) the road complains that in return for the ease it gives mankind they do nothing but trample on it, and leave it the refuse of their pipes and grain ; (4) he pretends Other particulars, nil. X III Specific Number in collection, 13. Reference to pages, i n to 117. name, The King of the Crocodiles. Dram atis personce: farmer, king of the crocodiles, farmer’s wife and daughter (heroine). Thread o f story, crocodiles-destroy a farmer’s cornfields, he throws stones at them, wliereontKSy attack him and release him only on condition that he marries his daughter to the biggest, he agrees but his wife refuses, various misfortunes ensue in consequence,1 so the daughter is married to the king of the crocodiles in ordinary fashion, and disappears beneath the stream with him,2 her father after a while follows her,3 finds her dwell­ ing in splendour and comfort, and in time induces her mother to join them in their home beneath the waters. Incidental circumstances: (1) the girl’s suitors die one after another and at last the girl falls and breaks her leg; (2) as soon as the bride’s feet touch the river the waters divide and she walks to the crocodile’s palace dry-shod, her husband gives the father a brick to throw into the river whenever he wants to visit them and the waters will divide for him ; (3) by the use of the brick he finds that beneath the waters the crocodiles are in human form, being croco­ diles only on shore and out of the waters.&#160;<a class="footnote-backref" href="#fnref:p349-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p351-1">
+<p>here published, Indian</p>
+<p>Nature o f collection: (1) O riginal or Antiquary, vol. ix. p. 280 ft*. translation, original, collected by F. A. Steel; (2) N arrator s name, not given; (3) Other particulars, common story in the Panjab among the women.</p>
+<p>X IV</p>
+<p>Number in collection, 14.</p>
+<p>Reference to pages, 118 to 122.</p>
+<p>Specific name, Little Anklebone.</p>
+<p>Dram atis personae: shepherd boy, wolf, old woman, king.</p>
+<p>Thread o f story, a small shepherd boy meets a wolf who eats him,1 and at his request after eating him hangs his anklebone by a thread to a tree overhanging a pond, three robbers come underneath to divide their spoil when a jackal howls2 and at the same moment the anklebone falls on one of their heads, they run away, whereon anklebone obtains their wealth; buys a pipe and plays on it to the female animal creation,3 and he milks them and makes a pond of milk ; an old woman comes for water and discovers it,4 informs the king of the country who anklebone directs her to the milken pond. Where published, Indian Antiquary, vol. xii. p. 103 ff. Nature o f collection : O riginal or transla­ tion, original, collected by F. A. Steel; (2) N arrator's name, not given, told by a small boy of the B dr (wilds) of the Gujranwala district; (3) Other particulars, nil. Specific Number in collection, 15. Reference to pages, 123 to 12S. name, The Close Alliance. Dram atis personce: farmer, tiger, farmer’s wife, jackal. Thread o f story, a farmer is ploughing with bullocks, tiger proposes to eat the bullocks, but agrees to take the farmer’s wife’s milch cow instead, she refuses to give her up, and frightens tiger by a trick,1 and so saves the cow ; tiger meets his jackal,2 who persuades the tiger to return, as it was only a woman that frightened him, tiger won’t go until they tie their tails together; farmer’s wife again frightens tiger,3 who runs off with the jackal tied to his tail, jackal is bumped to death in the flight.4 Incidental circumstances: (1) she dresses herself up as a horseman and shouts out that she is glad the tiger is there, as she has not had any food for three days, when she had eaten three tigers; tiger is frightened and runs off; (2) who used to find him prey and took the leavings as his wages; jackal is determined not to be done out of his bones by tiger’s cowardice, and so eggs him on to return ; (3) she calls out to the jackal that it was kind of him to bring such a fat tiger for dinner ; (4) Where there is a moral attached to the story, ‘ Don’t trust cowards.’ published, Indian Antiquary, vol. xi. p. 319 ff. Nature o f collection: (1) O riginal or translation, original, collected by F. A. Steel; (2) Narrator's name, Habib, a Musalman cooly in Kashmir; (3) Other particulars, a common village tale in Kashmir. X V I A umber in collection, 16. Reference to pages, 139 to 143. Specific name, The Two Brothers. Dram atis personce: stepmother, her two stepsons, snake-demon, magician, old woman, scavenger, minister’s daughter. Thread o f story, the two heroes’ stepmother ill-treats them,1 and they run away to seek fortune riding on one pony, halt under a tree, another minister; magician finds younger hero under the tree and restores him to life,4 he journeys on but reaches a different city, finds an old woman herding goats, gives her his pony for his board and lodging, finds that an ogre devours daily an inhabitant of the city in turn, offers himself for the old woman when her turn comes,8 attacks ogre and kills him, cuts off his head and goes to sleep ; a scavenger conies to clean up the place and finding the ogre dead and the hero asleep, buries the hero alive and takes the head of the ogre to the king, obtains half the king­ dom, but not the princess promised in reward ; 0 some potters find the hero and take him, and finding himself supplanted the hero joins them and becomes a very skilful potter ; the annual fleet of ships to the city cannot get away owing to foul winds, so hero is chosen for the human sacrifice necessary for a fair wind, he however makes the ships sail,7 and goes off with the merchants, who take him to his brother’s kingdom, there he meets and marries the minister’s daughter,8 and finally is re­ cognised by his brother who makes him minister;9 but the scavenger king is put to death.10 Incidental circumstances: (i) she starves and beats them and then tells their father they are peevish and so he ill-treats them too; (2) they are quarrelling, starling says whoever eats him will become a minister, and parrot that whoever eats him will become a king, thereupon the brothers kill and eat them ; (3) the king had died and the sacred elephant is to choose his successor by saluting him, he will choose none of the inhabitants and so hero as a stranger is dragged before him, elephant salutes him at once ; (4) magician’s wife taunts her husband till he agrees to arrange the boy’s restoration to life, he directs her to put her water-pot into the stream near the tree, whereon a ll the water flows into the pot and it dries up, snakes cannot bear the thirst thus created and agree to restore the boy to life as the price of recover­ ing their water, the water is restored by emptying the pot back into the stream; (5) the ogre got daily a human being, a goat, and a cake, he generally ate the human being first, but hero takes a very fat goat and a very large cake, so demon goes at them first, and while he is eating, hero attacks him ; (6) the marriage is delayed for a year, as the king was sure the scavenger was not the real hero; (7) by cutting his little finger; with the third drop of blood the ships float down the wind ; (8) he makes a model of his palace in clay for amusement, the minister’s daughter sees it and swears she will marry no one else ; when she marries tion of his story ; (10) the princess that was to have married him marries the elder hero, the younger already having a wife. Where published, . Indian Antiquary, vol. xi. p. 342 ff. Nature o f Collection : (1) O riginal or translation, original, collected by F. A. Steel; (2) Narrator's name, not given ; (3) Other particulars, collected in Kashmir. X V II Number in collection, 17. Reference to pages, 144 to 147. Specific name, The Jackal and the Iguana. Dramatis persona: jackal, iguana. Thread of story, a half-starved jackal finding a pair of slippers in a gutter wears them as earrings, builds a mud platform by a tank and sets himself up for somebody. He insists on all the animals who go there to drink first saluting him,1 a tiger out of jest does so and so do others, this makes jackal very proud ; an iguana, however, tricks him, and jeers at him, and finally escapes him by a trick.2 Incidental circum­ stances: (1) by repeating some verses in his honour; (2) iguana pretends he is so hoarse that he cannot unless he drinks first, so he is allowed to do so, he then repeats verses in parody of those insisted on, jackal pursues him, catches his tail just outside his hole, but iguana induces him to let go by saying if he will do so he will come out and repeat the verses properly. Where published, new. Nature o f collection: (1) O riginal or translation, original, collected by F. A. Steel; (2) Narrator's name, not given, a Muhammadan girl of Muzaffargarh ; (3) Other particulars, daughter of a Police Inspector, native of Chfinian in the Lahore district. X V III Number in collection, 18. Reference to pages, 148 to 158. Specific name, Death and Burial of Poor Hen-sparrow. Dramatis personce: cock-sparrow, old and young lien-sparrows, pipal tree, buffalo, cuckoo, Bhagtfi the tradesman, maid, queen, prince, king. Thread o f story, old cock-sparrow marries a young hen, old hen sitting disconsolate on a branch in the rain is dyed in gay hues by the colours that run from a crow’s nest above her; 1 young sparrow sees it and is informed by the old hen that the way to be dyed is to pop into the dyer’s vat,- young hen does so and is scalded ; is found there by her husband who picks her up (1) the crow had used scraps of dyed cloth for his nest. Where published, Indian Antiquary, vol. xi. p. 169 ff. Nature of collection (1) O riginal or translation, original, collected by F. A. Steel; (2) Narrator1 s name, Kajjan, a Pathan girl at Muzaffargarh; (3) Other particulars, nil. XIX Number in collection, 19. Reference to pages, 159 to 166. Specific name, Princess Pepperina. Dramatis persona: bulbul and his mate, jinn, heroine, hero, heroine’s enemies, pair of sheldrakes. Thread of story, bulbul wants a green pepper to eat, her mate goes for it, finds it in jinn’s deserted palace,1 they eat it,2 bulbul lays an egg3 beside it which jinn finds and takes charge of, out of the egg comes heroine,4 jinn befriends her, she meets hero,5 and marries him,6 leaves her home for his,7 her enemies.then calumniate her by ostensibly proving her to be an ogress,8 so shp is turned out of the palace,0 and becomes a garden and her soul goes into two sheldrakes,10 here her husband finds her11 and lives with her for the rest of their days in happiness.12 Incidental circumstances: (I) there is no sign of animal life in it, not even birds and insects ; j(2),he finds one pepper plant with one green pepper on it, the jinn is undergoing a twelve years’ sleep and while he is waking they eat it and fly away ; (3) of a glittering emerald-green colour; (4) the jinn had carefully,put it away, it turned into a little maiden dressed in emerald green 'wiA a talisman in the shape of an emerald round her neck like a green pepper; (5) hero (a king) comes hunting, finds heroine and they fall in love;'(6) jinn smells him, but heroine protects and hides him, and as the-jinn’s time for sleeping had come again, she per­ suades him into letting her marry a person as-beautiful as herself and produces hero ; (7) jinn follows.them as a dove, a hawk, and an eagle till lie is satisfied that she goes to her new home safely and then goes to his sleep; (8) Pepperina’s talisman always speaks the truth on hearing a lie and while she wears it no- one can harm her, one day she left it at her bathing-place, her enemies tell a lie, and so ascertain she has it off her neck, go to her, kill her child in bed and put the blood on her lips as She sleeps, tell her husband that she is therefore an ogress ; (9) scourged out; (10) her body is the marble wall, her eyes the pool, her green mantle the glass, her hair the creepers, her mouth and teeth the roses palace again. Where published, Indian Antiquary, vol. x. p. 80 £f. Nature o f collection: (1) O riginal or translation, original, collected by F. A. Steel; (2) Narrator's name, not given, a Muhammadan woman from KasQr; (3) Other particulars, nil. Number in collection, 20. Reference to pages, 167 to 172. Specific name, Peasie and Beansie. Dramatis persona:: Peasie, Beansie, a plum-tree, a pipal, a stream, Peasie’s father, brother, and sister-in-law. Thread of story, the younger sister Peasie is a pleasant girl, the elder Beansie is disagreeable. Peasie goes to see her father and on her way benefits a plum-tree,1 a pipal? a stream,3 and a fire,4 and delights her father. They all reward her,0 on her way home. Beansie is very jealous, and next day Beansie goes to see what she can get out of her father, but on the way will help nothing, and so when she reaches her father she gets a beating from her brother and his wife,0 and is played tricks by the plum-tree and so on. Incidental circumstances: (1) she tidies up the plum-tree’s thorns for him ; (2) binds up a broken branch for the pipa l; (3) clears the stream’s channel; (4) takes away the ashes that are choking the fire; (5) her father gives her a spinning-wheel, a buffalo, a brass pot, a bed, and other things, as if she were a bride going to her husband, the stream gives a fine cloth, the pipal a string of pearls, the fire a nice hot cake, the plum-tree ripe yellow fruit; (6) they say that the day previous Peasie had got great presents out of the father, and that as Beansie had turned up the next day the sisters evidently were trying to see what they could get out of him. Where published, new. Nature of collection: (1) O riginal or translation, original, collected by F. A. Steel; (2) Narratofs name, not given, a J alt boy in Farmana, in the Rohtak district ; (3) Other particulars, common all over the Rohtak district. X X I Number in collection, 21. Reference to pages, 173 to 177. Specific name, The Jackal and the Partridge. Dramatis persona:: jackal, par­ tridge, crocodile. Thread of story, jackal sets partridge to—(1) make him laugh, (2) make him cry, (3) give him a dinner, (4) save his lifeas proofs of her friendship; partridge (1) sets two travellers fighting,1 shoulder, the hindmost then throws his shoe at her and knocks off the foremost’s turban, and there is a fight; (2) she induces jackal to enter a tree and while there by fluttering about attracts a hunter and his pack, who spy out the jackal and worry him ; (3) she pretends to be wounded, and so the women drop their food to chase her ; (4) induces a crocodile to carry them across a river and en route suggests he should upset the jackal, but at last dissuades him by saying that the jackal had left his life behind him on the other shore. Where published, new. Nature of collection: (*) Original or translation, original, collected by 1. A. Steel; (2) Natrator’s name, not given ; (3) Other particulars, nil. X XII Number in collection, 22. Reference to pages, 178 to 184. Specific name, The Snake-woman and King Ali Mardan. Dramatis persona: Ali Mardan, snake-woman, jdgi. Thread of story, hero goes out hunting and meets heroine,1 takes her to live with him, comes across jtg is servant with enchanted ointment2 box, and sends for jb g i,y'^tom es, and shows him how to prove her to be snake-woman,3 and finally how to kill her,4 her ashes contain the philosopher’s stone.5 Incidental cir­ cumstances: (1) she is a lamia, and says she is a slave of the king of China who has lost herself; (2) it enables its possessor to annihilate distance, j6gCs servant is on his way to fetch sacred water for his master and strays into hero’s garden ; (3) a serpent being obliged to assume its own form at night, hero gives the snake-woman some salt food to eat, which obliges her to change her form and go out for water, hero following her; (4) she is induced to play at cooking food with hero and while putting bread into the oven is tipped in by hero and burnt; (5) the essence of the snake-woman is found in her ashes, and is a stone which will turn anything it touches into gold, hero will not keep it, but throws it into a river. Where published, Indian Antiquary, vol. xi. p. 230 ff. Nature of collection: j(i) Original or translation, original, collected by F. A- Steel; (2) Narrator's name, Pandit Nana Beo, at Khrft, near Srinagar. Other particulars, nil. X X III 'Number in collection, 23. Reference to pages, 185 to 194. Specific name, The Wonderful Ring. Dramatis persona: spendthrift hero, cat, sea and marries a princess,3 turns her into gold at her request, heroine washing by the sea puts her golden hair into a cup of leaves which are floated to a king’s palace, his son sees them and determines to marry the owner, a witch is sent to find her,0 does so, and by a trick gets posses­ sion of the ring,7 takes princess to her master,8 princess refuses to marry him for six months in hopes her husband will turn up, meanwhile hero returns, the cat and parrot explain to him what had happened, and parrot flies off to heroine,9 parrot and cat then get possession of the wonderful ring from the witch, and by it she is restored to the hero. Incidental circumstances: (i) finding him wasting all the property his brother divides it with him, he soon wastes his share and at last borrows the four rupees from his wife ; (2) having by the hero been released from the thraldom of his master, a jd g i ; (3) the snake takes him to his father who offers him anything he wishes, hero chooses by snake’s advice the father’s enchanted signet ring ; (4} food or any wish whatever : it is to be put into a cooking-place and sprinkled with curds; (5) the king of a city has issued a proclamation that whoever will build a golden palace in the sea in a single night shall marry his daughter ; (6) she is rowed in a boat to the palace, when she raises her thumb the men are to row, when she puts it down they are to stop ; (7) persuades heroine to get hero to leave it with her in case any accidents happened to him when hunting, and persuades them both that she is heroine’s aunt; (8) per­ suades her to take a sail in the boat and then rows off with her, recog­ nising her by her golden hair; (9) the cat and parrot tell the princess to strew some rice about while the witch sleeps, this brings rats, whereon the cat catches one and puts its tail up the witch’s nose, which makes her sneeze violently and throw the ring out of her mouth, where she always kept it, on which the parrot seizes it and takes it to his master. Where published, Indian Antiquary, vol. x. p. 347 ff. Nature o f collection: (1) O riginal or translation, original, collected by R. 0. Temple ; (2) Narrator’s name, not given ; (3) Other particulars, small boy at Firozpfir. X XIV Number in collection, 24. Reference to pages, 195 to 197. Specific name, The J ackal and the Pea-hen. Dramatis persona: jackal, pea-hen. Thread of story, jackal and the pea-hen swear friendship, pea-hen eats plums, and jackal a kid. Pea-hen buries the stones and explains that (2) Narrator's name, not given ; (3) Other particulars, common every­ where in the Panjab. XXV Number in collection, 25. Reference to pages, 198 to 202. Specific name, The Grain of Corn. Dramatis persona: fanner’s wife, crow. Thread o f story, a crow swoops off with a grain of corn while a fanner’s wife is winnowing, she throws a stone at the crow and knocks him over, but agrees to let him off if he will recover the grain. It has fallen into a crack in a tree, whereon he tries to get a woodman to cut the tree down, he refuses, so he goes successively to the king, queen, snake, stick, fire, water, ox, rope, mouse, and lastly, a cat. The cat goes at once for the mouse and so the train is fired, and the crow gets the grain Where published,-new. Nature of corn. Incidental circumstances, nil. o f collection: (1) O riginal or translation, original, collected by F. A. Steel; (2) N arrator’s name, not given. (3) Other particulars, common story everywhere in the Punjab. XXVI Number in collection, 26. Reference to pages, 203 to 206. Specific name, The Farmer and the Money-lender. Dramatis person,e: farmer, money-lender, Ram. Thread of story, farmer asks the money-lender how he got so rich, the money-lender says from Ram (God), and sets the farmer to find him, the farmer sets out and finds a man who calls himself Ram, who gives him a conch to blow whenever he wants anything, but he must blow it in a particular way. The money-lender worms the secret out of him except the way in which the conch is to be blown, but steals it, and gives it him back on the understanding that he gets double of whatever it brings the farmer, fainter in his wrath and mortification wishes he lost an eye, on which the money-lender loses both, and being blind fails into a well and is killed. Incidental circumstances: (1) He starts with three cakes, gives one to a jtg i, and one to a Brahman, and asks the way to Rant (God), neither helps him, and then he gives his third and last to the man who says he is Ram. Where published, new. Nature o f collection: (1) O riginal or translation, original, collected by F. A. Steel; (2) Narrator's name, not given, a Jatt boy in Rohtak ; (3) Other particulars, common everywhere. dies, an old man travels it, sees a scorpion changed into a snake and follows it up, watches it kill one person after another,1 a river crosses the road, snake changes into a buffalo, and offers to ferry some travellers over, drops them in the stream, old man crosses in a boat and finds buffalo has become an ox which a peasant leads home, in the night it becomes a snake and kills the whole household and live-stock, another river crosses the road and the snake becomes a beautiful girl over whom two brothers quarrel and kill each other,2 the creature again becomes a snake, then becomes an old man, whom the traveller seizes and asks who he is, the reply is ‘I am the Lord of Death,’ onwhich the old man demands death, but is told his hour is not yet come. Incidental circumstances: (") it kll!s all the travellers in an inn, then the king in his house, then goes up the waterspout and takes the king’s eldest daughter; (2) the snake-girl agrees to marry the elder brother, sends him off on the pretext of making him fetch a glass of water from a well, while he is away she offers to run off with the younger, who refuses ; on the elder’s return she charges the younger with attempt at seduction, on this they fight Where published, Indian Antiquary, .vol. ix. p. and kill each other. 209 ff. Nature of collection-. (1) O riginal or translation, original, collected by F. A. Steel; (2) Narrator's name, not given, a boy from the Norlh-West Provinces ; (3) Other particulars, nil. X X V III Number m collection, 28. Reference to pages, 211 to 215. Specific name, The Wrestlers (a tale of heroes). Dramatis persona:-. 1st wrestler, 2nd wrestler’s daughter, 2nd wrestler, an old woman and her daughter. Thread of story, a wrestler hears of another and comes to test his skill with him, the wrestler possesses miraculous ways proved by various incidents,1 finds the rival out when he reaches his house shows his strength, but is astonished at that displayed by the rival’s daughter,2 meets rival in the woods and they try strength,3 meet an old woman whom they ask to be umpire, she takes them up and they wrestle on her hand ; the old woman is after her daughter who has been stealing her camels, the girl on seeing her walks off with 160 camels in her blanket and performs other marvellous feats ending in populating a mudbank with the contents of her blanket.4 Incidental circumstances : (x) other end and the party comes to a standstill; (4) her blanket contains successively 160 camels, two or three trees for them to eat, a farmer.who tries to stop her, and all his fields, oxen, and house, a town bodily,, and everything she met. By a river she stops and eats a water-melon and puts the whole lot into its rind and floats it down the river, when it lands on a mudbank, upsets, and thus populates it. Where published, Indian Antiquary, vol. xi. p. 229 ff. Nature of collection: (1) Original or translation, original, collected by F. A. Steel; {2) Narrator's name, not given, a Musalman cook at Muzaffargarh ; (3) Other particulars, narrator came from Banda. XXIX Number in collection, 29. Reference to pages, 216 to 219. Specific name, The Legend of Gwaslibrfiri, the Glacier-hearted Queen. Dramatis persona: Mount Westarwan, Mount Gwashbrari. Thread of story, Mount Westarwan (male) is the tallest mountain in Kashmir, and the others are jealous, and induce Mount Gwashbrari (female) to make him fall in love. When the full beauty of the evening glow falls over her he calls out to her to kiss him, but she says he is too tall, so he lays his great length across the plains of Kashmir in order to reach her, but she makes him lie at her feet for ever, and that is why he stretches all across the Kashmir plains. Incidental circumstances, nil. Where published, Nature of collection: (1) Original Indian Antiquary, vol. xi. p. 259 ff. or translation, original, collected by F. A. Steel; (2) Narrator's name, Pandit Nana Beo of Khru, Kashmir; (3) Other particulars, nil. X XX * Specific Number in collection, 30. Reference to pages, 220 to 229. name, The Barber’s Clever Wife. Dramatis persona: barber, barber's wife, thieves, the leading thief. Thread of story, stupid barber loses all his money, clever wife tells him to beg of the king, who gives hint a piece of waste land,1 wife by a trick gets thieves to dig it up for her,2 she has a fine harvest which she sells for a crock of gold pieces, thieves attempt several times to get possession of this, first time get a crock of goats’ droppings instead,2 second time they are stung by hornets,4 third plough it up to find it; (3) she sees one of the thieves hiding in the house and says to her husband that the crock is in the niche by the door loud enough for the thief to hear, he carries off the crock, but it is full of drop­ pings ; (4) another thief hides, she sees him and says to her husband that she has hung up the gold in a bag to a tree outside, the ‘ bag ’ is a hornets’ nest, and when the thieves go for it they are thoroughly stung; (5) she slices off each man’s nose just as it appears through the window as they try to get in, except the leader’s ; (6) they carry her off, bed and all, while asleep and pass under a banyan tree into which she swings herself, they rest under it, she then pretends to be a fairy in the tree in love with the leading thief, he climbs into the tree and she tells him the way to catch a fairy is to touch her tongue with the tip of his, he puts out his tongue and she bites off the end, which causes him to fall down on the thieves and they all run away, she goes home again ; (7) by sheer force of argument she wins her suit. Where published, new. Nature of collection: (1) O riginal or tratislation, original, collected by F. A. Steel; (2) Narrator's name, not given ; (3) Other particulars, a very common tale all over the Panj&amp;b. X X X I Number in collection, 31. Reference to pages, 230 to 233. Specific name, The Jackal and Crocodile. Dramatis persona: Mr. Jackal, Miss Crocodile. Thread of story, jackal makes love to the crocodile, and induces her to swim him across a stream to some fruit he wants to eat under promise of marriage, and back again, when he says he thinks it may be a long time before he can make arrangements for the marriage, crocodile in revenge watches till he comes to drink and seizes him by the leg, by a trick he escapes,1 crocodile then goes to his den, but he makes her show involuntarily where she is,2 and so escapes her. Incidental circumstances: (j) she seizes him by the leg, but he cries out that if she will only get hold of his leg instead of a root it will be all right, she leaves go in order to do so and he escapes ; (2) he says when he finds her there shamming dead that the dead always wag their tails and she does so, showing her to be alive. Where published, new. Nature of collection : (1) O riginal or translation, original, collected by F. A. Steel; (2) Narrated s name, not given ; (3) Other particulars, a very common story. feet and throws him down a well, a saint- sees him and restores his hands and feet to him and rescues him, the prince turns saint and visits his old home,2 he restores his mother’s sight,a and procures a son for- his stepmother,4, who is to be. Raja Rasdlu; a great man, but who will desert his mother.5 Incidental circumstances': (1) she accuses him of attempt at rape*; (2) finds the garden where he was brought up -neglected, makes it green again by sprinkling yater over it; (3) she had gone blind weeping for him; (4) by giving' her a grain of rice to eat; (5) the father is told that he must not sec the child’s face for twelve years, so the hero is shut up with a colt born at the same hour as him­ self in a cellar. Where published, Legends- of the Panjab, vol. i. Nature of collection: (1) Original or translation, translation by R. C. Temple ; (2) Narrator's name, not given, a village accountant from Rawal Pindi; (3) Other particulars, translated from original [Skt.] in possession of Mr. J. G. Delmerick. X XX III Number of collection, 33. Reference to pages, 238 to 241. Specific name, How Raja Rasdlu went out into the world. Dramatis persona: Raja Rasdlu, Rdjd Salbahan. Thread of [Skt.] at eleven years old hero leaves his home,1 meets, some women drawing water at a well, breaks all their pitchers,2 they complain t9 king, whojs afraid to see him, as twelve years have not expired, so he gives the'women iron pitchers, hero breaks these,3'still kiqg will not send for him, so he goes to see him, but king turns his back on him, so hero goes to seek fortune.4 Incidefital circumstances: (1) On his favourite horse; (2) by throwing stones; (3) by shooting them with arrows; (4) but he first gels his mother’s blessing. Where published, Legends of the Panjdb, vol. i. Ndture of collection: (1) Original or translation, translated by R. C. Temple; (2) Narrator s name, not given, a village accountant from Rawal Pindi; (3) Other particulars,, translated from the original [Skt.] in possession of Mr. J. G.. Delmerick. XXXIV Number in collection, 34. Reference to pages, 242 to 244. Specific name, How Raja RasSlu’s friends forsook him. Dramatis persona: of the Panjab, vol. i. p. 8. Nature of collection: (i) O riginal or translation, translated by R. C. Temple ; (2) ATarrator's name, not given, a village accountant of Rawal Pindi; (3) Other particulars, translated from original [Skt.] in possession of Mr. J. G. Delmerick. XXXV Number in collection, 35. Rejerence to pages, 245 to 249. Specific name, How Raja Rasalu killed the Giants. Dramatis persona: Raja Rasalu, old woman, giants, giantess. Thread o f story, hero comes to a city, finds an old woman,1 whose last son is to be given up to the giants,2 offers himself in his place,3 goes off to the giants,4 proves him­ self to be the expected hero,3 kills them all except one giantess whom he imprisons in a cave for ever.6 Incidental circumstances : (1) she is baking and sometimes laughing and sometimes crying ; (2) she explains that a giant takes one inhabitant, a buffalo, and a loaf a day, six of her sons have gone, the seventh’s turn has come; (3) the city officials try to prevent him ; (4) meets one on the road and cuts off his hand, he runs off and tells the others ; (5) proofs, his heel ropes bind the giants and his sword cuts them into pieces of their own accord, his arrow pierces seven iron plates and the seven last giants placed one behind the other ; (6) she flies to a cave, and he places a figure of himself in full armour mounted at the door, which always frightens her back when she tries to come out. Where published, Legends of the Panjab, vol. i. p. 17. Nature o f collection : (I) O riginal or translation, translated by R. C. Temple; (2) Ararrator’s name, not given, a village accountant from Rawal Pindi; (3) Other particulars, translated from original [Skt.] in possession of Mr. J. G. Delmerick. XXXVI Number in collection, 36. Reference to pages, 250 to 254. Specific name, How Rdja Kasftlu become a Jogi. Dramatis persona : Raja Rasalu, Rani Sundr&amp;n, jbgi. Thread of story, hero finds an old jd g i sitting outside a Rent’s gate trying to see her,1 becomes his disciple, sees her,2 tells her who he is, she falls in love with him, he runs away,3 she goes to jd g i to inquire, he tells her he has eaten the hero,4 so she burns herself to death. Incidental circumstances: (1) he has been there twenty-given, a village accountant from Rawal Pindi; (3) Other particulars, translated from original [Skt.] in possession of Mr. J. G. Delmerick. X X X VII Specific Number in, collection, 37. Reference to pages, 255 to 256. name, IIow Raja Rasalu journeyed to the City of King Sarkap. Dramatis persona: Raja Rasalu, headless corpse. Thread o f story, hero finds a headless corpse whom he resuscitates,1 tells him he is going to play the king at dice, corpse tells him his own story,2 and shows him how to circumvent the king.3 Incidental circumstances: (I) by merely praying to God; (2) he was the king’s brother, king killed a man every day before breakfast, got no convenient victim one day so he killed his brother; (3) he is to make his dice from the bones in the graveyard where he finds the corpse. Where published, Legends of the Panjab, vol. i. p. 39. Nature of collection: (1) O riginal or translation, trans­ lated by R. C. Temple; (2) A'arrator's name, not given, a village accountant from Rawal Pindi ; (3) Other particulars, translated from original [Skt.] in possession of Mr. J. G. Delmerick. X X X VIII Number in collection, 3S. Reference to pages, 257 to 261. Specific name, IIow Raja Rasalu swung the Seventy Fair Maidens. Daughters of the King. Dramatis persona: Raja Rasalu, cricket, seventy maidens, Raja Sarkap. Thread of story, hero is proceeding to play dice with the king, meets a cricket burning in a forest fire, saves it, it gives him a hair1 which he is to burn when he is in trouble, meets the king’s seventy daughters, the youngest falls in love with him, the others demand im­ possible tasks of him before he can marry her, crickets help him ;2 next task to swing them all, he swings them all in one swing and cuts the ropes and all are killed or hurt except his bride, who runs off to tell her father, meanwhile hero announces his arrival,3 king tries to poison him, but hero saves himself.* Incidental circumstances: (1) one of its feelers; (2) he is to separate a hundredweight of millet seed from a hundredweight of sand, he burns the feeler and crickets come to per­ form the task ; (3) by beating and breaking seventy gongs for announcing -'X X X IX Number in collection, 39. Reference to pages, 262 to 266. Specific name, How Rdja Rasalu played chaupur with RajaSarkap. Dramatis persona; Raja Rasalu, cat, kitten, Rajd Sarkap. Thread of story, hero on his way to play dice with the king, meets a cat whose kittens he saves,1 she gives him one in gratitude to help him in difficulties, hero goes on and plays his enemy,2 loses the first two games,3 but kitten befriends him,4 and he wins his enemy’s head,3 and that moment his enemy has a daughter born whom he wishes to kill, as she was born in an unlucky time, hero saves the child who is given to him to be his wife when she grows old enough,0 he carries off and • finally marries her. Incidental circumstances: (l ) the kittens are in an unburnt pot in a kiln about to be fired, hero buys up the kiln as It stands and saves them; (2) stakes are—hero: first game his arms, second his horse, third his head.; enemy : first game his kingdom, second his wealth, third his head; (3) enemy employs a rat, Dhol Raja, to upset hero’s pieces so that enemy always wins; (4) horse sees this and warns hero who lets loose his kitten, kitten watches over rat’s hole ; (5) hero remembers the corpse’s advice and changes dice with enemy and 50 wins; (6) the child is given him with a mango branch and he is to marry the girl when the mango tree blossoms, i.e. in 12 years; he meets some prisoners who ask him to release them and he makes his enemy do so before he finally goes away. Where published, Legends of the Panjab, vol. i. p. 47. Nature of collection: (1) Original or translation, translated by R. C. Temple; (2) Narrator’s name, not given, a village accountant from ■ Rawal Pindl; (3) Other particulars, translated from original [Skt.] in possession of Mr. J. G. Delmerick.' Number in collection, 40. Reference to pages, .267 to 274. Specific name, The King who was fried. Dramatis persona; Raja Karan, faqlr, swans, Raja Bikramajit. Thread of story, king gives away a hundredweight of gold every day in charity before his breakfast, procures this supply by allowing himself to be fried and.-eaten by a fa q ir daily , and restored to'life,1 some swans go to. the hero’s garden,2 he feeds them&#160;<a class="footnote-backref" href="#fnref:p351-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="an-analysis.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: An Analysis">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+An Analysis
+</div>
+</div>
+</a>
+<a href="an-analysis-3.html" class="md-footer__link md-footer__link--next" aria-label="Next: An Analysis (3)">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+An Analysis (3)
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

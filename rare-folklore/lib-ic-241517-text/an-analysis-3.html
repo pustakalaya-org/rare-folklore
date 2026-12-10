@@ -1,0 +1,684 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-241517-text/an-analysis-3.html">
+<link rel="prev" href="an-analysis-2.html">
+<link rel="next" href="incidents-in-modern-indian-folk-tales.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=8834bbfac6"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>An Analysis (3) - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#an-analysis-3_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+An Analysis (3)
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales of the Punjab (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-the-punjab.html" class="md-nav__link">
+<span class="md-ellipsis">
+Tales of the Punjab
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="to-the-little-reader.html" class="md-nav__link">
+<span class="md-ellipsis">
+To the Little Reader
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bear-s-bad-bargain.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Bear's Bad Bargain
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="prince-lionheart-and-his-three-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Prince Lionheart and His Three Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lambikin.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Lambikin
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bopoluchi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Bopoluchi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="princess-aubergine.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Princess Aubergine
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-of-the-crocodiles.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The King of the Crocodiles
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Two Brothers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-and-burial-of-boor-hen-sparrow.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Death and Burial of Boor Hen-Sparrow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-snake-woman-and-king-ali-mardan.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Snake-Woman and King Ali Mardan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wrestlers.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Wrestlers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-barber-s-clever-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Barber's Clever Wife
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rasalu-s-game-of-chaupur.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Rasalu's Game of Chaupur
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sun-worshippers.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Sun Worshippers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ruby-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. The Ruby Prince
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-analysis.html" class="md-nav__link">
+<span class="md-ellipsis">
+An Analysis
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-analysis-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+An Analysis (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+An Analysis (3)
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="an-analysis-3.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+An Analysis (3)
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#an-analysis-3_1" class="md-nav__link">
+<span class="md-ellipsis">
+An Analysis (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="incidents-in-modern-indian-folk-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Incidents in Modern Indian Folk-Tales
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incidents-in-modern-indian-folk-tales-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. Incidents in Modern Indian Folk-Tales (2)
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="incidents-in-modern-indian-folk-tales-3.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Incidents in Modern Indian Folk-Tales (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#an-analysis-3_1" class="md-nav__link">
+<span class="md-ellipsis">
+An Analysis (3)
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="an-analysis-3">An Analysis (3)<a class="headerlink" href="#an-analysis-3" title="Permanent link">&para;</a></h1>
+<h2 id="an-analysis-3_1">An Analysis (3)<a class="headerlink" href="#an-analysis-3_1" title="Permanent link">&para;</a></h2>
+<p>arls, when the pearls fail swans fly home again singing his praises, hing hears them anti imprisons them,3 female swan escapes back to hero,4 tells him what has happened, hero comes to king as his servant, finds out the secret,5 and gets himself fried, eaten, and restored, and gets hold of the gold-producing garment,0 king goes to fa q tr, but it is of no use, as fa q tr will not eat him, having had his meal, king’s supply of<sup id="fnref:p367-1"><a class="footnote-ref" href="#fn:p367-1">1</a></sup> the unripe and sour ones ; (4) hero has the miraculous'power of making a rope do as he pleases, so when he is tied up he tells the rope to untie itself; (5) only hero is light enough to climb into the tree and get the plums ; (6) in the well are a demon, a pigeon, a serpent, hero overhears their conversation, pigeon’s dung will cure the princess of possession by the demon, and the serpent sits over vast wealth, a camel driver comes to draw water, whereon hero tells the rope to draw him out of the well; xX !? -^3^ro, ogre, princess, dancing girl.</p>
+<p>Thread of story, a Brahman finds a ruby and takes it to a merchant, who tells him it is valuable, so</p>
+<p>Brahman takes it to the king, who gives him a lakh of rupees for it, and gives it to his wife to take care of, wife locks it up in a box, in twelve years the box is opened, and the ruby, being a snake-stone, has turned into hero, king turns him out and hero saves city from ravages of the ogre .toffs'</p>
+<p>A S U R V E Y OF T H E IN C ID E N T S IN</p>
+<p>M O D E R N IN D I A N F O L K -T A L E S</p>
+<p>P R E L IM IN A R Y E very tale must consist of two parts, the theme and its working up, for no story can be generally acceptable and so live until the bare bones of its plot are duly clothed with a padding of incident. Again, neither plot nor padding has any chance of survival in the struggle for existence alone, being essential to each other.</p>
+<p>Incidents, however interesting in them­ selves, are a mere confused jumble unless held acceptably together by a reasonable plot, and a plot unaccompanied by suitable incidents is a skeleton without flesh—a dead thing with which no one cares to have any concern.</p>
+<p>Therefore in examining a tale one meets with two distinct features more or less inseparably mixed up according to the skill of the narrator, but still distinct in history and origin, and capable of complete separation ; for it is obvious that the padding of plot A, or at any rate parts of it, can be made to fit into plot 15, and that this habitually occius in actual practice no one who has any acquaintance with story-tellers will be inclined to deny.</p>
+<p>It is well known that wherever these con­ gregate certain of them have a greater reputation than others, and the reaf meaning of this is that these individuals possess a greater natural aptitude than the rest for interchanging plot and padding, for serving up the same old dishes with fresh relishes as it were.</p>
+<p>lo cairy the argu­ ment further, it is clear that in any given tale, plot and incidents: may well have a perfectly separable history, or rather the plot may have one history and the parts of the padding as many distinct histories as there are incidents.</p>
+<p>Writing under correction and away from books, it would seem that the investigators of folk-tales have hitherto mainly confined themselves to the comparison of the themes or general machinery of the stories, and have only noticed the various incidents in a casual kind of way—have, in fact, assumed too much that the same theme is always worked out in -----the same manner.</p>
+<p>Now let us think out how a bright-wilted village boy, famous for his tales, and rather tired of constantly repeating them, but still anxious to please his audience and proud of his skill, will proceed, remembering that in him is no spark of that scientific fervour that would preserve the tale intact for the sake of its history and analogies.</p>
+<p>He has stored away in his memory many a theme and<sup id="fnref:p371-1"><a class="footnote-ref" href="#fn:p371-1">2</a></sup></p>
+<p>TALES OF TH E PUNJAB, .-fsO-fr' collections were made of those now current, of those current in the middle ages, the Purdnas, the Plays, and so on, of those current in earlier times as in the Mahdbhdrata, Pdmdyana, etc., and, lastly, of those in the earliest known Indian literature as the Jdtakas; would not thus be established data on which a conclusive history of the various<sup id="fnref:p372-1"><a class="footnote-ref" href="#fn:p372-1">3</a></sup> ' - Bengal Proper, Oudh, the Panjab, and even farts of these, are as different ‘ countries,’ as France and England, and as Norway and Germany are to us Europeans.</p>
+<p>So that in comparing the tales of these collections we are investigating the common heritage of peoples who have now very little sympathy one with the other, and are obtaining a fair notion of what modern Indian Aryan folk-talcs, as a whole, really i) ill-treated daughter, (ii) Potiphar’s wife.</p>
+<p>(6) Substituted persons: («) persons who suffer: (A) persons or articles substituted: (r) miscel­ laneous exchanges. (7) The son of seven mothers. (8) («) Sleeping beauty: (/i) beauty: (c) sleeping hero.</p>
+<p>(9) (a) Egg hero: (i) fruit hero. Minor actors : (a) chief constable and his son : (b) fairies : (r) fates : (a) tlemons : (e) ghosts ; (i) malignant female, (ii) friendly, (iii) malignant, (iv) attributes : (f) mannikin : (,g) magicians: (A) vampires: (1) serpents. Metamorphosis : (0) of the dead;, (i) metempsychosis, (li) into inanimate objects : (b) of the deity ; (i) avatdras or incarnations, (ii) into inanimate objects: (r) of superhuman personages; .(i) ogres, (ii) angels, (iii) jinns, (iv) vampires, (v) mannikin, (vi) fairies, (vii) ghosts, (viii) Lord of DeatlV, (ixj demons : (rf) of living things ; (i) one into another, (ii) into inanimate things : (r) of inanimate things, (i) one into another : (/) tem­ 35 major heads and 304 minor and sub-heads. It is not improbable thltfr-' the incidents in folk-tales generally will fall under one or other of these, so that they very likely will not require much adding to as research pro­ ceeds.</p>
+<p>In the following pages the details on which the above grouping is based are given categorically, and every statement referred chapter and verse to the place whence they came.</p>
+<p>CLASS I.—ACTORS</p>
+<p>(I.) Stepmother (а) Ill-treats her stepchildren : (1) Sons: kills her stepson and gives his body as a dish to his father; hates her stepson older than herself. (2) Daughters: gives up her stepdaughter to be married to the voracious fish, i.e. apparently to death ; substitutes her own daughter for step­ daughter.</p>
+<p>(3) Children: pays a soldier to kill her stepchildren; demands their lives to cure her of imaginary disease.</p>
+<p>(O.D.D. 3, 197, 219, 220, 223.—I.F .T . 7-10.—F.T.B . 97. — W.A.S. 13S. 261.)</p>
+<p>(б) Miscellaneous: is younger than elder stepson’s wife, and so hates her.</p>
+<p>(F.T.B . 96.)</p>
+<p>(c) Falls in love w ith her stepson: and then ill-treats him. (L.P. 2.)</p>
+<p>(II.) Saints and IIoi.y Persons</p>
+<p>(a) Faqtrs: are fed before breaking fast; grant sons to the barren ; are magicians ; can restore to life ; can transform ; grant sons and daughters; restore hands and feet that have been cut off; restore sight; have second sight; can destroy life ; can turn a parched-up garden into a green one; can make fruit fresh at the wrong season ; turn blood into water; are proved by miracles, handling a red-hot nail, turning sugar into ashes, ashes into sugar, clay bricks into gold, bringing the dead to life; cat human flesh : if the body of one be eaten by followers they will all obtain his powers.</p>
+<p>(I.F .T . 68, 227, 92 IT. — V.A.S. 2S2 if., 290, 248, 267, 281, 47, 98, 247.—O.D.D. 8, 9, 15, 554.—/ .A I., 118, 171; IV., 57.—F.T.B . 1, 117, 187.—L.P. 3, 2, 74, 76, 77, 79, 9 7. 139. 142,222,233,504.)</p>
+<p>(b) Celebrated miracles: (1) O f Sakht Sanvar: restoring a dead child to life, restoring a dead horse to life, curing a camel’s broken leg, making a blind man see, restoring a eunuch to full manhood, curing leprosy. (L.P. 8 1,8 5 ,2 13 ,2 14 ,2 15 ,2 2 2 ,2 2 3 .)</p>
+<p>(2) O f Gunl Guggd:</p>
+<p>(L.P. i j3&gt; 157-)</p>
+<p>(3) OfN&amp;mdev: speaking from his mother’s womb.</p>
+<p>INCIDENTS IN MODERN INDIAN EO LK-TALES</p>
+<p>363</p>
+<p>(4) Of Dhannd the Bliagat: restoring a dead cow to life. making the god come out of the stone (idol).</p>
+<p>[L.P. So, 87 ff.)</p>
+<p>(III.) -Witches<sup id="fnref:p377-1"><a class="footnote-ref" href="#fn:p377-1">4</a></sup> x js? .wt»534‘—T.^4. I., 1 1 6.)</p>
+<p>(3) Befriends human beings: because they are called aunt and uncle. (I.F . T. 54 ff.—F. 7'.B. 249, 250.— O.D.D. 40.) (4) Do domestic service: ogress is a maid.</p>
+<p>(F .T .B . 79.)</p>
+<p>(5) B rin g malicious charges: ogress charges human co-wives with being cannibals. (/.A. T. 175-176, 51.) (6) Other malignant actions: ogress is a witch and deceives heroine by tricks; has her seven human co-wives blinded; tries to destroy her stepson by tricks; tries to drag hero into the glittering w ell; ogress gambles with hero and first wins his companions, his hawk, and himself, but subsequently loses her dog, her hawk, and hero to hero’s brother; [variant told in Legends of the Panjtib]. (A. T. B ., 88, 118, 190-194.—I.F . T. 53, 190.) Tale: ogre eats up one inhabitant of the city daily with a cake and a goat (variant, a basket of bread and a buffalo), hero offers himself in place of an old woman who has be­ friended him, fights and kills ogre ; variant tale, ogress eats up a victim daily placed in a temple for her by night, taking one of each family in turn, heroes stand proxy for family that shelter them and kill her, a woodcutter sets up a false claim to the feat, but heroes triumphantly prove they did it; variant, ogress swallows one of seven companions every night. (IV. A. S. 143-144 ff., 306 ff., 258 ff.—A. T.B. 74(1'. — I.F . T. 178, 65, 269.—L.P . 17 ff.—L A . I., 170.) (c) Their death: killed by hero ; ogress killed by her own son ; by her stepson; by spilling charmed water over them.</p>
+<p>(O .D .D . 63,— li'.A .S . 70.- -F .T .B . 73, 277.—J.F. T. 62.) (d) Human beings suspected of being ogres: heroine when in fish’s stomach; heroine.</p>
+<p>(1) Consequences: heroine killed; deserted by husband and friends; driven from her home and whipped and murdered. (I.F .T . 75, 78, 5.—F. T.B. 276.— IV.A.S. 175.) (e) Ogre varied as jin n : with all the characteristics of an ogre. (IV .A .S . 1 70 ff.)</p>
+<p>(V.) Calumniated Persons (a) Persons who suffer from calumny: hero, heroine, wife, nurse, sister-in-law, co-wives, husband, stepson.</p>
+<p>(F .T .B . 79, 179.—I..P . 1. —O.D.D. 55 ff., 86 ff., 220 ff.—I.F .T . 51.— IV.A.S. 143, 247, 296.) (b) Special calumniators: ogress, a woodcutter, a scavenger, jealous sister-in-law, co-wife, wife, stepmother, brothers. 79) 179-— IV.A.S. 143, 247, 296.— L.P . 21, 149.— /.^. IX ., 5.) (c) Calumniated w ife ; tale: a gardener’s daughter playing with seven (variant, three) poor girls is seen and married by the king, has a son with a moon on his forehead and stars on his hands (variant, also a daughter); king goes away and tells her to heat a magic drum to call him, she does so loo often out of joke, and so when she is in real danger he won’t come to help her, her enemies then substitute a stone (variant, x ^2!_^ipuppies) for her wonderful' child and she is degraded and made into a servant, but finally is.restored to her place by her child.</p>
+<p>Variant tale:</p>
+<p>has to ring a bell, does so too often, has a hundred boys and one girl, they are thrown to rats by her enemies and exchanged for stones, she is imprisoned and finally restored by her daughter, who marries hero.</p>
+<p>Tale: heroine’s child is killed and her mouth sprinkled with its blood<sup id="fnref:p379-1"><a class="footnote-ref" href="#fn:p379-1">5</a></sup><sup id="fnref:p379-2"><a class="footnote-ref" href="#fn:p379-2">6</a></sup> X'Q7' --ryF and after many adventures finds and restores them.</p>
+<p>Variant: is the son of discarded queen only.</p>
+<p>(IV.A.S. 98 {[.—/.F .T . 52 ff., 178 ff.— 0.Z1..D. 8 ff.— FT.B . 117 f f</p>
+<p>. , 170 ff.)</p>
+<p>(VIII.) Sleeping Beauty / / INCIDENTS IN MODERN INDIAN FO LK -TA LES</p>
+<p>367 i j l J .vfgys born in an egg-plant, becomes the child of a poor Brahman, gets into her enemy’s power and is killed by her, and finally becomes a sleeping beauty ; heroine and her maids sleep in a pomegranate each, the fruit is plucked by hero metamorphosed into a parrot and heroine is restored to ordinary life for him.</p>
+<p>Tale: snake-stone ruby is put into a box for twelve years and turns into hero. (I.F . T. u , 143-146, 81.— IT.A..S'. 79. 85, 303,—O.D.D. 95-101.)</p>
+<p>(X.) Minor Actors (a) Chief constable and his son: the son is hero’s friend and guardian from danger, opposes hero’s taking away heroine: falls in love with heroine and wants to take her from the hero : replaces heroine’s sleep­ ing infant by his own dead one, claims heroine.</p>
+<p>(I.F .T '. 212 ff.— IV.A.S. 12, 33,—F.T.B. 104, 105.) (b) Fairies: the king of the fairies (Indra); the fairy’s skin is white, but her clothes, etc., are all red ; fairy dolls are found in the sun-jewel box.</p>
+<p>(I.F .T . 1, 168, 169.) (c) Fates: the home of the fates is a land of stones, each of which is a fate ; fate marries hero’s sister’s daughter.</p>
+<p>(/. F. T. 64. —F. T. B. 9 ff.) (d) Demons: devastate deserted city (seeghost, ogre, and mannikin.) (IV.A.S. 48.) (c) Ghosts: (1) M alignant female ghost, devastates deserted city, lias an enormous appetite, in appearance an old woman awful and forbidding with black wrinkled skin and feet turned backward.</p>
+<p>(2) Friendly ghosts: befriend a poor Brahman by threshing his corn and procuring him a feast, befriend a barber by bringing him money and filling his granary.</p>
+<p>(3) Malignant ghosts: destroy human beings.</p>
+<p>(4) Attributes o f ghosts: activity, power to lengthen limbs (see ogres), insensibility to pain, speaking through the nose, can enter a bag, accompanied by a blast of cold air, wander at midnight.</p>
+<p>(IV.A.S. 52, 53 ff.—F.T.B. 182 ff., 198 ff., 203 ff, 25S ff, 260, 263.) (/) M annikin: is one span high and has a beard a span and a quarter long, is of prodigious strength and can fly through the air, has an enormous appetite, helps hero and heroine, devastates the deserted city, is killed by hero.</p>
+<p>(IV.A.S. 7 ff, 49 ff, 52.) (g) Magicians: restore hero’s companion to life.</p>
+<p>(IV.A.S. 14 1.— L.P . 504.) (h) Vampire: is hero and heroine’s enemy, befriends hero and heroine for future evil purpose.</p>
+<p>(IV.A.S. 12 ff.) (/) Serpents: first kill and then restore to life hero’s companion, show hero how to get serpent out of his throat, destroy a family leaving only sleeping beauty, kill and restore to life hero, also heroine’s bullocks, also heroine, aids hero, must resume their shape at night if they travel, possess power of metamorphosis, can fly through the air, is guardian of a tree, can scorch and burn by their breath, can put on wings ; a palace of glass surrounded by a ditch, and a wall of needles sprinkled with salt and water will keep them out.</p>
+<p>Tale: serpent issuing from queen’s nostril as thin as a thread, kills the king (elected daily) every night, is<sup id="fnref:p382-1"><a class="footnote-ref" href="#fn:p382-1">7</a></sup><sup id="fnref:p382-2"><a class="footnote-ref" href="#fn:p382-2">8</a></sup><sup id="fnref:p382-3"><a class="footnote-ref" href="#fn:p382-3">9</a></sup></p>
+<p>(XII.) Special Points in th e Personal Appearance of H eroine (a) Complexion of heroine: (1) A /V ; fair as a rosy pomegranate,</p>
+<p>(O .D .D .'23, 201, 205,.95, 102.— IV.A.S. 3 —F.J'.B . y fair as a lotus. 2I-, 44, 282.—I.BCT. 62.) (2) W bite: white as a marble.</p>
+<p>Variant: ■' complexion of red fairy' is white, but lier clothes, .etc., are all red. {IV. A.S. 100.—O.D.D. 103&lt;—F.T.B . 1-68.) (3) .ffizfr of Heroine: (1) Golden: of pure gold, of gold with teeth of gold; of red gold but eyelashes black; varied as hero’s golden? as sleeping beauty’s golden.</p>
+<p>(IV.A.S. 33, 60, 100, 201 11.</p>
+<p>I.F .T . 43, 62, 98,' 1; 54, 93, 50.—O.D.D. 35.)</p>
+<p>(2) Black: jet black; varied as ogress princess’s black.</p>
+<p>(O.D.D. 95, 206, 40.—F.T.B . 2S2. 73-) (3) Very abundant: ialls to her ankles.</p>
+<p>(F.T.B . 82.— IV.A.S. (c) Eyes of Heroine: (1) Blue. (I.F .T . 62,98.) (2) Brown. (I.F .T. 73.) (3) Black.</p>
+<p>(I.jF .T .i) 6.)</p>
+<p>CLASS II.— PROGRESS</p>
+<p>(X.) Sf.ekino'T ortune (a) A very common m otif in the tales ; (1) -At hero alone.</p>
+<p>(IV. A. S. 196, 251.— O.D.D. 10, 62, 126, 132.—I.F .T . 63.—F.T.B . 65, 182.) (2) By hero metamorphosed into a parrot.</p>
+<p>(O.D. D. 102.) (3) J3y hero'and companions: witlf ]ieroine,-with three companions, with two wives, with one' companion and old war-horse, with one companion. (IV.A.S. 13, 47.— O.D.D. 24, 70.—I.A . I., 171, 344 )</p>
+<p>(c) By companies: sfcven men start together, two heroes together. (I.F .T . 173. — IV.A.S. 138.—F.T.B. 17, 261.—I.A . I., 218.)</p>
+<p>(d) Variants of idea: hero starts to seek heroine, heroines run away owing to ill-treatment at home, hero starts to find 1 touchstone ’ (variant of the impossible task trick).</p>
+<p>(I.F .T . 154.</p>
+<p>O.D.D. 197.</p>
+<p>I.A . II.,</p>
+<p>Variant as tale: heroine goes to seek Mahadev (God) with two f 357.) companions, crosses river of fire alone and finds MaliAdev as a faqtr who grants her desires, viz. a son ; hero goes to seek Ram. 229, 253.— IV.A.S. 215 IT.)</p>
+<p>(II.) DReams</p>
+<p>(a) Warning dreams: the king’s seven queens are warned of his danger if he hunt in the north by each having a dream to the same effect, heroine’s dream warns her of her danger, shows heroine the real character of her husband, doe has a dream that her husband the buck 370</p>
+<p>TALES OF THE PUNJAB will be killed by a hunter.</p>
+<p>(IV.A.S. 98.—O.D.D. 266.—I.A . IX., 7. —L.P. 462.) (6) Prophetic dreams: heroine’s husband dreams he has become a faqir, does so afterwards; king dreams of a miraculous tree and hero finds it; hero dreams of a glass palace containing a princess white as marble, finds it; hero dreams that he is directed by a god to cross over a hedge of seven bayonets to the inside of his temple, does so miraculously; heroine dreams of her future husband the hero, will marry no one else, finally marries him ; direct hero to wealth ; hero dreams of his future bride; king sees a tree with silver stem, golden branches, diamond leaves, pearly fruits, and peacocks playing in it, this sends him blind, and lie dreams that until he can see them in reality, he will not recover sight, his dame goes fur them ; king dreams of sleeping beauty, from whose mouth a flower of flame issues and recedes as she breathes, hero goes to find her.</p>
+<p>[O.D.D. 25, 33, 68, 97-98, 119.—I.A . IX., 5; I., 115; IV., 55.—L.P. 233.) (r) Effect of dreams: hero by guidance of dreams learns infinite wisdom ; a poor woodcutter’s dreams that he is a rich man get him into great trouble ; hero’s dreams of success in hunting lead him to go where he comes to great grief; dreamer goes blind.</p>
+<p>[O.D.D. 99.—L.P. 419 IT.—I.A . I., 115.)</p>
+<p>(H I.) L i f e -I n d e x Outside a person’s life is an object which faithfully reflects the con­ ditions of his life : this life-index is always very difficult of access. («) Life-index is a bird; kept in a cage on the head of a snake on (lie top of a tree, guarded by wild beasts and ogres; when the bird is killed the ogre it indicated dies; when the bird dies ogre whose life it indicated dies; of hero’s ogress stepmother is a green parrot in a cage under six pitchers of water in the centre of a circle of palm-trees in a thick forest in a far country guarded by 1000 ogres; when the parrot dies the magician whose life it indicated dies; is a cockatoo, when it dies the ogress it indicated dies ; is a Jtiaiuii in its nest in a tree across the seas, when killed so as not a drop of its blood is spilt the ogre it indicated dies.</p>
+<p>[LP .T. 58 fT„ 62, 187-188,—F.T.B. 121 ft—O.D.D.<sup id="fnref:p384-1"><a class="footnote-ref" href="#fn:p384-1">10</a></sup></p>
+<p><em>Scan pages 367–384 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tales_of_the_Punjab:_Told_by_the_People/nid=241517">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p367-1">
+<p>gold fails, and so he commences to starve himself to death, but hero eventually gives him gold and saves him.7</p>
+<p>Incidental circumstances: (i ) as a reward for this the fa q tr shakes the gold required daily out of his ragged old coat, the restoration to life is by merely collecting the bones and repeating charms over them ; (2) the swans live at Mansarobar lake and feed only on unpierced pearls, a famine of pearls drives them away for food; (3) for singing another man’s praises; (4) she refuses to eat even pearls, because the king has done so wicked a thing as to imprison a female, so he lets her go ; (5) by dogging the king’s footsteps and seeing what he does ; (6) he rubs himself all over with spices and the faq tr is so pleased with the meal that he hands him over the gold-producing coat to keep, he supplants the king by going before the appointed time to be cooked ; (7) by giving up the coat on condition that the swans are released.</p>
+<p>Where published, Calcutta Review, No. cl. p. 270 ff.</p>
+<p>Nature of collection: (1) O riginal or translation, original, collected by R. C. Temple ; (2) Narrator's name, not given, a Brahman who performed at the shrine commemorating the events narrated in the tale ; (3) Other particulars, told as having occurred at the hill temple on the top of Pindi Point at Murree.</p>
+<p>X LI Number in collection, 41.</p>
+<p>Reference to pages, 275 to 283.</p>
+<p>Specific name, Prince I lalf-ti-son. Dramatis persona: fa q ir, hero, his brothers, princess.</p>
+<p>Thread o f story, fa q tr grants hero’s father seven sons, but the youngest (hero) is only half-a-boy,1 goes shooting with his brothers, is bullied by them, they come to a melon field into which only hero can get,2 so he pays them out,3 they peach on him and he is imprisoned but releases himself,4 so with some fruit on a plum tree into which hero only can climb,5 eventually they push him into a well, there he finds means for making himself wealthy by curing princess of possession by a devil,6 he does so and marries her,7 proves himself to be a prince,6 the brothers go into the well and are all killed.0</p>
+<p>Incidental circumstances: (1) his attention is attracted to the father by his lying on a dirty bed, he gives each wife a mango to eat, the youngest w ife’s is half eaten by a rat, so she has only half-a-boy ; (2) only half-a-boy could.get through the thorn hedge round it ; (3) so he gorges the melons and throws the brothers (7) hero proclaims himself a physician and cures the princess with the pigeon’s dung; (8) his brothers traduce him, but he gets the serpent’s wealth and proves himself a prince; (9) pigeon discovers that her dung has been disturbed, so she and the serpent and the demon look for the thieves, finding the brothers the demon kills them. Where published, Indian Antiquary, vol. x. p. 151 ff. Nature of collection: (1) Original or translation, original, collected by R. C. Temple; (2) Narrator's name, not given, a boy at FirozpCir ; Other particulars, nil. X L I1 [Skt.] Specific Number in collection, 42. Reference to pages, 284 to 288. Dramatis name, The Mother and Daughter who worshipped the Sun. persona: heroine’s mother, heroine, hero, the sun. Thread of story, heroine and her mother worship1 the sun and lay aside everything for it except their own food, a meal cake each, heroine has eaten cake and gives half her mother’s to a passing beggar, on which her mother turns her adrift, she wanders in the jungle and meets hero, a prince hunting in the jungle,2 he marries her, her mother comes to visit her,3 which makes hero determined to visit her home, he does so and finds it a magnificent palace, but on leaving it he finds it only a hovel, so he accuses his wife of being a witch, but is pacified on its being explained that the sun did it all. Incidental circumstances: (1) they are very poor people living in a hovel ; (2) she has climbed into a tree for safety, and her tears drop on to his face as he sleeps; (3) heroine is very much afraid of this ow'ing to her lowly birth and appearance, while the mother is there hero comes up, cn which she is instantly turned into a golden stool, and seeing this makes hero determined to visit heroine’s home. Where published, new. Nature of collection : (1) Original or translation, original, collected by F. A. Steel; (2) Narrator's name, not given, a Jalt boy in Ridhana, Gohana tahsil, Rohtak district; (3) Other particulars, common everywhere in the Panjab in many versions. X L III • Specific Number in collection, 43. Refcreticc to pages, 289 to 297. name, The Ruby Prince. Dramatis persona: Brahman, king, queen, infesting it,1 so he marries the king’s daughter, but her curiosity sends him into snake-land again,2 and there he remains until a dancing-girl sees him,3 princess then recovers him with dancing-girl’s help.4 Incidental circumstances: (i) he meets an old woman, whose son is to be given up to the ogre that day, offers himself in his place and kills the ogre ; (2) she is piqued by not knowing who her husband is, and insists on her telling him who he is, on the third time she repeats the question he vanishes into the river into the power of a jewelled-hooded serpent; (3) she sees the snake-king and his suite including hero come out of the snake’s hole and hold festival, hero has to dance to the king; (4) princess learns how to dance, and when it comes to the hero’s turn he is too ill to do so, so she dances for him, and in reward demands ‘ the man she danced for,’ and carries him off. Where published, new. Nature of collection: (1) Original or translation, original, collected by F. A. Steel; (2) Narrator’s name, not given, a Jatt boy of Dobuldan in Rhotak district ; (3) Other particulars, current in different forms.&#160;<a class="footnote-backref" href="#fnref:p367-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p371-1">
+<p>many an incident, he has an imagination sufficiently brilliant to see where certain stock incidents that he wots of will come in effectively, and he has—what really gives him his superiority—the skill to attract the attention of his hearers to the various portions of his plot, as he develops it by means of ever-varying incidents, each suited to its place. The con­ sequence is that as a matter of fact he does not always tack on the same incidents to the same plot every time he narrates it, and he is encouraged in varying the machinery of his narratives by the reputation that his skill in doing this gives him of having an inexhaustible repertory.</p>
+<p>The moral of this is that if one only compares tales as a whole one is in­ vestigating hut half the subject, and, as will he shown below, the least important half.</p>
+<p>It should be remembered that the narrator of folk-tales never writes —memory is his only guide aided by what imagination he possesses, and that the power of sustained mental effort is not to be expected in the uncultured.</p>
+<p>Now in framing the plot of a tale imagination comes prominently into play, and helped on by memory there is no sustained mental effort, hut unless the incidents which imagination allows to crowd in on to the theme as it is developed are shaped almost entirely accord­ ing to memory, the mental efforts of the story-teller become both sus­ tained and severe.</p>
+<p>Consequently it will he found that the plots of folk­ tales as actually told by village crones and children are much more liable to variation from the standard than are the incidents with which they are enriched and rendered acceptable.</p>
+<p>Consequently, also, since the incidents are more apt to retain their stock forms than the plots, they make up the most important portion of a tale from the investigator’s point of view.</p>
+<p>However, as it would not do to ignore for this reason the comparison of themes, an analysis of the talcs on the Folklore Society’s plan has Ixten added to this work, as well as a survey of the incidents occurring in it and in modem Indian folklore generally.</p>
+<p>One more point is wmrthy of remark here : a mere incident in a long tale is often the theme of a shorter one with incidents of its own, so that a tale may have incidents and sub-incidents, hut for the practical purposes of investigation no distinction need he made between them.</p>
+<p>Probably the best method of investigating the incidents of Indian folk-tales would he the historical plan of comparing those1 occurring in all the known collections of fixed eras: c.g. suppose separate compared notions could be based, and by which the first appearance of each would be detected ? Of course, very great care would have to be exercised in ascertaining the true era to which any particular collection under investigation really belonged, especially when the oriental habits of imitating [Skt.] and of interpolation be considered. In all likelihood, as the life of a tale in any given form is a long one,- four or five such eras would be sufficient for all practical purposes, and the object of the present survey is to make a commencement at collecting together under their various heads the incidents of the folk-tales told in our own times. It does not aim at being anything more than a commencement, and makes no pretensions to completeness, as only such books have been examined as profess to be collections of folk-tales, and no attempt has been made to collate the many tales scattered up and down modern books of travel and oriental research. However, it will be seen that what books have been examined have afforded data enough to enable a tentative grouping of the incidents under appropriate heads and sub­ heads. Of course, before the method of investigation above shadowed forth can be systematically taken up, the question of what heads and sub-heads are the most appropriate for grouping will have to be definitely settled. The books now under examination are Wide-awake Stories, 1S84 (W.A.S.), Indian Fairy Talcs, 18S0 (IF . T.), Old Deccan Days, 3rd ed., 1881 (O.D.D.), Folktales of Bengal, 1883 (F.T.B .), Legends of the Panjdb, vol. i. 1883-84 (L.P .), and the tales from Bengal by the late Mr. Damant in the Indian Antiquary, 1872-78 (I.A .). is to be regretted that Mr. Swynnerton’s Rdjd Basd/il, though advertised, is not in time to be included in Ihe.category. In this collection of books are found about 200 talcs, all Aryan, and covering an immense tract of country, as it consists of tales told in Kashmir and the Punjab, in Oudh and the North-West Provinces, in Bengal and in Bombay. Our European readers should bear in mind the immense distances which separate these different parts of India, and their complete isolation from each other until quite recent times. It is barely forty years ago, and easily within the memory of living persons, since a Kashmiri meditating a journey even into the neighbouring Panjilb had the funeral ceremonies of his race performed over him, so small was his chance of returning home again. We are apt to look upon India, with the help especially of native&#160;<a class="footnote-backref" href="#fnref:p371-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p372-1">
+<p>reformers,’ who speechify to us sheer nonsense about ‘ united India’ and the ‘ Indian nation,’ as one country, but to the natives Bombay, are. The incidents have been divided into four classes:—(I.) into those connected with the Actors; (II.) with the Progress of the tale; (III.) with the Means necessary to ensure the progress of the talc ; and (IV.) Miscellaneous incidents. Each class is divided into major and minor heads and sub-heads. Thus, in Class I., Actors, the major heads are— (1) the stepmother, (2) saints and holy personages, (3) witches, (4) ogres, (5) calumniated persons, (6) substituted persons, (7) the son of seven mothers, (8) the sleeping beauty, (9) the egg hero, (10) minor actors, (11) the hero’s companions, and (12) special points in the personal appearance of the heroine. Class II., Progress, is thus divided—(1) seeking fortune, (2) dreams, (3) the life-index, (4) tricks, (5) living in animals’ bellies. In Class III. the major heads are—(1) dens ex machinA, (2) devices for summoning the absent, (3) forbidden things, (4) story-telling to explain the situation, (5) proofs of identity, (6) temporary death, (7) enchantments, (8) metamorphosis, (9) disguises, (to) invisibility, (11) the inexhaustible pot, (12) the snake-jewel (matti), (13) Solomon’s judgment, (14) miraculous vehicle. Class IV., Miscel­ laneous, has the following divisions—(1) Miscellaneous points, (2) points in marriages, (3) modes of vengeance, (4) numbers. So that the four classes of incidents arc divisible into 35 major heads. But it is not until these 35 major heads are further divided into their minor and sub-heads, that the drift of the argument becomes clearly visible. Thus— Class 1.1 Actors: major head—(l) The stepmother, minor heads— (a) ill-treats her stepchildren; sub-heads—(i) sons, (ii) daughters, (iii) children : {bj miscellaneous: (c) falls in love with her stepson. Saints and holy personages: (a)faql'rs: (0) celebrated miracles; (i) of Sakht Sarwar, (ii) of Guggd, (iii) of Namdev, (iv) of Dhanna, the Bhagat. (3) Witches: (a) powers : (/&lt;) appearance: (c) doings. Ogres: (a) their attributes; (i) eating human flesh, (ii) power of meta­ morphosis, (iii) miscellaneous : (b) their doings ; (i) ogress marries hero, (ii) ogre has possession of sleeping beauty, (iii) befriend human beings, (iv) do domestic service, (v) bring malicious charges, (vi) other malicious actions : (c) their death : (if) human beings suspected of being ogres; (i) consequences: (e) ogre varied as jinn. (5) Calumniated persons (a) persons who suffer : (b) special calumniators : (c) calumniated wife; (1 1) Companions of the hero : (a) human; (i) attributes : (/&gt;) non-human. (12) Special points in the personal appearance of the heroine: (a) com­ plexion ; (i) fair, (ii) white: (b) hair; (i) golden, (ii) black, (iii) very abundant: (c) eyes ; (i) blue, (ii) brown, (iii) black. Class II., Progress: (1) Seeking fortune: (a) (i) hero alone, (ii) metamorphosed : (A) hero and companions: (c) by companies: (d) variants. (2) Dreams : [a) warning: (/') prophetic: (f) effects. The life-index : (a) a bird : {/') an insect: (r) a plant: (d) a necklace (e) other objects : (/) survival in a custom. (4) Tricks : (a) humorous; (i) bounce, (ii) biter bit, (iii) success by mere accident: (b) malicious; (i) of witch to kill hero, (ii) of heroine’s enemies, (iii) pretended illness, (iv) impossible task, (v) letter to murder bearer, (vi) cheating, (vii) lies, (viii) miscellaneous : (c) to escape enemy : (at) to punish enemy. (5) (a) Living in animals’ bellies : (b) extraordinary voracity : (c) extraordinary strength. Class III., Means: (1) Dens ex machind: (a) a god; (i) a spirit: a talking animal; (i) showing the way to fortune, (ii) warning of danger, (iii) other objects, (iv) explaining the situation, (v) aiding in reward for services rendered, (vi) the thorn in the tiger’s foot, (vii) the thorn in the serpent’s throat, (viii) punishing for refusal to help, (ix) aiding out of mere friendship : (r) a talking plant: (if) talking inanimate objects : (e) understanding animals’ speech : (/) hair; (i) its miraculous powers: {g) a ship. (2) Devices for summoning the absent: (a) en­ chanted articles ; (i) supernatural objects : (/') street crying ; (i) answer­ ing a proclamation : (c) unintelligible request: (rf) other devices. Forbidden things: (a) cuplroard ; (i) room : (b) direction ; (c) looking behind : (d) breach of silence. (4) Story-telling to explain the sltualion: (a) animals as narrators: (b) rectification of mistakes. Proofs of identity ; (i) of hero, (ii) of heroine, (iii) of other persons : (b) signs of the coming hero. (6) Temporary death : {n) persons most affected : (b) long sleep : (r) methods of killing ; (i) Lord of Death : (tl) methods of restoration to life ; (i) by effigy, (ii) by granting extension of life, (iii) by working through others, (iv) by miscellaneous means, (v) . miraculous cures generally : (r) revivifying and healing powers of blood; (i) drops of blood becoming rubies: (/) restoration of beauty; (i) of eyesight. (7) Enchantments : (a) things ; (i) palace : (b) creatures. (8) porary metamorphosis; (i) change of skin, (ii) beauty and the beast, (iii) variants. (9) Disguises : (a) of hero : (b) of hero’s companions : (c) of heroine: (d) of heroine’s enemies-: (e) of superhuman beings; (i) ogress. (10) Invisibility : (a) invisible . .cap ; (i) ring : (/&lt;) by Other means: (r) natural invisibility. (11) Inexhaustible pot: (a) box: (/) melon : (r) basket: (d) shells : (c) leaf or-platter : (/) branch : (jd bag: (//) bowl: (f) cow : (/) rice : (/•) ring : l) conch : (m) mat.. (i2).Snake-jewel: (a) in heroine: (b) moon and star hero. (13) Solomon’s judg­ ment. (14) Miraculous vehicle: (a) animals: (b) inanimate objects: (c) flying through the air : (d) charms. Class IV., Miscellaneous : (1) Miscellaneous points : (a) the cat’s nine lives : (b) alchemy : (r) dropping jewels : (d) being one-eyed : (e) sym­ bolism : (/) the king chosen by the sacred elephant: (g) deserted, city; (i) palace, (ii) land, (iii) garden : (//(choice: (i) riverside waif: (y) little slipper : (/■) gambling extraordinary : (/) the evil eye : (m) human sacri­ fice : («) wolf children : (0) bargain with animals : (/&gt;) delicate heroine; (i) five-flower princess, (ii) one-flower princess, (iii) delicate hero: (&lt;/) nostrum for procuring sons ; (t) children granted by saints : (r) ordeal; (i) to prove chastity,'(ii) to pfovc truth. . (2) Points in marriages: (a) without ceremony : (b) postponement-: (c) extraordinary : (d) condition of impossible task; (i) general impossibilities: (c) public choice or swayamvara. (3) Modes of vengeance : («) on hero’s enemies : (/) on heroine's enemies : (c) on murderers: (d) miscellaneous punishments. (4) Numbers : («) one ; (i) only children : (b) two : (r) three ; (i) third, (ii) three days : (d) four : (*) five : (/) six ; (i) half twelve : (y) seven; (ii) seventh : (A) nine: (*) twelve J (i) twelve years: (j) eighteen: (i) multiple of twelve : (/-) twenty-four; (i) multiple of twelve : (/) miscella­ neous ; (i) nineteen, (ii) thirteen, (iii) eight, (iv) twenty-two, (v) twenty-one, (vi) fourteen, twice seven, (vii) thirty-six, (viii) sixteen, (ix) thirty-two : (111) large numbers; (i) one hundred and one, (ii) one thousand and one: («) miscellaneous large numbers; (i) one thousand, fif) one hundred and sixty, (iii) seventy, (iv) sixty, (v) three hundred and sixty, (vi) one hundred, (vii) tifty-two, (viii) eighty-four: (0) fractious—aliquot parts of five ; (i) one and a quarter, (ii) two and a half, (iii) one and a half. The above sub heads and minor heads number 304, so that the in. cidents in the collections under review may be divided in 4 classes with&#160;<a class="footnote-backref" href="#fnref:p372-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p377-1">
+<p>Powers: can find anything on earth; can open the sky; can patch up the sky; possess second'sight; can restore to life ; can set fire to water ; can turn stone into wax ; can separate lovers ; turns hero into asheep, monkey.</p>
+<p>(IV.A.S. 61 ft., 109.—L.P. 258, 259.—rl.A . I., 117, 11S.) (/,) Appearance: old woman in trouble (see also metamorphosis); white hind with golden horns ; is a'queen.</p>
+<p>(IV. A.S. 62, 100, 84.) (c) Doings: undertakes to-find (and succeeds by tricka [variant, fails]) heroine for her enemy ; gets possession of hero’s life-index and kills him ; demands'the eyes of her lover’s seven .wives as the price of marriage, and when obtained gives them to her mother as a garland; attempts to destroy hero by letter of destruction.</p>
+<p>(IV.A.S. 62 tf., 10a ff., 202 ff.— L.P. 259 fif.)</p>
+<p>(IV.) Ogres</p>
+<p>(а) Their attributes— (1) Eatingflesh : ogress gorges animals raw; eats up her own husband and co-wife; eats up alt the servants and animals; eats living things wholesale; requires a hundred times more food than human beings ; gorges on live animals at night; to guard heroine swallows up her suitors ; ogre eats carrion ; feeds on human flesh ; is of a gigantic size.</p>
+<p>(F.T.B. 72, 79, 120, 272 ,—O.D.D. 27, 198.—I.F .T. 5, 5C 99, 17S.—.W.A.S. 171.—LA . I., 171 ; IV., 55.)</p>
+<p>(2) Power of metamorphosis: ogre changes to an old woman with a shining robe ; to a vampire, etc.; jinn changes to a dove, hawk, eagle to watch heroine; ogress becomes a- lovely girl; a wounded deer ; a goat.</p>
+<p>(O.D.D. 27, 4a.—I.F .T . 175. — W.A.S. 13 ff., 173. —F. T.B. 190, 193, 270.— I.A. I., 170.) (3) Miscellaneous: ogre’s breath is a great rushing wind ; can lengthen their arms So miles ; possess great wealth ; can fly through the air ; know human beings by smell.</p>
+<p>(I. F. T. 185, 50.—F. T.B. 274, 67, 270, 76, 83.—O.D.D. 199, 58, 19S.— W.A.S. 59, 58, 172.—LA . IV., 50, 58.)</p>
+<p>(б) Their doings— (1) Ogress marries hero: lives with him and her human co-wife; has children, but destroys them in the end ; marries hero’s father; temporarily marries hero and his friends.</p>
+<p>(F.T.B . 67 ff., 118, 270.—I.F .T . 51, 175.—I.A . I., 70; IV., 56.) (2) Ogre has ■possession of sleeping beauty ; jinn has possession of egg-heroine ; ogress befriends sleeping beauty.</p>
+<p>(IV.A.S. 60, 170.—F.T.B . 82.—I.F .T.&#160;<a class="footnote-backref" href="#fnref:p377-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p379-1">
+<p>by her co-wives and she is then charged with being an ogress,-whipped and turned out of the palace, heroine js charged with adultery with the saint that granted her a son, wife turned away with her son (hero), be­ cause soothsayer has said father will die if he ever sees his son. (f.F . 7. 119 ff.—O.D.D. S3 ff.—F.T.B. 236 ff.— W A.S. 175.— L.P. 149.— LA. IV., 54.) (1) Variant: ill-treated daughter.</p>
+<p>Tale: seventh daughter of king displeases him and is sent into the desert, where she is miraculously supplied with food and marries hero eventually.</p>
+<p>Variant tale: in the desert procures rice and strews it on the ground, peacocks come to eat it and she makes her fortune out of fans made of their feathers, and finally saves her father, the merchant, when he fails in business, and marries hero.</p>
+<p>(2) Varied as the tale of Totiphars wife. (I.F . T. 164 ff., 193 ff.— F. T.B. 124 ffi— W.A.S. 247, 299.—L.P. 1.)</p>
+<p>(VI.) S ujistituted Persons</p>
+<p>(a) Persons who suffer ly substitution: children, wives, hero’s com­ panions, hero’s enemy. [O.D.D. 55, 223 fi. - F. T.B. 35 ft., 19ft) 242.— l.F .T . 3, So, 121.)</p>
+<p>(b) Persons or articles substituted: stones, pups for children, wife’s sister, a ghost, a common woman, an old woman, the wife’s servant for . life, a fool for the companion, hero for hero’s enemy.</p>
+<p>(O.D.D. 55, 223 ft'.—F.T.B. 242, 35 IT., 296.—I.F . T. 3, 80, 121, 143, 166.— W.A.S. 2.87.)</p>
+<p>(r) ■ Miscellaneous exchanges: the queen changes her own dead baby for the heroine’s, chief constable does.</p>
+<p>(O.D.D. 143.—F.T.B. 105.)</p>
+<p>(VII.) Son of Seven Mothers</p>
+<p>'Pale: the king’s seven queens are blinded by the enmity of the enemy and rival, and then imprisoned; they have one son each, and eat their children from starvation, except the seventh, who refuses ; this child supports the seven blind queens in various ways and becomes thus</p>
+<p>fie then recovers their eyes, finds them 'the son of seven mothers wealth, and kills their enemy.</p>
+<p>Variant: is the son of the sevbntb queen, the rest being barren, and so Is heir to all the queens, and is thus&#160;<a class="footnote-backref" href="#fnref:p379-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p379-2">
+<p>the son of seven mothers ’ ; all their husbands are lost, and he seeks (a) Talcs: is in an enchanted palace in an ogre’s power, is awakened by a golden stick and put to sleep by a silver one, is befriended by an ogress and found eventually and carried off by hero. Variants of details: is in an enchanted palace under the waters and uses the snake-jewel to view the world; is awakened and put to sleep by sticks at her head (F .7B. 251 ff, 21 ff, Si and feet; palace is at the bottom of a well. ff. —/.F. T. 186 ff, 54 ff— IV.A.S. 85 S.—/.A . I., 116.) Variants of tale: found beheaded in an enchanted palace in the power of an ogre, her head is in a golden basket in a tree overhanging a stream, dripping drops of blood transformed into rubies, which float down stream, she is brought to life merely by joining the head to the body, the ogre beheads her daily when he goes out from jealousy, she is found and carried off by hero: found beheaded in an enchanted palace in a whirlpool, the drops of blood floating away as rubies, she is brought to life by a golden rod. (W.A.S. 56 ff—F. T.B. 224 ff) (b) Variants o f idea: beauty is found in a palace under the waters swinging under a silver jewelled tree, is under the power of a serpent, gives heroine a golden flute to play when she is in trouble and ring to find ogres’ land : is found by hero reading a holy book in a palace made out of her own body: farmer’s daughter marries a crocodile and is found in her palace under the waters by her father, the way thither being by means of an enchanted brick which parted the waters. (O.D.D. 35 f f — W.A.S. 120 ff) (r) Sleeping hero: is found in a palace made of his own body: is found killed in effigy by heroine in a palace in a deserted jungle: is found by heroine in the hundredth enchanted palace and awakened by a kiss—mere variant of sleeping beauty. (I,F .T . 165 ff, 16C.— JV.A.S. 30.— I.A . I., 219.) (IX.) Egg H ero (a) Heroine: comes out of an egg deposited in a cupboard, marries hero, has two boys and dies ; heroine is found in an egg: a bulbul lays an egg beside a pepper plant with single pepper on it, jinn keeps the egg and from it comes the heroine with the pepper for a charmed amulet round her neck. (F. T.B. 73-76.— I.F .T . 81. — W.A.S. 169 ff) (b) Variants; fr u it: hero's dead children found in the magic fruit which grew out of their bodies; heroine found in a be fr u it ; heroine&#160;<a class="footnote-backref" href="#fnref:p379-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-1">
+<p>killed by hero.</p>
+<p>{IV.A.S. 139 fT, 193 ff.—O.D.D. 2 .—F.T.B. 21,&#160;<a class="footnote-backref" href="#fnref:p382-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-2">
+<p>ff., 100,—L.T . 47 IT., 154-iSS, 177, 179 ff-&gt; 180, lS l&gt; 1 S3, 189, 416, 481, 487 If., 488, 495, 498, 502, 520 ff.)</p>
+<p>(XI.) T he Companions of the I-Iero [a) Human: his two wives, his three friends, viz. sons of the prime minister, chief constable, and richest merchant (varied as barber); his three friends—knifegrinder, blacksmith, carpenter; his half-brother by ogress stepmother ; his three friends—a goldsmith, a carpenter and his parrot; one friend: of heroine, two girls.</p>
+<p>[O.D.D. 24, 95.—F.T.B. 261, 69.— IV.A.S. 48, 254,—L.P. 7.—I.A . I., 285; III., 9.) [b) Their attributes: born on the same day at the same hour as hero, is his faithful friend through all his difficulties.</p>
+<p>Tale.- hero being enraged with him desires him to be killed and demands his eyes as proof of his death, but the companion is saved by a stratagem, and eventually interprets a dream for the hero.</p>
+<p>Tale: saves hero successively from a falling tree, a falling doorway, and a serpent, but is turned into a stone for eight years for licking the blood of the serpent from heroine’s breast, and is eventually restored to life by hero’s child.</p>
+<p>Variant: hero’s friend saves him from riding on a dangerous elephant, from passing under a ruinous gateway, eating -the head of a poisonous fish, a serpent bite while asleep, and is himself turned into a marble statue by hero by mistake and brought to life by the blood of hero’s infant.</p>
+<p>Varied as hero’s servant who is turned out for licking the blood from his master’s wife’s breast whom he has saved from a serpent.</p>
+<p>Tale: the three companions save him from temporary death and restore him to his wife, ogre half-brother kills his own mother (ogress) in order to save hero : hero’s younger brother saves him from ogress : heroine’s two girl-companions never leave her, sleeping with her in pomegranates.</p>
+<p>[O .D.D. 66, 68-70, 75 ff., 95.— II .A.S.&#160;<a class="footnote-backref" href="#fnref:p382-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p382-3">
+<p>ff.—F.T.B. 69-73, I92 ff-, 93 ff.—Z.P. 9 ff., 63.—I.A . I., 285.)</p>
+<p>[c) Non-human: eaglets, old war-horse, cat and dog, dog, hawk, parrot, maind ; a cat, a dog, a parrot, and a snake.</p>
+<p>Talc: hcio leaves tuaind and parrot as guard over his wife in his absence, when his enemy seduces her the maind remonstrates and is killed, but the parrot manages to escape and lets hero know what she has been doing.</p>
+<p>[O.D.D. 14, 70, 80.—F.T.B . 189, 192.—L.P. 9 IT., 63. — IV.A.S. 197.)&#160;<a class="footnote-backref" href="#fnref:p382-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p384-1">
+<p>ff.—LA . I., 171.)</p>
+<p>Is an insect: a bumble bee in the crop of a tnaimi on the top­ most twig of a solitary tree guarded by a savage horse and dog, when tin: bee is killed the indicated ogre dies ; two bees on the top of crystal pillar in deep water, to be dived for and killed without losing a drop of blood, when these are killed over ashes indicated ogre dies ; male and female bee in a wooden liox in a deep water to be crushed to death by.&#160;<a class="footnote-backref" href="#fnref:p384-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="an-analysis-2.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: An Analysis (2)">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+An Analysis (2)
+</div>
+</div>
+</a>
+<a href="incidents-in-modern-indian-folk-tales.html" class="md-footer__link md-footer__link--next" aria-label="Next: 15. Incidents in Modern Indian Folk-Tales">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+15. Incidents in Modern Indian Folk-Tales
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
