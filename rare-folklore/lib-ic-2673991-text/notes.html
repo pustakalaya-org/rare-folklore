@@ -1,0 +1,2118 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2673991-text/notes.html">
+<link rel="prev" href="the-ballad-of-sulochana.html">
+<link rel="next" href="../lib-ic-2674770-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Notes - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Notes
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Ballads of the Marathas (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ballads-of-the-marathas.html" class="md-nav__link">
+<span class="md-ellipsis">
+Ballads of the Marathas
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-of-abdulkhan-at-the-hands-of-shiwa-maharaja.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Death of Abdulkhan at the Hands of Shiwa Maharaja
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-tanaji-maloosre.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Ballad of Tanaji Maloosre
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="sonput-paniput.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. Sonput Paniput
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-ramabye-wife-of.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Ballad of Ramabye, Wife of
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-death-of-narayenrao-peshwa.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Death of Narayenrao Peshwa
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-battle-of-kharda.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Battle of Kharda
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gungadhur-shastri-and-the-battle-of-kirkee.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Gungadhur Shastri and the Battle of Kirkee
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="holkar-s-raid.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Holkar's Raid
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-a-sanyasee.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Story of a Sanyasee
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-sulochana.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Ballad of Sulochana
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Notes
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes">Notes<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h1>
+<h2 id="notes_1">Notes<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h2>
+<p>No. I.<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">1</a></sup><sup id="fnref:p158-2"><a class="footnote-ref" href="#fn:p158-2">2</a></sup><sup id="fnref:p158-3"><a class="footnote-ref" href="#fn:p158-3">3</a></sup><sup id="fnref:p158-4"><a class="footnote-ref" href="#fn:p158-4">4</a></sup><sup id="fnref:p158-5"><a class="footnote-ref" href="#fn:p158-5">5</a></sup><sup id="fnref:p158-6"><a class="footnote-ref" href="#fn:p158-6">6</a></sup><sup id="fnref:p158-7"><a class="footnote-ref" href="#fn:p158-7">7</a></sup><sup id="fnref:p158-8"><a class="footnote-ref" href="#fn:p158-8">8</a></sup> 10 “The Diwan’ means Shahji, Shiwaji’s father. He seized the regency of the Nizana‘Shahi dominions in 1634, and seems to have kept the title of Diwan ver since. a Sumbhajj/' was Shiwaji’s elder brother. He was killed in the Carnatic in n 165 3 in an expedition against the killedar of Kanikgeeree.<sup id="fnref:p159-1"><a class="footnote-ref" href="#fn:p159-1">9</a></sup><sup id="fnref:p159-2"><a class="footnote-ref" href="#fn:p159-2">10</a></sup><sup id="fnref:p159-3"><a class="footnote-ref" href="#fn:p159-3">11</a></sup><sup id="fnref:p159-4"><a class="footnote-ref" href="#fn:p159-4">12</a></sup> Ghaut. The former, ‘ Yetya’s peth,’ more’ often called by the Kunbis *Yelya’s peth,’ is identical with the village Wehelasi peth (Wehela or Vehada, a myrabolam tree) between Rajghur and Doni, and is now the seat of one of the Mahal Kacheris of the Bhore State. ‘ Doni Water,’ further on, and only three or four miles from the Madhea Ghaut, is a well-known spring renowned for the purity and coldness of its water, which is collected in a trough chiselled out of the rock. Doni means a trough. It is obvious that neither of these places would be passed between Raighur and any village in Kolaba. Tanaji’s course in marching from Oomrath, after he had passed Kolatpore and Birwadi, led him to the Madhea Ghaut and then past the same two places, Doni and Yetya. I have had some difficulty in identifying Oomrath, but Mr. DuBoulay has no doubt it is the village spelt ‘Oombrat’ in the Revenue Survey Map of the Mahad Taluka of Kolaba (in which also Birwadi and Kolatpore are situated) and Umbrat in the Deccan and Konkan J proeaphical Survey Map, sheet 46. ‘It is a small village at the end ‘And at the foot of a spur of the ghauts jutting out into the Mahad<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">13</a></sup><sup id="fnref:p160-2"><a class="footnote-ref" href="#fn:p160-2">14</a></sup><sup id="fnref:p160-3"><a class="footnote-ref" href="#fn:p160-3">15</a></sup><sup id="fnref:p160-4"><a class="footnote-ref" href="#fn:p160-4">16</a></sup><sup id="fnref:p160-5"><a class="footnote-ref" href="#fn:p160-5">17</a></sup><sup id="fnref:p160-6"><a class="footnote-ref" href="#fn:p160-6">18</a></sup><sup id="fnref:p160-7"><a class="footnote-ref" href="#fn:p160-7">19</a></sup><sup id="fnref:p160-8"><a class="footnote-ref" href="#fn:p160-8">20</a></sup><sup id="fnref:p160-9"><a class="footnote-ref" href="#fn:p160-9">21</a></sup><sup id="fnref:p160-10"><a class="footnote-ref" href="#fn:p160-10">22</a></sup><sup id="fnref:p160-11"><a class="footnote-ref" href="#fn:p160-11">23</a></sup> more convenient for any such purpose, being only about 15 miles from it, while Raighur is double the distance. Grant Duff says, and it is generally believed, that the stormers of Singhur, after the capture, set fire to a thatched hut or huts on Singhur to signal the news to Raighur, and the writer of the ballad says the signal was made by cannon.<sup id="fnref:p161-1"><a class="footnote-ref" href="#fn:p161-1">24</a></sup><sup id="fnref:p161-2"><a class="footnote-ref" href="#fn:p161-2">25</a></sup><sup id="fnref:p161-3"><a class="footnote-ref" href="#fn:p161-3">26</a></sup><sup id="fnref:p161-4"><a class="footnote-ref" href="#fn:p161-4">27</a></sup><sup id="fnref:p161-5"><a class="footnote-ref" href="#fn:p161-5">28</a></sup><sup id="fnref:p161-6"><a class="footnote-ref" href="#fn:p161-6">29</a></sup><sup id="fnref:p161-7"><a class="footnote-ref" href="#fn:p161-7">30</a></sup><sup id="fnref:p161-8"><a class="footnote-ref" href="#fn:p161-8">31</a></sup> 10 The casting down of the betel-leaf was the usual invitation or challenge to a high emprise, but it must not be mistaken as an equivalent to the casting down of a glove, as it was not a defiance, The act or challenge was called ayrat tay, or the pledge of victory. It wasa very solemn formality, and to take up the betel-leaf, and thereby under-<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">32</a></sup><sup id="fnref:p162-2"><a class="footnote-ref" href="#fn:p162-2">33</a></sup><sup id="fnref:p162-3"><a class="footnote-ref" href="#fn:p162-3">34</a></sup><sup id="fnref:p162-4"><a class="footnote-ref" href="#fn:p162-4">35</a></sup><sup id="fnref:p162-5"><a class="footnote-ref" href="#fn:p162-5">36</a></sup><sup id="fnref:p162-6"><a class="footnote-ref" href="#fn:p162-6">37</a></sup><sup id="fnref:p162-7"><a class="footnote-ref" href="#fn:p162-7">38</a></sup> going into battle. The mention of it shows that the sons of Udeban, and therefore, of course, Udeban, were Rajputs. Y surat Wrara, dead-clothes. This probably refers to the Rajput practice of wrapping a saffron-coloured robe round them when they went forth to conquer or die. Innumerable instances of the practice are on record..<sup id="fnref:p163-1"><a class="footnote-ref" href="#fn:p163-1">39</a></sup><sup id="fnref:p163-2"><a class="footnote-ref" href="#fn:p163-2">40</a></sup><sup id="fnref:p163-3"><a class="footnote-ref" href="#fn:p163-3">41</a></sup><sup id="fnref:p163-4"><a class="footnote-ref" href="#fn:p163-4">42</a></sup><sup id="fnref:p163-5"><a class="footnote-ref" href="#fn:p163-5">43</a></sup><sup id="fnref:p163-6"><a class="footnote-ref" href="#fn:p163-6">44</a></sup> 6 ‘Har, Har,’ or ‘Har, Har Mahadev,’ is the national battle-cry of the Marathas. They are names of the god Shiwa. ‘Har, Har, Maha- ‘dev Dongaras lavila deva’—‘O Mahadevy, the fire has lit the hills,’ is, I think, hardly a battle-cry, as Meadows Taylor says, so much as a summons to arms. I have not come across the expression myself. It sounds like a verse of a pawada—@t Aeieat Fie what ear 7 Shumsher Bahadur was the Peshwa’s half-brother, the son of the former Peshwa Bajeerao by a Mahomedan concubine. Hence the Mahomedan name Shumsher or a sword. 8 The Nana or Nana Sahib is the Peshwa Balajee Bajeerao. He<sup id="fnref:p164-1"><a class="footnote-ref" href="#fn:p164-1">45</a></sup><sup id="fnref:p164-2"><a class="footnote-ref" href="#fn:p164-2">46</a></sup><sup id="fnref:p164-3"><a class="footnote-ref" href="#fn:p164-3">47</a></sup><sup id="fnref:p164-4"><a class="footnote-ref" href="#fn:p164-4">48</a></sup> ‘red Jead, who holds in his hand a dish of modaks, and whose forehead ‘is marked with musk.’ * The sacred basil, or tulsi, is the most sacred of all Hindu plants. Every pious Hindu’s house has a small plant of sacred basil growing in the courtyard or verandah on a small pedestal of earth or masonry<sup id="fnref:p165-1"><a class="footnote-ref" href="#fn:p165-1">49</a></sup><sup id="fnref:p165-2"><a class="footnote-ref" href="#fn:p165-2">50</a></sup><sup id="fnref:p165-3"><a class="footnote-ref" href="#fn:p165-3">51</a></sup><sup id="fnref:p165-4"><a class="footnote-ref" href="#fn:p165-4">52</a></sup><sup id="fnref:p165-5"><a class="footnote-ref" href="#fn:p165-5">53</a></sup><sup id="fnref:p165-6"><a class="footnote-ref" href="#fn:p165-6">54</a></sup><sup id="fnref:p165-7"><a class="footnote-ref" href="#fn:p165-7">55</a></sup><sup id="fnref:p165-8"><a class="footnote-ref" href="#fn:p165-8">56</a></sup> 5000, and so on) under the Mahomedan dynasties of the Deccan were distinguished, Latterly every Maratha who had a body of horse under him assumed the title. “4 Savai Madhoorao. The second Madhoorao was called Savai to distinguish him from the first or Thorela Madhoorao. It is a term of flattery.<sup id="fnref:p166-1"><a class="footnote-ref" href="#fn:p166-1">57</a></sup><sup id="fnref:p166-2"><a class="footnote-ref" href="#fn:p166-2">58</a></sup><sup id="fnref:p166-3"><a class="footnote-ref" href="#fn:p166-3">59</a></sup><sup id="fnref:p166-4"><a class="footnote-ref" href="#fn:p166-4">60</a></sup><sup id="fnref:p166-5"><a class="footnote-ref" href="#fn:p166-5">61</a></sup><sup id="fnref:p166-6"><a class="footnote-ref" href="#fn:p166-6">62</a></sup> 8 The night. * A religious ascetic. Strictly the word is applicable to a Brahman ascetic of the fourth order, the three previous orders being Brahmachari, Grihastha, and Wanaprastha. Before a high-caste Hindu can become a sanyasee, he must abandon everything—wife, children, property, etc.<sup id="fnref:p167-1"><a class="footnote-ref" href="#fn:p167-1">63</a></sup><sup id="fnref:p167-2"><a class="footnote-ref" href="#fn:p167-2">64</a></sup><sup id="fnref:p167-3"><a class="footnote-ref" href="#fn:p167-3">65</a></sup><sup id="fnref:p167-4"><a class="footnote-ref" href="#fn:p167-4">66</a></sup><sup id="fnref:p167-5"><a class="footnote-ref" href="#fn:p167-5">67</a></sup><sup id="fnref:p167-6"><a class="footnote-ref" href="#fn:p167-6">68</a></sup><sup id="fnref:p167-7"><a class="footnote-ref" href="#fn:p167-7">69</a></sup><sup id="fnref:p167-8"><a class="footnote-ref" href="#fn:p167-8">70</a></sup><sup id="fnref:p167-9"><a class="footnote-ref" href="#fn:p167-9">71</a></sup><sup id="fnref:p167-10"><a class="footnote-ref" href="#fn:p167-10">72</a></sup><sup id="fnref:p167-11"><a class="footnote-ref" href="#fn:p167-11">73</a></sup><sup id="fnref:p167-12"><a class="footnote-ref" href="#fn:p167-12">74</a></sup> ‘ instead of joining in the ring of mourners, the wife of the deceased sits ‘awhile stern and silent. Presently, with wildly rolling eye and frantic ‘gesture, she bursts forth into exclamations of “ Victory to Amba ! ‘“ Victory to Runchor!” It is believed that “ Sut has come upon her,” ‘ that she is inspired, or rather has already assumed the nature of those ‘who dwell in Swerga. The hands of the new Devee are impressed in<sup id="fnref:p168-1"><a class="footnote-ref" href="#fn:p168-1">75</a></sup><sup id="fnref:p168-2"><a class="footnote-ref" href="#fn:p168-2">76</a></sup><sup id="fnref:p168-3"><a class="footnote-ref" href="#fn:p168-3">77</a></sup> ‘-ENERAL LITERATURE</p>
+<p>PUBLISHED BY</p>
+<p>LONGMANS, GREEN, &amp; CO. 39 PATERNOSTER ROW, LONDON, E.C.</p>
+<p>AND 15 EAST 16TH STREET, NEW YORK.</p>
+<p>1804.</p>
+<p>INDEX OF AUTHORS.</p>
+<p>Page Page Page velyn) - - - 2,13; Dent (C. T.) - - 8; Lees (J. A.) - - - 7,21 Saintsbury (G.) - )- - 10} De Salis (Mrs.) - - ai Leonard (A. G.) - - 23 Scott-Montagu th yo. )- - 10} De Tocqueville (A.) - Leslie (T. E. C.) - - 12,Seebohm (F.) = - —- H. D) - 2| Devas (C. S - - 2 Lewes (G.H.) - - 11 Sewell (Eliz. M.) - - za) - - a1t}Dougall(L.)- - - 15] Leyton (F.) - - + 414 Shakespeare - - - - 13 Dowell (S.) - - - 12| Lodge (H, CC.) - - 3, Shand (A. J. 1) - - (W.) - - 14, 22 Doyle Oi Conan) - 16! Loftie (W. 2? - - 3 Sharpe (R.R.) - - )- - - 35 Ewald (H.) - - 2| Longman (C. J.) - 8,9, 23, Shearman (M.) - - nes - - 13 Frikense (E.) - - Longman (F. W.) - 9 ‘ Sheppard (Edgar) - - - - 10{ Farnell (G.S.)_ - - 13' Lubbock (Sir John) - 13 Shirres (L. P. - x(E.) - - 2{| Farrar (Archdeacon) - 18, Lyall (Edna) - - 16 Sidgwick (Alfred) -<sup id="fnref:p170-1"><a class="footnote-ref" href="#fn:p170-1">78</a></sup><sup id="fnref:p170-2"><a class="footnote-ref" href="#fn:p170-2">79</a></sup></p>
+<p>OF WORKS IN</p>
+<p>GENERAL LITERATURE</p>
+<p>PUBLISHED BY</p>
+<p>LONGMANS, GREEN,</p>
+<p>PATERNOSTER ROW, LONDON, E.C.</p>
+<p>AND 15 EAST 16TH STREET, NEW YORK.</p>
+<p>1804.</p>
+<p>INDEX OF</p>
+<p>AUTHORS.</p>
+<p>Page Page</p>
+<p>Page</p>
+<p>Lees (J. A.) - - - 7,25 Abbott (Evelyn) - - = 2,13) Dent (C. T.) - 8</p>
+<p>Saintsbury (G.)</p>
+<p>Scott-Montagu 0: )</p>
+<p>TK) - - 10} De Salis (Mrs.) - - aI</p>
+<p>Leonard (A. G.) - - 23 —_ (eA )- - - 10| De Tocqueville (A.) - 2</p>
+<p>Leslie (T. E. C.) - -</p>
+<p>Seebohm (F.)</p>
+<p>Lewes (G.H.) -— - A Acland (A. H. D.) - 2|Devas(C.S.) - - 12</p>
+<p>Sewell (Eliz. M.) - Acton (Eliza) - - 21|Dougall(L.)- - = - 15</p>
+<p>4 Shakespeare</p>
+<p>Leyton (F.)- - - 14 4schylus - -— - 13 Dowell (S.) - - oe 12</p>
+<p>Lodge (H,C.) - -</p>
+<p>Shand (A, j.l) -</p>
+<p>3| Sharpe (R. R.)</p>
+<p>Loftie (W. 25) - oe Allingham (W.) - - 14, 22] Doyle (A. Conan) - 16</p>
+<p>Longman ( 8,9, 23!</p>
+<p>Shearman (M. ) Anstey (F.)- - - 15|Ewald(H.) - - - 2</p>
+<p>Longman (F. Iy - 9! Aristophanes - oe 13 Falkener (E.) - - 9</p>
+<p>Sheppard (Edgar) Aristotle - - - 10] Farnell(G.S.) - - 13</p>
+<p>Lubbock (Sir John) - 13</p>
+<p>Shirres (L. P.)</p>
+<p>Sidgwick (Alfred) Armsfron; r yo: - 2| Farrar (Archdeacon) - 12, 16</p>
+<p>Lyall (Edna) - - 16 — &amp;. vage) - 14 Fitzpatrick (W. - 3</p>
+<p>Lytton (Earlof)- = - 15</p>
+<p>Sinclair (A.)-</p>
+<p>9 14, 22 Fitzwygram Sir - 7</p>
+<p>Macaulay (Lord) - 4, 15, 21</p>
+<p>1 Smith (R. Bosworth) Arnold ( ir Edwin) 6, 14, 20 Ford (H.)_ - - 9</p>
+<p>Macdonald (George) - 24</p>
+<p>‘W. P. Haskett)</p>
+<p>Sophocles —— (Dr. Forster (F.) - - - 16</p>
+<p>Macfarren (Sir G. A.) - 23 Ashley iw. ms) - - 2 Fowler (J. K.) - - 9</p>
+<p>Mackail (J. W.) - — - 13</p>
+<p>Southey (R.) Astor )- 15 Francis (Francis) - 9, eens ee -</p>
+<p>Macleod (H. D.) - ~ 12, 21 Atelier Ri Lys (Author of 20} Francis (H. R.) - 22</p>
+<p>Nester (H.A, - Bac - 5, £0| Freeman (Edward A.) - 3</p>
+<p>Maher (M - Ir</p>
+<p>Marbot (Boron de) - 5</p>
+<p>Stephen ‘air James) Bagehot (Walter) 5, 12, 22| Froude (James A.) 3) 5, 16</p>
+<p>Marshman g -C.) - 5 Bagwell (R.) - 2) Furneaux (W.) -_ - vy</p>
+<p>Stephens (H. Morse) - Bain (Alexander) - - 10 Gardiner (Samuel R.) - 3</p>
+<p>Martin (A. P.) - - 6</p>
+<p>Stevenson (R. L.) 15, Baker James) - - 15 Gilkes (A. H.) - 16</p>
+<p>Martineau (James) - 24</p>
+<p>Stock (St. George) - — (Sir S. W.) - - 6,8] Gleig (G. R.) - - 6</p>
+<p>Maskelyne (J. N.) - 9</p>
+<p>‘ Stonehenge’</p>
+<p>Mr oo MPO</p>
+<p>Stuart-Wortley (A. J. ) Ball (J. T) - - 2| Goethe - - - - 14</p>
+<p>Maunder (S.) - 1g Baring-Gould (S.) - 22/Graham(G.F.) -— - 12</p>
+<p>Max Muller (F.) - 11, 12, 24</p>
+<p>Stubbs (J. W.)</p>
+<p>! Sturgis d.) - Barnett (S.A.and Mrs.) 12] Granville (A. Countess) 5</p>
+<p>May (Sir 7. Erskine) - 4</p>
+<p>Suffolk and Berkshire Battye (Aubyn Trevor) 22] Graves (R. P 5 5</p>
+<p>Meade (L. T 19 Baynes (T. 3) : 22|Green (T. Hill) - - 10</p>
+<p>Melville (G. j. Whyte) 16 Beaconsfield ‘ari of)- 15|Greville(C.C.F.) - 3</p>
+<p>(Earl of)</p>
+<p>Mendelssohn (Felix) - 23</p>
+<p>Sullivan (Sir E.) - Beaufort (Duke of) - 8| Grey (Mrs. W.) - - = 20</p>
+<p>Merivale Geen) - - 4</p>
+<p>Sully (James) Becker (Prof.) - 13 Haggard (H. Rider) _ - 16, 20 Bell (Mrs, Hugh)- —- 14 Halliwell-Phillipps J. ) 5</p>
+<p>Mill (James) - - Il</p>
+<p>Sutherland (A. and G.</p>
+<p>— John Stuart) - 11, 12</p>
+<p>Suttner (B. von) -</p>
+<p>VB oasBIuasuhd gags Bent (J. Theodore) - 6| Harrison (Jane E.) 13</p>
+<p>Milner (G.) - - 23</p>
+<p>Swinburne (A. J.)</p>
+<p>Molesworth Ms. ) - 20 Besant (Walter) - - 2| Hart (A. B)- - - 3</p>
+<p>Symes (J. E.)</p>
+<p>Monck (W. H. S.) - Ir Bjérnsen (B.)- - 14| Harte (Bret) - - 16</p>
+<p>Theocritus -</p>
+<p>Thomson (Archbishop</p>
+<p>Montague (C. ) - - 7 Boase (C.W.) - - 3 Hartwig (G.) - - 17, 18 Boedder (B.) - os 11 Hassall (A.) . - - 5</p>
+<p>Montagu (F. o) - + 4</p>
+<p>Todd (A.)</p>
+<p>Murdoch (W. G. Burn) 7 Boothby Cw, - 6| Hawker (Col. Peter) - 9</p>
+<p>Toynbee (A.)</p>
+<p>\~ oH ld joyd (A. K. - 5s 22, 24| Hearn (W. E.) 3, 10</p>
+<p>Trevelyan (Sir G. O.) Brocssy (Lady) - 6 Heathcote ( -M. &amp;C. G) 8</p>
+<p>Nansen (F.)- - - 7</p>
+<p>Trollope (Anthony)</p>
+<p>Nesbit (E.) - - - 15</p>
+<p>Tyrrell (R. Y.) —— (Lord - 2, 8, 12 Helmholtz (Hermann von) 18</p>
+<p>O'Brien (W.) - - 4</p>
+<p>Verney (Francis P. ) Bray (C. and Mrs.) - o| Hodgson (Shad.H.) - 10, 22</p>
+<p>Oliphant (Mrs.) - - 16 Bright G: - - Hooper (G.)- - = 5</p>
+<p>Osbourne (L) - 7</p>
+<p>Virgil</p>
+<p>Von Hohnel (WL )- -</p>
+<p>Parr (Mrs.) - - - 16 Bryden (H.A.) -— - 7| Hornung (E. W.) - 16 Buckle (H. T.) - 2}Howard(B.D.) -— - 7</p>
+<p>Payn (James) - - 16</p>
+<p>Wakeman (H. O.)</p>
+<p>DOU Bull (T.) - - 21 Howitt (William) - 7</p>
+<p>Payne-Gallwey (Sir R. ) 8,9</p>
+<p>Walford (Mrs.)</p>
+<p>RBH Burrows (Montagu) - 3|Hullah (John) - - 23</p>
+<p>Peary (J. and Z</p>
+<p>Perring (Sir ) -</p>
+<p>Wallaschek (R.) - Bury (Viscount - - 8| Hume ( avid) - - 1o{</p>
+<p>Phillip; pee Wally (C,) - - 8 8</p>
+<p>Walker (Jane H.)</p>
+<p>Walpole (Spencer) Butler (E. A.) - - 17} Hunt (W.) 3 \~-— (Samuel) - - 22 Hutchinson (Horace G.) 8</p>
+<p>Walsingham (Lord)</p>
+<p>Piatt ( - - 15 Campbell-Walker (A.)- g| Huth (A. H - I</p>
+<p>Walter (J.) -</p>
+<p>Plato - - - = 13 Gholmondeley-Pennell (HL) 3 Ingelow (Jean) - 14, 19, 20</p>
+<p>Watson (A. E. T)</p>
+<p>Pole(W.) - - - 9 Clare R. fo - - 11} Jefferies (icbard) - 21, 23</p>
+<p>- 13 femes (C. A. 23</p>
+<p>Pollock (W. H.) - - 8</p>
+<p>Webb (S. and B.)</p>
+<p>Poole (W. H. and Mrs.) 22</p>
+<p>Webb (T. E. ) oa - i ohnson (J.&amp; J.H.) - 23,</p>
+<p>Prendergast (J. P.) - 4</p>
+<p>Weir (R.) tt dward) - - 13,18] Johnstone (L.) - = - 10</p>
+<p>West (B. B. )</p>
+<p>Pritchett (R.T.)- — - 8 pl eered be (Ww. J) - ones (E. E. C.) - - 10</p>
+<p>Proctor (R. A.) - 9, 18, 23 oRee Comyn (L. N.) - 2 ordan(W.LJ - - 12</p>
+<p>Weyman (Stanley</p>
+<p>Whately (Archbishop)</p>
+<p>Raine (James) - 3</p>
+<p>Ransome (Cyril) - - 2 Cochrane (A.) - - 14} Joyce (P.W.) - 3</p>
+<p>Rhoades (J. 7 - 13, 15, 16 Conington (John) © 13]}Justinian - - - 10</p>
+<p>3 Whishaw (F. ) -</p>
+<p>Rich (A.) Conybeare ( . J .)How- alisch (M.M.) - - 24</p>
+<p>Richardson (Sir B. w) 2 orerervrevee</p>
+<p>Wilcocks se Bay) 2 ole</p>
+<p>Wilkins ( }-</p>
+<p>Rickaby (John) - - Ir ear Dy - 19} Killick a BH) - = 10 Cox (Har yore en - 5</p>
+<p>Gasepr - 2 a</p>
+<p>Willich (C. M.) _ Creighton (B ishop) - 2,3|Kitchin(G.W.) - - 3</p>
+<p>Rile . + 95</p>
+<p>Roc Gi cw? WwW.) - 7</p>
+<p>Wilson (A. Gh )</p>
+<p>Wis! hare (G. Crosier (J. B - 0 Knight (E.F.) - - 7,23 Curzon Gio G. N) - 2| Ladd (G. T.) - =. WU</p>
+<p>Roget ‘Peter M)- - 12,19</p>
+<p>Woodgat Cutts tts (E. i - - 3| Lang Andrew)</p>
+<p>Romanes(G.J.)- - 13 isd</p>
+<p>Wood “)</p>
+<p>- - &amp; 3) 3: ity 16, 19, 23 Davidson (W. L. - 10, 12 Lascelles’ How's ) - 89</p>
+<p>Roberts (C.G.D.) - 15</p>
+<p>Wylie 8)</p>
+<p>Ronalds (A.) - 9 Delia «C.) - 24|Lear(H.L. Sidney) - 22</p>
+<p>Roosevelt AGE - 3</p>
+<p>CONTENTS. BapDMINTON LIBRARY (THE) - - 8 MENTAL, MorRAL, AND PoniTIcaL PHILO. BroGrApHy, PERSONAL MEMOIRS, ETC. - 5 SOPHY - - - - - - - 9 CHILDREN’s Books - - - - - Ig MISCELLANEOUS AND CRITICAL WorRKS - 22 CiassicaAL LITERATURE, TRANSLATION, MISCELLANEOUS THEOLOGICAL WoRKS- 24 ETC. - - : - - - - 13 PortTry AND THE DRAMA - - - 14 Cookery, DoMESTIC MANAGEMENT, ETC. 21 PoxiticAL EcoNoMY AND EconoMIcs - 12 Evo.tuTion, ANTHROPOLOGY, ETC. - - 13 PopuLar SCIENCE - - - - - 17 Fiction, Humour, ETc. - - - 15 Siiven Lrprary (THE) - - : - 20 Fur AND FEATHER SERIES” - - - 9 Sport anp PasTIME - - - - 8 History, Po.itics, PoLity, PoLItIcaL TRAVEL AND ADVENTURE, THE COLONIES, MEMOIRS, ETC. - - - - - 2 ETC. - - - - . - - 6 INDEX OF AUTHORS - - - I VETERINARY MEDICINE, ETC, - - - 7 LaNnGuAGE, HISTORY AND SCIENCE OF - 12 WoRKS OF REFERENCE - - - - 19</p>
+<p>History, Politics, Polity, Political Memoirs, &amp;e. Abbott.—A History or Greece. By Bright.—A History or ENnGLanp. By Eve.tyn Apsott, M.A., LL.D. the Rev. J. Frank Bricut, D.D. Part I—From the Earliest Times to the Period I. Mepi@vaL Moyarcuy: The Ionian Revolt. Crown 8vo., 10s. 6d.</p>
+<p>Departure of the Romans, to Richard III. Part II.—500-445 B.c. Crown 8vo.. 10s. 6d.</p>
+<p>A.D. 449 to 1485. Crown 8vo., 4s. 6d. Acland and Ransome.—A Hanpsoox IN</p>
+<p>Period I]. PersonaL Monarcuy: Hegry OUTLINE OF THE Po.iTicaL History or</p>
+<p>VII. to James II. 1485 to 1688. Crown ENGLAND To 1890. Chronologically Ar-</p>
+<p>8vo., 55. ranged. By the Right Hon. A. H. Dyke</p>
+<p>Period III. ConstTituTIONAL MONARCHY Acianp, M.P., and Cyri, Ransome, M.A.</p>
+<p>William and Mary, to William IV.</p>
+<p>1689 Crown 8vo., 6s.</p>
+<p>to 1837. Crown 8vo., 7s. 6d. ANNUAL REGISTER, (THE). A Re-</p>
+<p>Period IV. THe GrowTH oF DEMocRAcY view of Public Events at Home and Abroad,</p>
+<p>Victoria. 1837 to 1880. Crown 8vo., 6s. for the year 1893. 8vo., 18s.</p>
+<p>Buckle——History oF CIVILISATION IN Volumes of the ANNUAL REGISTER for the</p>
+<p>ENGLAND AND FRANCE, SPAIN AND SCOTyears 1863-1892 can still be had. 18s.</p>
+<p>LAND. By Henry Tuomas BucKLE. 3 each.</p>
+<p>vols. Crown 8vo., 24s. Armstrong.—E LizaBETH FARNESE; The Termagant of Spain. By Epwarp ArM-</p>
+<p>Creighton. — History oF :THE Papacy strRoNG, M.A., Fellow of Queen’s College,</p>
+<p>DURING THE REFORMATION. By MANDELL Oxford. 8vo., 16s.</p>
+<p>CrEIGHTON, D.D., LL.D., Bishop of Peterborough. Vols, I. and II., 1378-1464, 32s. Arnold.—Works by T. Arnotp, D.D.,</p>
+<p>Vols. ITI. and IV., 1464-1518, 24s. Vol. V., formerly Head Master of Rugby School.</p>
+<p>1517-1527, 8vo., 155. InrropucTory LECTURES ON MODERN</p>
+<p>Curzon.—Works by the Hon. GEorcE N.</p>
+<p>History. 8vo., 7s. 6d.</p>
+<p>Curzon, M.P. MISCELLANEOUS WoRKS. 8vo., 75. 6d.</p>
+<p>PROBLEMS OF THE Far East: JAPAN, Bagwell.—IrELAND UNDER THE TUDORS. By RicHarD BaGwELL, LL.D. (3 vols.)</p>
+<p>Corea, CHINA. 8vo., 215s.</p>
+<p>PERSIA AND THE PERSIAN QUESTION. Vols. I. and II. From the first invasion of the Northmen to the year 1578. 8vo., 32s.</p>
+<p>With 9 Maps, 96 Iilustrations, Appendices, Vol. III. 1578-1603. 8vo. 18s.</p>
+<p>and an Index. 2 vols. 8vo., 42s. Ball.—HisToricav REVIEW OF THE LEGIS-</p>
+<p>De Tocqueville.—DeEmocracy IN AMER- LATIVE SYSTEMS OPERATIVE IN IRELAND,</p>
+<p>1cA. By ALEXIS DE TOCQUEVILLE. 2 vols. from the Invasion of Henry the Second to</p>
+<p>Crown 8vo., 16s. the Union (1172-1800). By the Rt. Hon. J.</p>
+<p>Ewald.—Works by HernricH Ewatp, T. BALL. 8vo., 6s.</p>
+<p>Protessor in the University of Gottengen. Bdsant.—Tue History or Lonpon. By</p>
+<p>THE ANTIQUITIES OF ISRAEL. 8vo.,</p>
+<p>ALTER BESANT. With 74 Illustrations. Crown 8vo.,1s.9d Or bound as a School</p>
+<p>12s. 6d.</p>
+<p>Tue History oF IsraEv. 8 vols., 8vo., Prize Book, 2s. 6d. Brassey. Papers AND ADDRESSES. By</p>
+<p>Vols. I. and II., 24s. Vols. III. and IV.,</p>
+<p>21s. Vol. V., 18s. Vol. VI., 16s. Vol. Lorp Brassey. Naval and Maritime. 2</p>
+<p>VII. 21s. Vol. VIIL, 18s. vols. Crown 8vo., 10s. History, Polities, Polity, Political Memoirs, &amp;e.—continued. -Fitzpatrick.—Secret SERVICE UNDER</p>
+<p>Hart.-—Practrica, Essays 1N AMERICAN Pitt. By W. J. Fitzpatrick, 8vo., 7s. 6d.</p>
+<p>GOVERNMENT. By ALBERT BUSHNELL</p>
+<p>Hari, Ph.D. &amp;c. Editor of ‘Epochs of Freeman.—Tue Historical GEOGRAPHY</p>
+<p>American History,’ &amp;c., &amp;c. Crown 8vo. 6s. or Europe. By Epwarp A. FREEMAN. D.C.L., LL.D. With 65 Maps. 2 vols.</p>
+<p>Hearn.—THE GOVERNMENT OF ENGLAND: 8vo., 31_ 6d.</p>
+<p>its Structure and its Development. By W. Froude.—Works by James A. FRoupe,</p>
+<p>EpwarpD Hearn. 8vo., 16s. Regius Professor of Modern History in the</p>
+<p>Historic Towns.—Edited by E. A. FrEE- University of Oxford.</p>
+<p>MAN, D.C.L., and Rev. Witiiam Hunt, Tue History oF EnGianp, from the</p>
+<p>M.A. With Mapsand Plans. Crown 8vo., Fall of Wolsey to the Defeat of the</p>
+<p>35. 6d. each. Spanish Armada. Popular Edition. 12 vols. Crown 8vo.</p>
+<p>BrisToL. By the Kev. W. Hunt.</p>
+<p>38. 6d. each.</p>
+<p>CaRLIsLeE. By MANDELL CRIrIGHTON, Silver Library Edition. 12 vols. Crown</p>
+<p>D.D., Bishop of Peterborough.</p>
+<p>0. 38. 6d. each.</p>
+<p>Cinque Porrs. By Montacu Bur- Tue’ Divogce oF CATHERINE OF ARA-</p>
+<p>ROWS. GON: the Story as told by the Imperial</p>
+<p>COLCHESTER.</p>
+<p>By Rev. E. L. Cutts. Ambassadors resident at the Court of</p>
+<p>EXETER.</p>
+<p>By E. A. FREEMAN. Henry VIII. In usum Laicorum. Crown ®8vo., 6s.</p>
+<p>Lonpon. By Rev. W. J. Lorrie. Tue SpaNisH STORY OF THE ARMADA,</p>
+<p>OxrorpD. By Rev. C. W. Boasg. and other Essays, Historical and Descrip-</p>
+<p>WincHesTecR. By Rev. G. W. Kirttive. Crown 8vo., 6s.</p>
+<p>cHin, D.D. THE ENGLISH IN IRELAND IN THE</p>
+<p>York. By Rev. JAMES RAINE. EIGHTEENTH CENTURY. 3 vols. Crown</p>
+<p>New York. By THEODORE ROOSEVELT. 8vo., 18s.</p>
+<p>Boston (U.S.) By Henry Capot SHORT STUDIES ON GREAT SUBJECTS.</p>
+<p>LopcE. 4 vols. Crown 8vo., 3s. 6d. each. Czsar: a Sketch. Crown 8vo., 3s. 6d.</p>
+<p>Joyce.—A Sort History or IRELAND, from the Earliest Times to 1608. By Gardiner.—Works by SamueL, Rawson</p>
+<p>P. W. Joycz, LL.D. Crown 8vo., 10s. 64, GarpinER, M.A., Hon. LL.D., Edinburgh. History oF ENGLAND, from the Ac-</p>
+<p>Lang.—St. ANDREws. By ANDREW LANG. cession of James I. to the Outbreak of the</p>
+<p>With 8 Plates and 24 Illustrations in the Civil War, 1603-1642. 10 vols. Crown</p>
+<p>Text by T. HopGE. 8vo., 15s. net. 8vo., 6s. each. A History OF THE GREAT CIVIL War,</p>
+<p>Lecky.—Works by Witt1amM Epwarp 1642-1649. 4 vols. Crown 8vo., 6s. each</p>
+<p>HartTpoLe Lecky. A History oF THE COMMONWEALTH</p>
+<p>History oF ENGLAND IN THE EIGH- AND THE PROTECTORATE.</p>
+<p>IEENTH CENTURY.</p>
+<p>[Vol. I. Nearly ready.</p>
+<p>Library Edition. 8 vols. 8vo., £7 4s. THE STUDENT’s HisTory oF ENGLAND.</p>
+<p>Cabinet Edition. ENGLAND. 7 vols. With 378 Illustrations. Crown 8vo., 12s.</p>
+<p>Crown &amp;vo., 6s. each. IRELAND. 5</p>
+<p>Also in Three Volumes.</p>
+<p>vols. Crown 8vo., 6s. each. Vol. I. B.c. 55—a.D. 1509. With 173</p>
+<p>History OF EurRopEAN MORALS FROM</p>
+<p>Illustrations. Crown 8vo. 4s.</p>
+<p>AuGustTus TO CHARLEMAGNE. 2 vols. Vol. II. 1509-1689. With 6 Illustra-</p>
+<p>Crown 8vo., 16s.</p>
+<p>tions. Crown 8vo. 4s.</p>
+<p>History OF THE RISE AND INFLUENCE Vol. III. 1689-1885. With 109 Illustra-</p>
+<p>OF THE SPIRIT OF RATIONALISM IN tions. Crown 8vo. 4s.</p>
+<p>Europe. 2 vols. Crown 8vo., 16s.</p>
+<p>Tue Empire: its Value and its Growth. Greville-—A JourNaL or THE REIGNS OF</p>
+<p>An Inaugural Address delivered at the Im- Kine Georce IV., King Wiiuiam IV., AND perial Institute, November 20, 1893, under QUEEN Victoria. By Cwarres C. F.</p>
+<p>the Presidency of H.R.H. the Prince of REVILLE, formerly Clerk of the Council.</p>
+<p>Wales. Crown 8vo. ts. 6d.<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">80</a></sup> History, Politics, Polity, Political Memoirs, &amp;¢.—continued.</p>
+<p>Merivale—Works by the Very Rev. Macaulay.—Works by Lorp Macauay.</p>
+<p>CuarLes MERIVALE, late Dean of Ely. CompLETE Works OF LorD MaAcauLay.</p>
+<p>HIsTorRY OF THE ROMANS UNDER THE Cabinet Edition. 16 vols. Post 8vo.,</p>
+<p>EMPIRE.</p>
+<p>44 16.</p>
+<p>Cabinet Edition. 8 vols.</p>
+<p>Cr. 8vo., 48s. Library Edition. 8 vols. 8vo., £5 5s.</p>
+<p>8 wols. Crown</p>
+<p>Silver Library Edition. History oF ENGLAND FROM THE Ac-</p>
+<p>8vo., 3s. 6d. each. CESSION OF JAMES THE SECOND.</p>
+<p>THE Fatt oF THE ROMAN REPUBLIC: Popular Edition. 2 vols. Cr. 8vo., 5s. Student’s Edition. 2vols. Cr. 8vo., 12s.</p>
+<p>a Short History of the Last Century of the People’s Edition. 4vols. Cr. 8vo., 16s.</p>
+<p>Commonwealth. 12mo., 7s. 6d. Cabinet Edition. 8 vols. Post 8vo., 48s. Library Edition. 5 vols. 8vo., £4.</p>
+<p>Montagu.—TuHe ELEMENTS oF ENGLISH</p>
+<p>CONSTITUTIONAL HisTory, from the Earliest CRITICAL AND HISTORICAL Essays, WITH</p>
+<p>Time to the Present Day. By F. C. Mon- Lays oF ANCIENT RomgE, in 1 volume.</p>
+<p>TaGu, M.A. Crown 8vo., 3s. 6d. Popular Edition. Crown 8vo., 2s. 6d. Authorised Edition. Crown 8vo., 2s. 6d.,</p>
+<p>O'’Brien.—IrisH IpEAs, REPRINTED ADor 38. 6d., gilt edges.</p>
+<p>DRESSES. By WrLiiAM ©’Brien, M.P. Silver Library Edition. Cr. 8vo., 3s. 6d.</p>
+<p>Cr. 8vo. 2s. 6d. CRITICAL AND HustToricaL Essays.</p>
+<p>Prendergast.—IRELAND FROM THE ®E- Student’s Edition. 1 volume. Cr. 8vo., 6s.</p>
+<p>STORATION TO THE REVOLUTION, 1660-1690. People’s Edition. 2 vols. Cr. 8vo., 8s.</p>
+<p>By Joun P. PRENDERGAST, Author of ‘ The Trevelyan Edition. 2 vols. Cr. 8vo., gs.</p>
+<p>Cromwellian Settlement in Ireland’. 8vo., Cabinet Edition. 4vols. Post 8vo., 24s. Library Edition. 3 vols. 8vo., 36s. Essays which may be had separately</p>
+<p>Seebohm.—THE EnGuisH VILLAGE Comprice 6d. each sewed, 1s. each cloth.</p>
+<p>MUNITY Examined in its Relations to the Addison and Walpole.</p>
+<p>Manorial and Tribal Systems, &amp;c. By Frederick the Great.,</p>
+<p>FREDERIC SEEBOHM. With 13 Maps and Croker’s Boswell’s Johnson.</p>
+<p>Plates. 8vo., 16s. Hallam’s Constitutional History. Warren Hastings. (3d. sewed, 6d. cloth).</p>
+<p>Sharpe.—Lonpon AND THE KinGpDomM: The Earl of Chatham (Two Essays).</p>
+<p>a History derived mainly from the Archives Ranke and Gladstone.</p>
+<p>at Guildhall in the custody of the Corpora- Milton and Machiavelli.</p>
+<p>tion of the City of London. By REGINALD Lord Bacon.</p>
+<p>R. SHarpe, D.C.L., Records Clerk in the Lord Clive.</p>
+<p>Office of the Town Clerk of the City of Lord Byron, and The Comic Dramatists of</p>
+<p>London. 3 vols. 8vo. Vol. I., ros. 6d.</p>
+<p>the Restoration. MISCELLANEOUS WRITINGS</p>
+<p>Sheppard.—Memoriats oF St. JAMEs’s People’s Edition. 1 vol. Crown 8vo.,4s. 6d.</p>
+<p>Pauace. By the Rev. EpGar SHEPPARD, Library Edition. 2 vols. 8vo., 21s.</p>
+<p>M.A., SubDean of the Chapels Royal. With</p>
+<p>Illustrations. [In the Press. MISCELLANEOUS WRITINGS AND SPEECHES.</p>
+<p>Smith.—CarTHAGE AND THE CARTHAGIN- Popular Edition. Crown 8vo., 2s. 6d.</p>
+<p>ans. By R. BoswortH Smitu, M.A., Cabinet Edition. Including Indian Penal</p>
+<p>Assistant Master in Harrow School. With Code, Lays of Ancient Rome,and Miscel-</p>
+<p>Maps, Plans, &amp;c. Crown 8vo., 3s. 6d. laneous Poems. 4 vols. Post 8vo., 24s. SELECTIONS FROM THE WRITINGS OF</p>
+<p>Stephens—A History oF THE FRENCH Lorp Macautay. Edited, with Occa-</p>
+<p>REVOLUTION. By H. Morse STEPHENS, sional Notes, by the Right Hon. Sir G. O.</p>
+<p>Balliol College, Oxford. 3 vgls. 8vo. Veils. Trevelyan, Bart. Crown 8vo.,6s.</p>
+<p>I. and II. 18s. each. May.—Tue ConsrTitTuTIonaL History oF<sup id="fnref:p175-1"><a class="footnote-ref" href="#fn:p175-1">81</a></sup> History, Polities, Polity, Political Memoirs, &amp;¢.—continued. Sutherland.—Tue History or Aus-</p>
+<p>Walpole.—Works by SPENCER WALPOLE. TRALIA AND NEw ZEALAND, from 1606 to</p>
+<p>History oF ENGLAND FROM THE CON- 1890. By ALEXANDER SUTHERLAND, M.A.,</p>
+<p>CLUSION OF THE GREAT WAR IN 1815 TO and GEORGE SUTHERLAND, M.A, Crown</p>
+<p>1858. 6vols. Crown 8vo., 6s. each. 8vo., 2s. 6d. Todd.—*PaARLIAMENTARY GOVERNMENT IN</p>
+<p>Tue Lanp or Home RULE: being an</p>
+<p>Account of the History and Institutions THE BrRiTIsH CoLonies. By ALPHEUS of the Isle of Man. Crown 8vo., 6s. Topp, LL.D. 8vo., 30s. net. Wakeman and Hassall,—Essays IntRo-</p>
+<p>Wylie——History or ENGLAND UNDER DUCTORY TO THE STUDY OF ENGLISH Con- STITUTIONAL History. By Resident Mem-</p>
+<p>Henry lV. By James HAMILTON WYLIE,</p>
+<p>M.A., one of H. M. Inspectors of Schools. bers of the University of Oxford. Edited by Henry Orrtey WAKEMAN, M.A., and<sup id="fnref:p176-1"><a class="footnote-ref" href="#fn:p176-1">82</a></sup><sup id="fnref:p176-2"><a class="footnote-ref" href="#fn:p176-2">83</a></sup><sup id="fnref:p176-3"><a class="footnote-ref" href="#fn:p176-3">84</a></sup></p>
+<p>Biography, Personal Memoirs, &amp;¢.—continued. Shakespeare's True Lire. By James</p>
+<p>Verney.— MEMoIRS OF THE VERNEY Water. With 500 Illustrations by</p>
+<p>FAMILY DURING THE CiviL War. Compiled GERALD E. Moira. Imp. 8vo., 275.</p>
+<p>from the Letters and Illustrated by the</p>
+<p>Portraits at Claydon House, Bucks. By</p>
+<p>FRANCES PARTHENOPE VERNEY. With a</p>
+<p>Preface by S. R. GarpInEr, M.A., LL.D. Sherbrooke.—Lirr AND LETTERS OF THE</p>
+<p>Walford.—Twetve Enciisnh AvuTHoR- Rieut Hon. Ropert Lowe, Viscount</p>
+<p>ESsES. By L. B. Watrorp. Crown 8vo., SHerBRooKF., G.C.B. By A. PATCHETT</p>
+<p>4s. 6d. Martin. With 5 Portraits. 2 vols. 8vo., 36s.</p>
+<p>Wellington.—Lire or THE DUKE oF</p>
+<p>WELLINGTON. By the Rev. G. R. Guzic,</p>
+<p>M.A. Crown 8vo., 3s. 6d.</p>
+<p>With 38 Portraits, Woodcuts and Fac-simile. Stephen.— Essays 1n EcCLESIASTICAL</p>
+<p>Vols. I. and 2. Royal 8vo., 42s. BiocrapHy. By Sir JAMES STEPHEN.</p>
+<p>[Vol. III. in the Press. Crown 8vo., 7s. 6d.</p>
+<p>Travel and Adventure, the Colonies, &amp;c.°</p>
+<p>Brassey.—W orks by the late Lapy Arnold.—Works by Sir Epwin ARNOLD,</p>
+<p>BRASSCry. K.C,1LE.</p>
+<p>Tue Last VoyaGE To Inp1ia AND Aus- Seas anp Lanps. With 71 Illustra-</p>
+<p>TRALIA IN THE ‘SUNBEAM.’ With Charts tions. Cr. 8vo., 7s. 6d. Cheap Edition.</p>
+<p>and Maps, and 40 Illustrations in Mono- Cr. 8vo., 3s. 6d.</p>
+<p>tone, and nearly 200 Illustrations in the WanberINnG Worps: a Series of Articles</p>
+<p>Text 8vo., 215. contributed chiefly to American Maga-</p>
+<p>A VoyaGE IN THE ‘ SUNBEAM’; OuR zines and Newspapers. With numerous</p>
+<p>Homz oN THE OczAN FOR ELEVEN Illustrations. 8vo., 18s.</p>
+<p>Mon1Hs. 7 AUSTRALIA AS IT IS, or Facts and</p>
+<p>Library Edition. With 8 Maps and Features, Sketches, and Incidents of</p>
+<p>Charts, and 118 Illustrations. 8vo. 21s. Australia and Australian Life with Notices</p>
+<p>Cabinet Edition. With Map and 66 of New Zealand. By A CLERGYMAN,</p>
+<p>Illustrations. Crown 8vo., 7s. 6d. thirteen years resident in the interior of</p>
+<p>Silver Library Edition. With 66 Ilustra- New South Wales. Crown 8vo., 5s.</p>
+<p>tions. Crown 8vo., 3s. 6d.</p>
+<p>Popular Edition. With 60 Illustrations. Baker.—Works by Sir S. W. BAKER.</p>
+<p>4to., 6d. sewed, 1s. cloth. Eicut YEARS IN CEYLON. With 6 Illus-</p>
+<p>School Edition. With 37 Illustrations. trations. Crown 8vo., 3s. 6d.</p>
+<p>Fep., 2s. cloth, or 3s. white parchment. THE RIFLE AND THE HounpD IN CEYLON.</p>
+<p>SUNSHINE AND STORM IN THE East,<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">85</a></sup> Travel and Adventure, the Colonies, &amp;c.—continued. Bryden.— Kioor anp Karoo: Sport,</p>
+<p>Murdoch.—From EpinBpuRGH 10 THE Legend, and Natural History in Cape</p>
+<p>Antarctic, By W. G. Burn Murpocn, Colony, with a notice of the Game Birds,</p>
+<p>Artist. Profusely Illustrated by the Author. and of the present distribution of the Ante-</p>
+<p>Supplemented by the Science Notes of the lopes and Larger Game. By H. A. BrypDeEn.</p>
+<p>Naturalists of the Expedition, W. S. Bruce, With 17 full-page Illustrations. 8vo., 5s.</p>
+<p>i i W. CampgBe.y and C. W. Donan, Froude.—Works by James A. FRoupE.</p>
+<p>Nansen.— Works by Dr. FriptjoF NANSEN. Oceana: or England and her Colonies.</p>
+<p>Tue First Crossinc oF GREENLAND. With g Illustrations. Crown 8vo., 2s.</p>
+<p>With numerous Illustrations and a Map. boards, 2s. 6d. cloth. -</p>
+<p>Crown 8vo., 7s. 6d.</p>
+<p>Eskimo Lire. Translated by WiLLiaM THE ENGLISH IN THE WEsT INDIEs: or,</p>
+<p>ARCHER. With 31 Illustrations. 8vo., 16s. the Bow of Ulysses. With g Illustrations. Crown 8vo., 2s. boards, 2s. 6d. cloth.</p>
+<p>Peary.—My Arctic JournaL: a Year among Ice-Fields and Eskimos. By Howard.—Lire wiTH TRANS-SIBERIAN</p>
+<p>JOSEPHINE DIEBITSCH-PEARY. With 19 Savaces. By B. Doucias Howarp, M.A.</p>
+<p>Plates, 3 Sketch Maps, and 44 Illustrations Crown 8vo., 6s.</p>
+<p>in the Text. 8vo., 12s. Hbwitt,—visirs TO REMARKABLE PLACES.</p>
+<p>Rockhill.—Tue Lanp or THE Lamas:</p>
+<p>Notes of a Journey through China, Mon- Old Halts, Battle-Fields, Scenes, illustrative golia, and Tibet. By Witi1am Woopof Striking Passages in English History and Poetry. By Witi1am Howitt. With 80</p>
+<p>VILLE RocKHILL. With 2 Maps and 61</p>
+<p>Illustrations. 8vo., 15s. » Illustrations. Crown 8vo., 3s. 6d.</p>
+<p>Smith.—CvcimsBine IN THE BritisH IsLEs. Knight.—W orks by E. F. Knicur.</p>
+<p>By W. P. Haskett Smitu. With Illustra- THE CRUISE OF THE ‘ALERTE’: the nartions by ELuis Car. rative of a Search for Treasure on the Part I. ENGLAND.</p>
+<p>Fep. 8vo., 3s. 6d.</p>
+<p>Pait II. WaALEs.</p>
+<p>Desert Island of Trinidad. With 2 Maps</p>
+<p>[In preparation.</p>
+<p>i" Part III. ScoTLanp.</p>
+<p>and 23 Illustrations. Crown 8vo., 3s. 6d.</p>
+<p>[In preparation. Wuere THREE Empires Meet: a Nar- THREE IN NORWAY. By Two of Them.</p>
+<p>trative of Recent Travel in Kashmir,</p>
+<p>Wita a Map and 59 Illustrations. Crown</p>
+<p>Western Tibet, Baltistan, Ladak, Gilgit,</p>
+<p>8vo., 2s. boards, 2s. 6d. cloth.</p>
+<p>and the adjoining Countries. With a</p>
+<p>Von H6hnel.—Discovery or Lakes</p>
+<p>Map and 54 Illustrations. Cr. 8vo., 7s. 6d.</p>
+<p>Rupo.t¥F and STEFANIE: A Narrative of</p>
+<p>Count SAMUEL TELEKI's Exploring and Lees and Clutterbuck.—B. C. 1887: A</p>
+<p>Hunting Expedition in Eastern Equatorial RAMBLE IN BRITISH CoLuMBIA. By J. A.</p>
+<p>Africa in 1887 and 1888. By Lieutenant Lees and W. J. CLutTersuck, Authors of</p>
+<p>Lupwic von HoHNEL. With 179 Illus- ‘Three in Norway’. With Map and 75 trations and 5 Maps. 2 vols. 8vo., 42s. Illustrations. Crown 8vo., 3s. 6d.</p>
+<p>Whishaw.—Ovt or Doors In TsaRLanD: Montague.—TaLes or a NomaD: or, a Record of the Seeings and Doings of a</p>
+<p>Wanderer in Russia. By Frep. J. WHIsHAW. Sport and Strife. By CHARLES MonTAGUE. Crown 8vo., 6s.</p>
+<p>Crown 8vo., 7s. 64.</p>
+<p>Veterinary Medicine, &amp;c.</p>
+<p>“‘ Stonehenge.” —THE Doc 1n HEALTH AND Steel.—Works by Joun Henry STEEL.</p>
+<p>Disease. By “STONEHENGE”. With 84 A TREATISE ON THE DISEASES OF THE</p>
+<p>Wood Engravings. Square cr. 8vo., 7s. 6d.</p>
+<p>Doc. With 88 Illustrations. 8vo., ros. 6d. A TREATISE ON THE DISEASES OF THE</p>
+<p>Youatt.—Works by Witiiam Youartt.</p>
+<p>Ox. With 119 Illustrations. 8vo., 15s. A TREATISE ON THE DISEASES OF THE</p>
+<p>Tue Horse. Revised and Enlarged by</p>
+<p>SHEEP? With 100 Illustrations. 8vo., 12s.</p>
+<p>W. Warson, M.R.C.V.S. Woodcuts, Fitzwygram.—Horszs anp STABLES. By</p>
+<p>Bvo., 75. 6d. Major-General Sir F. FirzwycGram, Bart.</p>
+<p>Revised and Enlarged.</p>
+<p>Tue Dos. With 56 pages of Illustrations. 8vo., 2s. 6d.</p>
+<p>Woodcuts.</p>
+<p>8vo., 6s. net.</p>
+<p>Sport and Pastime.</p>
+<p>THE BADMINTON LIBRARY.</p>
+<p>Edited by the Duxe of Beaurort, K.G., assisted by ALFRED E. T. Watson.</p>
+<p>HUNTING. By the Duxe or Beav- ARCHERY. By C. J. Lonaman and</p>
+<p>Fort, K.G., and Mowsray Morris. With Col. H. WaLronp. With Contributions by</p>
+<p>Contributions by the EarL or SuFFOLK Miss Leu and Viscount Ditton, With</p>
+<p>AND BERKSHIRE, Rev. E. W. L. Davies, numerous Illustrations. Cr. 8vo., tos. 6d.</p>
+<p>Digpy Couiins, and ALFRED E. T. ATHLETICS AND FOOTBALL. By</p>
+<p>Watson. 53 Illustrations. Cr. 8voe, ros. 6d. MONTAGUE SHEARMAN. With 51 Illustra-</p>
+<p>MOUNTAINEERING. By C. T. Dent, tions. Crown 8vo., ros. 6d.</p>
+<p>Sir F. Potuocx, Bart., W. M. Conway, BIG GAME SHOOTING. By CLive</p>
+<p>Doucias FRESHFIELD, C. E. MATHEWS, PuHILurpps-WoLLEyY, Sir SaMuEL W.</p>
+<p>&amp;c. 108 Illustrations. Crown 8vo., ros. 6d. Baker, W.C.OswELL, F.C. SELous, &amp;c.</p>
+<p>RACING AND STEEPLE-CHAS- Vol. I, Africa and America. With 77</p>
+<p>ING. By the Eart or SUFFOLK AND</p>
+<p>Illustrations. Crown 8vo , Ios. 6d.</p>
+<p>BERKSHIRE, W. G. CRAVEN, ARTHUR</p>
+<p>CovenTrY, &amp;c. With 58 Illustrations. Vol. II. Europe, Asia, and the Arctic</p>
+<p>Crown 8vo., tos. 6d.</p>
+<p>Regions. With 73 Illustrations. Cr.</p>
+<p>8vo., tos. 6d.</p>
+<p>RIDING AND POLO. By Captain</p>
+<p>RoBert WEIR, J. Moray Brown, the BOATING. By W. B. WoopaarTe.</p>
+<p>Duke or Beaurort, K.G., the EARL OF With aa Introduction by the Rev. Ep-</p>
+<p>SUFFOLK AND BERKSHIRE, &amp;c. With 59 MOND Warre, D.D., and a Chapter on</p>
+<p>Illustrations. Crown 8vo., ros. 6d. ‘Rowing at Eton,’ by R. Harvey Mason.</p>
+<p>SHOOTING. By Lorp WaALsINcHAM With 4g Illustrations. Cr. 8vo., ros. 6d.</p>
+<p>and Sir RALPH PayNE-GALLWEY, Bart. COURSING AND FALCONRY. By</p>
+<p>With Contributions by Lorp Lovart, Harpinc Cox and the Hon. GERALD</p>
+<p>Lorp C. Lennox Kerr, the Hon. G. LasceLies. 76 Illustrations. Cr. 8vo.,</p>
+<p>LASCELLES, and A. J. SruART-WorTLEY, Tos. 6d.</p>
+<p>Vol. I. Field and Covert. With 105 Ilius- CRICKET. By A. G. Srecx and the4 trations. Crown 8vo., tos. 6d. Hon. R. H. Lyrre.rton. With Contri-</p>
+<p>Vol. II. Moor and Marsh. With 65 Ilusbutions by ANDREW Lane, R. A. H.</p>
+<p>trations. Crown 8vo., 10s. 6d. MITCHELL, W. G. Grace, and F. GALE. With 64 Illustrations. Crown 8vo.. ros. 6d.</p>
+<p>SKATING, CURLING, TOBOGGAN.-</p>
+<p>ING, AND OTHER ICE SPORTS. By CYCLING. By Viscount Bury (Earl</p>
+<p>J. M. Hearucore, C. G. Tessutt, T. of Albemarle), K.C.M.G., and G. Lacy</p>
+<p>MAxweE._ WiIrTHa, the Rev. JoHN KERR, Hiiuter. 8g Illustrations. Cr. 8vo., ros. 6d.</p>
+<p>Ormond HaAkgE, and Colonel Buck. With DRIVING. By the Duke or BEAurFort-.</p>
+<p>284 Illustrations. Crown 8vo., Los. 6d. With 65 Illustrations. Crown 8vo., 1os. 6d.</p>
+<p>SWIMMING. By ARcHIBALD SINCLAIR FENCING. BOXING, AND WRESTand WILLIAM Henry. With rig Illustra- LING. By WattTeEr H. Po.tock, F.C.</p>
+<p>tions. Crown 8vo., Ios. 6d. Grove, C. Prevost, E. B. MITCHELL,</p>
+<p>TENNIS, LAWN TENNIS, and WALTER ARMSTRONG. With 42</p>
+<p>RACKETS AND FIVES. By J. M. Illustrations. Crown 8vo., 10s. 6d.</p>
+<p>and C. G. Heatucorte, E. O. PLEYDELL- FISHING. By H. CHoLMonDELEY-</p>
+<p>Bovuverie and A.C. AINGER. With Con- PENNELL. With Contributions by the tributions by the Hon. A. LyTTELToN, Marquis oF ExETER, Henry R. FRANCIS,</p>
+<p>W. C. MarsHati, Miss L. Don, &amp;c. Major JoHN P, TRAHERNE, G. CHRISTO-</p>
+<p>With 79 Illustrations. Cr. 8vo., tos. 6d. PHER Davies, R. B. Marston, &amp;c.</p>
+<p>YACHTING. Vol. I. Salmon, Trout, and Grayling.</p>
+<p>Vol. I. Cruising, Construction, Racing With 158 Illustrations. Cr. 8vo., ros. 6d.</p>
+<p>Rules, Fitting-Out, &amp;c. By Sir Eowarp Vol. II. Pike and other Coarse Fish.</p>
+<p>SuLiivan, Bart., Lorp Brassey, With 133 Illustrations. Cr. 8vo., tos. 6d.</p>
+<p>K.C.B., C. E. Seru-Smitu. C.B., &amp;c.</p>
+<p>With 114 Illustrations. Cr. 8vo., ros. 6d. GOLF. By Horace G. Hurcuinson, the Rt. Hon. A. J. BaLrour, M.P., Sir W.</p>
+<p>Vol. II. Yacht Clubs, Yachting in America G. Simpson, Bart., Lorp WELLWoop, H.</p>
+<p>and the Colonies, Yacht Racing, &amp;c. S. C. Everarp, ANDREW LANG, and other</p>
+<p>By R. T. Prircuett, the EARL oF Writers. With 89 Illustrations. Crown</p>
+<p>OnsLow, G.C.M.G., &amp;c. With 195 8vo., Ios. 6d.</p>
+<p>Illustrations. Crown 8vo., 10s. 6d.</p>
+<p>Sport and Pastime—continued.</p>
+<p>FUR AND FEATHER SERIES.</p>
+<p>Edited by A. E. T. Watson. THE PARTRIDGE. Natural History, '</p>
+<p>THEGROUSE. Natural History by the by the Rev. H. A. Macpnerson; Shooting,</p>
+<p>Rev. H. A. MacpHerson; Shooting, by A. by A. J. Sruart-WortTLey ; Cookery, by</p>
+<p>J. Stuart-Wort ey ; Cookery, by GEORGE Gro&amp;cE Saintspury. With 11 full-page</p>
+<p>SaintsBury. With 13 Illustrations by J. Illustrations and Vignette by A. THORBURN,</p>
+<p>STUART-WorTLEY and A. THORBURN, and A. J. Stuart-WortT.eEy, and C. WHYMPER, various Diagrams in the Text. Crown 8vo., and 15 Diagrams in the Text by A. J. StTuartT-WorTLEY. Crown 8vo., 5s.</p>
+<p>THE HARE AND THE RABBIT. By the Hon. GERALD LASCELLES, etc. WILDFOWL. By the Hon. Joun Scotr-</p>
+<p>[In preparation. Monracu, M.P., etc. Illustrated by A. J.</p>
+<p>THE PHEASANT. By A. J. Sruarr- StuartT-WorTLEy, A. THORBURN, and</p>
+<p>Wort ey, the Rev. H. A. MAcPHERSoN, others, [In preparation.</p>
+<p>and A. J. Innes SHanp. [In preparation. Campbell-Walker.—THE CorRECT CARD:</p>
+<p>Longman, —Cuess OPenincs. By</p>
+<p>FREDERICK W. Loneman. Fep. 8vo., 2s. 6d. or, How to Play at Whist; a Whist Catechism. By Major A. CAMPBELL-WALKER,</p>
+<p>Maskelyne.— SHarps AND FLATS: a &gt; F.R.G.S. Fep. 8vo., 2s. 6d.</p>
+<p>Complete Revelation of the Secrets of</p>
+<p>Cheating at Games of Chance and Skill. By DEAD SHOT (THE): or, Sportsman’s</p>
+<p>Joun NEvIL MASKELYNE, of the Egyptian Complete Guide. Beinga Treatise on the Use</p>
+<p>Hall. With 62 Illustrations. Crown 8vo., 6s. of the Gun, with Rudimentary and Finishing Lessons on the Art of Shooting Game of all</p>
+<p>Payne-Gallwey.— Works by Sir Ratpu kinds, also Game Driving, Wild-Fowl and</p>
+<p>PAYNE-GALLWEY, Bart. Pigeon Shooting, Dog Breaking, etc. By</p>
+<p>Letrers To Younc SHooTERS (First MarksMAN. Crown 8vo., tos. 6d.</p>
+<p>Series). On the Choice and use of a Gun.</p>
+<p>With 41 Illustrations. Crown 8vo., 7s. 6d. Falkener.—Games, ANCIENT AND ORI- ENTAL, AND How To PLay THEM. By</p>
+<p>LetTTERS To YOUNG SHOOTERS. (Second Epwarp FALKENER. With numerous</p>
+<p>Series). On the Production, Preservation, Photographs, Diagrams, &amp;c. 8vo., 21s.</p>
+<p>and Killing of Game. With Directions in Shooting Wood-Pigeons and Breaking- Ford.—THE THEORY AND PRACTICE OF in Retrievers. With a Portrait of the ARCHERY. By Horace Forp. New</p>
+<p>Author, and 103 Illustrations. Crown Edition, thoroughly Revised and Re-written</p>
+<p>8vo., 12s. 6d. by W. Butt, M.A. With a Preface by C.</p>
+<p>Pole—THE THEORY OF THE MODERN - J. Loneman, M.A. 8vo., 34s.</p>
+<p>ScrenNTIFIC GAME OF WHIST. By W.</p>
+<p>PoE, F.R.S. Fep. 8vo., 2s. 6d. Fowler. — REcoLLecTions oF OLp Country Lire, Social, Political, Sporting,</p>
+<p>Proctor.—Works by RicHarp A. PRocTor. and Agricultural. By K. Fow.er</p>
+<p>How To Piay WHIST: WITH THE LAws (‘ Rusticus’), formerly of Aylesbury. With</p>
+<p>AND ETIQUETTE OF WHIST. Cr. 8vo., 35. 6d. Portrait and ro Illustrations. 8vo., 10s. 6d.</p>
+<p>Home Wuist: an Easy Guide to Cor- Francis.—A Book on ANGLING: or, Trearect Play. 16mo., Is. tise on the Art of Fishing in every Branch;</p>
+<p>Ronalds.—Tue Friy-FisHEr’s ENTOMOLincluding full Illustrated List of Salmon oGy. By ALFRED RonaLps. With coloured Flies. By Francis Francis. With Por-</p>
+<p>Representations of the Natural and Artificial trait and Coloured Plates. Crown 8vo., 15s,</p>
+<p>Insect. With 20 coloured Plates. 8vo., r4s. Hawker.—Tue Diary or CoLonev PETER</p>
+<p>. Wilcocks.—TuE Sea FisHERMAN: Comprising theChief Methods of Hook and Line Hawker, Author of ‘ Instructions to Young Sportsmen.’ With an Introduction by Sir</p>
+<p>Fishing in the British and other Seas, and</p>
+<p>Remarks on Nets, Boats, and Boating. By RaLpH PayNe-GALLweEy, Bart. 2 vols,</p>
+<p>J.C. Wivcocks. Illustrated. Cr 8vo., 6s. 8vo., 325.</p>
+<p>Mental, Moral, and Political Philosophy.</p>
+<p>LOGIC, RHETORIC, PSYCHOLOGY. ETC.</p>
+<p>Crozier,—CivILIsATION AND PROGRESS: Abbott —Tue Evements or Loaic.</p>
+<p>By Joun Beattie Crozier, M.D. With T. K. ApBoTT, B.D. 12mo., 3s.</p>
+<p>New Preface. More fully explaining the Aristotle.—Works by.</p>
+<p>nature of the New Organon used in the Tue Pouitics: G Bekker’s Greek Text solution of its problems. 8vo., 145. of Books I., III., IV. (VII.), with an English</p>
+<p>Davidson.—Tue Locic or DeEFixition, Translation by W. E. BoLianp, M.A.,</p>
+<p>Explained and Applied. By Wituram L. and short Introductory Essays by A.</p>
+<p>Davipson, M.A. Crown 8vo., 6s. Lance, M.A. Crown 8vo., 7s. 6d.</p>
+<p>Green.—Tue Works or Tuomas HILi Tue Povirics: Introductory Essays.</p>
+<p>GREEN. Edited by R. L. NETTLESHIP. By ANDREW Lane (from Bolland and Lang’s ‘ Politics’). Crown 8vo , 2s. 6d.</p>
+<p>Vols. I and II. Philosophical Works. 8vo., Tue Ernics: Greek Text, Illustrated</p>
+<p>16s. each. with Essay and Notes. By Sir ALEAN</p>
+<p>Vol. III. Miscellantes.</p>
+<p>With Index to the DER GRANT, Bart. 2 vols. 8vo., 32s.</p>
+<p>three Volumes, and Memoir.</p>
+<p>8vo., 21s. THe NIcoMACHEAN Ernics: Newly</p>
+<p>Hearn.—Tue Aryan</p>
+<p>HousEHOLD: 1ts Translated into Enghsh. By RosertT</p>
+<p>Structure and its Development.</p>
+<p>An Intro- Wituiams. Crown 8vo., 7s. 6d.</p>
+<p>duction to Comparative Jurisprudence. An InrropucTion TO ARISTOTLE’S</p>
+<p>W. Epwarp HEARN. 8vo., 16s. Etuics. BooksI.-IV. (Book X. c. vi.-1x.</p>
+<p>Hodgson.—Works by SHapwortH H. im an Appendix). With a continuous Analysis and Notes. By the Rev Epw.</p>
+<p>Hopecson. Moore, D.D., Cr 8vo. ros. 6d.</p>
+<p>TIME AND SPACE: a Metaphysical Essay.</p>
+<p>8vo., 165 Bacon.—Works by Francis Bacon.</p>
+<p>Tue Tueory oF Practice: an Ethical CompLeTE Works. Edited by R.°L.</p>
+<p>Inquiry. 2 vols. 8vo., 24s. Eis, JAMES Speppinc and D. D. Heatu. 7 vols. 8vo., £3 135. 6d.</p>
+<p>THE PHILOSOPHY OF REFLECTION. 2 vols. 8vo., 21s. LETTERS AND Lire, including all his occasional Works. Edited by JaMEs</p>
+<p>Hume.—TuHe PuHiILosopHicaL WorkKS OF SPEDDING. 7 vols. 8vo., £4 45.</p>
+<p>Davip Hume. Edited by T. H. Green THE Essays: with Annotations. By and T.H Grose 4 vols. 8vo., 56s. Or RICHARD WHATELY, D.D. 8vo., 10s. 6d.</p>
+<p>separately, Essays. 2vols. 28s. Treatise of Human Nature. 2 vols. 28s. THE Essays: with Introduction, Notes, and Index. By E A Axssott,DD 2</p>
+<p>Johnstone.—A Snort InrropucTIoNn To Vols Fcp 8vo,6s The Text and Index</p>
+<p>THE Stupy oF Logic. By LAuRENCE only, without Introduction and Notes, in</p>
+<p>JounsTone. With Questions. Cr. 8vo., 2s. 6d. One Volume. Fcp 8vo, 2s 6d</p>
+<p>Jones.—AN INTRODUCTION TO GENERAL Bain.— Works by ALEXANDER Barn,</p>
+<p>Logic. By E. E. Constance Jones. Cr. LL.D.</p>
+<p>8vo , 4s. 6d MENTAL SCIENCE. Crown 8vo. 6s. 6d.</p>
+<p>Justinian.—Tue InsTituTes oF JusTin- Mora Science. Crown 8vo, 4s 6d.</p>
+<p>IAN. Latin Text, chiefly that of Huschke, The two works as above can be had m one with English Introduction, Translation, volume, price tos. 6d.</p>
+<p>Notes, and Summary. By Tuomas C. SENSES AND THE INTELLECT. 8vo., 15s.</p>
+<p>Sanpars, M.A. 8vo, 18s. EMOTIONS AND THE WILL. 8vo., 155.</p>
+<p>Kant.—Works by ImmMaNnuEL Kant. Locic, DEpucTIvVE AND INDUCTIVE.</p>
+<p>CRITIQUE OF PRACTICAL REASON, AND Part I. 4s. Part II. 6s. 6d. Practica Essays. Crown 8vo., 3s.</p>
+<p>OTHER WorKs ON THE ‘THEORY OF</p>
+<p>Eruics. Translated by T. K. Assort, Bray.—Worksby Cares Bray.</p>
+<p>B.D. With Memor. 8vo., 12s. 6d. Tur PuHILosopHY oF NECESSITY: or</p>
+<p>INTRODUCTION To Loaic, AND His Essay Law in Mind as in Matter. Cr. 8vo,, 5s.</p>
+<p>ON THE MISTAKEN SUBTILTY OF THE THE EpvucaTION oF THE FEELINGS: a</p>
+<p>Four Ficures. Translated by T. K. Moral System for Schools. Cr. 8vo., 2s. 6d.</p>
+<p>ABBOTT. 8vo., 6s. Bray.—E cements oF Mora ity, in Easy</p>
+<p>Killick —Hanpxsook to MILu’s System Lessons for Home and School Teaching.</p>
+<p>oF Loaic. By Rev. A. H. Kiiiicx, M.A. By Mrs. CHARLES Bray. Cr. 8vo., 1s. 6d.</p>
+<p>Crown 8vo., 3s. 6d. Mental, Moral and Political Philosophy—continued. Ladd.—Works by G. T. Lapp.</p>
+<p>' Sully.—Works by JAMEs SuLtLy.</p>
+<p>THe Human Minp: a Text-book of ELEMENTS OF PHYSIOLOGICAL Psy-</p>
+<p>Psychology. 2 vols. 8vo., 21s.</p>
+<p>CHOLOGY. 8vo., 21S.</p>
+<p>OvuTLINES OF PsycHOLoGy. 8vo., gs. OUTLINES OF PHYSIOLOGICAL PsycHOL-</p>
+<p>Tue TEacHER’s Hanpspook oF Psyocy. A Text-book of Mental Science for cHOLOGY. Crown 8vo., 5s.</p>
+<p>Academies and Colleges. 8vo., 12s. PsytHotocy, DegscripTIVE AND Ex-</p>
+<p>Swinburne.—Picrure Locic: an Attempt . PLANATORY: a Treatise ofthe Phenomena, to Popularise the Science of Reasoning.</p>
+<p>Laws, and Development of Human Mental</p>
+<p>By ALIRED JAMES SwINBURNE, M.A.</p>
+<p>Life. 8vo., 21s.</p>
+<p>With 23 Woodcuts. Post 8vo., 58.</p>
+<p>’ Thomson.— OuTLINEs oF THE NECESSARY Lewes.—Tue History oF PHILosopny, from Thales to Comte.</p>
+<p>By Greorce HEnry</p>
+<p>Laws oF THOUGHT: a Treatise on Pure and LEwEs. 2 vols. 8vo., 325.</p>
+<p>Apphed Logic. By WitLiam THomson,</p>
+<p>D.D., formerly Lord Archbishop of York. Max Muller —Works by F. Max MULLER.</p>
+<p>Post 8vo., 6s. Tue SCIENCE OF THOUGHT. 8vVO., 21S.</p>
+<p>Webb.—Tue Ve or Isis: a Series of THREE INTRODUCTORY LECTURES ON</p>
+<p>Essays on Idealism. By T.E. Wess. 8vo., / THE SUIENCE OF THOUGHT. 8vVvo., 25. 64.</p>
+<p>Ios. 6d.</p>
+<p>Whately. —Works by R. WuaTeEcy, D.D. Mill. —Anatysis oF THE PHENOMENA OF</p>
+<p>Bacon’s Essays. With Annotation. @ THE Human Minp. * By Jamzes MILL.<sup id="fnref:p182-1"><a class="footnote-ref" href="#fn:p182-1">86</a></sup><sup id="fnref:p182-2"><a class="footnote-ref" href="#fn:p182-2">87</a></sup></p>
+<p>History and Science of Language, &amp;ec. Davidson.— LEADING AND IMPORTANT</p>
+<p>Max Miiller.—Works by F. Max MULLER Enaiish Worps: Explained and Exem-</p>
+<p>—continued. plified. By Witi1am L. Davinson, M.A.</p>
+<p>THREE LECTURES ON THE SCIENCE OF Fep. 8vo., 3s. 6d.</p>
+<p>LANGUAGE, AND ITS PLACE IN GENERAL</p>
+<p>Epvucation, delivered at Oxford, 1889. Parrar.— LANGUAGE AND LANGUAGES:</p>
+<p>Crown 8vo., 35. By F. W. Farrar, D.D., F.R.S. Crown</p>
+<p>Roget,—Tuesaurus or ENGLisH Worps 8vo., 6s.</p>
+<p>AND Purases. Classified and Arranged so Graham.—Enc.isu Synonyms, Classified as to Facilitate the Expression of Ideas and Explained: with Practical Exercises.</p>
+<p>and assist in Literary Composition. By By G. F. GraHaMm. Fcp. 8vo., 6s.</p>
+<p>PETER Mark Rocet, M.D., F.R.S. Re- Max Miiller.—Works by F. Max MOLrER.</p>
+<p>composed throughout, enlarged and improved, partly from the Author’s Notes, and THE SCIENCE OF LANGUAGE, Founded on with a full Index, by the Author’s Son,</p>
+<p>Lectures delivered at the Royal Institution</p>
+<p>Joun Lewis RoGet. Crown 8vo. tos. 6d.</p>
+<p>in 1861 and 1863. 2vols. Crown 8vo., 21s.</p>
+<p>Whately —Enciisu Synonyms. By E. BIOGRAPHIES OF WoRDS, AND THE HoME</p>
+<p>OF THE AryAs. Crown 8vo., 7s. 6d.</p>
+<p>JANE WHATELY. Fep. 8vo., 3s.</p>
+<p>Political Economy and Economies. Ashley.—Enciish Economic History Mill.—Poritica, Economy.</p>
+<p>By Joxun AND THEORY. By W. J. AsHLEy, M.A.</p>
+<p>Stuart MILu. Crown 8vo., Part I., 5s. Part II. ros. 6d.</p>
+<p>Popular Edition.</p>
+<p>Crown 8vo., 3s. 6d. Bagehot.— Economic Stupirs. By Wat-</p>
+<p>Library Edition.</p>
+<p>2 vols. 8vo., 30S. TER BAGEHOT. 8vo., 10s. 6d.</p>
+<p>Shirres.—An ANALysIS oF THE IDEAS OF Barnett.—PracTicaBLe SociaLisM: Es-</p>
+<p>Economics. By L. P. Surrres, B.A., sometime Finance Under-Secretary of the says on Social Reform. By the Rev. S. A.</p>
+<p>Government of Bengal. Crown 8vo., 6s. and Mrs. BaRNEIT. Crown 8vo., 6s. Brassey-—PaPERS AND ADDRESSES ON</p>
+<p>Symes.—Po.iricaL Economy: a Short Work anp WaceEs. By Lord Brassey.</p>
+<p>Text-book of Political Economy. With Edited by J. PoTTer, and with Introduction</p>
+<p>Problems for Solution, and Hints for Supby Georce Howe i, M.P. Crown 8vo., 5s.</p>
+<p>plementary Reading. By Professor J. E.</p>
+<p>Symgs, M.A., of University College, Notting- Devas.—A MaAnuat or PoviricaL Econham. Crown 8vo., 2s. 6d. omy. By C.S. Devas, M.A. Crown 8vo., 6s. 6d. (Manuals of Catholic Philosophy.)</p>
+<p>Toynbee.—LecTuRES ON THE INDUSTRIAL</p>
+<p>REVOLUTION OF THE 18th CENTURY IN Dowell.—A History oF TAXATION AND</p>
+<p>ENGLAND. By ARNOLD ToyNBEE. With TAXES IN ENGLAND, from the Earliest Times a Memoir of the Author by B. JowerTr. to the Year 1885. By STEPHEN DowELL,</p>
+<p>8vo., Ios. 6d. (4 vols. 8vo.) Vols. I. and II. The History of Taxation, 21s. Vols. III. and IV. The</p>
+<p>Webb. — THe History oF TRADE History of Taxes, 21s.</p>
+<p>Unionism. By Simpney and BEATRICE</p>
+<p>Wess, With Map and full Bibliography of Jordan.—THE STANDARD OF VALUE.</p>
+<p>the Subject. 8vo., 18s. WiiiaM LEIGHTON JORDAN. 8vo., 6s.</p>
+<p>Wilson. — Works by A. J. Witson. Leslie—Essays 1n PotiticaL Economy.</p>
+<p>Chiefly reprinted from The Investors’ Re- By T. E. CiirFe LEsuie. 8vo., Ios. 6d.</p>
+<p>view. Macleod.--Works by Henry Dunninc</p>
+<p>PracTicaL HINTS TO SMALL INVESTORS. Macveop, M.A. THe ELEMENTS OF BANKING.</p>
+<p>Crown 8vo., Is.</p>
+<p>Crown</p>
+<p>8vo., 3s. 6d.</p>
+<p>Prain ADVICE ABOUT LIFE INSURANCE. THE THEORY AND PRACTICE OF BANKING.</p>
+<p>Crown 8vo,, Is.</p>
+<p>Vol. I. 8vo., 12s. Vol. II. ras.</p>
+<p>Wolff.—Pror.te’s Banks:</p>
+<p>a Record ot Tue TuHeory oF CREDIT. 8vo. Vol. I.</p>
+<p>Social and Economic Success.</p>
+<p>By Henry tos. net. Vol. II., Part I., 4s. 6d. Vol. II.</p>
+<p>W. Wotrr. 8vo., 7s. 6d.</p>
+<p>Part II., ros. 6d.</p>
+<p>Evolution, Anthropology, &amp;c. Clodd.—Works by Epwarp Cropp.</p>
+<p>Lubbock.—Tue Oricin oF CIvILISATION THE Story oF CREATION: a Plain Acand the Primitive Condition of Man. By</p>
+<p>Sir J. Lussock, Bart.,M.P. With 5 Plates count of Evolution. With 77 Illustrations.</p>
+<p>and 20 Illustrations in the Text. 8vo., 18s.</p>
+<p>Crown 8vo., 3s. 6d. A PRIMER oF EvoLuTIon: being a</p>
+<p>Popular Abridged Edition of ‘The Story</p>
+<p>Romanes. — Works by GeEorcE JouN of Creation’. With Illustrations. Fep.</p>
+<p>Romanes, M.A., LL.D., F.R.S.</p>
+<p>8vo., 1s. 6d. [In the press. Huth.—Tue Marriace or Near Kiy,!</p>
+<p>Darwin, AND AFTER DarRwWIN: an Exconsidered with Respect to the Law of;</p>
+<p>position of the Darwinian Theory, and a Nations, the Result of Experience, and the</p>
+<p>Discussion on Post-Darwinian Questions. Teachings of Biology. By ALFRED HENRY</p>
+<p>Part I. The Darwinian Theory. With Hutu. Royal 8vo., 7s. 6d.</p>
+<p>Portrait of Darwin and 125 Illustrations. Lang.—Custom aND Mytu: Studies of</p>
+<p>Crown 8vo., tos. 6d. Early Usage and Belief. By ANDREW</p>
+<p>AN EXAMINATION OF WEISMANNISM. Lanc,M.A. With 15 Illustrations. Crown</p>
+<p>Crown 8vo., 6s. 8vo., 35. 6d.</p>
+<p>Classical Literature and Translations, &amp;c. Abbott.—Hextestca. A Collection of</p>
+<p>Mackail.SeELect EPIGRAMS FROM THE</p>
+<p>GREEK ANTHOLOGY. By J. W. MackalL, Essays on Greek Poetry, Philosophy, History, and Religion. Edited by EvELYN</p>
+<p>Fellow of Balliol College, Oxford. Edited with a Revised Text, Introduction, Trans- Assortt, M.A., LL.D. 8vo., 16s.</p>
+<p>lation, and Notes. 8vo., 16s. Z:schylus—Evumenipes oF /EScHYLUus.</p>
+<p>Plato.—PARMENIDES OF PLATO, Text, with With Metrical English Translation. By J.</p>
+<p>Introduction, Analysis, &amp;c. By T.Maauir®. F. Davies. 8vo., 75.</p>
+<p>8vo., 7s. 6d. Aristophanes.— THE ACHARNIANS OF</p>
+<p>Rich.—A DicTioNaARY oF ROMAN AND</p>
+<p>GREEK ANTIQUITIES. By A. Ricu, B.A. ARISTOPHANES, translated into English</p>
+<p>With 2000 Woodcuts. Crown 8vo., 7s. 6d. Verse. By R. Y. TyrrRELL. Crown 8vo., Is.</p>
+<p>Sophocles—Translated into English Becker.—Works by Professor BECKER.</p>
+<p>Verse. By RoBertT WHuiTELAw, M.A.,</p>
+<p>Assistant Master in Rugby School; late GaLuus: or, Roman Scenes in the Time</p>
+<p>Fellow of Trinity College, Cambridge.</p>
+<p>of Augustus. Illustrated. Post 8vo.,</p>
+<p>Crown 8vo., 8s. 6d.</p>
+<p>7s. 6d.</p>
+<p>Theocritus.—THE IpYLLs or THEOCRITUS. CuHaRIcLEs: or, Illustrations of the</p>
+<p>Translated into English Verse by JAMES</p>
+<p>Private Life of the Ancient Greeks.</p>
+<p>Henry HAcuarp, M.A. Oxon. Fep. 4to.,</p>
+<p>Illustrated. Post 8vo., 7s. 6d.</p>
+<p>6s. 6d. Cicero.—CicERo’s CORRESPONDENCE. By</p>
+<p>Tyrrell.—TRANSLATIONS INTO GREEK AND R. Y. Tyrrevy. Vols. I., I., III., 8vo.,</p>
+<p>Latin VERSE. Edited by R. Y. Tyrrevv, each 12s. Vol. IV., 15s.</p>
+<p>8vo., 6s.</p>
+<p>Virgil—Tue AENEID oF Virait. Trans- Farnell.—Greex Lyric Poetry: a Comlated into English Verse by Joun Conineplete Collection of the Surviving Passages</p>
+<p>Ton. Crown 8vo., 6s. from the Greek Song-Writting. Arranged</p>
+<p>THe Poems or VirciL. Translated with Prefatory Articles, Introductory Matter into English Prose by JoHN CoNINGTON. and Commentary. By GzorcE S. FARNELL,</p>
+<p>Crown &amp;vo., 6s. M.A. With 5 Plates. 8vo., 16s.</p>
+<p>Tue ENEID OF VIRGIL, freely translated into English Blank Verse. By W. J. Harrison.—Mytus oF THE OpyssEy IN</p>
+<p>THORNHILL. Crown 8vo., 7s. 6d. Art an® LITERATURE. By JANE E. Har-</p>
+<p>THe /ENEID oF VirciL. Books I. to RISON. Illustrated with Outline Drawings.</p>
+<p>VI. Translated into English Verse by 8vo., 18s.</p>
+<p>James RHoapes. Crown 8vo., 5s. Lang.—HomerR AND THE EPiIc.</p>
+<p>Wilkins.—Tue GrowTu or THE Homeric ANDREW Lana. Crown 8vo., gs. net.</p>
+<p>Poems. By G. Witkins. 8vo., 6s.</p>
+<p>Poetry and the Drama. Allingham,— Works by WiLu1am AtLina-</p>
+<p>Bell.—CuamsBer Comepies: a Collection of Plays and Monologues for the Drawing HAM:</p>
+<p>Room. By Mrs. HuGH BELL. Cz. 8vo., 6s. IrisH SonGs AND PoEMs. With Frontisof the Waterfall of Asaroe. Fcep. 8vo.,</p>
+<p>Bjornsen.— Works by ByoORNSTJERNE</p>
+<p>BJORNSEN. LavuRENCE BLooMFIELD. With Portrait</p>
+<p>Pastor Sanc: A Pray. Translated by of the Author. Fecp. 8vo., 3s. 6d.</p>
+<p>Wit.iam Witson. Crown 8vo., &#36;s. FLowER Pieces; Day anpd NIGHT</p>
+<p>A GaunTLET: a Drama. Translated Sones; BaLiaps. With 2 Designs by into English by OsMAN Epwarps. With D. G. Rossetti. Fep. 8vo., 6s.; large</p>
+<p>Portrait of the Author. Crown 8vo., 5s. paper edition, 12s.</p>
+<p>Cochrane.—THE Kesrrev’s Nest, and LIFE AND PuHanTasy : with Frontispiece other Verses. By ALFRED COCHRANE. by Sir J. E. Miuvars, Bart., and Design</p>
+<p>Fep. &amp;vo., 3s. 6d. by ARTHUR HuaGueEs. Fcp. 8vo., 6s.; large paper edition, 12s.</p>
+<p>Dante.—La ComMMEpIA DI Dante. A THOUGHT AND WorD, AND ASHBY</p>
+<p>New Text, carefully Revised with the aid of the most recent Editions and Collations. Manor: a Play. With Portrait of the Author (1865), and four Theatrical Scenes</p>
+<p>Small 8vo., 6s. drawn by Mr. Allingham. Fcp. 8vo., 6s.;</p>
+<p>Goethe. large paper edition, I2s.</p>
+<p>Faust, Part I., the German Text, with BLACKBERRIES. Imperial 16mo., 6s.</p>
+<p>Introduction and Notes. By ALBERT M. Sets of the above 6 vols. may be had in un-</p>
+<p>Sess, Ph.D., M.A. Crown 8vo., 5s. form Half-parchment binding, prwe 30s.</p>
+<p>Faust. Translated, with Notes. By T. E.</p>
+<p>WEBB. 8vo., 12s. 6d. Armstrong.—Works by G. F. SavaceE- ARMSTRONG.</p>
+<p>Ingelow.—Works by JEAN INGELow. Poems: Lyrical and Dramatic. Fep.</p>
+<p>PoETIcAL Works. 2 vols. Fep. 8vo., 8vo., 6s.</p>
+<p>12s. Kine Saut. (The Tragedy of Israel,</p>
+<p>LyrICAL AND OTHER Poems. Selected Part I.) Fep. 8vo., 5s.</p>
+<p>from the Writings of Jean INGELow. Kine Davin. (The Tragedy of Israel,</p>
+<p>Fep. 8vo., 2s. 6d. cloth plain, 3s. cloth Part II.) Fep. 8vo., 6s.</p>
+<p>gilt. Kinc Sotomon. (The Tragedy of Israel,</p>
+<p>Kendall.—Soncs rrom DREAMLAND. Part III.) Fep. 8vo., 6s.</p>
+<p>May KENDALL. Fcp. 8vo., 5s. net. Uaone: a Tragedy. Fcp. 8vo., 6s. A GARLAND FROM GREECE: Poems.</p>
+<p>Lang.—Works by ANDREW LANG. Fep. 8vo., 7s. 6d.</p>
+<p>Ban AND ArRRIERE Ban: a Rally of STORIES OF WICKLOW: Poems. Fcp.</p>
+<p>Fugitive Rhymes. Fep. 8vo., 5s. net. 8vo., 7s. 6d.</p>
+<p>Grass oF Parnassus. Fep. 8vo., 2s. 6d. MEPHISTOPHELES IN BROADCLOTH:</p>
+<p>net. a Satire. Fep. 8vo., 4s.</p>
+<p>Batuaps oF Books. Edited by ANDREW ONE IN THE INFINITE: a Poem. Crown</p>
+<p>Lana. Fep. 8vo., 6s. 8vo., 75. 6d.</p>
+<p>Tue Bive Poetry Boox. Edited by</p>
+<p>ANDREW Lanc. With 12 Plates and 88 Armstrong.—TuHeE PorticaL Works oF</p>
+<p>Illustrations in the Text by H. J. Forp EpmunD J. ARMSTRONG. Fep, 8vo., 5s.</p>
+<p>« and LANCELOT SPEED. Crown 8vo., 6s. Arnold.—Works by Sir Epwin Arno_p,</p>
+<p>Special Edition, printed on India paper. K.C.LE., Author of ‘ The Light of Asia,’ &amp;c.</p>
+<p>With Notes, but-without Illustrations. THe LicHT oF THE WorRLD: or the</p>
+<p>Crown 8vo., 7s. 6d. Great Consummation. A Poem. Crown</p>
+<p>Lecky.—Porms. By W. E. H. Lecky. 8vo., 75. 6d. net.</p>
+<p>Fep. 8vo., 5s. Presentation Edition. With 14 IIlus-</p>
+<p>Leyton.— Works by Frank LEwron.</p>
+<p>trations by W. Ho_tmMan Hunt, 4to.,</p>
+<p>20s. net.</p>
+<p>Tue SHADOWS OF THE LAKE, and other</p>
+<p>Poems. Crown 8vo., 7s. 6d. Cheap PoTipHAR’s Wire, and other Poems.</p>
+<p>Edition. Crown 8vo., 3s. 6d. Crown 8vo., 55s. net.</p>
+<p>SKELETON LEAvES: Poems. Crown Apzuma: or the Japanese Wife. A Play. Crown 8vo., 6s. 6d. net.</p>
+<p>8vo. 6s.</p>
+<p>Poetry and the</p>
+<p>Drama—continued. Lytton.—W orks by Tue Earr or Lytton</p>
+<p>Piatt.—Worxs sy JoHN James Piatt. (OWEN MEREDITH).</p>
+<p>IpYLs AND Lyrics oF THE OHIO Maran. Fcp. 8vo., 6s. 6d.</p>
+<p>VALLEY. Crown 8vo., 5s. Kina Poppy: a Fantasia. Wath 1 Plate</p>
+<p>LittLe New Wor -p Ipy-s. Cr. 8vo. §s. and Design on Title-Page by Ep. BuRNE- Jones, A.R.A. Crown 8vo., ros. 6d.</p>
+<p>Rhoades.—TERESA AND OTHER PoEMs. THE® WANDERER. Crown 8vo., ros. 6d.</p>
+<p>By James Ruoapes. Crown 8vo., 3s. 6d, Lucite. Crown 8vo., 10s. 6d. SELECTED PoEmMs. Crown 8vo., 10s. 6d.</p>
+<p>Riley.— Works by James WHITCOMB Macaulay.—Lays or Ancient Rome, &amp;c.</p>
+<p>RILEY. By Lord Macautay.</p>
+<p>Op FasHIONED Roses: Poems. 12mo., Illustrated by G. ScuarF. Fep. 4to., ros. 6d. —_—-— Byou Edition. 18mo., 2s. 6d. gilt top.</p>
+<p>Poems: HereatHome. Fcp.8vo.,6s. net.</p>
+<p>-- Popular Edition. Fep. 4to., 6d. sewed, 1s. cloth.</p>
+<p>Roberts.—Soncs oF THE CoMMON Day AND Illustrated by J. R. WEGUELIN.</p>
+<p>Crown</p>
+<p>Ave! An Ode for the Shelley Centenary. By B8vo , 38. 6d.</p>
+<p>Cuarves G. D. RoBerts. Cr. 8vo., 3s. 6d, nnotategl Edition.</p>
+<p>Fep. 8vo., 1s. sewed, Is. 6d. cloth. Nesbit.—Lays anp LEGENps. By E.</p>
+<p>Shakespeare. — BowDLer’s FAMILY</p>
+<p>SHAKESPEARE, With 36 Woodcuts. 1 vol. Nessit (Mrs. HuBrerT BLANnp). First Series. Crown 8vo., 3s. 6d. Second Series.</p>
+<p>8vo, 14s. Orin6 vols. Fecp. 8vo., 21s. With Portrait. Crown 8vo., 5s.</p>
+<p>THE SHAKESPEARE BirTHDAY Boox. By Piatt—Works by Sara Pratt.</p>
+<p>Mary F. Dunpar. 32mo., 1s.6d, Draw- AN ENCHANTED CASTLE, AND OTHER ing Room Edition, with Photographs. Poems: Pictures, Portraits, and People in</p>
+<p>Fep. 8vo., 10s. 6d. Ireland. Crown 8vo. 3s. 6d. PorMs: With .Portrait of the Author.</p>
+<p>Sturgis.—A Boox or Sone.</p>
+<p>By JuLian<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">88</a></sup></p>
+<p>Works of Fiction, Humour, &amp;¢.—continued.</p>
+<p>Haggard.—Works by H. Riper Hacaarp. Doyle.—Works by A. Conan Dove.</p>
+<p>—continued, Micau CiarKE: A Tale of Monmouth’s</p>
+<p>Tue Wircn’s Heap. With 76 Illustra- Rebellion. With Frontispiece and Vigtions., Crown 8vo., 3s. 6d. nette. Cr. 8vo., 3s. 6d.</p>
+<p>Mr. MEEson’s WiLL. With 16 Ilustra- THE CAPTAIN OF THE POLESTAR, and tions. Crown 8vo., 3s. 6d. “ other Tales. Cr. 8vo., 3s. 6d.</p>
+<p>Dawn. With 16 Illustrations. Crown Tue Rerucees: A Tale of Two Conti-</p>
+<p>8vo., 35. 6d. nents. Cr. 8vo., 6s.</p>
+<p>Haggard and Lang.—THe Wor tp’s De- Parrar.—DarkNnEss AND Dawn: or, sirE. By H. Riper Haacarp and Scenes in the Days of Nero. An Historic</p>
+<p>ANDREW Lana. With 27 Illustrations by Tale. By Archdeacon Farrar. Cr. 8vo.,</p>
+<p>M. GREIFFENHAGEN. Cr. 8vo. 3s. 6d. 7s. 6d.</p>
+<p>Harte.—In THE CarQquineEz Woops and Forster.—Major Josuua.</p>
+<p>By FRANcIS other stories. By Bret Harte. Cr. Forster. Crown 8vo., 6s.</p>
+<p>8vo., 35. 6d. Froude.—THE Two Cuiers or Dungoy:</p>
+<p>Hornung.—THeE Unsippen Guest. By an Irish Romance of the Last Century.</p>
+<p>E. W. Hornunc. Crown 8vo., 6s. By J. A. Froupe. Cr. 8vo., 3s. 6d.</p>
+<p>Lyall.—Works by Epna Lyai, Auther Gilkes.—Tue Tuinc Toat Hatu BEEN:</p>
+<p>of ‘Donovan,’ &amp;c. or, a Young Man’s Mistakes. By A. H.</p>
+<p>THE AUTOBIOGRAPHY OF A SLANDER. Gixes, M.A., Master of Dulwich College,</p>
+<p>Fep. 8vo., 1s. sewed. Author of ‘Boys and Masters’. Crown</p>
+<p>Presentation Edition. With 20 Illustra- 8vo., 6s.</p>
+<p>tions by LancELotT SPEED. Crown</p>
+<p>8vo., 2s. 6d. net. Haggard.—Works by H. Riper Haccarp.</p>
+<p>DorEEN. The Story of a Singer. SHE. With 32 Illustrations by M-</p>
+<p>Crown 8vo., 6s. [In November, GREIFFENHAGEN and C. H. M. Kerr. Cr. 8vo., 3s. 6d.</p>
+<p>Melville—Works by G. J. WHyrz MEL- ALLAN QUATERMAIN. With 31 Illus-</p>
+<p>VILLE. trations by C. H. M. Kerr. Cr. 8vo., 3s. 6d.</p>
+<p>The Gladiators.</p>
+<p>Holmby House.</p>
+<p>The Interpreter.</p>
+<p>Kate Coventry. Matwa’s REVENGE: or, The War of the</p>
+<p>Good for Nothing.</p>
+<p>Digby Grand, Little Hand. Cr. 8vo., 1s. boards, 1s. 6d.</p>
+<p>The Queen’s Maries. _</p>
+<p>General Bounce. cloth.</p>
+<p>Cr. 8vo., 1s. 6d. each. CoroneL Quaritcn, V.C. Cr. 8vo. 38. 6d.</p>
+<p>Oliphant.—Works by Mrs. OLIPHANT. CLEOPATRA. With 29 Full-page Illus-</p>
+<p>Mapam. Cr. 8vo., 1s. 6d. trations by M. GREIFFENHAGEN and R.</p>
+<p>In Trust. Cr. 8vo., 1s. 64. Caton WoopviLie. Crown 8vo., 3s.</p>
+<p>Parr.—Can THIS BE Love? By Mrs. BrEaTRIcE. Cr. 8vo., 3s. 6d.</p>
+<p>Parr, Author of ‘ Dorothy Fox’. Crown Eric BRIGHTEYES. With 17 Plates</p>
+<p>8vo. 6s. and 34 Illustrations in the Text by</p>
+<p>Payn.— Works by James Payn. LANCELOT Spzep. Cr. 8vo., 35. 6d.</p>
+<p>Tue Luck oF THE DarRRELLS. Cr, 8vo., Napa THE Lity. With 23 Illustra-</p>
+<p>Is. 6d. tions by C. M. Kerr. Cr. 8vo., 6s.</p>
+<p>THICKER THAN WATER. Cr. 8vo., Is. Montezuma’s DavuGHTEeR. With 24 Illustrations by M. GRrEIFFENHAGEN. Crown 8vo., 6s.</p>
+<p>Phillipps-Wolley.—Snar: a Legend of the AvLan’s Wire. With 34 Illustrations</p>
+<p>Lone Mountain. By C. PuiLiirrs-WoLby M. GrREIFFENHAGEN and C. H. M.</p>
+<p>LEY. With 13 Illustrations by H. G. Kerr. Crown 8vo., 3s. 6d.</p>
+<p>Wink. Cr. 8vo., 3s. 6d.</p>
+<p>Works of Fiction, Humour, &amp;¢.—continued. Sewell.— Works by ExvizapetH M.</p>
+<p>Walford.—Works by L. B. Watrorp. SEWELL.</p>
+<p>Mr. SmirH: a Part of his Life.</p>
+<p>Crown A Glimpse of the World. Amy Herbert.</p>
+<p>8vo., 2s. 6d. Laneton Parsonage. Cleve Hall.</p>
+<p>Cr. 8vo., Margaret Percival. Gertrude.</p>
+<p>THE Basy’s GRANDMOTHER. Katharine Ashton. Home Life.</p>
+<p>2s. 6d. The Earl’s Daughter. After Life.</p>
+<p>Cousins.</p>
+<p>Crown 8vo., 2s. 6d. The Experience of Life. Ursula. Ivors.</p>
+<p>Cr. 8vo.,</p>
+<p>TROUBLESOME DAUGHTERS. Cr. 8vo., 1s. 6d. each cloth plain.</p>
+<p>2s. 6d.</p>
+<p>as. 6d. each cloth extra, gilt edges.</p>
+<p>PAULINE.</p>
+<p>Crown 8vo., 2s. 6d. Stevenson.—Works by Rosert Louis</p>
+<p>Dick NETHERBY. Crown 8vo., 2s. 6d. STEVENSON. STRANGE CAsE oF Dr. JEKYLL AND Mr.</p>
+<p>THE History oF A WEEK. Cr. 8vo.,</p>
+<p>Hype. Fcp. 8vo., 1s, sewed. 1s. 6d.</p>
+<p>2s. 6d.</p>
+<p>cloth.</p>
+<p>A STIFF-NECKED GENERATION. Cr. 8vo,, Taf DyNaMITER. Fcp. 8vo., 1s. sewed,</p>
+<p>2s. 6d.</p>
+<p>1s. 6d. cloth,</p>
+<p>Nav, and other Stories. Cr. 8vo., 2s. 6d. Stevenson, and Osbourne.—THE Wronc</p>
+<p>Tue MiscureF oF Monica. Cr. 8vo.,</p>
+<p>Box. By Rosert Louis STEVENSON and</p>
+<p>2s. 6d.</p>
+<p>Lioyp OssourNE. Cr. 8vo., 3s. 6d</p>
+<p>THE One Goop Guest. Crown 8vo., MSuttner.--Lay Down Your Arms (Die</p>
+<p>2s. 6d.</p>
+<p>Waffen Nieder): The Autobiography of</p>
+<p>‘ PLOUGHED,’ and other Stories. Crown</p>
+<p>Martha Tilling. By BeRTHA von SuTT-</p>
+<p>8vo , 6s.</p>
+<p>NER. Translated by T. Ho_mes. Cr.</p>
+<p>8vo., 1s. 6d.</p>
+<p>Tur MaTcHMAKER. 3 vols. Cr. 8vo.,</p>
+<p>255. 6d. Trollope—Works by ANTHONY TROL-</p>
+<p>LOPE.</p>
+<p>‘West.—Ha.r-Hours wit THE MILLIon- THE WaRDEN. Cr. 8vo., 1s. 6d.</p>
+<p>AIRES: Showing how much harder it is BARCHESTER Towers. Cr. 8vo., 15. 6d.</p>
+<p>to spend a million than to make it.</p>
+<p>Edited by B. i. West. Cr. 8vo., 6s. TruE (A) RELATION OF THE TRAVELS AND PERILOUS ADVENTURES OF MATHEW</p>
+<p>Weyman.—Works by STANLEY WEYMAN. DupGEoN, GENTLEMAN: Wherein is truly set down the Manner of his Taking, the</p>
+<p>THE House oF THE WOLF.</p>
+<p>Cr. 8vo., Long Time of his Slavery in Algiers, and</p>
+<p>35. 6d. Means of his Delivery. Written by Himself, and now for the first time printed. Cr. 8vo.</p>
+<p>A GENTLEMAN OF France. Cr. 8vo., 68.</p>
+<p>Popular Science</p>
+<p>(Natural History, &amp;e.). Butler.—Ovur HovuseuHotp Insects. An</p>
+<p>Hartwig.—Works by Dr. GEorGcE Harrt- Account of the Insect-Pests found in wic. Dwelling-Houses. By Epwarp A. BuTLER, B.A., B.Sc. (Lond.). With 113 Illustra-</p>
+<p>Tue Sca anpD ITS Livinc WoNDERS. tions. Crown 8vo., 6s.</p>
+<p>With 12 Plates and 303 Woodcuts. 8vo., Furneaux.—Works by W. lurNEAUx,</p>
+<p>7s. net.</p>
+<p>F.R.G.S.</p>
+<p>With 8 Plates THE OuTDooR WorRLD; or The Young</p>
+<p>THE TRopiIcaAL WoRLD:</p>
+<p>Collector’s Handbook. With 18 Plates, and 172 Woodcuts.</p>
+<p>8vo., 7S. net.<sup id="fnref:p188-1"><a class="footnote-ref" href="#fn:p188-1">89</a></sup></p>
+<p>Popular Seience (Natural History, &amp;e.)—continued. Hartwig.—Works by Dr. George Hart- Proctor.—Works by Ricnarp A. ProcTor. wiG—continued.</p>
+<p>—continued,</p>
+<p>Leisure Reapinas. By R. A. Proc- Tue AERIAL WorLp. With Map, 8</p>
+<p>Tor, E. CLopp, A. Wixson, T. Foster Plates and 60 Woodcuts. 8vo., 7s. net.</p>
+<p>and A. C. Ranyarp. Cr, 8vo., 55. HEROES OF THE PoLaR WoRLD. 19 Stanley.—A Famiviar History oF Birps. Illustrations. Cr. 8vo., 2s.</p>
+<p>By E. Sranuey, D.D., formerly Bishop of</p>
+<p>Norwich. With Illustrations. Cr. 8vo., WownDERS OF THE TROPICAL ForESTS.</p>
+<p>3s. 6d. 40 IHustrations. Cr. 8vo., 2s.</p>
+<p>Wood.—Works by the Rev. J. G. Woon. WoRKERS UNDER THE GROUND. 29</p>
+<p>HomEs witHout Hanps: a Description Illustrations. Cr. 8vo., 2s.</p>
+<p>of the Habitation of Animals, classed MarveEcs OvER our HEADs. 29 Illusaccording to the Principle of Constructrations. Cr. 8vo., 2s.</p>
+<p>tion, With 140 Illustrations. 8vo., 75., net. Sea Monsters AND SEA BiRDs. 75</p>
+<p>Insects aT HoME: a Popular Account Illustrations. Cr. 8vo., 2s. 6d.</p>
+<p>of British Insects, their Structure, Habits DENIZENS OF THE DEEP. 117 Illustraand Transformations. With 700 Illustrations, 8vo., 7s. net. tions. Cr. 8vo., 2s. 6d.</p>
+<p>Insects ABROAD: a Popular Accourr VOLCANOES AND EARTHQUAKES. 30 of Foreign Insects, their Structure, Habits Illustrations. Cr. 8vo., 2s. 6d.</p>
+<p>and Transformations. With 600 I!lustra- ‘WILD ANIMALS OF THE TROPICS. 66 tions. 8vo., 7s. net. Illustrations. Cr. 8vo., 3s. 6d.</p>
+<p>Brs_e ANIMALS: a Description of every</p>
+<p>Living Creatures mentioned in the Scriptures. With 112 Illustrations. 8vo., 7s- Helmholtz.— Porutar Lectures oN net. Screntiric Supjects. By HERMANN VON HELMHOLTZ. With 68 Woodcuts. 2 vols.</p>
+<p>PETLAND REVISITED. With 33 Illus- Cr. 8vo., 3s. 6d. each.</p>
+<p>trations, Cr. 8vo., 3s. 6d.</p>
+<p>Out oF Doors; a Selection of Original</p>
+<p>Articles on Practical Natural History. Proctor.— Works by RicH arp A. PRocTor.</p>
+<p>With 11 Illustrations. Cr. 8vo., 3s. 6d. Licht Science For LErsurE Hours.</p>
+<p>STRANGE DwELuincs: a Description of Familiar Essays on Scientific Subjects. 3 the Habitations of Animals, abridged from vols, Cr. 8vo., 5s. each,</p>
+<p>‘Homes without Hands’. With 60 Illus trations. Cr. 8vo., 3s. Gd. CHANCE AND Luck: a Discussion of the Laws of Luck, Coincidence, Wagers,</p>
+<p>Birp LiFe or THE BIBLE. 32 Illustra- Lotteries and the Fallacies of Gambling, tions. Cr. 8vo., 3s. 6d. &amp;c. Cr. 8vo., 2s. boards. 2s. 6d. cloth.</p>
+<p>WownveRFUL NEstTs. 30 Illustrations, RouGu Ways MADE SMooTH. Familiar</p>
+<p>Cr. 8vo., 3s. 6d. Essays on Scientific Subjects. Silver Library Edition. Cr. 8vo., 3s. 6d.</p>
+<p>HoMES UNDER THE GROUND. 28 IIlustrations. Cr. 8vo., 3s. 6d. PLEASANT WAYSIN SCIENCE. Cr. 8vo., 5s.</p>
+<p>. Witp ANIMALS oF THE BIBLE. 29 Silver Library Edition. Cr. 8vo., 3s. 6d.</p>
+<p>Illustrations, Cr. 8vo., 3s. 6d. Tue GREAT PYRAMID, OBSERVATORY,</p>
+<p>Domestic ANIMALS OF THE BIBLE. 23 ToMB AND TEMPLE. With Illustrations.</p>
+<p>Illustrations. Cr, 8vo., 3s. Ad. Cr. 8vo., 5s.</p>
+<p>Tue Brancu Buitpers. 28 Illustra- Nature Stupiges. By R.A. Procror, tions. Cr. 8vo., 2s. 6d. Grant ALLEN, A, WILSON, T. FosTER</p>
+<p>SoctaL HABITATIONS AND Parasitic and E. Ciopp. Cr. 8vo., 5s. Silver</p>
+<p>Nests. 18 Illustrations. Cr. 8vo., 2s. Library Edition. Crown 8vo., 3s. 6d..</p>
+<p>Works of Reference.</p>
+<p>Maunder’s (Samuel)Treasuries--continued. Maunder’s (Samuel) Treasuries. BioGRAPHICAL TREASURY. With Sup-</p>
+<p>ScIENTIFIC AND LITERARY TREASURY. plement brought down to 1889. By Rev.</p>
+<p>Fep. 8vo., 6s. jamzs Woop. Fcp. 8vo., 6s.</p>
+<p>Tue TReEaAsuRY oF Botany. Edited by TreasuRY oF NaturaL History: om</p>
+<p>J. Linpey, F.R.S., and T. Moore, F.L.S, Pepular Dictionary of Zoology. With</p>
+<p>With 274 Woodcuts and 20 Steel Plates, goo Woodcuts. Fep. 8vo., 6s.</p>
+<p>2 vols. Fep. 8vo., 12s. TREASURY OF GEOGRAPHY, Physical,</p>
+<p>Roget.—Tuesaurus or EnciisH Worps Historical, Descriptive, and Political.</p>
+<p>AND Purases. Classified and Arranged so With 7 Maps and 16 Plates. Fep. 8vo., as to Facilitate the Expression of Ideas and assist in Literary Composition. . By THE TREASURY OF BIBLE KNOWLEDGE.</p>
+<p>Peter Mark RoGe1, M.D., F.R.S. Re- By the Rev. J. Ayre, M.A. With 5 composed throughout, enlarged and im- Maps, 15 Plates, and 300 Woodcuts.</p>
+<p>proved, partly from the Author’s Notes, and if 8vo., 6s.</p>
+<p>with a full Index, by the Author’s Son, ISTORICAL TREASURY: Outlines of</p>
+<p>Joun Lewis Rocet. Crown 8vo., 10s. 6d. Universal History, Separate Histories of all Nations. Fcp. 8vo., 6s.</p>
+<p>Willich—Porutar Tasres for giving TREASURY OF KNOWLEDGE AND LIBRARY information for ascertaining the value of oF REFERENCE. Comprising an English</p>
+<p>Lifehold, Leasehold, and Church Property, the Public Funds, &amp;c. By Cuaries M. \~ Dictionary and Grammar, Universal Gazeteer, Classical Dictionary, Chrono-</p>
+<p>Wiiiicw. Edited by H. Bence Jones. logy, Law Dictionary, &amp;c. Fcp. 8vo.. 6s.</p>
+<p>Crown 8vo., tos. 6d.</p>
+<p>Children’s Books. Crake.—Works by Rev. A. D. CRAKE.</p>
+<p>Lang.—Works edited by ANDREW Lana.</p>
+<p>—continued. Epwy THE Fair; or, The First Chronicle of Hiscendune. Crown 8vo., 2s. 6d.</p>
+<p>Tue Green Fairy Boox. With 11</p>
+<p>Plates and 88 Illustrations in the Text by ALFGAR THE DANE: or, the Second</p>
+<p>H. J. Forp and L. Bocie. Crown 8vo., Chronicle of Escendune. Cr. 8vo. 2s. 6d. Tuy Rivat Heirs: being the Third and Last Chronicle of Aiscendune. Cr.</p>
+<p>Tue Brive Poetry Boox. With 12 8vo., 2s. 6d.</p>
+<p>Plates and 88 Illustrations in the Text by</p>
+<p>H. J. Forp and LanceLot SPEED. Cr. Tue House or WaLvERNE. A Tale of</p>
+<p>8vo., 6s. the Cloister and the Forest in the Days of the Barons’ Wars. Crown 8vo., 2s. 6d.</p>
+<p>Tue BLuE PoEetry Boox. School Edi- Brian Fitz-Count. A Story of Wallingtion, without Illustrations. Fep. 8vo., ford Castle and Dorchester Abbey. Cr.</p>
+<p>2s. 6d 8vo., 2s. 6d.</p>
+<p>Tue True Story Boox. With 8 Plates Ingelow.—Very Younc, and Quite Anand 58 Illustrations in the Text, by H. J. OTHER Story. Two Stories. By JEAN</p>
+<p>Forp, Lucien Davis, C. H. M. Kerr, InGELow. Crown 8vo., 2s. 6d.</p>
+<p>LANCELOT SPEED, and LocKHART BoGLE.</p>
+<p>Cr. 8vo., 6s. Lang.—Works edited by ANDREW Lane. Tue Buive Farry Boox. With 8 Plates</p>
+<p>Meade.—Works by L. T. MEapDE. and 130 Illustrations in the Text by H. J. For and G. P. Jacoms Hoop. Crown</p>
+<p>Dappy’s Boy. With Illustrations. 8vo., 6s.</p>
+<p>Crown 8vo., 3s. 6d. Tue Rep Farry Boox. With 4 Plates</p>
+<p>Des AND THE DucHeEss. With IIlusand 96 Illustrations in the Text by H. J.</p>
+<p>trations by M. E. Epwarps. Crown 8vo., Forp and LanceLot Sprep. Crown</p>
+<p>3s. 6d. 8vo., 6s.</p>
+<p>Children’s Books -continued. Molesworth.—Works by Mrs Moves-</p>
+<p>Stevenson.—A CuHitp’s GARDEN OF</p>
+<p>Verses By Roserr Louis STEVENSON WORTH</p>
+<p>Fep 8vo, 5s SILVERTHORNS Illustrated Crown</p>
+<p>8vo, 5s THe Pavace IN THE GARDEN Illus trated Crown 8vo, 5s</p>
+<p>Longmans’ Series of Books for Girls.</p>
+<p>Crown 8vo, price 2s 6d each ATELIER (THE) Du Lys or, an Art ATHERSTONE PRIoRY</p>
+<p>By L N Comyn Student in the Reign of Terror</p>
+<p>Tue Tuirp Miss St QuENTIN. By Mrs</p>
+<p>By THE SAME AUTHOR</p>
+<p>MOLESWORTH a Tale of Modern ' MADEMOISELLE Mori</p>
+<p>Tue Story oF A SprinGc MorRNING, etc Modern Rome</p>
+<p>By Mrs MoLeswortu Illustrated Trat CuILp</p>
+<p>With Illustrations by</p>
+<p>NeicHBours By Mrs MoLeswortu Gorpon Brownt</p>
+<p>Illustrated UNDER A CLoup</p>
+<p>Very Younc, AND QUITE ANOTHER Tue FIppLer or Lucau</p>
+<p>With Illus</p>
+<p>Srory Two Stories By JEAN INGELOw trations by W RALSTON</p>
+<p>Keita DERAMORE- By the Author of A CHILD OF THE REVOLUTION</p>
+<p>With</p>
+<p>‘Miss Molly’ Illustrations by C J STANILAVD HEsTER’s VENTURE</p>
+<p>Sipney By MarcaretT DELAND In THE OLDEN Time aa lale of-the</p>
+<p>Last Worps To GIRLS ON LIFE AT Peasant War in Germany</p>
+<p>ScHOOL AND AFTER SCHOOL By Mrs W THE YOUNGER SISTER</p>
+<p>GRE</p>
+<p>The Silver Library.</p>
+<p>Crown 8vo</p>
+<p>3s 6d EAcH VOLUME</p>
+<p>Froude’s (J. A) The History of England, from</p>
+<p>With Arnold’s (Sir Edwin) Seas and Lands, the Fall of Wolsey to the Defeat of the<sup id="fnref:p191-1"><a class="footnote-ref" href="#fn:p191-1">90</a></sup><sup id="fnref:p191-2"><a class="footnote-ref" href="#fn:p191-2">91</a></sup><sup id="fnref:p191-3"><a class="footnote-ref" href="#fn:p191-3">92</a></sup><sup id="fnref:p191-4"><a class="footnote-ref" href="#fn:p191-4">93</a></sup></p>
+<p>The Silver Library—continued. Jefferies’ (R.) The Story of My Heart: My</p>
+<p>Milner’s (Geo.) Country Pleasures: the Chroni- Autobiography. With Portrait. 35. 6d.</p>
+<p>cle of a Year chiefly in a Garden. 3s. 6d. Jefferies’ (R.) Field and Hedgerow. Last</p>
+<p>Phillipps-Wolley‘s (C.) Snap: a Legend of the Essays of. With Portrait. 35. 6d.</p>
+<p>Lone Mountain. With 13 IIlustrations,</p>
+<p>35. 6d. Jefferies’ (R.) Red Deer. With 17 Illustrations</p>
+<p>Proctor’s (R. A.) The Orbs Around Us: Essays by J. CHARLTON and H. TUNALY. 35. 64.</p>
+<p>on the Moon and Planets, Meteors and Jefferies’ (R.) Wood Magic: a Fable. With</p>
+<p>Comets, the Sun and Coloured Pairs of Suns. Frontispiece and Vignette by E.V. B. 35. 6a.</p>
+<p>35 6d Jefferies (R.) The Toilers of the Field. With</p>
+<p>Proctor’s (R. A.) The Expanse of Heaven: Portrait from the Bust in Salisbury Cathedral.</p>
+<p>Essays on the Wonders of the Firmament.</p>
+<p>35. 6d.</p>
+<p>Proctor’s (R. A.) Other Worlds than Ours. 35.62 Knight’s (E. F.) The Cruise of the ‘Alerte’: the Narrative of a Search for Treasure on</p>
+<p>Proctor’s (R. A.) Rough Ways made Smooth. the Desert Island of Trinidad. With 2 Maps and 23 Illustrations. 35. 6d.</p>
+<p>Proctor’s (R. A.) Pleasant Ways in Science. Lang’s (A.) Custom and Myth: Studies of Early</p>
+<p>Proctor’s (R. A.) Myths and Marvels of As- Usage and Belief 3. 6d.</p>
+<p>tronomy. 35 6d. s (J. A.) and Clutterbuck’s (W. J.) B. C.</p>
+<p>Proctor’s (R. A.) Nature Studies. 35. 6d. 1887, A Ramble in British Columbia. With Maps and 75 Illustrations. 35. 6d.</p>
+<p>Rossetti’s (Maria F.) A Shadow of Dante: being an Essay towards studying Himself, his Macaufay’s (Lord) Essays and Lays of Ancient</p>
+<p>World and his Pilgrimage With Frontis- Rome. With Portrait and _ Illustration.</p>
+<p>piece by DANTE GABRIEL ROSSEITI. 35. 6d. 38. 6d.</p>
+<p>Smith (R. Bosworth) Carthage and the Cartha- Macleod’s (H. D.) The Elements of Banking.</p>
+<p>ginians. With Maps, Plans, &amp;c. 35 6d. 3s. 6d</p>
+<p>Stanley’s (Bishop) Familiar History of Birds. Marshman’s (J. C.) Memoirs of Sir Henry</p>
+<p>160 Illustrations. 6d Havelock. 35. 6d.</p>
+<p>Stevenson (R. L.) and Osbourne’s (LI) The Max Muller’s (F.) India, what can it teach us?</p>
+<p>Wrong Box. a 35. 6d.</p>
+<p>Weyman’s (Stanley J.) The House of the Max Miller’s (F.) Introduction to the Science</p>
+<p>Wolf: a Romance. 3s. 6d. of Religion. 35 67.</p>
+<p>Wood’s (Rey. J. G.) Petland Revisited. With Merivale’s (Dean) History of the Romans</p>
+<p>33 Illustrations. 35. 6d. under the Empire. 8 vols. 35. 6d. each.</p>
+<p>Wood’s (Rey. J. G.) Strange Dwellings. With Mill’s (J. 8.) Principles of Political Economy.</p>
+<p>60 Illustrations 35. 6d. 35. 6d.</p>
+<p>Wood’s (Rev. J. G.) Out of Doors. 11 IIlustra- Mill’s (J. 8.) System of Logic. 35. 6.</p>
+<p>tions. 35. 6d.</p>
+<p>Cookery, Domestic Management, etc. Acton.—Mopern Cookery. By Exiza DeSalis.—Works by Mrs. De SaLtis—cont. Acton. With 150 Woodcuts. Fep. 8vo.,</p>
+<p>Drinks ALA Move. Fep. 8vo., 1s. 6d. 4s. 6d.</p>
+<p>EntTRE£ESALAMopE. Fep. 8vo., ts. 6d.</p>
+<p>Fiorat Decorations. Suggestions Bull.—Works by Tuomas Butt, M.D.</p>
+<p>and Descriptions. Fcp. 8vo., 1s. 6d. Hints To MOTHERS ON THE MANAGE-</p>
+<p>NaTionaL Vianps. Fcp. 8vo. MENT OF THEIR HEALTH DURING THE</p>
+<p>[In the press. PERIOD OF PREGNANCY. Fep. 8vo., 1s. 6d.</p>
+<p>New-Laip Eaces: Hints tor Amateur THE MATERNAL MANAGEMENT OF CHIL-</p>
+<p>Poultry Rearers. Fep. 8vo., 1s. 6d. DREN IN HEALTH AND DisEase. Fep.</p>
+<p>OysTERSALA Move. Fep. 8vo., Is. 6d. 8vo., 1s. 6d.</p>
+<p>PuppINGs AND Pastry A LA MopE.</p>
+<p>Fep. 8vo., 1s. 6d. De Salis,—Works by Mrs. De Satis.</p>
+<p>SAVOURIESALA MopE. Fep. 8vo., 1s. 6d.</p>
+<p>Sours AND DresseD FisH A LA "Mone. CaKES AND CONFECTIONS A LA MODE. Fep, 8vo., 1s. 6d.</p>
+<p>Fep. 8vo., 1s. 6d. Docsg A Manual for Amateurs. Fep.</p>
+<p>SwEETs aND Supper DisHes A LA 8vo.</p>
+<p>Move. Fep. 8vo., ts. 6d.</p>
+<p>Temptine DisHEs FOR SMALL INCOMES. DressED GAME AND PouLtTRY A LA Mope. Fep. 8vo., 1s. 6d.</p>
+<p>Fep. 8vo., 1s. 6d.</p>
+<p>WRINKLES AND NOTIONS FOR EVERY DRESSED VEGETABLES A LA MODE.</p>
+<p>HovusEHOLD. Crown 8vo., 1s. 6d. Fep. 8vo., 1s. 6d,</p>
+<p>Management—continued.</p>
+<p>Cookery and Domestic</p>
+<p>Walker—A Hanpsooxk ror MorTHeERs: eear.—Maicre Cookery. By H. L.</p>
+<p>being Simple Hints to Women on _ the Srpney Lear. 16mo,, 2s.</p>
+<p>Management of their Health during Preg- Poole.—Cooxery FoR THE DiaBetTic. By nancy and Confinement, together with W. H. and Mrs PooLe. With Preface by</p>
+<p>Plain Directions as to the Care of Infants. Dr. Pavy. Fep. 8vo , 2s. 6d.</p>
+<p>By Jane H. Wacker, L.R.C.P. and L.M.,</p>
+<p>L.R C.S. and M.D. (Brux). Crown, 8vo., West.—TuHe Motuer’s MANvAL oF</p>
+<p>2s. 6d. CHILDREN’s DisEasES. By CHARLES WEST, MD. Fep 8vo, 2s. 6d.</p>
+<p>Miscellaneous and Critical Works. Allingham.—VarieTies 1n Prosc. By</p>
+<p>Boyd (‘A. K. H. B.’).—Works by A. K. H. WILuraM ALLINGHAM. 3 vols Crown 8vo.,</p>
+<p>Boyp, D.D , LL D.—Continued 18s. (Vols. 1 and 2, Rambles, by Parricius</p>
+<p>Our HomEty CoMEDY: AND TRAGEDY Watker. Vol. 3, Irish Sketches, etc.)</p>
+<p>Crown 8vo., 3s. 6d. Armstrong.—Essays AND SKETCHES. By</p>
+<p>RECREATIONS OF A COUNTRY PaRSON. Epmunp J. ARMSTRONG. Fcp. 8vo, 5s.</p>
+<p>Three Series. Crown 8vo, 3s. 6d. each. Bagehot.—Lirerary StTupiges. By</p>
+<p>Also First Series. Popular Ed. 8vo., 6d. “WaLTER BaGEHOT. 2 vols. 8vo., 28s. Baring-Gould.—Curious MyTus oF THE</p>
+<p>Butler.—Works by SAMUEL BuTLER. MippLE Aces _ By Rev S., Barinc-GouLp. Crown 8vo , 3s. 6d</p>
+<p>EREWHON. Cr. 8vo., 55. Battye.— Pictures In PRosE oF NATURE,</p>
+<p>THE Farr Haven. A Work in Defence ‘WiLp Sport, AND HuMBLe Lire. By of the Miraculous Element 1n our Lord’s Ausyn Trevor BaTTyE, B.A. Cr. 8vo., 6s.</p>
+<p>Ministry. Cr. Svo., 7s. 6d. Baynes. — SHAKESPEARE Srupies, and</p>
+<p>Lire anD Hasit. An Essay after a other Essays By the late Tuomas SPENCER</p>
+<p>Completer View of Evolution. Cr. 8vo., Baynes, LL.B, LLD. With a Buoqs. 6d. graphical Preface by Professor LrEwis CAMPBELL Crown 8vo,7s 6d.</p>
+<p>Evo.LuTion, OLD anD New. Cr. 8vo., Boyd.(‘A. K. H. B.’).—Works by A. K. H.</p>
+<p>tos. 6d. Boyp, D.D., LL.D.</p>
+<p>ALPs AND SANCTUARIES OF PIEDMONT And see Miscellaneous Theological Works, p 24</p>
+<p>AND CANTON TicINo. Illustrated: Pott AuTumMN Howipays oF aA COUNTRY</p>
+<p>4to., Los. 6d.</p>
+<p>Parson. Crown 8vo., 3s. 6d.</p>
+<p>Luck, oR CUNNING, AS THE MAIN CoMMONPLACE PHILOSOPHER.</p>
+<p>Crown</p>
+<p>MEANS OF ORGANIC MODIFICATION ?</p>
+<p>8vo., 35. 6d.</p>
+<p>Cr. 8vo., 7s. 6d. Critica Essays oF A COUNTRY PARSON.</p>
+<p>Ex Voto. An Account of the Sacro</p>
+<p>Crown 8vo., 3s. 6d.</p>
+<p>Monte or New Jerusalem at Varallo-Sesia. East Coast Days AND MEMORIES.</p>
+<p>Crown 8vo., tos. 6d.</p>
+<p>Crown 8vo., 3s. 6d. LANDSCAPES, CHURCHES AND MOoRALI-</p>
+<p>Francis.— Junius REVEALED. By his</p>
+<p>Tres. Crown 8vo., 3s. 6d.</p>
+<p>surviving Grandson, H. R. Francis, M.A., Leisure Hoursin Town. Crown 8vo., late Fellow of St. John’s College, Cambridge. 8vo., 6s.</p>
+<p>35. 6d. Lessons or MippLeE Acg. Crown 8vo.,</p>
+<p>35. 6d.</p>
+<p>m.—OutTcasT Essays AND VERSE</p>
+<p>TRANSLATIONS. By H. SHapwortH Ove Litre Lire. Two Series. Cr.<sup id="fnref:p193-1"><a class="footnote-ref" href="#fn:p193-1">94</a></sup></p>
+<p>Miscellaneous and Critical Works -— con¢inued. Hullah.— Works by Joun Hutvan, LL.D.</p>
+<p>Macfarren.—LectuRES oN Harmony.</p>
+<p>By Sir Grorcr A. MACFARREN. 8vo., 125. Course or LECTURES ON THE History .- OF MopErN Music. 8vo., 8s. 6d.</p>
+<p>Max Muller.—Inp1a: WHat can IT TEACH us? By F. Max Mixer. Crown 8vo., Course oF LECTURES ON THE TRANSI-</p>
+<p>35. 6d. TION PeRrop oF MusicaL History. 8vo., TOs. 6d.</p>
+<p>Mendelssohn.—Tue Letters or FELIx</p>
+<p>MENDELSSOHN. Translated by Lady WAL- James.—Minine Royatties: their Prac-</p>
+<p>LACE. 2 vols. Cr. 8vo., Ios. tical Operation and Effect. By CHARLES ASHWORTH James, of Lincoln’s Inn, Bar-</p>
+<p>Milner.—Works by GeorGE MILNER. rister-at-Law. Fep. 4to., 5s.</p>
+<p>Country Pirasures: the Chronicle of a Year chiefly in a Garden. Cr. 8vo., Jefferies.—W orks by RICHARD JEFFERIES.</p>
+<p>3s. 6d..</p>
+<p>STuDIES OF NATURE ON THE Coast OF FIELD AND HeEpGEROW: last Essays.</p>
+<p>ARRAN. With Illustrations by W. NoEL With Portrait. Crown 8vo., 3s. 6d.</p>
+<p>JOHNSON. Tue Story or My Heart: my AutobiograpMy. With Portrait and New Preface</p>
+<p>Perring.—Harp Knots IN SHAKESPEARE. by C. J. Loncman. Crown 8vo., 3s. 6d.</p>
+<p>By Sir Putvip PErRING, Bart. 8vo., 7s. 6d. ® Rep Deer. With 17 Illustrations</p>
+<p>Proctor.— Works by RicHarp A. Procror. by J. Carton and H. Tunaty. Crown 8vo., 35. 6d.</p>
+<p>STRENGTH AND Happiness. With 9</p>
+<p>Illustrations. Crown 8vo., 5s. THe ToILeRS OF THE FIELD. With</p>
+<p>STRENGTH: How to get Strong and</p>
+<p>Portrait from the Bust in Salisbury keep Strong, with Chapters on Rowing Cathedral. Crown 8vo., 3s. 6d.</p>
+<p>and Swimming, Fat, Age, and the Waist.</p>
+<p>With g Illustrations. Crown 8vo., 2s. Woop Maaic: a Fable. With Frontispiece and Vignette by E. V. B. Crown</p>
+<p>Richardson.— NationaL HeEattuH. A</p>
+<p>8vo., 35. 6d.</p>
+<p>Review ot the Works of Sir Edwin Chadwick, K.C.B. By Sir B. W. RicHarpson, Johnson.—THE PATENTEE’s MANUAL: a</p>
+<p>M.D. Cr., 4s. 6d. Treatise on the Law and Practice of Letters Patent. By J. &amp; J. H. Jounson, Patent</p>
+<p>Rossetti.—A SHapow or Dante: being Agents, &amp;c. 8vo., Ios. 6d.</p>
+<p>an Essay towards studying Himself, his</p>
+<p>World and his Pilgrimage. By Maria</p>
+<p>Francesca Rossetti. Wath Frontispiece Lang.— Works by ANDREW Lana.</p>
+<p>by Dante GABRIEL RossETTI. Cr. 8vo.,</p>
+<p>35. 6d. Letrers To Deap AutuHors. Fcp.</p>
+<p>8vo., 2s. 6d. net.</p>
+<p>Southey.—CorRESPONDENCE WITH CaRo- Books AND BooKMEN. With 2 Coloured</p>
+<p>LINE Bowes. By RoBert Sourtuey.</p>
+<p>Edited by E. DowDEN. 8vo., 145.</p>
+<p>Plates and 17 Illustrations. Fcp. 8vo.,</p>
+<p>2s. 6d. net.</p>
+<p>‘Wallaschek.—PrimiTive Music: an In- Op Frienps. Fcp. 8vo., 2s. 6d. net.</p>
+<p>quiry into the Origin and Developmént of</p>
+<p>Fep. 8vo.,</p>
+<p>Music, Songs, Instruments, Dances, and LETTERS ON LITERATURE.</p>
+<p>Pantomimes of Savage Races. By RicHarD</p>
+<p>2s. 6d. net.</p>
+<p>Wa vascHEK. With Musical Examples. Cock LANE AND CoMMON SENSE.</p>
+<p>Fcp.</p>
+<p>8vo., 12s. 6d.</p>
+<p>8vo., 6s. 6d. net.</p>
+<p>West.—WILLs, anp How Not ro Make</p>
+<p>Tuem. Witha Selection of Leading Cases, Leonard.— THe Camet: Its Uses and</p>
+<p>Frontispiece. By B. B. West, Author of Management. By Major ARTHUR GLYN<sup id="fnref:p194-1"><a class="footnote-ref" href="#fn:p194-1">95</a></sup></p>
+<p>Miscellaneous Theological Works, *.* For Church of England and Roman Catholic Works eee Mzssrs. Lonemans &amp; Co.'s</p>
+<p>Special Catalogues. Boyd.—Works by A. K. H. Borp, D.D., Martineau.— Works by James Mar- First Minister of St. Andrews, author of tinEav, D.D., LL.D. “Recreations of a Country Parson,’ &amp;c.</p>
+<p>Hours oF THouGnt on SACRED THINGS.</p>
+<p>Two Volumes of Sermons. Crown 8vo., Counci, AND CoMFORT FROM A CITY</p>
+<p>9s. 6d. Puupir. Crown 8vo., 3s. 6d.</p>
+<p>ENDEAVOURS AFTER THE CHRISTIAN Sunpay AFTERNOONS IN THE PaRISH</p>
+<p>Lire. Discourses, Crown 8vo., 7s. 6d. CyuRcH oF A ScoTTISH UNIVERSITY</p>
+<p>Tue SEAT OF AUTHORITY IN RELIGION. Criy. Crown 8vo., 3s. 6d.</p>
+<p>8vo., 145.</p>
+<p>Essays, REVIEWS, AND ADDRESSES. 4 CHANGED ASPECTS OF UNCHANGED</p>
+<p>Vols. Crown 8vo., 7s. 6d. each. TruTus. Crown 8vo , 3s. 6d.</p>
+<p>I. Pe:sonal; Political. GRAVER THOUGHTS OF A COUNTRY</p>
+<p>II. Ecclesiastical; Historical. Parson, Three Series. Crown 8vo.,</p>
+<p>III. Theological ; Philosophical.</p>
+<p>IV. Academical ; Religious. 3s. 6d. each.</p>
+<p>Home Prayers, with Two Services for Present Day THoucuts. Crown 8vo.,</p>
+<p>Public Worship. Crown 8vo., 3s. 6d. 35. 6d.</p>
+<p>Max Miiller.—Works by F. Max Mjirer. SEASIDE MusINGs.</p>
+<p>Crown 8vo., 3s. 6d.</p>
+<p>HiBBERT LECTURES ON THE ORIGIN AND ‘To Meet THE Day’ through the</p>
+<p>GrowTu oF RE vicion, as illustrated by Christian Year: being a Text of Scripture, the Religions of India. Crown 8vo., 7s. 6d. with an Original Meditation and a Short</p>
+<p>INTRODUCTION TO THE SCIENCE OF RE- Selection in Verse for Every Day. Crown</p>
+<p>LIGION: Four Lectures delivered at the 8vo., 4s. 6d.</p>
+<p>Royal Institution. Crown 8vo., 3s. 6d.</p>
+<p>Natura Revicion. The Gifford Lecla Saussaye.—A MANUAL OF THE tures, delivered before the University of Scrence oF RELIGION. By Professor CHAN-</p>
+<p>Glasgow in 1888. Crown 8vo., Ios. 6d. TEPIE DE LA SaussayeE. Translated by</p>
+<p>PuysicaL RELIGION. The Gifford Lec- Mrs. CoLyYeR FrrGusson (2ée MAx tures, delivered before the University of MULLER). Crown 8vo., 12s, 6d.</p>
+<p>Glasgow in 1890. Crown 8vo., ros, €d.</p>
+<p>ANTHROPOLOGICAL RELIGION. The Kalisch.—Works by M. M. Kariscu, Ph.D.</p>
+<p>Giftord Lectures, delivered before the University of Glasgow in 1891. Cr. 8vo., tos. 6d.</p>
+<p>Part I. The Pro- Biste STuDICs.</p>
+<p>THEOSOPHY OR PsycHOLoGicaAL RkEphecies of Balaam. 8vo., 10s. 6d. Part</p>
+<p>LIGION The Gifford Lectures, delivered II. The Book of Jonah. 8vo., ros. 6d.</p>
+<p>before the University of Glasgow in 1892. CoMMENTARY ON THE OLD TESTAMENT:</p>
+<p>Crown 8vo., ros. 6d. with a New Translation. Vol. I. Genesis.</p>
+<p>THREE LECTURES ON THE VEDANTA 8vo., 18s. Or adapted for the General</p>
+<p>PuiLosopuy, delivered at the Royal Reader. 12s. Vol. II. Exodus. 153s.</p>
+<p>Institution in March, 1894. 8vo., 5s.~ Or adapted for the General Reader. 12s.</p>
+<p>Scholler.—A Cuaprer oF CuurcH His- Vol. III. Leviticus, Part I. 15s. Or</p>
+<p>Tory FROM SouTH GeErmany: being adapted for the General Reader. 8s. Vol.</p>
+<p>Passages from the Life of Johann Evan- IV. Leviticus, PartII. 15s. Or adapted gelist Georg Lutz, formerly Parish Priest for the General Reader. 8s.</p>
+<p>and Dean in Oberroth, Bavaria. By L. W.</p>
+<p>ScHoLier. Translated from the German Macdonald.—Works by Gzoraz Macby W. Watuis. Crown 8vo., 3s. 6d. ‘ DONALD, LL.D.</p>
+<p>SUPERNATURAL RELIGION:</p>
+<p>Inquiry into the Reality of Divine Revela- Unspoken Sermons. Three Series.</p>
+<p>tion. 3 vols. 8vo., 36s. Crown 8vo., 3s. 6d. each.</p>
+<p>Repty (A) To Dr. Licutroot’s Essays. THe Mreacves oF Our Lorp. Crown</p>
+<p>Bythe Author of ‘ SupernaturarReligion ’. 8vo., 38. 6d.</p>
+<p>8vo., 6s. A Boox oF Srrire, In THE FORM OF</p>
+<p>THE GOSPEL ACCORDING To St. PETER: THE Diary oF aN OLD Sov: Poems.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0169.jpg" alt="Page 169 of the scan: a picture, a plate or a page with little text." loading="lazy" width="577" height="858">
+<figcaption><strong>Scan page 169.</strong> Page 169 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0171.jpg" alt="Page 171 of the scan: a picture, a plate or a page with little text." loading="lazy" width="591" height="966">
+<figcaption><strong>Scan page 171.</strong> Page 171 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0196.jpg" alt="Page 196 of the scan: a picture, a plate or a page with little text." loading="lazy" width="589" height="993">
+<figcaption><strong>Scan page 196.</strong> Page 196 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0197.jpg" alt="Page 197 of the scan: a picture, a plate or a page with little text." loading="lazy" width="567" height="958">
+<figcaption><strong>Scan page 197.</strong> Page 197 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0198.jpg" alt="Page 198 of the scan: a picture, a plate or a page with little text." loading="lazy" width="588" height="974">
+<figcaption><strong>Scan page 198.</strong> Page 198 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 158–198 of the <a href="https://www.indianculture.gov.in/rare-books/title=Ballads_of_the_Marathas/nid=2673991">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p158-1">
+<p>SaMB is Shiwa, [Skt.] one with Amba; @ sa, with, and Amba, gray, the wife of Shiwa. Shiwa gave half his body to his wife, who is called Devi, Amba, Bhowani, Amba Bhowani, and a score of other names. Shiwaji was and is believed by Marathas to have been an incarnation of Shiwa.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-2">
+<p>Rajghur, not to be confounded with Raighur, is a small hill fort in the BMore State. Shiwaji took it when he was only twenty years old, and made it his headquarters or capital, till he removed to Raighur.&#160;<a class="footnote-backref" href="#fnref:p158-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-3">
+<p>The murder of Chandradevrao More, raja of Jowli, was one of Shiwaji’s worst actions. He held the Ghat Matha or hilly tracts of the West Deccan under the king of Beejapore from the Kirshna to the Warna. As he would not join Shiwaji, the latter compassed his assassination by emissaries, who pretended to wish to negotiate a marriage between Shiwaji and Chandrarao’s daughter. Shiwaji had assembled his troops in the wild hills and jungles, and, on hearing of the murder, attacked and took Jowli and subdued the whole of Chandrarao’s dominions.&#160;<a class="footnote-backref" href="#fnref:p158-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-4">
+<p>The ‘twelve harbours’ of the Konkan are Alibag, Revdanda, Bankot, Harnai, Dabhol, Jaygad, Ratnagiri, Jaytapur, Vijyadroog, Devgad, Malwan, Vingorla. [Skt.] Torweh is a suburb of Beejapore.&#160;<a class="footnote-backref" href="#fnref:p158-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-5">
+<p>Bhivra, the Bheema.&#160;<a class="footnote-backref" href="#fnref:p158-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-6">
+<p>This is a familiar form of Abdulla, intended by the writer to be contemptuous.&#160;<a class="footnote-backref" href="#fnref:p158-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-7">
+<p>The sword called Firangi is spoken of as having been twisted round the waist in the copy of the poem from which the translation is taken, and which differs in some details from that which was published by Mr. Shaligram and myself in 1891.&#160;<a class="footnote-backref" href="#fnref:p158-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-8">
+<p>It was a good omen to meet the raja in a palki. The sight (darshana) of a, Hrse, elephant, or palki at the time of starting on an expedition is considered very auspicious (vzde Dharma Sindhu, p. 516). ie bichhu, or scorpion, is a double-bladed dagger, two curved bias es about half an inch apart, and parallel to each other, projecting “1m the same handle.&#160;<a class="footnote-backref" href="#fnref:p158-8" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-1">
+<p>The copy from which the translation is taken calls Kowji the son f Shiwaji; the published copy says correctly Sambhaji, the son of Kowji. He was a devoted Maratha follower of Shiwaji, who, with Ragoo Bullal, was principally instrumental in the assassination of Chandrarao More.&#160;<a class="footnote-backref" href="#fnref:p159-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-2">
+<p>The usual offering to Bhowani was a goat or a buffalo. ‘&#160;<a class="footnote-backref" href="#fnref:p159-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-3">
+<p>This is an evident corruption of Adnyandas (3tataera), which is the name given in the published copy of the original. It was Agrindas in the copy from which the translation ‘was made, and which was obtained some years before the other.</p>
+<p>. No. II.&#160;<a class="footnote-backref" href="#fnref:p159-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p159-4">
+<p>was at first inclined to believe that this was a mistake for Raighur, and so throughout the ballad. Shiwaji certainly made Raighur his capital in 1664, and Singhur was escaladed and taken by Tanaji in 1670. Grant Duff speaks of the expedition as having been organised in, and having started from, Raighur. Nevertheless, after a careful study of the geography of the ballad, it is clear to me that the author meant what he said in writing Rajghur. The course taken and villages passed by Shiwaji in proceeding from Rajghur to Pertabghur, by his herald or messenger Puntoji in going from Rajghur to Oomrath, and by Tanaji and his forces in marching from Oomrath to Rajghur, are given with sufficient distinctness, and I have been able, by the kind assistance of Mr. W. Porteous, I.C.S., Collector of Poona and Political Agent of Bhore, and of Mr. J. W. DuBoulay, I.C.S., Assistant Collector of Kolaba, to identify most of them. Shiwaji went to Pertabghur from Rajghur by the Madhea Ghaut, Birwadi, and Kolatpore. He would probably pass Birwadi and Kolatpore (Poladpore) in going from Raighur, but he would not go near the Madhea Ghaut, which is a pass from the Bhore State (in which Rajghur lies), to the Kolaba district, in which Birwadi and Kolatpore are. Kolatpore is undoubtedly Poladpore, and Mr. DuBoulay tells me it is still so called by the Kunbis, Puntoji, in proceeding from Rajghur to Oomrath, passes the ‘mefcantile booths of Yetya,’ and ‘the Doni Water,’ before he gets to the Madhea&#160;<a class="footnote-backref" href="#fnref:p159-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>Taluka, from a point between the Chandraghur and Pertabghur forts.’ It has been somewhat of a surprise to me that there should have been so much difficulty as I have found in identifying the residence of a chieftain so famous in tradition as Tanaji Maloosre. Mr. DuBoulay writes to me; ‘It seems that Shiwaji had a good deal of trouble with “a caste called Donguri Kolis who lived in that neighbourhood (a few ‘are still to be found) and made their living by depredation. He&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-2">
+<p>accordingly appointed Tanaji Maloosre, a native of Godowili, a village ‘at the foot of the Panchgani Hills in the Wai Taluka of Satara, as&#160;<a class="footnote-backref" href="#fnref:p160-2" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-3">
+<p>Soobhedar of the Kondwi petha, which included the south-east portion ‘of the present Mahad Taluka, to keep these Donguri Kolis in order.&#160;<a class="footnote-backref" href="#fnref:p160-3" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-4">
+<p>Shiwaji also appointed Yesaji Kank, a native of Rajghur, to assist&#160;<a class="footnote-backref" href="#fnref:p160-4" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-5">
+<p>Tanaji in this duty. Tanaji had a daughter or a sister—it seems to be&#160;<a class="footnote-backref" href="#fnref:p160-5" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-6">
+<p>doubtful which—who was married to a resident of Oomrath, and for ‘that reason he made this village his headquarters. There is a tradition ‘that a merchant, owing to the constant robberies to which his class was ‘subjected, by means of Tanaji’s good offices entered into a compact&#160;<a class="footnote-backref" href="#fnref:p160-6" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-7">
+<p>with the Donguri Kolis, by which, on condition of paying certain black-&#160;<a class="footnote-backref" href="#fnref:p160-7" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-8">
+<p>mail, and once a year inviting one member of every household of these&#160;<a class="footnote-backref" href="#fnref:p160-8" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-9">
+<p>Kolis to a big feast, he was to be allowed to keep a shop in one of the ‘neighbouring villages without molestation. This compact was carried ‘out for several years, but on one occasion, at Tanaji’s instigation, the ‘merchant invited the whole of the Donguri Kolis without exception. ‘The food supplied was poisoned, and the caste was very nearly ex-&#160;<a class="footnote-backref" href="#fnref:p160-9" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-10">
+<p>tirpated,’ Returning to the geographical question, there can be no doubt that Rajghur is advisedly, and not mistakenly, mentioned in the ballad ; and&#160;<a class="footnote-backref" href="#fnref:p160-10" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-11">
+<p>am irftlined to think the historians have been wrong in naming Raighur at all as the base of the expedition against Singhur. Rajghur is much Either expedient was possible if the place to be signalled to was Rajghur, but not if it was Raighur, which is invisible from Singhur.&#160;<a class="footnote-backref" href="#fnref:p160-11" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-1">
+<p>Laghughur. This is certainly a mistake for Lohghur or Lohaghur, a fort near Lanowli at the head of the Bhore Ghaut. Visapur is close by it. These two forts, which are generally mentioned together, commanded the upper end of the Bhore Ghaut.&#160;<a class="footnote-backref" href="#fnref:p161-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-2">
+<p>The Madhea Ghaut is one of the passes of the Sayadris leading from the Kolaba district into the Bhore State. itis a few miles from Birwadi in the Kolaba district. Up to 1826 it was hardly passable for pack-cattle, though it is so now. A horseman might cross it.&#160;<a class="footnote-backref" href="#fnref:p161-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-3">
+<p>Kolatpore. This is no doubt Poladpore, a small town or kusbeh seven miles from Birwadi (vide Note 1).&#160;<a class="footnote-backref" href="#fnref:p161-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-4">
+<p>Daspati is said to be the title of a group of villages in the Ratnagiri district to the south. Nandawi, or Nandwi, is a village in the Mangaon taluka of Kolaba. There is still a family of Sawunts there. Wadghur is not far from it. Silam is probably identical with Shilim, a village near the two last named. I can throw no light on the identity of Parooche of the fifteen villages. The Gondhali from whom I obtained the ballad was a resident of Wadghur, and he was brought to my notice by Dajirao Sirke, or Shirke, a resident of the neighbourhood.&#160;<a class="footnote-backref" href="#fnref:p161-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-5">
+<p>There are five sacred trees according to the Shastras—Mango, Jamboo, Mudhook, Peepul, Wur.&#160;<a class="footnote-backref" href="#fnref:p161-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-6">
+<p>I have related in the Introduction the history of the adoption of the orange banner by Shiwaji.&#160;<a class="footnote-backref" href="#fnref:p161-6" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-7">
+<p>Mangalai, or Manglai, is the guardian goddess of the hill fort which towers above the city of Satara, and which is called Manglai Devi. Wardani is the guardian goddess of the Par Ghaut. The hill-temple of Parwati is one of the most conspicuous objects near Poona. All the above goddesses—Mangalai, Wardani, Parwati, Bhowani—are different forms of the great goddess Devi, the wife of Shiwa.&#160;<a class="footnote-backref" href="#fnref:p161-7" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p161-8">
+<p>Sakhar is a village two miles from Rajghur on the way to Singhur, and Khangdum about eight miles further. I cannot identify Deve or Devi. take,the accomplishment of the task, bound the person who did it to conquer or die.&#160;<a class="footnote-backref" href="#fnref:p161-8" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>The Kallian gate frequently referred to in the ballad is so named after the village of Kallian two or three miles away, and not after the town of Kallian in the Konkan. It retains the name to this day. [Skt.] Udebhan was, in point of fact, a Rahthor Rajput, though a staunch adherent of the Mogul emperor. The name should be spelt Udeban. His slaughter of a heifer and worship at a mosque must be regarded as thg embellishments of an enemy.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-2">
+<p>Bahiroba is a very favourite village god in the Deccan. He is the same as the Brahman Kala Bhairao, and is represented by a hideous black stone image.&#160;<a class="footnote-backref" href="#fnref:p162-2" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-3">
+<p>The tradition still exists that Singhur was escaladed in the manner related in the ballad. There is nothing in it which is in the least discordant with popular belief in the powers of the iguana or Every district officer must have had proof this. On at least half a dozen occasions I have, as a magistrate, heard of burglaries, where a wall has been climbed in an incomprehensible way, being accounted for by the police and others in exactly the same manner, viz., by the hypothesis that the burglar sent up an iguana with a rope tied to it by which he hauled himself up when the animal had fixed itself on the top of the wall. I remember once that a Brahman chief constable, a man of education, strongly urged this theory.&#160;<a class="footnote-backref" href="#fnref:p162-3" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-4">
+<p>I cannot help being reminded of Ingoldsby’s lines :—</p>
+<p>‘Twenty and three, of high degree,&#160;<a class="footnote-backref" href="#fnref:p162-4" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-5">
+<p>Lay stiff and stark on the crimson’d lea,&#160;<a class="footnote-backref" href="#fnref:p162-5" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-6">
+<p>All—all save one, and he ran up a tree !’ But this is a true Maratha idiom. They do not say, ‘all the 900 but ‘one were killed,’ but first make the statement ‘all the 900 were killed,’ and then add ‘only one escaped.’ Thus aa la sere arr eta at wfamt—The whole village was burnt, only two houses remained.&#160;<a class="footnote-backref" href="#fnref:p162-6" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-7">
+<p>Wageatt, the five weapons. Among both Rajputs and Marathas he was considered a good soldier who could wield the five weaponssword, shield, bow, gun, and spear. The Sikhs had the same notion, though @he arms were different. All of them regarded this fivefold panoply as sacred, and worshipped it when taking it on or off or when&#160;<a class="footnote-backref" href="#fnref:p162-7" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-1">
+<p>It is not impossible that the person referred to was the well-known poet Tulshidas, who wrote extensively in the Brij language. The ballad itself is certainly the work of a Gondhali, but it is by no means impossible that Tulshidas may have been at this time in Poona, and have been sent for by Shiwaji to celebrate the event, and that the writer of the ballad refers to this, instead of inserting his own name as is usually done. Tulshidas Shahir means Tulshidas the Singer. The Mandai is the vegetable bazaar still so called and used at Poona.</p>
+<p>No. III.&#160;<a class="footnote-backref" href="#fnref:p163-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-2">
+<p>The Bhao Sahib, as a millitary commander, was arrogant and foolish, and particularly so in abandoning the traditional habits of Maratha warfare for a pitched battle. He occupied Delhi, ‘defaced ‘palaces, tanks, and shrines, tore down the silver ceiling of the hall of ‘audience which was coined into 17 lacs of rupees, and seized on the ‘throne, no longer so precious as of old, and on all other royal orna- ‘ments. He even proposed to proclaim Viswasrao’ (the Peshwa’s son and heir-apparent) ‘emperor of India’ (Elphinstone). The famous peacock throne, said to have been worth six millions sterling, had been seized in 1739 by Nadir Shah.&#160;<a class="footnote-backref" href="#fnref:p163-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-3">
+<p>“There was a large post erected between the camps by the Bhao, ‘where challenges and duels constantly took place’ (Grant Duff). This was not an uncommon practice, such a post being called a Run-Khamb (zorata)-&#160;<a class="footnote-backref" href="#fnref:p163-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-4">
+<p>I do not know why Ahmed Shah is called the son of a slave-girl. It is probably an empty insult. His descent and early history are well known, and he was the son of Zeman Khan, the hereditary chief of the Abdallis, whose name Ahmed changed to Durani. The Marathas always speak of Afghans as Gilchas, or Gilzyas, a corruption, of course, of Ghilzye, the name of one of the great clans of Afghanistan.&#160;<a class="footnote-backref" href="#fnref:p163-4" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-5">
+<p>The Bhugwa Zenda was the ascetic’s orange banner, the national flag of the Marathas (véde Introduction, p. xxvii). It is said that the Bhao had in the field not only the Bhugwa Zenda, but two of the more gorgeous and ostentatious flags known as Zuree Putkas.&#160;<a class="footnote-backref" href="#fnref:p163-5" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p163-6">
+<p>Govind Punt Bundele. died of a broken heart shortly after the battle. Gopikabai was his wife. Nana is a corruption of Narayen, and generally added as a term of respect.&#160;<a class="footnote-backref" href="#fnref:p163-6" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-1">
+<p>The Bhao no doubt fell in the battle, but his body was never positively identified, and accordingly legends sprung up about his fate, resembling those concerning King James who fell at Flodden.</p>
+<p>No. IV.&#160;<a class="footnote-backref" href="#fnref:p164-1" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-2">
+<p>Nana or Nana Sahib, ze. the Peshwa Balajee Bajeerao, had three sons. The eldest, Viswasrao, fell at Paniput; the second, Thorela Madhoorao, died at Theoor, as already stated; and the third, Narayenrao, was murdered (vide Ballad V.). The ‘two lords of ancient ‘song’ are the mythical heroes of the Ramayana—Rama and Luxmon.&#160;<a class="footnote-backref" href="#fnref:p164-2" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-3">
+<p>[Skt.] bracelet dower,’ asa, chude dan, from chuda, a bracelet, and dan, a gift. This is a term applied by a woman to one who has saved her husband’s life. Bracelets are the sign of existing married life, like the kunku or red mark on the forehead, or the glashri or wedding necklace of black beads, and hence aaqra arra, to ‘demand ‘the bracelet dower,’ always means a prayer or request for the life of the husband. The bracelets are more precious in the eyes of a Hindoo woman whose husband is alive than the wedding-ring to an European woman.&#160;<a class="footnote-backref" href="#fnref:p164-3" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p164-4">
+<p>Modaks, sweetmeat balls. The god Gunputti is supposed to be fond of them. Cf. the following extract from a Bhupali or morning hymn—</p>
+<p>mrat Ugaet sat 1 eat Atealet arct</p>
+<p>OP set wet 1 Tar roast afar ‘I salute the handsome god Gunputti whose head is ornamented with called the tulsi brindavan, and every morning, after bathing, this plant is worshipped by both male and female members of the household, by the latter with special devotion. The legend on the origin of the cult will be found in a paper read by me before the Bombay Anthropological Society on 29th January 1890 (vide Journal of the Society, vol. ii., No. 2).&#160;<a class="footnote-backref" href="#fnref:p164-4" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-1">
+<p>Gopikabai was her mother-in-law, the widow of Nana Sahib.&#160;<a class="footnote-backref" href="#fnref:p165-1" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-2">
+<p>Raghoba, the usual name of Ragonathrao, the uncle of Madhoorao and Narayenrao (vide Ballad V.).&#160;<a class="footnote-backref" href="#fnref:p165-2" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-3">
+<p>Stone of death—Dharma Shila, «fas, the stone on which a suttee places her foot in order to ascend the pyre and the first step to the gate of heaven.&#160;<a class="footnote-backref" href="#fnref:p165-3" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-4">
+<p>Sulochana (vzde Ballad X.).</p>
+<p>No. V.&#160;<a class="footnote-backref" href="#fnref:p165-4" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-5">
+<p>Dada or Dada Sahib is Ragonathrao, more commonly known as Raghoba, the uncle of the dying Peshwa and of his successor. He had been imprisoned by Madhoorao and was again imprisoned by Narayenrao. He was a weak, rather than a bad man, and dominated by his wife Anundibai, an unscrupulous and violent woman, between whom and Gopikabai, the mother of Narayenrao and Madhoorao, the bitterest hostility existed. ? That is to say, Bhadrapad Shood Triyodashi [Skt.] Ux wateW), the thirteenth day of the bright half of the month Bhadrapad (August- September). The Hindus reckon by lunar months, divided into two halves each of 15 days, one ‘shood,’ when the moon is waxing, the other ‘wud,’ when the moon is waning, or the bright and dark halves of the month.</p>
+<p>No. VI.&#160;<a class="footnote-backref" href="#fnref:p165-5" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-6">
+<p>Nana Furnavis. His real name was Balajee Janardhun.&#160;<a class="footnote-backref" href="#fnref:p165-6" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-7">
+<p>Shreemunt simply means noble or rich or illustrious, but is here used to designate the Peshwa.&#160;<a class="footnote-backref" href="#fnref:p165-7" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p165-8">
+<p>Mankuree literally means a great man, but it was originally the name by which those Marathas who had been munsubdars (hélders of rankidependent on the number of horse commanded, as of 500, 1000,&#160;<a class="footnote-backref" href="#fnref:p165-8" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-1">
+<p>That is, Musheer-ool-Moolk, the Nizam’s Minister, who had insulted the Marathas by proclaiming in open durbar before the Nizam, while discussions were going on with the Maratha envoys, that Nana Fumavis should be made, if necessary, to come to ‘the presence’—that is, appear before the Nizam. The cacophony of his name might well confound a Gondhali into the extraordinary corruption Mushrum Moolmoolukha.</p>
+<p>No. VII.</p>
+<p>There were two battalions of Native Infantry (VIth and VIIth), ard tw8 guns, under the command of Colonel Burr at Garpir, on the right bank of the Mutha river, close to the present site of the Collector’s office. On the 1st November 1817 these troops, with the Bombay European Regiment, which had joined the day before, quitted Garpir, leaving one company to guard the cantonment and 250 men to reinforce the Resident’s escort, and, crossing the Mutha, marched to Kirkee.&#160;<a class="footnote-backref" href="#fnref:p166-1" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-2">
+<p>The bard is not very clear in his dates or descriptions. The battle was fought on 5th November 1817.&#160;<a class="footnote-backref" href="#fnref:p166-2" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-3">
+<p>There is apparently some confusion between Lieutenant-Colonel Burr, who commanded the brigade at Garpir and subsequently the British forces in the battle of Kirkee, and the Commandant of the Bombay European Regiment, which had been sent for in great haste, and was able, by great exertions, to join in time for the battle.</p>
+<p>No. VIII.&#160;<a class="footnote-backref" href="#fnref:p166-3" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-4">
+<p>Pindi—the Phallic emblem.</p>
+<p>No. IX.&#160;<a class="footnote-backref" href="#fnref:p166-4" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-5">
+<p>More correctly Harischandra, A full description of this old hill fortress, with its caves and temples, will be found at pp. 717-719 of Vol. xvii. of the ‘ Bombay Gazetter-—Ahmednagar District. The fort is 4700 feet above sea-level. On the west a horse-shoe cliff over 2000 feet in height falls towards the Konkan. The phenomenon called the Circular Rainbow is often observable from the brink of this stupendous precipice, when the ‘ Konkan fog stratum’ rises, boiling up from below, as far as the summit of the cliff, without spreading over the tableland, The caves are Brahmanical, and date probably from the roth or 11th century A.D, Below them is a large reservoir.&#160;<a class="footnote-backref" href="#fnref:p166-5" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p166-6">
+<p>[Skt.]&#160;<a class="footnote-backref" href="#fnref:p166-6" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-1">
+<p>A pagah is a body of horse under one commander.&#160;<a class="footnote-backref" href="#fnref:p167-1" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-2">
+<p>Jesht and Ashad (May-June and June-July) are taken as respectively the last month of the hot weather and the first of the rains.&#160;<a class="footnote-backref" href="#fnref:p167-2" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-3">
+<p>The koolkurnee is the hereditary village accountant of the Maratha Deccan, maintained out of rent-free land attached to the office, as the patel or head of the village also is. The latter is almost always a Maratha by caste, and the former, who must, of course, be an educated man, a Brahman. The hereditary office or wuttun of patel or koolkurnee is very highly valued. c&#160;<a class="footnote-backref" href="#fnref:p167-3" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-4">
+<p>The ‘hukk,’ or right, of a patel, means the possession of the hereditary office of patel, or headman, of a village, which in this case was conferred by the Mahomedan upon his captor.&#160;<a class="footnote-backref" href="#fnref:p167-4" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-5">
+<p>Maruti is the popular Marathi name for the monkey-god Hunooman, the favourite deity of the Maratha ryot.&#160;<a class="footnote-backref" href="#fnref:p167-5" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-6">
+<p>The river of blood, Vyeturnee, is the Styx of Hindoo mythology. The waters of this agreeable stream, which is several miles in width, consist of boiling blood and other more offensive ingredients.&#160;<a class="footnote-backref" href="#fnref:p167-6" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-7">
+<p>Bhimthuree in the Poona district was, with other parts of the Deccan, famous for its breed of the small hardy horses which mounted the Maratha cavalry.&#160;<a class="footnote-backref" href="#fnref:p167-7" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-8">
+<p>Hortee is a village between the Seena river and Beejapore, where the road crosses a high defensible ridge of hills.&#160;<a class="footnote-backref" href="#fnref:p167-8" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-9">
+<p>Small-pox. The name is that of the wife of Shiwa, who was, among other attributes, goddess of small-pox. 144 A kos in this part of the Deccan is two miles.&#160;<a class="footnote-backref" href="#fnref:p167-9" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-10">
+<p>By certain acts of self-sacrifice, the human being attains to Swerga or paradise. ‘OF such self-sacrifices, that of the suttee is the most ‘remarkable, as it has also been the most common. The wife who&#160;<a class="footnote-backref" href="#fnref:p167-10" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-11">
+<p>burns with the corpse of her lord lives with her husband as his consort ‘in paradise ; she procures admission also to that sacred abode for ‘seven generations of her own and his progenitors, even though these&#160;<a class="footnote-backref" href="#fnref:p167-11" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p167-12">
+<p>should have been consigned, for the punishment of their own misdeeds, “to the abodes of torture over which Yama presides. . . . Sometimes,&#160;<a class="footnote-backref" href="#fnref:p167-12" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-1">
+<p>vermillion upon the wall of her house as an omen of prosperity,’ &amp;c.— (Forbes’s Rasma/la, 2nd ed., p. 690).</p>
+<p>Her face unveil’d, in rich attire</p>
+<p>She smites the stone with fingers red;</p>
+<p>‘Farewell the palace ! to the pyre</p>
+<p>‘We follow, widows of the dead.’</p>
+<p>(SiR A. [Skt.] pie cpmpulsory immolation of Yamooni on Mulharee’s funeral pyre annot be strictly compared with a voluntary suttee, but once it had been declared that ‘ Sut had come upon her,’ a woman would have very little option left. Compulsory suttees were certainly not uncommon. The suttee of Sukwarbye, the widow of the raja Shao, was practically compulsory, though I believe the intrigue which led to it is generally condemned by Marathas.&#160;<a class="footnote-backref" href="#fnref:p168-1" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-2">
+<p>This is the red powder used now at the Holi and other occasions; it is obtained from several plants.&#160;<a class="footnote-backref" href="#fnref:p168-2" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-3">
+<p>The corpse of a Hindu is placed on the pyre with the feet to the north and head to the south. The south is the quarter over which Yama, the god of the dead, presides, and hence the practice.</p>
+<p>Printed by T. and A. ConsTaBLe, Printers to Her Majesty</p>
+<p>at the Edinburgh University Press&#160;<a class="footnote-backref" href="#fnref:p168-3" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-1">
+<p>Savagey - 14] Fitzpatrick (W. J.) - [Skt.] Lytton (Earl of) - - 15 Sinclair (A.)- - -</p>
+<p>@ 14, 22 Fitzwygram Sir - [Skt.] Macaulay (Lord) - 4, 15, 21 Smith (R. Bosworth) - ir Edwin) 6, 14, [Skt.] Ford (H.)_ - - - 9; Macdonald (George) - 24 —— (W. P. Haskett) - T. - [Skt.] Forster (F.) - - - 16; Macfarren (Sir G,. A.) - 23 Sophocles - - - V.J.) - - - Fowler (J. [Skt.] - - g' Mackail (J. W.) - - 13, Southey (R.) - - J.- Francis (Francis) - 9 Macleod (H. D.) - +12, 21 Stanley (Bishop) - - - Lys (Author of) a Francis aaa jay: 72 aeeherwon (H. A) - 9 Steel (A -</p>
+<p>- 5,10] Freeman war - 3 Maher Ce [Skt.] Ole - Walter) 5, 12, 22 Froude Janes A.) 3, 5, 16} Marbot (Baron de} - 5 Stephen Sie James), -</p>
+<p>- 2! Furneaux ( - = 17; Marshman ( - tephens ( orse) - xander) - - 10 Gardiner (Samuel R.) - 3 Martin (A.P.) - - a Stevenson (R. L.) 15, mes) - - [Skt.] Gilkes (A. [Skt.] - - [Skt.] Martineau (James) - [Skt.] Stock (St. George) - S. W.) - - 6,8! Gleig (G. R.) - [Skt.] Maskelyne (J. N.) - g;‘Stonehenge’ = - Ye oe - [Skt.] - - - 14! Maunder (S.) - 19 Stuart-Wortley (A. J ould (S.) - [Skt.] (G.F.) - - 12} Max Muller (F.) - 11, 12, 24 ' Stubbs (J. W.) S.A. and Mrs.) 12 Granville (H., Countess) 5 Me Te - 4! 4! Suugis [Skt.] , 3B Kw hi&#160;<a class="footnote-backref" href="#fnref:p170-1" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p170-2">
+<p>[Skt.] - ) [Skt.] (T. Hill) - - 1 Melville (G. J. Whyte) e (Earl of) - u revor [Skt.] - - eade ( [Skt.] uffolk an erkshire ield {Ear} of) - 15 Greville (C.C. F.) - 3 Mendelssohn (Felix) - 3 Sulliv an (Sin E.j- - (Duke o: - [Skt.] Grey (Mrs. W.) - - 20 erivale (Dean) - - ully (James) - Prof.) - - 13 Haggard (H. Rider) _ - 16, 20; Mill (James) - - 4) Sued am (A. and G. y 3. Hugh)- - 14 Halliwell-Phillipps (J.) 5 —— (John Stuart) -11, 2 Al Suttner (B. von) - - Waitey 2 [Har (awyr’ 2 SI Molesworth (Mrs) ai Symon)</p>
+<p>- al .B)- - - wi - es - 1(B) - [Skt.] 14 Harte (Bret) - - 16} Monck (W. H. S.) - Ir Free dE - - iW) - - [Skt.] Hartwig (G.) - -17,18{ Montague (C.) - - [Skt.] Thomson (Archbishop) (B.) - + ar}Hassall(A). - - [Skt.] Montagu (F.C.)- — - [Skt.] Todd (A.) (Guy) - - [Skt.] Hawker (Col. Peter) - [Skt.] Murdoch (W. G. Burn) 7 Toynbee (A). - K.H.) - 5, 22,24) Hearn (W.E.)_ - - [Skt.] Nansen (F.) - - - 7 Trevelyan (Sir G. 0.) - (Lady) - - 6 Heathcote GoM. &amp;C.G.) 8 Nesbit ee - - 15 Sry egPe (Anthony) - rd) - - 2, 8, 12] HelmhoJtz(Hermann von) 18} O’Brien . - - ‘yrrell ( - - yh) - 't0 Hodgson (Shad. H.) - 10, 22 Gliphant cars) - - 16 yemey (Francis P) - .F, - [Skt.] - 5 Osbourne - + [Skt.] Virgil - - (H. A) - - 7 Hornung (E. W.) - 16, Parr (Mrs.) - - - 16 Von Hohnel ‘. )- - H.T.) - - [Skt.] - — - 7, Payn(James) - — - 16 Wakeman (H. O.) - ) - - 21 Howitt (William) - 7! Payne-! Gallwey (Sir R.) 8,9, Walford (Mrs.) - - \: (Montagu) - 3{Hullah (John) - - 23 Peary (J. andR.) - - 7 Wallaschek (R.) - - iscount - - 8] Hume (David) - - ro Perring (Sir P.) - - 23 Walker (Jane H.) - E.A) - - [Skt.] Hunt (W.) - 3' Phillips sWolley (C.) - 8,16!Walpole (Spencer) - imuel) - - 22 Hutchinson (Horace G.) 8, Piatt(S.&amp;J.J)- - 15 Walsingham (Lord) - il-Walker (A.)- Huth (A. H.) 13 Plato - - - - 433{WalterJ.) - -) - ndeley-Pennell (H.) 8 Ingelow (Jean) - - 14, 19, 20 Bole Wy, [Skt.] ) - 9 wien (A. BT &gt; - RF) - - 3 Jefe (Richard), [Skt.] 21, 2 poole (W.H. and ™ 22 wee E.) - -</p>
+<p>- [Skt.] - 7 os - liawora) - = 13, 3 Johnstone y= - ) - ro Pritchett a - 8 é West iB. B) -</p>
+<p>- 0. - 23] Prendergast - eir - 2. = suck (W. J.) - ones ye - [Skt.] Proctor - 9, 18, 23 ;—— - (L. NY i) - ao orden (W.L) - - [Skt.] (James) - 3 Weyman (Stanley) - ne(A.) - = [Skt.] Joyce (P.W.) -— - [Skt.] Ransome (Cyril) - —- Whately (Archbishop)- ton ohn) e 13 eatin M. - - 10 Brandes 0.) - 13, 15; 16 Whi wide * 5 - are ‘ow- alisc )- - 24} Ric 13 ‘ishaw - = t [Skt.] . [Skt.] - 20} Kant (I.) - - 10} Richardson (Sir B. Ww) 23 Wilcocks (J. C.) - - arding) - - 8 Kendall (May) - - 14 Ricksby Jor _ - - Il Wien tn - - ion Bishop) - an Kitchin (6. W.) - - 3 Riley J AM 3 ys - 15 Wilson “ey - -</p>
+<p>- Bi illic’ . - - [Skt.] (ase - - Ir illic’ - -</p>
+<p>- [Skt.] Knight - » 9,21} Rockhi - 7 Wis! - oe ioe). N.) &gt; Oh tadd (G. 7) - «= [Skt.] (Peter M.)- [Skt.] (H.W) - - E. L.) - [Skt.] Lang (Andrew) Romanes(G. J.)- - [Skt.] - - = = = [Skt.] 3,8 , 13) Thy 16, 19), 23 Roberts (C. G D) - [Skt.] - - awe we 4 3} Ranalde (A - alWvlie ff Hi. e Youatt (W.) - Zeller (Z.) - TS. - +15, 20} Lecky (W. E. H.) - 314 Rossetti ( ys - al, 23&#160;<a class="footnote-backref" href="#fnref:p170-2" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p174-1">
+<p>vols. Crown 8vo., 6s. each.&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p175-1">
+<p>&#36;tubbs.—History or THE UNIVERSITY OF ENGLAND since the Accession of George III.</p>
+<p>i Dustin, from its Foundation to the End of 1760-1870. By Sir THomas ERSKINE May,</p>
+<p>i the Eighteenth Century. By J. W. Stusss. K.C.B. (Lord Farnborough). 3 vols. Crown</p>
+<p>8vo., 12s. 6d. 8vo., 18s.&#160;<a class="footnote-backref" href="#fnref:p175-1" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-1">
+<p>vols. Crown 8vo. Vol. I., 1399-1404,</p>
+<p>tos. 6d. Vol. II., 15s. Vol. III. [In prep. ARTHUR [Skt.] M.A. Crown 8vo., 6s.</p>
+<p>Biography, Personal Memoirs, &amp;c.</p>
+<p>Hamilton.—Lire or Sir WILLIAM Aymstrong.—THE Lire anp [Skt.] OF</p>
+<p>Hamitton. By R. P. Graves. 3 vols. Epmunp J. ARMSTRONG. Edited by G. F. ARMSTRONG. Fcp. 8vo., 7s. 6d.</p>
+<p>15s.each. ADDENDUM. 8vo., 6d. sewed. Bacon.—Tue Lerrers anp Lire oF</p>
+<p>Havelock.—Memorrs or Sir HENRY Francis Bacon, [Skt.] ALL HIS Oc-</p>
+<p>Havetocx, K.C.B. By Joun CrarK [Skt.] Works. Edited by James SPEp-</p>
+<p>Marsuman. Crown 8vo., 3s. 6d. DING. 7 vols. 8vo., £4 45.</p>
+<p>Macaulay.—THE Lire aND [Skt.] OF Bagehot.—BiocrapuicaL Stupies. By</p>
+<p>Lorp Macautay. By the Right Hon. Sir WALTER BaGEHoT. 8vo., 12s.</p>
+<p>G. O. TREVELYAN, Bart. Boyd.—Twenty-FivE Years oF ST. ANDREWS, 1865-1890. By A. K. H. Boyp,</p>
+<p>Popular Edition. 1 volume. Cr. 8vo., 2s. 6d. D.D., LL.D., Author of ‘ Recreations of a</p>
+<p>Student’s Edition. r volume. Cr. 8vo., 6s. Country Parson,’ &amp;c. 2 vols. 8vo. Vol.</p>
+<p>Cabinet Edition. 2 vols. Post 8vo., 12s. I. 12s. Vol. II. 15s.</p>
+<p>Library Edition. 2 vols. 8vo., 36s. Carlyle—Tuomas CarLyLe: a History</p>
+<p>Marbot.—T HE [Skt.] OF THE BARON of his Life. By J. A. FRoupe. 1795-1835. 2 vols. Crown 8vo., 7s.</p>
+<p>DE Marsot. Translated from the French 1834-1881. 2 vols. Crown 8vo., 7s.</p>
+<p>by ARTHUR JoHN BuTLER, M.A. Crown</p>
+<p>8vo., 75. 6d. Erasmus.—Lire anp [Skt.] or ERAs- MUS: a Series of Lectures delivered at Ox-</p>
+<p>Montrose.—DrEEps oF Montrose: THE ford. By JAMEs ANTHONY [Skt.] 8vo., 155.</p>
+<p>MEMoIRS OF JAMES, MARQUIS OF MONTROSE,</p>
+<p>1639-1650. By the Rev. GzorGE WIsHarRT, Fabert.—Apsrauam Fapert: Governor</p>
+<p>D.D., (Bishop of Edinburgh, 1662-1671). of Sedan and Marshal of France. His Life</p>
+<p>Translated by the Rev. ALEXANDER Murand Times, 1599-1662. By Gzorce Hoopzr.</p>
+<p>pocH and H. F. MoreELanp SIMpson, 4to., With a Portrait. 8vo., ros. 6d.</p>
+<p>36s, net. Fox.—TuHe Earty Hisrory or CHARLES</p>
+<p>Seebohm.—THE Oxrorp [Skt.]— James Fox. By the Right Hon. Sir G. O.</p>
+<p>Jonn CoLet, ERASMUS AND THOMAS MorE: . , TREVELYAN, Bart.&#160;<a class="footnote-backref" href="#fnref:p176-1" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-2">
+<p>Library Eftition. 8vo., 18s.</p>
+<p>a History of their Fellow-Work. By Frep-</p>
+<p>ERIC [Skt.] 8VO., 145. Cabinet Edition. Crown 8vo., 6s. Granville—Tue Letrers or Harriet</p>
+<p>Shakespeare.—OvuTLINES OF THE LIFE Countess GRANVILLE, 1810-1845. Edited</p>
+<p>OF SHAKESPEARE. By J. O. HALLIWELLby her Son, the Hon. F. LEvEson Gower.</p>
+<p>PuHILuipps. With numerous Illustrations</p>
+<p>and Fac-similes. 2vols. Royal 8vo., £1 Is.&#160;<a class="footnote-backref" href="#fnref:p176-2" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p176-3">
+<p>vols. 8vo., 32s.&#160;<a class="footnote-backref" href="#fnref:p176-3" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>Illustrations. Crown 8vo., 3s. 6d.</p>
+<p>Library Edition. With 2 Maps and 141</p>
+<p>Illustrations. 8vo., 215. Bent.—Works by J. THEODORE Bent, F.S.A., F.R.G.S.</p>
+<p>Cabinet Edition. With 2 Maps and 114</p>
+<p>Illustrations. Crown 8vo., 75. THE RuINED [Skt.] OF [Skt.]</p>
+<p>Popular Edition. With 103 Illustrations. being a Record of Excavation and Ex-</p>
+<p>4to., 6d. sewed, 1s. cloth. ploration in 1891. With Map, 13 Plates, and 104 Illustrations in the Text. Crown</p>
+<p>IN THE [Skt.] THE TROPICS, AND THE 8vo., 7s. 6d.</p>
+<p>‘ROARING ForTIEs’. Tue SacrED CIty OF THE [Skt.]</p>
+<p>Cabinet Edition. With @Map and 220 being a Record of Travel and Research in</p>
+<p>Illustrations. Crown 8vo., 7s. 6d. Abyssinia in 1893. With 8 Plates and 65</p>
+<p>Popular Edition. With 183 Illustrations. Illustrations in the Text. 8vo., 18s.</p>
+<p>4to., 6d. sewed, 1s. cloth. Boothby.—On THE WaLvaBy; or, Through</p>
+<p>THREE [Skt.] IN THE ‘ SUNBEAM’. the East and Across Australia, By Guy</p>
+<p>Popular Edition. With 346 Illustrations. Boorusy. 8vo., 18s.</p>
+<p>4to., 2s. 6d.&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-1">
+<p>By R. WuHaTELy. 8vo. tos. 6d.&#160;<a class="footnote-backref" href="#fnref:p182-1" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p182-2">
+<p>vols. 8vo., 28s.</p>
+<p>[Skt.] oF Logic. Cr. 8vo., 4s. 6d. Mill.— Works by Joun Stuart MILL.</p>
+<p>[Skt.] OF RHEToRIC. Crown 8vo., A System oF Loaic. Crown 8vo., 3s. 64,</p>
+<p>ts. 6d.</p>
+<p>[Skt.] ON REASONING.</p>
+<p>Fcp. 8vo., On Liserty. Crown 8vo., 1s. 4d.</p>
+<p>1s. 6d. On REPRESENTATIVE GOVERNMENT.</p>
+<p>Zeller.—Works by Dr. Epwarp [Skt.] Crown 8vo., 2s.</p>
+<p>Professor in the University of Berlin. UTILITARIANISM. 8vo., 5S.</p>
+<p>Tue Sroics, [Skt.] AND [Skt.] EXAMINATION OF SIR WILLIAM HaMIL-</p>
+<p>Translated by the Rev. O. J. [Skt.] TON’s PHILOSOPHY. 8vo., 16s.</p>
+<p>M.A. Crown 8vo., 155. NATURE, THE UTILITY OF RELIGION,</p>
+<p>[Skt.] OF THE HIsTORY OF GREEK AND THEISM. Three Essays. 8vo., 5s.</p>
+<p>PuitosopHy. Translated by Saray F.</p>
+<p>[Skt.] and EveLyNn ABBoTT. Crown Monck.—Intropuction To Loaic. By</p>
+<p>8vo., tos. 6d. W.H. S. Moncx. Crown 8vo., 5s.</p>
+<p>PLATO AND THE [Skt.] ACADEMY.</p>
+<p>Translated by Saran F. [Skt.] and Sidgwick.—Distinction: and the Criti-</p>
+<p>ALFRED Goopwin, B.A. Crown 8vo., cism of Behef. By ALFRED SipGwick.</p>
+<p>18s. Crown 8vo., 6s.</p>
+<p>SocRATES AND THE SocraTic [Skt.] Stock.—Depuctive Locic. By Sr.</p>
+<p>Translated by the Rev. O. J. [Skt.] GEORGE Siock. Fep. 8vo., 3s. 6d.</p>
+<p>M.A. Crown 8vo., ros. 6d.</p>
+<p>[Skt.] OF CATHOLIC PHILOSOPHY.</p>
+<p>(Stonyhurst Sertes).</p>
+<p>Morat PHILosoPuHy (ETHICS AND NATURAL A Manvuav or Poviticat Economy.</p>
+<p>Law. By JoserH Rickasy, S.J. Crown C. S. Devas, M.A. Crown 8vo., 6s. 6d.</p>
+<p>8vo., 5S. First PRIgcIPLES OF KNOWLEDGE. Joun Rickasy, S.J. Crown 8vo., 5s.</p>
+<p>NaturaL THEOLOGY. By BERNARD</p>
+<p>By Joun Ricx-</p>
+<p>BoEpDpER, S.J. Crown 8vo., 6s. 6d. GENERAL METAPHYSICS. aBy, S.J. Crown 8vo., 5s.</p>
+<p>PsycHoLtocy. By MicuaEL Mauer, S.J Loaic. By RicHarp F. CuarkeE, S.J.</p>
+<p>Crown 8vo., 6s. 6d. Crown 8vo., 5s.&#160;<a class="footnote-backref" href="#fnref:p182-2" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>vols. Crown 8vo., Ios.</p>
+<p>StTurGis. 16mo. 5s.</p>
+<p>Works of Fiction, Humour, &amp;c. Anstey.—Works by F. AnstEy, Author of Beaconsfield—Works by the Earl of ‘Vice Versa’.</p>
+<p>[Skt.]</p>
+<p>[Skt.] AND TaLEs. Cheap Edition. THE Brack Poop-eg, and other Stories.</p>
+<p>Complete in 11 vols, Cr. 8vo., rs. 6d, each, Crown &amp;vo., 2s. boards, 2s. 6d. cloth.</p>
+<p>Vivian Grey. * Henrietta Temple.</p>
+<p>The Young Duke, &amp;c. Venetia. Tancred. Voces Poputti. Reprinted from‘ Punch’.</p>
+<p>Alroy, Ix1on, &amp;c. Coningsby. Sybil. First Series. With 20 Illustrations by</p>
+<p>ContariniFlemmg,&amp;c. Lothair. Endymion. J. BERNARD PARTRIDGE. Crown 8vo., 35. 6d.</p>
+<p>NovE.Ls AND TaLes. The Hughenden</p>
+<p>Edition. With 2 Portraits and 11 Vig- THE TRAVELLING ComPaNIons. Re-</p>
+<p>nettes. 11 vols. Crown 8vo., 42s. piinted from ‘Punch’. With 25 Illust.</p>
+<p>Clegg.—Davin’s Loom: a Srory of Rochby J. BERNARD PARTRIDGE. Post 4to., 5s.</p>
+<p>dale life in the early years of the Nineteenth THE MAN FROM BLANKLEY’sS: a Story</p>
+<p>Centuy. By Joun TRarForD [Skt.] Cr. in Scenes, and other Sketches. With 24</p>
+<p>8vo., 6s. Illustrations by J. BERNARD PARTRIDGE.</p>
+<p>Deland.—Works by Marcaret [Skt.] Fcp. 4to., 6s.</p>
+<p>Author of ‘John Ward’. Astor.—A Journey IN OTHER WoRLDs.</p>
+<p>Tue Story oF A CufLp. Cr. 8vo., 5s.</p>
+<p>Mr. Tommy Dove, and other Stories. a Romance of the Future. By JoHn Jacos Astor. With 1o Illustrations. Cr. 8vo., 6s.</p>
+<p>Crown 8vo. 6s.</p>
+<p>Dougall.—Works by L. Douca.t. Baker—By THE WESTERN SEA. By</p>
+<p>Becears Att Crown 8vo., 3s. 6d. James Baker, Author of‘ John Westacott’.</p>
+<p>Wuat Necessity Knows. Cr. 8vo., 6s. Crown 8vo., 3s. 6d.&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p188-1">
+<p>of which are coloured, and 549 Illustrations in Phe Text. Crown 8vo., 7s. 6d.</p>
+<p>THE PoLtar WorRLbD. With 3 Maps, 8</p>
+<p>Plates and 85 Woodcuts. 6vo., 7s. net. [Skt.] AND Motus (British). With 12 coloured Plates and a large</p>
+<p>THe SUBTERRANEAN WoRLD. With 3 number of [Illustrations in the Text.</p>
+<p>Maps and 80 Woodcuts. 8vo., 7s. net. tos. 6d. net. {In the press.&#160;<a class="footnote-backref" href="#fnref:p188-1" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-1">
+<p>Illustrations 35 6d</p>
+<p>Spanish Armada s12vols 35 6d each Baker’s (Sir 8 W) Eight Years in Ceylen.</p>
+<p>Gleig’s (Rey. G. R.) Life of the Duke of With 6 Illustrations 35 6d</p>
+<p>Wellington. With Portrait 35 6d Baker’s (Sir 8. W.) Rifle and Hound in Ceylon-</p>
+<p>Haggard’s (H. R.) She: A History of Adventure With 6 Illustrations 35 6d&#160;<a class="footnote-backref" href="#fnref:p191-1" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-2">
+<p>Illustrations 35 6d Baring-Gould’s (Rey. 8.) Curious Myths of the</p>
+<p>Haggard’s (H.R.) Allan Quatermain. With Middle Ages. 35 6d</p>
+<p>2o Illustrations 6 Baring-Gould’s (Rey. 8.) Origin and Develop-</p>
+<p>Haggard’s (H. R) Colonel Quaritch, [Skt.] a ment of Religious Belief. 2 vols 6d each</p>
+<p>Tale of Country Life 35 6d Brassey’s (Lady) A Voyage in the ‘Sunbeam’.</p>
+<p>Haggard’s (H. R) Cleopatra. With 29 Full</p>
+<p>page Illustrations 3s 6d With 66 Illustrations 35 6d</p>
+<p>Haggard’s (H. R) Eric Brighteyes. With 51 Clodd’s (E.) Story of Creation. a Plain Account</p>
+<p>Illustrations 35 6d of Evolution With 77 Illustrations 35 6d</p>
+<p>Haggard’s (H. R.) Beatrice. 35 6d Conybeare (Rey. W. J.) and Howson’s (Very</p>
+<p>Haggard’s (H. R ) Allan’s Wife With 34 Illus Rey. J. 8.) Life and Epistles of St Paul.</p>
+<p>trations 35 6d&#160;<a class="footnote-backref" href="#fnref:p191-2" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-3">
+<p>Illustrations 35 6d@</p>
+<p>Haggard’s (H. R.) The Witch’s Head. With Dongall’s (L.) Beggars All a Novel</p>
+<p>3s 6d</p>
+<p>Illustrations 6d</p>
+<p>A Tale of Doyle’s (A. Conan) Micah Clarke.</p>
+<p>R.) Mr. Meeson’s Will, With</p>
+<p>Haggard’s (H. Monmouth s Rehellion</p>
+<p>Illustrations 35 6d</p>
+<p>Hatten [Skt.] BR) Dawn. With 16 Illustrations Doyle’s (A. Conan) The Captain of the Polestar, and other Tales 35 67</p>
+<p>Hecgard’e (H. R.) and Lang’s (A) Tre World’s Froude’s (J. A.) Short Studies on Great Subjects. 4 vols 35 6d each</p>
+<p>Desire. With 27 Illustrations 35 67 Froude’s (J. A.) Casar aSketch 35 6d</p>
+<p>Harte’s (Bret) In the Carquinez Woods and Froude’s (J. A.) Thomas Carlyle. a History of</p>
+<p>other Stories. 3: 62 his Life</p>
+<p>Helmholtz’s (Hermann yon) Popular Lectures 1795 1835 2vols 7s</p>
+<p>on Scientific Subjects. With 68 Woodcuts 1834 1881 2vols 7s</p>
+<p>2vols 3s 6d each</p>
+<p>Howitt’s (W.) Visits to Remarkable Places. Froude’s (J. A.) The Two Chiefs of Dunboy: Irish Romance of the Last Century 3s 6d&#160;<a class="footnote-backref" href="#fnref:p191-3" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p191-4">
+<p>Illustrations 3s 6d.&#160;<a class="footnote-backref" href="#fnref:p191-4" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p193-1">
+<p>8vo., 35. 6d. each. Hopsson. Crown 8vo., 8s. 6d,&#160;<a class="footnote-backref" href="#fnref:p193-1" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p194-1">
+<p>Half-Hours with the Millionaires”. Fep, LxonarD, late 2nd East Lancashire Regi-</p>
+<p>8vo., 2s. 6d. ment. Royal 8vo., 21s. net. a Study, By the Author of ‘ Supernatural 18mo., 6s. Religion’. 8vo., 6s. 10,000/9/94.&#160;<a class="footnote-backref" href="#fnref:p194-1" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-ballad-of-sulochana.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 10. The Ballad of Sulochana">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+10. The Ballad of Sulochana
+</div>
+</div>
+</a>
+<a href="../lib-ic-2674770-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

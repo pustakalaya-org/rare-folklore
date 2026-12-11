@@ -1,0 +1,556 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2666573-text/the-trust-property.html">
+<link rel="prev" href="raja-and-rani.html">
+<link rel="next" href="the-riddle-solved.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. THE TRUST PROPERTY - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-the-trust-property" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. THE TRUST PROPERTY
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Mashi and Other Stories (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mashi-and-other-stories.html" class="md-nav__link">
+<span class="md-ellipsis">
+MASHI AND OTHER STORIES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mashi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. MASHI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-skeleton.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SKELETON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-auspicious-vision.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE AUSPICIOUS VISION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-supreme-night.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE SUPREME NIGHT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="raja-and-rani.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. RAJA AND RANI
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. THE TRUST PROPERTY
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-trust-property.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. THE TRUST PROPERTY
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-trust-property" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 THE TRUST PROPERTY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-riddle-solved.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE RIDDLE SOLVED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-elder-sister.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE ELDER SISTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="subha.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. SUBHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-postmaster.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE POSTMASTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-river-stairs.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. THE RIVER STAIRS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-castaway.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE CASTAWAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="saved.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. SAVED
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="my-fair-neighbour.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. MY FAIR NEIGHBOUR
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-the-trust-property" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 THE TRUST PROPERTY
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-the-trust-property">Chapter 6: THE TRUST PROPERTY<a class="headerlink" href="#chapter-6-the-trust-property" title="Permanent link">&para;</a></h1>
+<h2 id="61-the-trust-property">6.1 THE TRUST PROPERTY<a class="headerlink" href="#61-the-trust-property" title="Permanent link">&para;</a></h2>
+<p>Jaganath Kundu. ‘When you have paid me back all that I have spent on your food and clothing, it will be time enough to give yourself these airs,” Such food and clothing as was customary in Jaganath’s household could not have cost very much. Our rishis of old managed to feed and clothe themselves on an incredibly small outlay. Jaganath’s behaviour showed that his ideal in these respects was equally high. That he could not fully live up to it was due partly to the bad influence of the degenerate society around him, and p.rtly to certain unreasonable demands of Nature in her attempt to keep body and soul together.</p>
+<p>So long as Brindaban was single, things went smoothly enough, but after his marriage he began { to depart from the high and rarefied standard cherished by his sire. It was clear that the sons ideas of comfort were moving away from the spiritual to the material, and imitating the ways ° of the world. He was unwilling to put up with the discomforts of heat and cold, thirst and hunger. His minimum of food and clothing rose apace.</p>
+<p>Frequent were the quarrels between the father and the son. At last Brindaban’s wife became seriously ill and a kadiraj' was calied in. But when the doctor prescribed a costly medicine for his patient, Jaganath took it as a procf of sheer incompetence, and turned him out immediately. At first Brindaban besought his father to allow the treatment to continue; then he quarrelled with him about it, but to no purpose. When his wife died, he abused his father and called him murderer.</p>
+<p>‘Nonsense !’ said the father. ‘Don’t people die even after swallowing all kinds of drugs? If costly medicines could save life, how is it thut kings and emperors are not immortal? You don’t expect your wife to die with more pomp and<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">1</a></sup> ceremony than did your mother and your grandmother before her, do you?’</p>
+<p>Brindaban might really have derived a great consolation from these words, had he not been overwhelmed with grief and incapable of proper thinking. Neither his mother nor his grand~ mother had taken any medicine before making their exit from this world, and this was the timehonoured custom of the family. But, alas, the younger generation was unwilling to die according to ancient custom. The English had newly come to the country at the time we speak of. Even in those remote days, the good old folks were horrified at the unorthodox ways of the new generation, and sat speechless, trying to draw comfort from their hookas.</p>
+<p>Be that as it may, the modern Brindahan said to his old fogy of a father: ‘I am off.’</p>
+<p>The father instantly agreed, and wished publicly that, should he ever give his son one single pice in future, the gods might reckon his act as shedding the holy blood of cows. Brindaban in his turn similarly wished that, should he ever accept anything from his father, his act might be held as bad as matricide. The people of the village looked upon this small revolution as a great relief after a long period of monotony. And when Jaganath disinherited his only son, every one did his best to console him. All were unanimous in the opinion that to quarrel with a father for the sake of a wife was possible only in these degenerate days. And the reason they gave was sound too. ‘ When your wife dies,’ they said, ‘ you can find a secoad one without delay, But when your father dies, you can’t get another to replace him for love or money.’ Their logic no doubt was perfect, but we suspect that the utter hopelessness of getting another father did not trouble the misguided son very much. On the contrary, he looked upon it as a mercy</p>
+<p>Nor did separation from Brindaban weigh ° heavily on the mind of his father. In the first place, his absence from home reduced the household expenses. Then, again, the father was freed from a great anxiety. ‘The fear of being poisoned by his son and heir had always haunted him When he ate his scanty fare, he could never banish the thought of poison from his mind. This fear had abated somewhat after the death of his daughter-in-law, and, now that the son was goxe,<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">2</a></sup> heart. Brindaban had taken away with him his four-year-old son, Gokul Chandra. Now, the expense of keeping the child was comparatively small, and so Jaganath’s affection for him was without a drawback. Still, when Brindaban took him away, his grief, sincere as it was, was mingled at first with calculation as to how much he would save a month by the absence of the two, how much the sum would come to in the year, and what would be the capital to bring it in as interest. But the empty house, without Gokul Chandra in it to make mischief, became more and more difficult for the old man to live in. There was no one now to play tricks upon him when he was engaged in his puja,’ no one to snatch away his food and cat it, no one to run away with his inkpot, when he was writing up his accounts. His daily routine of life, now uninterrupted, became an intolerable burden to him. He bethought him that this unworried peace was endurable only in the world to come. When he caught sight of the holes made in his quilt by his grandchild, and the pen-and-ink sketches executed by the same artist oa his rash-mat, his heart was heavy with grief. Once upon a time he had reproached the boy<sup id="fnref:p88-1"><a class="footnote-ref" href="#fn:p88-1">3</a></sup> bitterly because he had torn his dhoti into pieces within the short space of two years; now tears stood in Jaganath’s eyes as he gazed upon the dirty remnants lying in the bedroom. He carefully put them away in his safe, and registered a vow that, should Gokul ever come back again, he should not be reprimanded even if he destroyed one dhoti a year.</p>
+<p>But Gokul did not return, and poor Jaganath aged rapidly. His empty home seemed emptier' every day.</p>
+<p>No longer could the old man stay peacefully at home, Even in the middle of the dav, when all respectable folks in the village enjoyec their after-dinner siesta, Jaganath might be seen roaming over the village, hooka in hand. The boys, at sight of him, would give up their play, and, retiring in a body to a safe distance, chant verses composed by a local poet, praising the old gentleman’s economcal habits. No one ventured to say his real name, lest he should have to go without his meal_ that day ’—and so people gave him names after their own fancy. Elderly people called him Jaganash;<sup id="fnref:p89-1"><a class="footnote-ref" href="#fn:p89-1">4</a></sup><sup id="fnref:p89-2"><a class="footnote-ref" href="#fn:p89-2">5</a></sup> hut the reason why the younger generation pre-ferred to call him a vampire was hard to guess. It may be that the bloodless, dried-up skin of the old man had some physical resemblance to the vampire’s. One afternoon, when Jaganath was rambling as usual through the village lanes shaded by mango topes, he saw a boy, apparently a stranger, assuming the captaincy of the village boys and explaining to them the scheme of some new prank. Won by the force of his character and the startling novelty of his ideas, the boys had all sworn allegiance to him. Unlike the others, he did not run away from the old man as he approached, but came quite close to him and began to shake his own chadar. ‘Vhe result was that a live lizard sprang out of it on to the old man’s body, ran down his back and off towards the jungle. Sudden fright made the poor man shiver from head to foot, to the great amusement of the other boys, who shouted with glee. Before Jaganath had gone far, cursing and swearing, the gamcha on his shoulder suddenly disappeared, and the next moment it was seen on the head of the new boy, transformed into a turban.</p>
+<p>The novel attentions of this manikin came as q great relief to Jaganath. It was long since any boy had taken such freedom with him. After a good deal of coaxing and many fair promises, he at last persuaded the boy to come to him, and this was the conversation which followed</p>
+<p>‘What’s your name, my boy ?’</p>
+<p>‘Nitai Pal.’</p>
+<p>‘Where's your home ?’</p>
+<p>‘Won’t tell.’</p>
+<p>“Who's your father ?’</p>
+<p>‘Won't tell.’</p>
+<p>‘Why won't you?’</p>
+<p>‘Because I have run away from home.’</p>
+<p>‘What made you do it ?’</p>
+<p>‘My father wanted to send me to school.’</p>
+<p>It occurred to Jaganath that it would be useless extravagance to send such a boy to school, and his father must have been an unpractical fool not to have thought so.</p>
+<p>‘Well, well,’ said Jaganath, ‘how would you like to come and stay with me?’</p>
+<p>‘Don’t mind,’ said the boy, and forthwith he installed himself in Jaganath’s house. He felt as little hesitation as though it were the shadow of a tree by the wayside. And not only that. He began to proclaim his wishes as regards his food and clothing with such coolness that you would have thought he had paid his reckoning in full beforehand ; and, when anything went wrong, he did not scruple to quarrel with the old man. It had been easy enough for Jaganath to get the better of his own child ; but, now, where another man’s child was concerned, he had to acknowledge defeat. The people of the village marvelled when Nitai Pal was unexpectedly made so much of by Jaganath. They felt sure that the old man’s end was near, and the prospect of his bequeathing all his property to this unknown brat made their hearts sore. Furious with envy, they determined to do the boy an injury, but the old man took care of him as though he was a rib in his breast.</p>
+<p>At times, the boy threatened that he would go away, and the old man used to say to him temptingly : ‘I will leave you all the property I possess.’ ‘foung as he was, the boy fully understood the grandeur of this promise.</p>
+<p>The village people then began to make inquiries after the father of the boy. Their hearts melted with compassion for the agonised parents, and they declared that the son must be a rascal to cause them so much suffering. They heaped abuses on his head, but the heat with which they did it betrayed envy rather than a sense of justice.</p>
+<p>One day the old man learned from a wayfarer that one Damodar Pal was seeking his lost son, and was even now coming towards the village. Nitai, when he heard this, became very restless and was ready to run away, leaving his future wealth to take care of itself. Jaganath reassured him, saying : ‘I mean to hide you where nobody can find you—not even the village people themselves.’</p>
+<p>This whetted the curiosity of the bey and he said: ‘Oh, where? Do show me.’</p>
+<p>‘People will know, if I show you now. Wait till it is night,’ said Jaganath.</p>
+<p>The hope of discovering the mysterious hidingplace delighted Nitai. He planned to himself how, as soon as his father had gone away without him, he would have a bet with his comrades, and play hide-and-seek. Nobody would be able to find him. Wouldn’t it be fun? . His father, too, would ransack the whole village, and not find him—that<sup id="fnref:p93-1"><a class="footnote-ref" href="#fn:p93-1">6</a></sup> and disappeared for some time. When he came home again, Nitai worried him with questions.</p>
+<p>No sooner was it dark than Nitai said : ‘ Grandfather, shall we go now ?’</p>
+<p>‘It isn’t night yet,’ replied Jaganath.</p>
+<p>A little while later the boy exclaimed: ‘It is night now, grandfather ; come let’s go.’</p>
+<p>‘The village people haven’t gone to bed yet,’ whispered Jaganath.</p>
+<p>Nitai waited but a moment, and said: ‘ They have gone to bed now, grandfather ; I am sure they have. Let’s start now.’</p>
+<p>The night advanced. Sleep began to weigh heavily on the eyelids of the poor boy, and it was a hard struggle for him to keep awake. At midight, Jaganath caught hold of the boy’s arm, and left the house, groping through the dark lanes of the sleeping village. Not a sound disturbed the stillness, except the occasional howl of a dog, when all the other dogs far and near would join in chorus, or perhaps the flapping of a night-bird, scared by the sound of human footsteps at that unusual hour. Nitai trembled with fear, and held Jaganath fast by the arm. Across many a field they went, and at last came to a jungle, where stood a dilapidated temple without a god in it. ‘What, here!” exclaimed Nitai in a tone of disappointment. It was nothing like what he had imagined. There was not much mystery about it. Often, since running away from home, he had passed nights in deserted temples like this. It was not a bad place for playing hide-andseek ; still it was quite possible that his comrades might track him there.</p>
+<p>From the middle of the floor inside, Jaganath removed a slab of stone, and an underground room with a lamp burning in it was revealed to the astonished eyes of the boy. Fear and curiosity assailed his little heart. Jaganath descended by a ladder and Nitai followed him.</p>
+<p>Looking around, the boy saw that there were brass ghurras' on all sides of him. In the middle lay spread an assan,’ and in front of it were arranged vermilion, sandal paste, flowers, and other articles of puja. To satisfy his curiosity the boy dipped his hand into some of the ghurras, and drew out their contents. They were rupees and gold mohurs.</p>
+<p>Jaganath, addressing the boy, said : * I told you, Nitai, that I would give you all my money. I<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">7</a></sup><sup id="fnref:p95-2"><a class="footnote-ref" href="#fn:p95-2">8</a></sup> have not got much,—these ghurras are all that I possess. These I will make over to you to-day.’</p>
+<p>The boy jumped with delight. ‘ All?” he exclaimed ; ‘you won’t take back a rupee, will you?’ ‘If I do,’ said the old man in solemn tones, ‘may my hand be attacked with leprosy. But there is one condition. If ever my grandson, Goku! Chandra, or his son, or his grandson, or his great-grandson or any of his progeny should happen to pass this way, then you must make over to him, or to them, every rupee and every mohur here.’ The boy thought that the old man was raving. Very well,’ he replied. ‘Then sit on this assan,’ said Jaganath. ‘What for?’ ‘Because puja will be done to you.’ ‘But why ?’ said the boy, taken aback. ‘This 1s the rule.’ The boy squatted on the assan as he was told. Jaganath smeared his forehead with sandal paste, put a mark of vermilion between his eyebrows, flung a garland of flowers round his neck, and<sup id="fnref:p96-1"><a class="footnote-ref" href="#fn:p96-1">9</a></sup></p>
+<p>To sit there like a god, and hear maniras recited made poor Nitai feel very uneasy. ‘ Grandfather,’ he whispered.</p>
+<p>But Jaganath did not reply, and went on muttering his incantations.</p>
+<p>Finally, with great difficulty he dragged each ghurra before the boy and made him repeat the following vow after him</p>
+<p>‘I do solemnly promise that I will make over all this treasure to Gokul Chandra Kundu, the son of Brindaban Kundu, the grandson of Jaganath Kundu, or to the son or to the grandson or to the great-grandson of the said Gokul Chandra Kundu, or to any other progeny of his who may be the rightful heir.’</p>
+<p>The boy repeated this over and over again, until he felt stupefied, and his tongue began to grow stiff in his mouth. When the ceremony was over, the air of the cave was laden with the smoke of the earthen lamp and the breath-poison of the two. The boy felt that the roof of his mouth had become dry as dust, and his hands and feet were burning. He was nearly suffocated.</p>
+<p>The lamp became dimmer and dimmer, and then went out altogether. In the total darkness that followed, Nitai could hear the old man climbing up the ladder. ‘Grandfather, where are you going to?’ said he, greatly distressed. ‘] am going now,’ replied Jaganath; ‘you remain here. No one will be able to find you. Remember the name Gokul Chandra, the son of Brindaban, and the grandson of Jaganath.’ He then withdrew the ladder. In a stifled, agonised voice the boy implored : ‘I want to go back to father.’ Jaganath replaced the slab. He then knelt down and placed his ear on the stone. Nitai’s voice was heard once more—‘ Father ’——and then came a sound of some heavy object falling with a bump—and then—everything was still. Having thus placed his wealth in the hands of a yak,' Jaganath began to cover up the stone with earth. Then he piled broken bricks and Joose mortar over it. On the top of all he planted turfs of grass and jungle weeds. The night was almost spent, but he could not tear himself away from the spot. Now and again he placed his ear to the ground, and tried to listen. It seemed to him that from far far below—from the abysmal depth of the earth's interior—came a wailing. It seemed to</p>
+<p>Yak or Yaksa is a supernatural being described in Sanskrit mythology and poetry, In Bengal, Yak has come to mean a ghostly custodian of treasure, under such circumstances as in this story. him that the night-sky was flooded with that one sound, that the sleeping humanity of all the world was awake, and was sitting on its beds, trying to listen.</p>
+<p>The old man in his frenzy kept on heaping earth higher and higher. He wanted somehow to stifle that sound, but still he faacied he could hear ‘ Father.’</p>
+<p>He struck the spot with all his might and said: ‘Be quiet—people might hear you.’ But still he imagined he heard ‘ Father.’</p>
+<p>The sun lighted up the eastern horizon. Jaganath then left the temple, and cane into the open fields.</p>
+<p>There, too, somebody called out ‘ Father. Startled at the sound, he turned back and saw his son at his heels.</p>
+<p>‘Father,’ said Brindaban, ‘I hear my boy 's hiding himself in your house. J must have him back.’</p>
+<p>With eyes dilated and distorted mouth, the old man leaned forward and exclaimed: ‘ Your boy?’</p>
+<p>‘Yes, my boy Gokul. He is Nitai Pal now, and I myself go by the name of Damodar Pal. Your fame has spread so widely in the neighbour hood, that we were obliged to cover up our origin, jest people should have refused to pronounce our names.’</p>
+<p>Slowly the old man lifted both his arms above his head. His fingers began to twitch convulsively, as though he was trying to catch hold of some imaginary object in the air. He then fell on the ground. When he came to his senses again, he dragged his son towards the ruined temple. When they were both inside it, he said: ‘Do you hear any wailing sound ?’ ‘No, I don’t,’ said Brindaban.</p>
+<p>‘ Just listen very carefully. Do you hear anybody calling out ‘“ Father” ?’</p>
+<p>This seemed to relieve him greatly.</p>
+<p>From that day forward, he used to go about asking people : ‘Do you hear any wailing sound ?’ They laughed at the raving dotard.</p>
+<p>About four years later, Jaganath lay on his death-bed. When the light of this world was gradually fading away from his eyes, and his breathing became more and more difficult, he suddenly sat up ina state of delirium. Throwing both his hands in the air he seemed to grope about for something, muttering: ‘ Nitai, who has removed my ladder ?’</p>
+<p>Unable to find the ladder to climb out of his terrible dungeon, where there was no light to see and no air to breathe, he fell on his bed once more, and disappeared into that region where no one has ever been found cut in the world’s eternal game of hide-and-seek.’<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">10</a></sup></p>
+<p>105 Krisuna Gopat. Srrcar, zemindar of Jhikrakota, made over his estates to his eldest son, and retired to Kasi, as befits a good Hindu, to spend the evening of his life in religious devotion. All the poor and the destitute of the neighbourhood were in tears at the parting. Every one declared that</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0102.jpg" alt="Page 102 of the scan: a picture, a plate or a page with little text." loading="lazy" width="595" height="1012">
+<figcaption><strong>Scan page 102.</strong> Page 102 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 84–102 of the <a href="https://www.indianculture.gov.in/rare-books/title=Mashi_and_Other_Stories:_Translated_from_the_Or.../nid=2666573">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p85-1">
+<p>Country doctor, rnqualified by any medica! training.&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-1">
+<p>it disappeared altogether.</p>
+<p>But there was one tender spot in the old man’s&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p88-1">
+<p>A ceremonial worship.&#160;<a class="footnote-backref" href="#fnref:p88-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-1">
+<p>It is a superstition current in Bengai that if a man pronounces t! name of a very miserly individual, he has to go without his meal that day.&#160;<a class="footnote-backref" href="#fnref:p89-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p89-2">
+<p>Jaganath is the Lord of Festivity, and Jaganas# would mean the despolle! of it.&#160;<a class="footnote-backref" href="#fnref:p89-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p93-1">
+<p>would be rare fun also.</p>
+<p>At noon, Jaganath shut the boy up in his house,&#160;<a class="footnote-backref" href="#fnref:p93-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-1">
+<p>A water-pot holding about three gallons of water.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p95-2">
+<p>A prayer carpet, began to recite mantras.)&#160;<a class="footnote-backref" href="#fnref:p95-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p96-1">
+<p>Incantations.&#160;<a class="footnote-backref" href="#fnref:p96-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>The incidents described in this story, now happily a thing of the past, were by no means rare in Bengal at one time, Our author, howeve.. slightly departs from the current accounts, Such criminally superstitious practices were resorted to by miserly persons under the ides that they themselves would re-acquire the treasure in a futme state of existence, ‘Whea you see me in a future birth passing this way, you must mae over all this treasure to me, Guard it till then and stir not,’—was the usual promise exacted from the victim before he became yas, Many were the ‘true’ stories we heard in childhood of people becoming suddenly rich by coming acroas ghostly custodians of wealth belonging to them in a paat birth.&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="raja-and-rani.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. RAJA AND RANI">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. RAJA AND RANI
+</div>
+</div>
+</a>
+<a href="the-riddle-solved.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. THE RIDDLE SOLVED">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. THE RIDDLE SOLVED
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
