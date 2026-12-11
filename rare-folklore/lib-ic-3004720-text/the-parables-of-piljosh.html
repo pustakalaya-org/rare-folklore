@@ -1,0 +1,651 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-3004720-text/the-parables-of-piljosh.html">
+<link rel="prev" href="chapter-xiv.html">
+<link rel="next" href="../lib-ic-3004979-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>15. THE PARABLES OF PILJOSH - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#151-the-parables-of-piljosh" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+15. THE PARABLES OF PILJOSH
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">A Bayard from Bengal (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-bayard-from-bengal.html" class="md-nav__link">
+<span class="md-ellipsis">
+A BAYARD FROM BENGAL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preliminary.html" class="md-nav__link">
+<span class="md-ellipsis">
+PRELIMINARY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+15. THE PARABLES OF PILJOSH
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-parables-of-piljosh.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+15. THE PARABLES OF PILJOSH
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-the-parables-of-piljosh" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 THE PARABLES OF PILJOSH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#151-the-parables-of-piljosh" class="md-nav__link">
+<span class="md-ellipsis">
+15.1 THE PARABLES OF PILJOSH
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-15-the-parables-of-piljosh">Chapter 15: THE PARABLES OF PILJOSH<a class="headerlink" href="#chapter-15-the-parables-of-piljosh" title="Permanent link">&para;</a></h1>
+<h2 id="151-the-parables-of-piljosh">15.1 THE PARABLES OF PILJOSH<a class="headerlink" href="#151-the-parables-of-piljosh" title="Permanent link">&para;</a></h2>
+<p>FREFIY RENDERED INTO ENGLISH FROM THE ORIGINAL STYPTIC</p>
+<p>WITH INPRODUCTION AND NOTES</p>
+<p>H B JABBERJEE, BA</p>
+<p>INTRODUCTION if be supposed either that /am the Author</p>
+<p>SHALL begin by begging that it may not or even the Translator of the appended fables!</p>
+<p>The plain truth of the matter is that I am far indeed from standing agog with amazement at their literary or other excellences, and inclined rather to award them the faint damnation of a very mediocre eulogy.</p>
+<p>But it so happens that the actual translator is the same young English friend who kindly furnished me with a few selected poetic extracts for my Society novel, and has earnestly entreated me (as the gued pro guo') to compose an introduction and notes for his own effusion, alleging that it is a sene gud@ non nowadays for all first class Classics to be issued with introduction, notes and appendix by some literary knob—otherwise they speedily become obsolete and still-born.</p>
+<p>Therefore I readily consented to oblige him, although I am no am fazt in the Styptic dialect, and cannot therefore be held answerable for the accuracy of my friend’s translation, which he admits himself is of a rather free description</p>
+<p>Of the Philosopher who composed these Proverbs or Fables little is known, even in his own country, except that (as all Scholiasts are aware) he was born on the ist of April 1450 (old style), and for some years filled the important and responsible post of Archi-mandrake of Paraprosdokian. He probably met with a violent end.</p>
+<p>I shall not undertake to provide a note to every parable, but only in cases where I think that the Parabolist is not quite as luminous as the nose on one's face, and needs the services of an experienced interpreter. H. B. J.</p>
+<p>The Butterfly visited so many flower’ that she fell sick of a surfeit of nectar — She called it “Nervous Breakdown.”</p>
+<p>“Instead of vainly lamenting over those we have lost,” said the young Cuckoo severely, to the Father and Mother Sparrow, “it seems to me that you should be reyoicing that 7 am still spared to you</p>
+<p>Note —A mere plagiaristic adaptation of the trite adage concerning the comparative values of birds in the hand and in the bush —H B J</p>
+<p>“Tam old enough to be thy Grandfather!” the Egg informed the Chicken,</p>
+<p>“Tn that case,” replied the Chicken, “it 1s high time thou bestirredst thyself!” “Not so!” said the Egg, “since the longer I remain quiescent, the fitter I shall be for the career that is destined for me.”</p>
+<p>“Indeed,” inquired the Chicken, ‘and what may ¢hat be?”</p>
+<p>“Poltus!” answered the Egg with importance.</p>
+<p>And the Chicken pondered long over that saying</p>
+<p>Note ~—I must confess to following the Chicken’s precedent, without arriving at any solution For, logically, an Egg must be the juntor of any Chicken</p>
+<p>And again, even for parabolical purposes, it 1s farfetched to represent an Egg as a potential Member of Parhament On the whole, I am not entirely satisfied that my young friend 1s so proficient in acquaintance with Cryptic as he has represented tome—H B J</p>
+<p>There is only one thing that irritateth a woman more than the man who doth not understand her, and that is the man who doth.</p>
+<p>A certain Artificer constructed a mechanical Serpent which was so marvellously natural that it bit him in the back. “Had I but another hour to live,” he lamented in his last agonies, “TI would have patented the invention !”</p>
+<p>The Woman was &#36;6 determined to be independent of Man that she voluntarily became the slave of a Machine.</p>
+<p>Note —I do not understand the meaning of the</p>
+<p>Fabulist here.—H., B J.</p>
+<p>‘She used to be so fresh; but she is gone off terribly since I first knew her!” said the Slug of the Strawberry</p>
+<p>Vote —See my remark on the last parable —</p>
+<p>“Now, I call that downright Plagiarism!” observed the Ass, when he heard the Lion roar ‘‘A cheery laugh goes a long way in this world!” remarked the Hyena.<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">1</a></sup></p>
+<p>him But I rather regard him as a total deficient m Humour and fanatically opposed to it in any form.—H B J</p>
+<p>“T trust I have now made myself perfectly clear?” observed the Cuttlefish, after discharging his ink.</p>
+<p>The Cockney was assured that, if he placed the Sea-shell to his ear, he would hear the murmur of Ocean</p>
+<p>But all he caught distinctly was the melody of negro minstrels.</p>
+<p>“It is some satisfaction to feel that we have both been sacrificed in a thoroughly deserving cause!” said the Brace-button, complacently, to the Threepenny Bit, as they met in the Offertory Bag.</p>
+<p>Mistrust the Bridegroom who appeareth at his wedding with sticking-plaster on his chin [or “ wethout sticking-plaster,” &amp;c —the Styptic is capable of either interpretation.— Zyans ]</p>
+<p>Note —Then I will humbly say that it must be a peculiarly elastic tongue But in esther form the</p>
+<p>Proverb 1s meaningless —H B J</p>
+<p>“ What!— My Original dead?” cried the Statue. “Then I have lost all chance of ever becoming celebrated!”</p>
+<p>Note —This is an obvious mustranslation, since a</p>
+<p>Statue 1s only erected when the Orginal 1s already celebrated —H. B J “What is your favourite Perfume?” they asked the Hog, and he answered them, “ Pigwash,”<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">2</a></sup></p>
+<p>out the olfactory sense Emperor Vespasian was accustomed to declare (erroneously) that “ pecuma non olet,”—H. B J</p>
+<p>“T wonder they allow such a cruel contrivance as that ‘Catch ’em alive, oh!’ paper!” said the Spider tearfully, as she sat in her web.</p>
+<p>Note —From this we learn that there may be a soft spot in the most unpromising quarters Even</p>
+<p>Alexander the Great, who spent the blood of his troops like pocket money, 1s recorded to have wept at a review on suddenly reflecting that all his soldiers would probably be deceased in a hundred years Itis barely possible that Piljosh may have been a spectator of this incident —H B J.</p>
+<p>A certain Pheasant was pluming herself upon having become a member of the Anti- Sporting League</p>
+<p>“Softly, friend!” said a wily old Cock, “for, should this League of thine succeed in its object, every man’s hand would be against us both by day and night; whereas, at present, our lives are protected all night by vigilant keepers, and spared all day by our owner and his guests, who are incapable of shooting for nuts!”</p>
+<p>Note —This 1s a glaring non sequetur and fallacy</p>
+<p>I myself have never shot for nuts—but it does not necessarily follow that any pheasant would remain intact after I discharged my rfle-barrel '—H B J</p>
+<p>“It is not what we /ooé that signifieth,” said the Scorpion virtuously, “it 1s what we are!”</p>
+<p>Note —True enough—but the moral would have been improved by attributing the saying to some insect of more innocuous character than a Scorpion</p>
+<p>Perhaps this 1s so in the original Styptic, for, as I have said, I cannot repose implicit faith m my young friend’s version —H. B J</p>
+<p>“T have composed the most pathetic poem in the world!” declared the Poet.</p>
+<p>“ How can’st thou be sure of that,” he was asked. “ Because,” he replied, “I recited tt to the Crocodile, and she could not refrain from shedding tears!”</p>
+<p>“It is gratifying to find oneself appreciated at last,” said the Cabbage, when the Cigar Merchant labelled him as a Cabafia.</p>
+<p>“Don’t talk to me about Cactus,” said the Ostrich contemptuously to the Camel “ Insipid stuff, J call it! No—for real flavour and delicacy, give me a pair of Sheffield scissors !”</p>
+<p>“The accommodation might be more luxurious, it’s true,” remarked the philosophic Mouse, when he found himself in the Trap, “but, after all, it's ‘not as if I was going to stay here /ong!”</p>
+<p>“People tell me he can shine when he chooses,” said the Extinguisher of the Candle, “ All 7 know is, he’s positively dull whenever he’s with me!” There was once a Musical Box which played but one tune, to which its owner was never weary of listening. But, after a time, he desired a novelty, and could not rest until he had exchanged the barrel for another However, he sickened of the second tune sooner than of the first, and so he exchanged it for a third, which he liked not at all.</p>
+<p>Accordingly he commanded that the Box should return to the first tune of all—and lo! this had become an abomination unto his ears, nor could he conceive how he had ever been able to endure it!</p>
+<p>So the Musical Box was laid upon the shelf, and the Owner procured for himself a cheap mouth-organ which could play any air that was suggested to it, and thus became an established favourite</p>
+<p>Note —This 1s apparently designed to illustrate the ficklety of the Musical Characte.—H B J</p>
+<p>“ Do come in!” snapped the severed Shark’s Head to the Ship's Cat. ‘As you perceive, I am carrying on business as usual during the alterations.”</p>
+<p>The Bulbul had no sooner finished her song than the Bullfrog began to make profuse apologies for having left his music at home.</p>
+<p>To a Butterscotch Machine the Penny and the Tin Disc are alike</p>
+<p>Note —Surely not if an official 1s looking on !—</p>
+<p>“My dears,” said the Converted Cannibal reverently to his Wife and Family, as they sat down to thei Baked Missionary, “do not let us omit to ask a blessing!”</p>
+<p>There is but one Singer whom it is futile to encore—and that 1s a Dying Swan.</p>
+<p>“IT am doing a series of ‘Notable Nests’ for ‘Sylvan Society,’ said the insinuating Serpent, on finding the Ringdove at home, “and I should so much like to include you” ‘You are very kind,” said the Ringdove, in a flutter, “but I can assure you that there is no more in my poor little eggs than in any other bird's!” “That may be,” replied the Serpent, “but I must live somehow!”</p>
+<p>“No outsiders there—only just their own particular set!” said the Cocksparrow, when he came home after having been to tea with the Birds of Paradise.</p>
+<p>The Elephant was dying of starvation, and a kind-hearted person presented him with an acidulated drop.</p>
+<p>Note —It is well-mgh incredible that any Philosopher should be so ignorant of Natural History as to imagine that any Elephant would accept an acid drop, even if it was on its last legs for want of nutrition</p>
+<p>The conclusion of this anecdote would seem to be either lost, or unfit for publication —H B J</p>
+<p>There was once a famous Violinist who serenaded his Mistress every evening, performing the most divine melodies upon his instrument.</p>
+<p>But all the while she was straining her ears to listen to a piano-organ round the corner which was playing “Good-bye, Dolly Gray!”</p>
+<p>The Performing Lioness kisses her Trainer on the mouth—but only in public.</p>
+<p>The Candle complained bitterly of the unpleasantness of seeing so many scorched moths in her vicinity.</p>
+<p>“I have taken such a fancy to thee,” said the Hawk genially to the Field-Mouse, “that I am going to put thee into a really good thing.”</p>
+<p>And he opened his beak</p>
+<p>There are persons who have no sense of the fitness of things. -</p>
+<p>Like the Grasshopper, who insisted on putting the Snail up for the Skipping Club. The Cat scratched the Dog’s nose out of sheer playfulness— but she had no time to explain.</p>
+<p>“After all, it 2s pleasant to be at home again!” said the Eagle's feathers on the shaft that pierced him.</p>
+<p>But the Eagle's reply is not recorded.</p>
+<p>Vote —Poet Byron also mentions this ‘incident —</p>
+<p>H.BYJ</p>
+<p>A certain Painter set himself to depict a lovely landscape. “See!” he cried, as he exhibited his canvas to a Passing Stranger, ‘doth not this my picture resemble the scene with exactitude?”</p>
+<p>“Since thou desirest to know,” was the reply, “thou seemest to me to have portrayed nothing but a manure heap!”</p>
+<p>“And am J to blame,” exclaimed the indignant Painter, “if a manure heap chanced to be immediately in front of me?”</p>
+<p>Before a Man marrieth a Woman he delighteth to describe unto her all his doingseven the most unimportant. But, after marriage, he considereth that such talk may savour too much of egotism.</p>
+<p>Note —This 1s very very shallow I have never experienced any such compunctiousness with my own wives —H B J</p>
+<p>“T shouldn’t have minded so much,” said the Bee, with some bitterness, just before breathing his last in the honey-pot, “only it happens to be my own make!”</p>
+<p>“Ts the White Rabbit beautiful ?” someone inquired of the Albino Rat.</p>
+<p>“She might be passable enough,” replied the Rat, “but for one most distressing deformity She has pink eyes!”</p>
+<p>When the Ass was asked about his Cousin the Zebra, he said‘ Do not speak about him —for he has disgraced us all, Never before has there been any eccentricity in ouv family!” The full-blown Sausage professeth to have forgotten the days of his puppyhood, “Will you allow me to pass?” said the courteous Garden Roller to the Snail.</p>
+<p>Had anyone met the Red Herring in the sea and foretold that he would one day be pursued by Hounds across a difficult country, the Herring would have accounted him but a vain babbler.</p>
+<p>Yet so it fell out!</p>
+<p>LVote —I shrewdly suspect that my young friend has made the rather natural mistake of substituting the word “Red Herring” for “ Flying Fish”</p>
+<p>It 1s not absolutely incredible that one of the latter department should fly inland and be chased by Dogs—but even Piljosh should be aware that no</p>
+<p>Herning could pop off in such a way —H B J</p>
+<p>An Officious Busybody, perceiving a Phoenix well alight, promptly eatinguished her by means of a convenient watering-pot</p>
+<p>“Had you refrained from this uncalled for interference,” said the justly irate Bird, “I should by this time be rising gloriously from my ashes—instead of presenting the ridiculous appearance of a partially roasted Fowl!”<sup id="fnref:p172-1"><a class="footnote-ref" href="#fn:p172-1">3</a></sup></p>
+<p>“Alas!” sighed the Learned Pig, while expiring from inflammation of the brain, brought on by a laborious endeavour to ascertain the sum of two and two, “ Why, wéy was I cursed with Intellect ?”</p>
+<p>“T shall know better another time!” gasped the Fish, as he lay in the Landing-net</p>
+<p>A certain Merchant sold a child a sharp sword ‘Thou hast done wrong in this,” remonstrated a Sage, “since the child will assuredly wound either himself or some other.”</p>
+<p>“Z shall not be responsible,” cried the Merchant, “for, in selling the sword, I did recommend the child to protect the point with a cork!”</p>
+<p>A certain grain of Millet fell out of a sack in which it was being carried into the City, and was soon trampled in the dust. “Tam lost!” cried the Millet-seed. “ Yet I do not repine so much for myself as for those countless multitudes who, deprived of me, are now doomed to perish miserably of starvation!”</p>
+<p>“T have given up dancing,” said the Tongs, “for they no longer dance with the Elegance and Grace that were universal in my young days!”</p>
+<p>“But for the Mercy of Providence,” said the Fox, piously, to the Goose whom he found in a trap that had been set for himself, “our respective situations might now be reversed!”</p>
+<p>“She really sang quite nicely,” remarked the Cuckoo, after she had been to hear the Nightingale one evening, “but it’s a pity her range is so sadly limited!”</p>
+<p>The Mendicant insisted on making his Will:</p>
+<p>“But what hast ¢4oz to leave when thou diest?” cried the Scribe.</p>
+<p>“As much as the richest,” he replied , “ for when I die, I leave the entire World!”</p>
+<p>Note —This 1s (if not incorrectly translated) a grotesque and puerile allegation The veriest tyro</p>
+<p>1s aware that when a Millionaire hops the twig of his existence, he leaves more behind him than a mere Mendicant'—-H B J</p>
+<p>“Forgive me,” said the Toad to the Swallow, ‘but, although you may not be aware of it, you are flying on totally false principles!”</p>
+<p>“Am I?” said the Swallow meekly. “I’m so sorry! Do you mind showing me how you do it?”</p>
+<p>“T don’t fly myself,” said the Toad, with an air of superiority. ‘I’ve other things to dobut I have thoroughly mastered the theory of the Art.” “Then teach me the theory!” said the Swallow. “Willingly,” said the Toad; “my fee—to you—will be two worms a lesson.”</p>
+<p>“T can’t bear to think that no one will weep for me when I am gone!” said the sentimental Fly, as he flew into the eye of a Moneylender</p>
+<p>Note —Cf Poet Byron</p>
+<p>“Tis sweet to know there ts an eye will mark</p>
+<p>Our coming, and look brighter when we come!”</p>
+<p>A certain Cockatrice, feeling sociably inclined, entered a Mother's Meeting, bent upon making himself agreeable—but was greatly mortified to find himself but coldly recetved</p>
+<p>“Women are so particular about trifles!” he reflected bitterly ‘I know I said ‘Good Afternoon’ with my mouth full—but, as explained, I had just been lunching at the Infant School!”</p>
+<p>“T want to be useful/” said the Silkworm, as she sat down and “set” a sock for a Decayed Centipede.</p>
+<p>A Traveller demanded hospitality from fourteen Kurds, who were occupying one small tent.</p>
+<p>“Enter freely,” said the Kurds, ‘but we must warn thee that thou wilt find the atmosphere exceedingly unpleasant—for, by some inadvertence, we have greased our boots from a jar of Attar of Roses!”</p>
+<p>Note —Once more I do not entirely fathom the</p>
+<p>Fabuhst’s meaning—unless it 1s that such a valuable cosmetic as Attar of Roses may become so deterlorated as to offend even the nostril organ of a</p>
+<p>Kurd—H B. J</p>
+<p>A certain Basilisk having attained great success in petrifying all who came under his personal observation, there was a Scheme set afoot to present him with some Token of popular esteem and regard</p>
+<p>“If we give him anything,” said the Fox, who was consulted as to the form of the proposed Testimonial, “I would suggest that it should take the shape of a pair of Smoked Spectacles.”</p>
+<p>Note —The Satire here, at least, 1s obvious enough. Smoked spectacles are a very inexpensive gift—H BJ</p>
+<p>“How truly the Poet sang that ‘we may rise on stepping-stones of our dead selves to higher things!’” remarked the Chicken’s Merrythought, when it found itself apotheosised into a Penwiper</p>
+<p>Wore -—A young lady, that shall be nameless, once presented me with a very similar penwipe, which represented a Church of England ecclesiastic in surplice and mortar-cap —H. B J</p>
+<p>“T shall not have perished in vain!” gasped an altruistic Cockroach, immediately before expiring from an overdose of Insect Powder, “for, after this fatality, the Owners of the House will doubtless be more careful how they<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">4</a></sup></p>
+<p>The Sheep was so exceedingly tough and old, that the Wolf had thoughts of becoming a Vegetarian.</p>
+<p>Note, —When we see some person attaining</p>
+<p>Centenarian longevity, we are foolishly inclined to fancy that, by adopting their diet, we also are t become Methusalems'—H B J</p>
+<p>A certain Ant that had lost its All owing to the sudden collapse of the Bank in which its savings were invested, applied to a Grasshopper for a small temporary advance</p>
+<p>“T am sorry, dear boy,” chirpily replied the Grasshopper, “that, although I am playing to big business every evening, I have not put by a single grain, However, I will get up a matince for your benefit.”</p>
+<p>This he did with such success that, next winter, the Ant was once more sufficiently prosperous to discharge his obligation by offering the Grasshopper a letter to the Charity Organisation Society!</p>
+<p>“T never feel quite myself till I’ve had a good bath!” said the Bird whom an elderly Lady had purchased from a Street Boy as a Goldfinch,</p>
+<p>And behold, when the Bird came out of its saucer of water, it was a Sparrow!</p>
+<p>Note.-—Like many Philosophers, Piljosh would seem to have bad no great liking for ablutions</p>
+<p>But water which could transform a Goldfinch into a</p>
+<p>Sparrow must previously have been enchanted by some Magician, so that our Parabolist’s shaft misses fire in this instance (as indeed in many others!)</p>
+<p>Possibly, however, his Jranslator has once more proved a Traitor'—H B J.</p>
+<p>“Pride not yourself upon your Lustre and Symmetry,” said the Jet Ear-ring austerely to the Pearl, “for, after all, you owe your beauty to nothing but the morbid secretions of a Diseased Oyster!” “T am sorry to spoil your moral,” retorted</p>
+<p>“Come!” said the Peacock’s Feather proudly to the Fly-flapper and the Tin Squeaker, as the final illumination flickered out and they lay in the gutter together, limp and exhausted with their exertions in tickling and generally exasperating inoffensive strangers ‘“ They may say what they please —but at least we have shown them that the Spirit of Patriotism is not yet extinct!”</p>
+<p>Note —This must refer to some Cryptic customs prevalent in the Parabolist’s tme But I do not clearly apprehend what connection either tickling, fly-flapping, or squeaking can have with Patriotism !</p>
+<p>Last Worps</p>
+<p>Here conclude the Parables of Pilsh, togecher with the present volume That the former can possibly obtain honble mention when compared with the apologues of Plato, fEsop, Corderius Nepos, or even Confucius, I cannot for a moment anticipate, and none can be more sensible than my humble self how very poor a figure they cut in proximity to the production of my own pen!</p>
+<p>However, indulgent critics will please not saddle my unoffending head with the responsibility, the fact being that I was vehemently advised that, without some meretricious padding of this sort, my Romance would not be of sufficient robustness to produce a boom.</p>
+<p>But should “A Bayard from Bengal” unfortunately fail to render the Thames combustible, I should rather attribute the cause to its having been unwisely diluted with such milk and watery material as the Parables of Piljosh. So, leaving the decision to the impartial and unanimous verdict of popular approval, subscribe myself,</p>
+<p>The Reader's very obsequious and palpitating Servant,</p>
+<p>Hurry BuncsHo JABBERJEE, B.A., etcetera, etcetera, etcetera,</p>
+<p>RFrr" =</p>
+<p>INCE</p>
+<p>PRINTED Ry TURNBULL AND SPEARS</p>
+<p>EDINBUR( IT</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0183.jpg" alt="Page 183 of the scan: a picture, a plate or a page with little text." loading="lazy" width="361" height="593">
+<figcaption><strong>Scan page 183.</strong> Page 183 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0184.jpg" alt="Page 184 of the scan: a picture, a plate or a page with little text." loading="lazy" width="361" height="593">
+<figcaption><strong>Scan page 184.</strong> Page 184 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 156–184 of the <a href="https://www.indianculture.gov.in/rare-books/title=A_Bayard_from_Bengal:_Being_Some_Account_of_the.../nid=3004720">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p160-1">
+<p>But a bright smile goes further still!” said the Alligator, as he took him in.</p>
+<p>Note —If the honble Philosopher is censuring</p>
+<p>here merely the assumption of hilarity and not</p>
+<p>ordinary quiet facetiousness, I am entirely with Note —This must be some local allusion, for I do not know what sort of receptacle an Offertory Bag may be, or why such articles should be inserted therein. —H. B J.&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>How vulgar!” exclaimed the Stoat. “ Mine is Patchouli!” But the Fox said that, in zs opinion, the less scent one used the better.</p>
+<p>Note —This merely records the well-known</p>
+<p>physiological fact that some persons are born with-&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p172-1">
+<p>Note —I can offer no explanation of this allegory, except to remind the reader that the Phoenix 1s the notorious symbol for a fire surance —H B J.&#160;<a class="footnote-backref" href="#fnref:p172-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>leave such stuff about!”</p>
+<p>Note —Bnitish Cockroaches, however, resemble</p>
+<p>Emperor Mithridates in being totally impervious to</p>
+<p>beetle poison.—H. B. J Note —The application of this 1s that a kind action 18 never really thrown away.—H. B. J. the Pearl with much suavity, “ but, like yourself, I happen to be Artificial.” Wote.—Inhabitants of glassy mansions should not indulge in lapidation.—H. B. J.&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-xiv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 14. CHAPTER XIV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+14. CHAPTER XIV
+</div>
+</div>
+</a>
+<a href="../lib-ic-3004979-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

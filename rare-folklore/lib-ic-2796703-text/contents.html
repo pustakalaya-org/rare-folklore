@@ -1,0 +1,599 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2796703-text/contents.html">
+<link rel="prev" href="preface.html">
+<link rel="next" href="tale-i.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>CONTENTS - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#contents_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The baital pachchisi (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="baital-pachchisi-twenty-five-tales-of-a-sprite.html" class="md-nav__link">
+<span class="md-ellipsis">
+BAITAL PACHCHISI; “TWENTY-FIVE TALES OF A SPRITE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="translators-preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+TRANSLATORS PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="contents.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="tale-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. TALE I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. TALE II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. TALE III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. TALE IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TALE V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. TALE VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. TALE VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. TALE VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. TALE IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. TALE X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. TALE XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. TALE XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. TALE XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. TALE XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. TALE XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. TALE XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. TALE XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. TALE XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. TALE XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. TALE XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. TALE XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. TALE XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xxiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. TALE XXIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xxiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. TALE XXIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tale-xxv.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. TALE XXV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#contents_1" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="contents">CONTENTS<a class="headerlink" href="#contents" title="Permanent link">&para;</a></h1>
+<h2 id="contents_1">CONTENTS<a class="headerlink" href="#contents_1" title="Permanent link">&para;</a></h2>
+<p>Introductory Tale wena 1 TaeT oo. ou, rr C TeleTT. ee ae TaleI¥V. wk. eer. 3) Tale VI. eee ce Tale VIII. ee Tale IX. ... Tale X.</p>
+<p>Page Tale Xil. Tale XH.</p>
+<p>102 Tale XTV.</p>
+<p>108 Tale XV. Tale XVI.</p>
+<p>180 Tale XVII.</p>
+<p>137 Talo XVIII.</p>
+<p>143 Talc XIX.</p>
+<p>161</p>
+<p>168 Tale X. Talo XXI.</p>
+<p>162 Tale XXII.</p>
+<p>165 Tale XXIII.</p>
+<p>168 Tale XXIV.</p>
+<p>175 Tale XX¥.</p>
+<p>» 177</p>
+<p>WESTERN</p>
+<p>SECTION,</p>
+<p>INTRODUCTORY TALE. Trere was a city named Dharanagar, the king of which was Gandharb Sen. He had four quecns, and by them six sons, one more learned and more powerful than another. Fate ordaining, after some days the king died, and his eldest son, Shank by name, became king in his stead. Again, after some days, &amp; younger brother, Vikram, after slaying his eldest brother, himself became king, and began to govern well. Day by day his dominion so increased that he became king of all India ;’ and, after fixing his government on a firm basis, he established an era.</p>
+<p>After some time the king thought to himself that he onght to visit those countries of which he had<sup id="fnref:p12-1"><a class="footnote-ref" href="#fn:p12-1">1</a></sup> heard.' Having determined on this, he made over his throne to his younger brother Bharthari, and himself assuming the guise of a devotee, set out to wander from land to land and forest to forest.</p>
+<p>A Brahman was practising austerities in that city. One day a deity brought and presented to him the fruit of immortality. He then took the fruit home and said to his wife, “Whoever shall eat this will become immortal; the deity told me this at the time of giving the fruit.” Hearing this, the Brahman’s wife wept excessively, and began to say, “This is a great evil we have to suffer! For, becoming immortal, how long shall we go on begging alms? Nay, to die is better than this; (for) if we die, then we escape from the trials of the world.” Then the Brahman said, “T took the fruit and brought it; but, hearing your words, I am bereft of understanding. Now I will do whatever you bid.” Then his wife said to him, ‘Give this fruit to the king, and in exchange for it take wealth, whereby we may enjoy the advantages of this world as well as that to come.”</p>
+<p>Hearing this speech, the Brahman went te the king and gave him his blessing; (and) after explaining the circumstances of the fruit, said, “ Great king! do you take this fruit and give me some wealth; there is happiness for me in your being long-lived.” The<sup id="fnref:p13-1"><a class="footnote-ref" href="#fn:p13-1">2</a></sup> king having given the Brahman a lakh of rupees and dismissed him, entered the female apartments, and giving the fruit to the queen whom he loved most, said, ‘O queen! do thou eat this, for thou wilt become immortal, and wilt continue young for ever.” The queen, hearing this, took the fruit from the king, (and) he came out into his court.</p>
+<p>A certain kotwil was the paramour of that queen to him she gave the fruit. It so happened that a courtesan was the kotwil’s mistress; he gave the fruit to her and described its virtues. ‘That courtesan thought to herself that the fruit was a fitting present for the king. Determining, this in her mind, she went and presented the fruit to the king. His majesty took the fruit and dismissed her with much wealth; and contemplating the fruit, and pondering within himself, he became sick of the world, and began to say, “The perishable wealth of this world is of no use whatever; for through it one must ultimately fall into hell. Preferable to this is the practising of religious duties and the biding in the remembrance of the Deity, whereby it may be well in the future.”</p>
+<p>Coming to this determination, he entered the female apartments and asked the queen what she had done with the fruit (he gave her). She replied, “I ate it up.” Then the king showed the queen that fruit. She, on the instant of setting eyes on it, stood aghast, and was unable to make any reply. After that, the king having come forth, had the fruit washed, and ate it, and abandoning his kingdom and throne, assumed the guise of a devotee, and betook himself unaccompanied, and without holding communication with o soul, to the jungle.</p>
+<p>The throne of Vikram became vacant. When this news reached king Indra, he sent a demon to guard Dhirinagar. He kept watch over the city day and night. To be brief, the report of this matter spread from country to country, that king Bharthari had abandoned his government and gone away. King Vikram, too, heard the news, and immediately came to his country. It was then midnight: he was entering the city at that hour, when that demon called out, “Who art thou? and whither goest thou? Stand still (and) mention thy name,” Then the king said, “It is I, king Vikram; I am entering my own city: who art thou, to challenge me?” Then the demon replied, saying, “The deities have sent me to guard this city: if you are really king Vikram, first fight with me, and then enter the city.”</p>
+<p>On hearing these words the king girt tight his waist-cloth and challenged the demon, Thereupon the demon, too, stood up to him. The battle began. At last the king threw the demon and sat upon his breast. Then he said, “O king! thou hast thrown me; I grant thy lifeasaboon.” Upon this the king, laughing, said, “Thou art gone mad; whose life dost thou grant? Did I will, 1 could slay thee ; how canst thou grant me life?” Then the demon said, “O king! I am about to save thee from death; first attend to a tale of mine, and thereafter rule over the whole world free from all care.” At length the king set him free, and began to listen attentively to his tale.</p>
+<p>Then the demon addressed him thus: “ There was in this city a very liberal king, named Chandrabhan. One day he went forth casually into the Jungle; when, what should he behold but an ascetic hanging, head downwards, from a tree, and sustaining himself by inhaling smoke alone—neither receiving anything from any one, nor speaking to any one. Percciving this state of his; the king returned home, and seating himself in his court, said, “Whoever will bring this ascetic (here), shall receive a lakh of rupees.” A courtesan hearing these words, came to the king and spake thus: “Tf I obtain your majesty’s leave, I will have a child begotten by that ascetic, and bring it here mounted on his shoulder.”</p>
+<p>“The king was astonished at hearing this speech, and binding the courtesan to (the fulfilment of her contract to) bring the ascetic by giving her a flake of betel-leaf, dismissed her. She went to that wild,<sup id="fnref:p16-1"><a class="footnote-ref" href="#fn:p16-1">3</a></sup> and reaching the ascetic’s place, perceived that he was really hanging head-downwards, neither eating nor drinking anything, arid that he was withered up. In short, that courtesan prepared some sweetmeat, and put it into the ascetic’s mouth: he, finding it sweet, ate it up with zest. Thereupon the courtesan applied more (to his mouth). Thus for two days did she continue feeding him with sweetmeat, by eating which he gained a certain degree of strength. Then, opening his eyes, and descending from the tree, he inquired of her, ‘On what business hast thou come hither ?’”</p>
+<p>“The courtesan replied, ‘I am the daughter of a god; I was practising religious austerities in heaven i I have now come into this wild.’ The devotee said again, ‘ Where is thy hut? Show me it.’ Thereupon the courtesan brought the ascetic to her hut, and commenced feeding him with savoury (7¢, six-flavoured) viands, so that the ascetic left off inhaling smoke, and took to eating food and drinking water daily. Eventually Cupid troubled him ; upon which he had carnal intercourse with her, (and) vitiated’ his austerities; and the courtesan became pregnant. In ten months a boy was born. When he was some months old, the woman said to the devotee, ‘O saint! you should now set out on a pilgrimage whereby all the sins of the flesh may be blotted out.’ ”</p>
+<p>*Deluding him with such words, she mounted the boy on his shoulder, and started for the king’s court, whence she had set out, after taking up the gage to accomplish this matter. When she came before the king, his majesty recognised her from a distance, and seeing the child on the shoulder of the devotee, began saying to the courtiers, ‘Just see! this is the very same courtesan who went to bring the devotee!’ They replied, ‘O king! you are quite right; this is the very same; and be pleased to observe that all that she had stated in your majesty’s presence ere she set forth, has come to pass.’””</p>
+<p>“When the ascetic heard these remarks of the king and courtiers, he perceived that the king had adopted these measures to disturb his religious meditations. With these thoughts in his mind, the devotee returned from thence, and getting out of the city, slew the child, repaired to another jungle, and began to perform penance. And after some time that king died, and the devotee completed his penance.” . “The short of the story is this, that you three men have been born under one asterism, one conjunction, and in one moment. You took birth in a king’s house; the second was an oilman’s (child) ; the third, the devotee, was born in a potter’s house. You still govern here, while the oilman’s son was the ruler of the infernal regions; but that potter, bringing his religious meditations to thorough perfection, has killed the oilman, turned him into a demon in a burning-ground and placed him hanging head-downwards on a sins-tree, and-is intent on killing you. If you escape him, you will rule. I have apprised you of all these circumstances; do not be careless with respect to them.” Having narrated thus much, the demon departed. He (the king) entered his private palace.</p>
+<p>When it was morn the king came forth, and took his seat (on the throne), and gave the order for a general court. As many servants as there were, great and small, all came and made their offerings in the presence, and festive music burst forth. An extraordinary gladness and rejoicing possessed the whole city, such that in every place, and every house, dance and song arose. After this the king began to govern justly.</p>
+<p>It is related that one day an ascetic named Shantshil appeared at the king’s court with a fruit in his hand, and, presenting the fruit to the king, spread a cloth, and sat down there. After a shoré time he went away again. On his departure the king thought to himself that this was probably the person of whom the demon had spoken. Habouring this suspicion, he did not eat the fruit, and, summoning the steward, he gave it to him, with instructions to keep it carefully. The devotee, however, came constantly in this same manner, and left a fruit every day.</p>
+<p>It so happened that one day the king went to inspect his stable, accompanied by some attendants. During that interval the ascetic, too, arrived there, and presented the king with a fruit in the usual manner. He began tossing it in the air, when all of a sudden it fell from his hand on the ground, and a monkey took it up and broke it in pieces. So exquisite a ruby came out of it that the king and his attendants were astonished at the sight of its brilliance. Thereupon the king said to the devotee, “Why hast thou given me this ruby?”</p>
+<p>On this he said, “O great king! it is written in the Shastra that one should not go empty-handed to the following places, viz., those of kings, spiritual teachers, astrologers, physicians and daughters, for at these places one obtains benefit for benefit. Sire! why do you speak of a single ruby? As many fruits as I have given you, every one of them contains a jewel.” Hearing these words, the king told the steward to bring all the fruits he had given to him, On receiving the king’s order, the steward immediately brought them; and, having had the fruits broken open, he found a ruby in each. When he beheld so many rubies the king was excessively pleased, and, summoning a tester of precious stones, began having the rubies tested, saying the while, “Nothing will accompany one (from this world); integrity is the great essential in the world; tell me honestly, therefore, the exact value of each gem.”</p>
+<p>Hearing these words the jeweller said, “O king! you have spoken the truth. . He whose integrity is safe, his all is safe: integrity alone acompanies us, and that it is which proves of advantage in both worlds. Hear, O king! each gem is perfect as to colour, stone, and form. Were I to declare the value of each to be a crore of rupees, even that would not come up to the mark. Of a truth, each gem is worth a clime.”. Hearing this, the king was pleased beyond measure, and conferring a robe of honour on the jeweller, dismissed him; and taking the devotee’s hand, he brought and seated him on the throne, and began thus: “My whole realm is not worth even one of these rubies; tell me, then, what is the explanation of this, that you, a religious mendicant, have presented me with so many gems?”</p>
+<p>The ascetic said, “ Your majesty! it is not proper to speak publicly of the following things, viz., magic and incantations, drugs employed in medicines, religious duties, family affairs, the. eating of impure meats, evil speech which one has heard—all these things are not spoken of in public; I will tell you in private. Attend! it is a rule, that whatever is heard by three pairs of ears remains no secret; the words which reach’ two pairs of ears no man hears; while the contents of one pair of ears are unknown to Brahma himself, not to speak of man.” On hearing these words, the king took the devotee apart and began to say, “O holy man! you have given me so many rubies, and have not once partaken of food even; you have put me to great shame! Let me know what it is you desire.” The ascetic said, “Sire! I am about to practice magical arts in a large bedy-burning-ground on the bank of the river ‘Godavari, whereby I shall acquire supernatural powers, and so I beg of you to pass one whole night with me; by your being near me my magic arts will succeed.” Then the king said, “Very well; I will come: leave word with me of the day.” The ascetic said, “Do you come to me, armed and unattended, on the Tuesday evening of the dark half of the month Bhadon.” The king replied, “ You may go; I will assuredly come, and alone.”</p>
+<p>Having thus exacted a promise from the king and taken leave, he, for his part, went into a temple and made preparations, and taking all necessaries with him, went and fixed himself in a place for burning bodies; while here the king began to ponder (over what had happened). In the meantime the moment (for him to depart) too, arrived. Upon this the king there and then girt on his sword, tightened the cloth he wore between his legs, and betook himself alone to the devotee by night, and greeted him. he devotee requested kim to be seated, whereupon the king sat down, and then perceived goblins, evil spirits, and witches, in various frightful shapes, dancing around; while the ascetic, seated in the centre, was striking two skulls together by way of music. The king felt no fear or alarm on beholding this state of things; but said to the devotee, ‘‘ What command is there for me?” He replied, “O king! now that you have come, do this ;—at a distance of two os south of this place is a burning-ground, wherein is a sins-tree, on which &amp; corpse is suspended; bring that (corpse) to me at once to this place, where I shall be performing my devotions.” . Having despatched the king thither, he himself settled down in devotional attitude and began muttering prayers.</p>
+<p>For one thing, the darkness of the night was in, itself terrifying ; more than this, the downpour of the rain was as unceasing as if it would rain for once and all that night; whilst the goblins and ghosts, too, were creating such an uproar, that even daring heroes would have been agitated at the spectacle ;—the king, however, went on his way. The snakes, which kept coming and twining themselves about his legs, he used to disentangle by repeating incantations. At length, when after passing somehow or other over a perilous road, the king reached the burning-ground, he perceived that goblins were constantly seizing men and destroying them; witches continually munching the livers of children; tigers were roaring, and elephants screaming. In short, when he noticed the tree, he perceived that every leaf and branch of it, from the root to the topmost twig, was burning furiously, while from al] four sides arose a tumultuous cry of “ Kill him! kill him! Seize him! seize him! Take care he does not escape!”</p>
+<p>The king had no fears on beholding ‘that state of things; but he said to himself, “It may or may not be so, but (I am convinced) this is the same devotee about whom the demon spoke to me.” And having gone close and observed, he perceived a corpse fastened by a string, and hanging head downwards, He was glad to see the corpse, thinking his trouble had been rewarded. Taking his sword and shield, he climbed the tree fearlessly, and struck such a blow with the sword that the rope was severed and the corpse fell down, and instantly began to weep aloud. On hearing his voice the king was pleased, and began to say fo himself, “Well! this man at least is alive.” Then, descending, he enquired of him who he was. He burst out laughing as soon as he heard (the question). The king was greatly astonished at this. Again the corpse climbed up the tree and suspended himself. The king, too, that instant climbed up, and clutching him under his arm, brought him down, and said, “Vile wretch! tell me who thou art.” He made no reply. The king reflected and said to himself, “ Perhaps this is the very oilman whom the demon said the devotee had deposited in the place where bodies are burnt.” Thus reflecting, he bound him up in his mantle and brought him to the devotee. The man who displays such courage will (be sure to) succeed in his undertakings..</p>
+<p>Then the sprite? said, ‘Who art thou? and whither art thou taking me?” The king replied, “1 am king Vikram, and am taking thee off to a devotee.” He rejoined, “I will go on one condition,—if thou utterest a word on the way, I will come straight back.” The king agreed to his condition and went off with him. Then the sprite said, “O king! those who are learned, discerning, and wise—thetr days are passed in the delight of song and the shistras, while the days of the unwise and foolish are spent.in dissipation and sleep. Hence, it is best that this long road should be beguiled by profitable converse: do you attend, O king! to the story I relate.” Betal or daital, is a sprite haunting cemeteries (or, rather, places where bodjex are burned,) and animating dead bodies.</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0010.jpg" alt="Page 10 of the scan: a picture, a plate or a page with little text." loading="lazy" width="490" height="773">
+<figcaption><strong>Scan page 10.</strong> Page 10 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0011.jpg" alt="Page 11 of the scan: a picture, a plate or a page with little text." loading="lazy" width="490" height="773">
+<figcaption><strong>Scan page 11.</strong> Page 11 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 10–25 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_baital_pachchisi:_the_twenty-five_tales_of_.../nid=2796703">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p12-1">
+<p>Jambudwip is the name of one of the seven divisions of the world, an implies the central division, or the known world ; socording to the Baud dhas, it is confined to India. [Skt.]&#160;<a class="footnote-backref" href="#fnref:p12-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p13-1">
+<p>Tit.—The king thought in his mind, “I should travel over those countries whoes names I am hearing.”&#160;<a class="footnote-backref" href="#fnref:p13-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p16-1">
+<p>I am obliged to render thus poriphrastically the words tapaswi ke lane ke waste bird dekar. The bird is a betel-leaf, made up with o pre-paration of areca-nut, chunam, cloves, dc. It is given and accepted asa pledge for the performanos of an act,&#160;<a class="footnote-backref" href="#fnref:p16-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="preface.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: PREFACE">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+PREFACE
+</div>
+</div>
+</a>
+<a href="tale-i.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. TALE I">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. TALE I
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
