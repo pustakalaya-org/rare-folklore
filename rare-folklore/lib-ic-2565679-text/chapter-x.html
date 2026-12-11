@@ -1,0 +1,606 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2565679-text/chapter-x.html">
+<link rel="prev" href="chapter-ix.html">
+<link rel="next" href="chapter-xi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>9. CHAPTER X - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#91-chapter-x" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Cutch (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cutch.html" class="md-nav__link">
+<span class="md-ellipsis">
+CUTCH
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dedication.html" class="md-nav__link">
+<span class="md-ellipsis">
+DEDICATION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="geographical-position.html" class="md-nav__link">
+<span class="md-ellipsis">
+GEOGRAPHICAL POSITION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-x.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+9. CHAPTER X
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xii.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. CHAPTER XIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xiv.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. CHAPTER XIV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xv.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. CHAPTER XV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvi.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. CHAPTER XVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xvii.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. CHAPTER XVII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xviii.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. CHAPTER XVIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xix.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. CHAPTER XIX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xx.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. CHAPTER XX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxi.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. CHAPTER XXI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xxii.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. CHAPTER XXII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#91-chapter-x" class="md-nav__link">
+<span class="md-ellipsis">
+9.1 CHAPTER X
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-9-chapter-x">Chapter 9: CHAPTER X<a class="headerlink" href="#chapter-9-chapter-x" title="Permanent link">&para;</a></h1>
+<h2 id="91-chapter-x">9.1 CHAPTER X<a class="headerlink" href="#91-chapter-x" title="Permanent link">&para;</a></h2>
+<p>RELIGIOUS SECTS IN CUTCT. Division of Sects.—Tlinduiam and Mahomedanism. — Benevolence of Hindua towards Brute Animals,— Sect of the Jaina,—Singulnrity of Costume. —Religigus Tonets, — Jain Temples. —Monaatie</p>
+<p>Eastablishments.—Kanphuttees of Denodur.—Charitable Prinaiples.</p>
+<p>— Celibacy. — Comparison of the Kanphutteer with the Monastic</p>
+<p>Orders of Europe,.—Costume of Towrnath, the Konphuttes Peer, or</p>
+<p>Superior. — Derivation of the word Kanphultee. — Fakirs of the</p>
+<p>Gosein.— Legend of Dhurrumnath.—Sect of the Kaprias of Mhurr,</p>
+<p>—Privileges of the Rajah of the Kapring.—Idol Temple of Parvati.</p>
+<p>—Division of Hindu Cycles, or Ages. In all countries where the supreme government has been at different times entrusted to princes professing a variety of religious faiths, the tenets of the people have undergone many breaches of unity, and a multiplicity of sects prevail. The crosier and the sceptre usually support each other; but party feeling, and not unfrequently political prejudice, originate schisms amongst the many, and their religious opinions form a parti-coloured tissue.</p>
+<p>DIVISION OF SECTS. 117</p>
+<p>As in England the Catholic and Protestant creeds formed the great divisions in opinion and interests, in similar manner have Hinduism and Mahomedanism shared the religious enthusiasm of the Asiatics; but under both dispensations, minor pegs, on which to hang the garment of faith, have ---——-—.been introduced, either from a sentiment of benevolence, an idiosyneracy of mind, or such unworthy motives of self-distinction as are commonly mingled with novel systems for leading men to heaven,</p>
+<p>In Cutch, the principal seceders from strict Hinduism are the Jains, Kanphuttees, Kaprias, and Buddhists, Of all these Hindu sectarians, the great characteristic of their creed is a dread of the destruction of animal life; but whether this great principle arise from their belief in the doctrine of metempsychosis, or whether, with the Persian poet Firdausi, from a pure spirit of benevolent sensibility, they cry,</p>
+<p>“Oh! spare yon emmet, rich in hoarded grain,</p>
+<p>Ho lives with pleasure, and he dies with pain,” \: I am not prepared to judge. Diodorus Siculus relates many curious anecdotes connected with the ordinances and superstitions of the Egyptians, who were by their laws compelled to cherish brute animals; but I am induced to believe, they were more strict in their observance of practical kind- 118 BENEVOLENCE TO BRUTE ANIMALS. ness towards them, than are the Hindus; for whatever the tenets of the Hindu religion may be intended to enforce, it is evident, that the system js, trivial in its influence on society: the natives of India, although restrained from the actual commission of animal slaughter, are guilty of many and frequent acts of great cruelty towards the brute creation.</p>
+<p>The Jains are a peculiar class of ascetics, and well known by the notices of many Icarned oriental writers. They are frequently to be seen in Cutch, and have temples both at Anjar and Mandavie. Their dress is a simple while garment, descending in full folds from the shoulder to the feet; their heads are bare, and closely shaven; their walk is peculiarly slow, and their eyes are fixed on the ground, in apparently abstract contemplation: they carry in one hand a buneh of feathers, and in the other a small bag, or earthen pot. The most striking peculiarity in their appearance is given by a piece of gauze which they wear over the mouth, to prevent (as they believe) the possibility of any insect entering with the air they breathe. To destroy life, however unintentionally, is considered by the Jains to be an inexpiable sin; and lest they should ignorantly commit such, it is their custom to abstain from. food after sunset, to use no water which has not been previously strained, and to sweep the ground</p>
+<p>SECT OF THE JAILNS. 119 before their footsteps, lest they should cause death to some minute insect.</p>
+<p>The Jains are not polytheists, and pay no respect to the Hindu gods; but although they regard the Brahmins with great hatred, they have many customs in common with them. The Jains burn their dead, pay great reverence to their Gurus, or spiritual teachers, and believe that a life of solitary privation will entitle a devotee to an absorption into the Supreme Being. They profess to believe in one God, whom they endue with the attributes of wisdom, power, eternity, and intuition; but affirm, that the government of the world is independent of him —that matter is eternal — and that the harmony of the visible world is dependent only on natural and organic laws, which must be everlasting.</p>
+<p>The finest Jain temples in Western India are built on Mount Aboo, near Deesa, in the province of Marwar. There are others in Kattiwar and Guzzerat, but less beautiful than those on Aboo, which Captain Burnes describes as being built of the purest marble, elaborately and exquisitely carved. There are also in Cutch three establishments of a monastic order peculiar to the province; and which, although founded at different times, exercise similar charities towards society, and are so far in advance of the generally observed Hindu 120 KANPUUTTEES OF DENODUR; community, in disinterested and tolerant benevolence, that the social arrangements of the brotherhood become highly worthy of remark. And first in order, are, the Kanphuttees of Denodur.</p>
+<p>Denodur is a high and conically shaped hill, overlooking the Runn, from which it has a very picturesque effect; being apparently based on mist, and above displaying a well defined, but very irregular outline. At the foot of this hill dwell the brotherhood of Kanphuttees, in a range of commodious buildings dedicated to the sweet uses of benevolence.</p>
+<p>The superior of the Kanphuttees is a peer, placed on the Guardi by the Rao, and presented by him on that occasion with a Khillat, or dress of honour. The brotherhood consist of about twelve Jogies, most of them young men, but old in appearance beyond their years, from the excessive usc of opium. The buildings comprise temples, dwelling-houses, and the tombs of the former peers; and are surrounded by a wall turreited and loop-holed for defence — doubtless a necessary precaution in more unsettled times, to guard the peaceful inhabitants against the predatory attacks of the tribes from the opposite side of the Runn, who were wont, like mosstroopers of old, to make forays for the purposes of lawless plunder. In addition to this security, the Denodur establishment is approachable only</p>
+<p>THEIR PRINCIPLES. 121 through a thick jungle, tangled with brushwood and the thorny milk bush.</p>
+<p>The principles of these Kanphuttee Jogies is, to feed, shelter, and protect the ieedy and helpless of all castes, or sects, who may apply for aid, without limit to their time of sojourn, or the magnitude or number of their wants. The expences of their charity are met by the produce of about twenty villages, which are the property of the establishment.</p>
+<p>Some of these have been acquired by original grant, and others by purchase; and although, during seasons of great scarcity, the demand on their liberality is proportionate, their revenue fully permits a generous distribution amongst the mendicants, and, like the widow of Sarephath’s little cruse of oil, the charitable granaries of Denodur have never failed. In one of their offices are four immense copper cauldrons, in which rice is constantly boiling; and opposite to it is a large room in which the guests seat themselves to partake their favourite food. '</p>
+<p>The Kanphuttees are vowed to celibacy, and willingly admit any persons as brethren, who submit to the prohibition involved. The fact of giving “hostages to fortune” has, it seems, in all nations, been considered incompatible with the exercise of extraordinary benevolence: domestic cares are supposed to absorb those sentiments of 122 THE KANPHUTTEE BRETHREN, ‘general benevolence which should be dedicated alone to the service of suffering humanity.</p>
+<p>There is much in this establishment which strikingly recalls to a European visitor some of the Catholic institutions of continental Europe; for the Kanphuttees of Denodur are in fact hospitallers,</p>
+<p>“ And destined to perform from ago to aga</p>
+<p>Tho noblest service; welcoming ag guests</p>
+<p>All of all nations, and of every faith.” So speaks a modern poet®* of the noblest monastic order in the world, that of the Great St. Bernard; but whether the Kanphuttee monks bear any comparison to those of the civilized world, either in the amount of good effected, or in sincere benevolence of purpose, I cannot decide: I speak generally, and have remarked many interesting resemblances between them.</p>
+<p>The name of the present peer is Tournath, of the Rubarreet caste. He is about thirty, but bears in his countenance an expression of despondency and premature old age. His dress consists of the usual angrikat of white linen, a red Cashmere shawl thrown carelessly over his shoulders, with a turban of rich blue silk: his ornaments are costly, and of the barbaric workmanship of Cutch, * Rogors, + Shephord. t Body cloth,</p>
+<p>DRESS, AND ORIGIN. 133</p>
+<p>These Jogies take the name gf Kanphuttee,* from a peculiar ear-ring they wear, made of rhinoceros horn, agate, or glass, which, from its immense size, painfully distorts the cartilage of the ear. The rich dress [ have described is peculiar to the peer: the brotherhood wear the plain brick-dust coloured cloth, common to Fakirs throughout India.</p>
+<p>The isolated position of these really disinterested and amiable beings, is a subject for surprise and conjecture, as the history of their origin remains shrouded in mystery. A legend is re-cognised throughout Cutch as its sufficient explanation; and although the introduction of mere local fables would be a useless impertinence where other information existed, I cannot think that, in the absence of facts, any subject which tends to illustrate the character, or habits of mind of a peculiar people, will be thought uninteresting, or<sup id="fnref:p152-1"><a class="footnote-ref" href="#fn:p152-1">1</a></sup><sup id="fnref:p152-2"><a class="footnote-ref" href="#fn:p152-2">2</a></sup> 124 LEGEND OF DHURRUMNATH. be despised as the insulting imposition of ‘an old woman's tale,”</p>
+<p>The following legend affects to be an explanation of the present appearance of the Runn; but I have introduced it in this place, as more immediately connected with the establishment at Denodur. The tradition extends only as far back as 450 years.</p>
+<p>LEGEND OF DHURRUMNATH.</p>
+<p>During the reign of a mighty Rajah, named Guddeh Sing, a celebrated, and as now supposed deified priest, or hutteet, called Dhurrumnath, came, and in all the characteristic humility of his sect, established a primitive and temporary resting place,* within a few miles of the Rajah’s residence at Runn, near Mandavie. He was accompanied by his adopted son, Ghurrecb Nath.</p>
+<p>From this spot, Dhurrumnath despatched his son to seek for charitable contributions from the inhabitants of the town. ‘To this end, Ghurreeb Nath made several visits; but being unsuccessful, and at the same time unwilling that his father should know of the want of liberality in the city, he at each visit purchased food from some limited<sup id="fnref:p153-1"><a class="footnote-ref" href="#fn:p153-1">3</a></sup></p>
+<p>LEGEND OF DHURRUMNATH. 125 funds of his own. At length, his little hoard failing, on the sixth day he was obliged to confess the deceit he had practised.</p>
+<p>Dhurrumnath, on being acquainted with this, became extremely wrath, and vowed, that from that day all the Rajah’s Putteen cities should become desolate and ruined.* The tradition goes on to state, that, in due time, these cities wore destroyed; when Dhurrumnath, accompanied by his son, lefi the neighbourhood, and proceeded to Denodur. Finding it a desirable place, he determined on performing Tupseeah, or penance, for twelve years, and chose the form of standing on his head.</p>
+<p>On commencing this fanatic determination, he dismissed his son, who established his Doonee in the jungles about twenty miles W. by N. of Bhooj.¢ After Dhurrumnath had remained Tup- \~ seeah for twelve years, he was visited by all the angels from heaven, who besought him to rise: to which he replied, that if he did so, the portion of the country on which his sight would first rest, would become barren; if villages, they<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">4</a></sup><sup id="fnref:p154-2"><a class="footnote-ref" href="#fn:p154-2">5</a></sup> 126 THE KAPRIAS (F MHURR. would disappear ; if woods or fields, they would equally be destroyed. The angels then told him to turn his head to the north-east, where flowed the sea. Upon which he resumed his natural position, and, turning his head in the direction he was told, opened his cyes, when immediately thie sea disappeared, the stately ships became wrecks, and their crews destroyed, leaving nothing behind but a barren unbroken desert, known as the Runn. Dhurrumnath, too pure to remain on earth, partook of an immediate and glorious immortality; being at once absorbed into the spiritual nature of the creating, the finishing, the indivisible, all pervading Brum.</p>
+<p>This self-imposed penance of Dhurrumnath has shed a halo of sanctity around the hill of Denodur, and was doubtless the occasion of its having been selected as a fiiting site for a Jogic establishment ; the members of which, it is probable, were originally the attendants on a small temple that had been erected, and which still remains, on the highest point of the hill, on the spot where the holy Dhurrumnath is said to have performed his painful Tupseeah.</p>
+<p>THE EAPRIAS OF MHURRE. In connection with the Denodur establishment, as productive of similar acts of benevolence, is</p>
+<p>PRIVILEGES OF TITE RAJAH. 127 the sect of Kaprias at Mhurr, which is a small village near the Runn, in a_north-westernly direction from Bhooj. Their government, and the object of their religious veneration, are peculiar, and consequently deserving of notice. The sect is supposed to be about eighteen hundred years old; but its origin is involved in obscurity. In number the fraternity amount to about one hundred and twenty, and they are governed by a Rajah, who enjoys many immunities and_privileges: amongst others, that of retaining his seat, even when visited by the Rao of Cutch.* They have also a singular custom connected with their Rajah, which is, that should he leave the<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">6</a></sup> 128 TEMPLE OF PARVATI. village during the day, he cannot return to it until after sunset. Like the Kanphuttees, the Kaprias are sworn to celibacy; but the Rajah may adopt sons, who succeed him on the Guardi. Any Hindu desiring to join the fraternity is ai liberty to do so; and the form of his inauguration is simple: he takes the vows, drinks Kusumba,* and joins in the feast given on the occasion. They possess five villages, the revenues of which they devote, like the monks of Denodur, to the charitable purpose of feeding all who apply for assistance. ‘They present opium to visitors of rank, and are provident for the wants of brute animals as well as those of men. ‘The Kaprias bury all their dead; but the Rajah, whose obsequies they honour with a funeral pyre, they mourn the loss of for twelve days. At the expiration of that time, they receive his successor, with feasting and merriment. It is stated, that this sect enjoyed the peculiar protection of Gund hurvu Senu,} the son of Indra; but I believe this is not a very generally received tradition. In the midst of their village is a temple dedicated to Paryati,t known in Cutch as the goddess Ashapura. It contains a monstrous image, which forms the particular object of their adoration. It<sup id="fnref:p157-1"><a class="footnote-ref" href="#fn:p157-1">7</a></sup><sup id="fnref:p157-2"><a class="footnote-ref" href="#fn:p157-2">8</a></sup></p>
+<p>MONSTROUS IMAGE. 129 is an immense block of black stone, six feet high, and the same in width, of a most uncouth form the base of it has two large excrescences, and the upper part somewhat resembles an awkward looking leg of mutton. There is no rational account to be obtained of the origin of this image: it is said to have suddenly started from the ground, on a spot where the goddess had slain a giant in single combat; but it bears neither carving nor inscription. It is smeared all over with the ubiquitous pigment of red ochre, with which, or with chalk, the Hindus hide and deface their most beautiful, as well as most monstrous, remains of antiquity. The people state that this huge stone idol has occupied its present place since the Treta Yuga;* and as this age, according to Hindu computation, was somewhat more than 432,000 years before the Deluge, it might be rather difficult to collate sufficient evidence to afford any very authentic information ~respecting its origin<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">9</a></sup> 130 THE KAPRIAS.</p>
+<p>The Kaprias themselves are a fat, smiling, gooinatured, sct of people, indolent and merry ; but, unlike “the jovial friars of orders grey,” their food is of the simplest kind, taken in sparing quantities,</p>
+<p><em>Scan pages 145–159 of the <a href="https://www.indianculture.gov.in/rare-books/title=Cutch_:or_random_sketches_taken_during_a_reside.../nid=2565679">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p152-1">
+<p>Kanphuttee, or more leamedly Canp'hata, from a slit made in the cartilage of the car, through which a plate of horn, agate, or glass is suspended : Can, or Kan signifying the car, and p’hata to eplit.&#160;<a class="footnote-backref" href="#fnref:p152-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p152-2">
+<p>Tho Fakirs of the Goscin sect arc distinguished by o wrapper of cloth dyed with red ochre, and by wearing a string of beads called Rudracsha, round the neck. They are worshippers of Siva. The Jogics of the Kanphutice sect, like the Goseins, ara worshippera of Siva, and, therefore, wear a similar garment.&#160;<a class="footnote-backref" href="#fnref:p152-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p153-1">
+<p>The resting place is called in Cutchee language, the Doonee, and is merely a spot under a tree, or shady bank, where the devotee lights his fire, and arrapges his fow clinttels.&#160;<a class="footnote-backref" href="#fnref:p153-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-1">
+<p>“Putteen Sub Dutteen,” literally, the “ wealthy all overthrown.” This story of “ Putteon Sub Dutteen” is common in all parts of Western India; and Boragud, an ancient ity, Rtaipoor, and others in Cutch, have been said to be go destroyed by means of a Shrap, or curse,&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p154-2">
+<p>This spot is said to be now marked,&#160;<a class="footnote-backref" href="#fnref:p154-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>The Rao visits the establishment of Kaprias once in every year, in accordance with a vow made by his mother, at the shrine of Ashapura, whilst he was suffering from an attack of amall pox. Wows of this nature are very common in Cutch; and it was during his mother’s subsoquont illnoss, that the Rao vowed to build o temple at Rhoda, near Bhooj, if the Raneo were spared. It happened that hor disease Ieft hor, and oa beautiful temple to Parvati proved the piety and filial affection of his Ilighness. These vows are made during the illness of a beloved object; but after death, the grontest proof a rich native can give of his grief, is to feed, and make presents to the Bralhming. Immediately after the decease of the Reo’s mother, thougands of Brahmins came into Bhooj from every part of Outch ; and between their feasting for the ten appointed days of mourning, and donations made to the temple at D'waka, it is supposed that the Rao expended more than ao lac of coories.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-1">
+<p>Liquefied opium.&#160;<a class="footnote-backref" href="#fnref:p157-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p157-2">
+<p>See legend of “ Vere and Vieram.” t The wife of Vishnu, 5&#160;<a class="footnote-backref" href="#fnref:p157-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>Tho Hindus divido their ages into vast cycles: that of the Maha Yuga, or great age, is divided into four Yugas, or ages, of less extent; the iden of which seems to have originated similarly with that of the golden, silver, brazen, and iron ages of the Greeks, “ according to the different proportions of virtue prevailing on earth.” In the Satya Yuga, or age of virtue, four parts, or all mankind, wore supposed to be good ; in the Treta Yuga, three. — For a very learned dissertation on this subject, sec Hanes's “ Analysia af Chronology."&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-ix.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 8. CHAPTER IX">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+8. CHAPTER IX
+</div>
+</div>
+</a>
+<a href="chapter-xi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 10. CHAPTER XI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+10. CHAPTER XI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

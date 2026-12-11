@@ -1,0 +1,617 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2550637-text/notes-to-xih-the-second-part.html">
+<link rel="prev" href="the-brahmardkshas-and-the-hair.html">
+<link rel="next" href="notes-to-xiilthe-fourth-part.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>NOTES TO XIH.—THE SECOND PART - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes-to-xihthe-second-part_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+NOTES TO XIH.—THE SECOND PART
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Tales of the Sun (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tales-of-the-sun.html" class="md-nav__link">
+<span class="md-ellipsis">
+TALES OF THE SUN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-the-three-deaf-men.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Story of the Three Deaf Men
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-brdhmans-cannot-eat-in-the-dark.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Why Brdhmans cannot eat in the Dark
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-soothsayers-son.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Soothsayer’s Son
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ranavirasing.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. Ranavirasing
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="charity-alone-conquers.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. “CHARITY ALONE CONQUERS.”
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viddemundan-koddmundan.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. Viddémundan Koddmundan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vayalvallan-kaiyavalia.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Vayalvallan Kaiyavalia
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-appayya.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Story of Appayya
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brdkmiw-girl-that-married-a-tiger.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Brdkmiw Girl that married a Tiger
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-good-husband-and-the-bad-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The good Husband and the bad Wife
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-three-calamities.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Three Calamities
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-story-of-the-honest-but-rash-hunter-and-his-faithful-dog.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. A STORY OF THE HONEST BUT RASH HUNTER AND HIS FAITHFUL DOG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brehmays-wife-and-the-mungoose.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Bréhmay’s Wife and the Mungoose
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-the-wonderful-mango-fruit.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Story of the Wonderful Mango Fruit
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-the-poisoned-food.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. STORY OF THE POISONED FOOD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-with-the-tomtom.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE MONKEY WITH THE TOMTOM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pride-yocth-before-a-fall.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. Pride yocth before a Fall
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="good-will-grow-out-of-good.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. Good will Grow out of Good
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="light-makes-prosperity.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. Light makes Prosperity
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chandralekha-and-the-bight-robbers.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. Chandralékha and the Bight Robbers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-conquest-of-fate.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. The Conquest of Fate
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-priest-who-became-an-amilddr.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. The Priest who became an Amilddr
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-gardener-s-cunning-wife.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The Gardener's Cunning Wife
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="keep-tt-for-the-beggar.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Keep tt for the Beggar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="good-luck-to-the-lucky-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. Good Luck to the Lucky One
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-beggar-and-the-five-muffins.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. The Beggar and the Five Muffins
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-brahmardkshas-and-the-hair.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. The Brahmardkshas and the Hair
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+NOTES TO XIH.—THE SECOND PART
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes-to-xih-the-second-part.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+NOTES TO XIH.—THE SECOND PART
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-to-xihthe-second-part_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES TO XIH.—THE SECOND PART
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="notes-to-xiilthe-fourth-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES TO XIIL—THE FOURTH PART
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes-to-xiilthe-fifth-part.html" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES TO XIIL—THE FIFTH PART
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes-to-xihthe-second-part_1" class="md-nav__link">
+<span class="md-ellipsis">
+NOTES TO XIH.—THE SECOND PART
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes-to-xihthe-second-part">NOTES TO XIH.—THE SECOND PART<a class="headerlink" href="#notes-to-xihthe-second-part" title="Permanent link">&para;</a></h1>
+<h2 id="notes-to-xihthe-second-part_1">NOTES TO XIH.—THE SECOND PART<a class="headerlink" href="#notes-to-xihthe-second-part_1" title="Permanent link">&para;</a></h2>
+<p>hending his meaning, soon arranged matters by writing @ statement of the circumstances, and giving a voucher for the” “The Hunter and his Faithful Dog.—A variety of this story is</p>
+<p>1,000 rupees. This document he tied round Bhyro’s neck, which done, Bhyro expressed his delight by leaping about in every direction, and, after licking the hands of Dyaram,</p>
+<p>Part II. October, 1834, p- 78;</p>
+<p>‘A Bunjarrah named Dabee had a out of the house and set off in quest of his master.</p>
+<p>these scenes were transpiring in Dyaram’s house, Dabee was the faithful companion of his tr not unmindful of the pledge he had left behind him, and, d from robbers while he slept.</p>
+<p>having succeeded in his speculation, was returning with all to a distant part of the countr haste to redeem it. At his last stage homewards he was ‘had not sufficient funds for the purpose.</p>
+<p>surprised to see Bhyro approaching him with every demonhe at length resolved to pledge his do stration of joy, but at sight of him Dabee’s rage was kindled, when he applied to several persons w and repulsing Bhyro as he fawned upon him he thus addressed — but a wealthy merchant named Dyaram gave him:—"O, ungrateful wretch! is this the return you have ”</p>
+<p>dition that it should be paid back within made for my kindness to you? and is this the manner in which. “twelve months, taking the dog Bhyro in pledg you have established my character for veracity? You ‘had passed, the merchant began to bew ail the stup temained faithful to your trust during eleven months—eonld &amp; had induced him to lend so large a sum on so pre you not have held out for thirty short days? You have, by us His relentings were, however, premature your desertion from your post, entailed dishonour upon me, ark and dreary night he was aroused from his slumb</p>
+<p>And for this you shall die.” And, so saying, he drewhis sword noise, occasioned by the clashing of swords and slew him. After having committed this deed, he observed ‘of Bhyro. A band of armed men had enter a paper tied round Bhyro’s neck; having read it, his grief with intent to plunder, but before they could eff was indescribable. To atone in some measure for bis rash ase they had been observed by the faithful Bhyro, who het, caused poor Bhyro to be buried on the spot where he fell, d an attack upon them. Before Dyaram could and a superb monument to be erected over his remains. To assistance, Bhyro had laid two of the robbers the grave of Bhyro, even at the present day, resort natives:</p>
+<p>on the approach of Dyaram, aimed who have been bitten by dogs, they believing that the dust collected there, when applied to the wounds, is an antidote for hydrophobia.</p>
+<p>form:—A man left a tame bear in charge of his house, and his sleeping child, while he was absent from home. On return he missed his child, the house was in disorder, as i some great struggle had taken place, and the floor was with blood. Hastily concluding that the beer had killed and devoured the child, the enraged father slew the animal with NOTES TO XIIL—THE THIRD PART.</p>
+<p>his spear, but almosti iately after 5s of a tiger, which the faithful bear had defeated and killed, Brakman's Wife and the Mongoose.—We have in this and the child emerged unharmed from the jungle, where it ‘an Indian variety of the well-known Welsh legend of had taken refuge. vellyn and his dog Gellert. A similiar legend was current</p>
+<p>In a black-letter English edition of the “Seven Wise during the Middle Ages. But our story—mutatis</p>
+<p>Masters,” the knight, having slain his hound and discovered i ‘as old as the third century B.c., since it is found his child safe in its cradle, exclaims (and here the hand of the misogynist monkish writer is very evident !)—“ Woe be to me, “Buddhist work of that period. It also occurs in two forms of the celebrated Fables of Pilpay, or Bidnaia that, for the words of my wife, I have slain my good and best the “ Pancha Tantra” (five chapters), which is said to xreyhound, the which had saved my child’s life, and bath fe as far back asthe sth century a.p., and the “ Hitopadesa”</p>
+<p>slain the serpent; therefore I will put myself to penance.”</p>
+<p>And so he bi his sword in three pieces, and travelled in the (Friendly Counsels) ; also in the Arabian and other Eastern direction of the Holy Land, and abode there all the days ofthis ~ _ «versio ‘of the same work. It is found in all the texts of the life. The preceding story of the Hunter and his Dog, it will be Ok of Sindibad—Greek, Syriac, Persian, Hebrew, Old Casobserved, is closely allied to that of the Brahman’s Wife and Arabic, &amp;c., and in the several European versions, m generally under the title of ‘‘ The History of the Seven the Mongoose; and in conclusion, where the hunter erects a stately tomb over his dog's remains, it presents astriking Masters,” the earliest form of which being a Latin prose resemblance to the Welsh legend of Llewellyn and the dog ‘entitled “ Dolopathos.” There are, of course, differences</p>
+<p>Gellert, which is probably not merely fortuitous. a g details of the numerous versions both Western and</p>
+<p>A very curious version is found ina black-letter chapter-book. — rn, but the fundamental outline is the same in all. In entitled the “Seven Wise Mistresses,” written in imitation of york on the migrations of popular tales, I have reproduced the “Seven Wise Masters,” by one Thomas Howard, about — e known versions of this world-wide story, with the the end of the seventeenth century, in which .a knight and his — of that in the present romance, which is singular in lady are wrecked and cast ashore on a desert island, and the — re woman as killing herself after she had disered her fatal sietabe, and her husband as slaying his knight soon afterwards dies. His wife takes athornoutofa lion's foot (Androcles in petticoats), and the grateful animal himself. author of the romance probabl, tragedies, in order to enable the Pe sosed follows her about, and provides her with food, and this is how forcibly impress the king with the grevious the story goes on:— ae</p>
+<p>“At last she began mourning to herself, deploring her acting in affairs of moment with inconcondition in living in such obscurity in a foreign Country,</p>
+<p>Precipitation. In most versions it is the and as her daily companion, a savage “Beast, her mind faithful animal. Malays yearning after her own habitation, she thus 3</p>
+<p>\: in this only Danghter, whom I thought was dead! Porter, ‘I dare not call her in, for there is. with her.’ ‘Though it be,’ said the Knight, ‘call te said the Porter (to the Lady], ‘You are to come your Lion outside, ‘No,’ said the Lady, my Lion xe ever I xo, and where he is not, there will I not/be.” “And when she came to ber Father she fell down oa’ knees and wept. Her Father took her ap in arms Kissed her, weeping as fast, and after he clothed purple, and placed her by him in a chair,<sup id="fnref:p154-1"><a class="footnote-ref" href="#fn:p154-1">1</a></sup> been universal in Asiatic countries</p>
+<p><em>Scan pages 152–154 of the <a href="https://www.indianculture.gov.in/rare-books/title=Tales_of_the_Sun_or_Folklore_of_Southern_India/nid=2550637">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p154-1">
+<p>will set thee down in thy own country,</p>
+<p>account of her travels, and she told him</p>
+<p>perigd, and how the Lian had saved her [Skt.] fand flourish solong.’ ‘God fortid,’ said the</p>
+<p>Erogtest camfort she had in the Wilderness, It chanced [Skt.] wretched life in this solitary</p>
+<p>ds that as the Knight was going into his Wood toldok: it, ‘Why then,’ said the Devil, ‘1 will make</p>
+<p>young Horses, be met with a wild Boar, with you, that if you abstain from sleeping</p>
+<p>combat. The Lion loved the Old Knight, and of our voyage, which shall be bat three days, Soal; if you sleep, 1 will</p>
+<p>him, and he ran in ventured, provided she</p>
+<p>nning after my Master to destroy him.” "twas concluded, and 0</p>
+<p>Then the Lady sent after him ten of her servants,</p>
+<p>the Liou, hiamouth all bloody, and they ran back and to y and ber Lion. When her, and if she alumbered the</p>
+<p>Lady had destroyed her aged Father. Thett</p>
+<p>the Lady, ‘O woeis me that ever I was born, that 6</p>
+<p>a Lion from far to destroy my own Father.</p>
+<p>she commanded her servarite to! slay the Lyon)</p>
+<p>sooner was done bat her Father came in, and</p>
+<p>«0, 1 have mot with a wild Boar, with whom Tf</p>
+<p>there came the Lion to my ald, asi alow thir</p>
+<p>hands, saying,</p>
+<p>alain my good</p>
+<p>Cursed be the tne 1 was advised by’</p>
+<p>The Faithless Wife and the U</p>
+<p>remember having mot witht&#160;<a class="footnote-backref" href="#fnref:p154-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-brahmardkshas-and-the-hair.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 27. The Brahmardkshas and the Hair">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+27. The Brahmardkshas and the Hair
+</div>
+</div>
+</a>
+<a href="notes-to-xiilthe-fourth-part.html" class="md-footer__link md-footer__link--next" aria-label="Next: NOTES TO XIIL—THE FOURTH PART">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+NOTES TO XIIL—THE FOURTH PART
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
