@@ -1,0 +1,579 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2548364-text/the-prince-and-the-parrot.html">
+<link rel="prev" href="the-four-friends.html">
+<link rel="next" href="the-two-princesses-and-their-sister.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. The Prince and the Parrot - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-the-prince-and-the-parrot" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. The Prince and the Parrot
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Folk Stories of the Land of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folk-stories-of-the-land-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Folk-Stories of the Land of India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="classification.html" class="md-nav__link">
+<span class="md-ellipsis">
+Classification
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folk-stories-from-the-land-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Folk-Stories from the Land of India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manikkam-and-moothiam.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Manikkam and Moothiam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nymph-of-the-wire-hill.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Nymph of the Wire Hill
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-four-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Four Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. The Prince and the Parrot
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-prince-and-the-parrot.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. The Prince and the Parrot
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-prince-and-the-parrot" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 The Prince and the Parrot
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-two-princesses-and-their-sister.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Two Princesses and Their Sister
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="puli-raja-or-the-tiger-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Puli Raja or the Tiger Prince
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prince-and-his-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Prince and His Brothers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prince-cucumber-and-rakshashi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Prince, Cucumber, and Rakshashi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cowherd-and-the-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Cowherd and the Prince
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-snipe-and-the-ant.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Snipe and the Ant
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bird-and-the-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Bird and the King
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sun-the-moon-and-their-mother.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Sun, the Moon and Their Mother
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-englishmen-got-a-hold-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. How Englishmen Got a Hold in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+Glossary
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opinions-on-the-last-published-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+Opinions on the Last Published Book
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-the-prince-and-the-parrot" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 The Prince and the Parrot
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-the-prince-and-the-parrot">Chapter 5: The Prince and the Parrot<a class="headerlink" href="#chapter-5-the-prince-and-the-parrot" title="Permanent link">&para;</a></h1>
+<h2 id="51-the-prince-and-the-parrot">5.1 The Prince and the Parrot<a class="headerlink" href="#51-the-prince-and-the-parrot" title="Permanent link">&para;</a></h2>
+<p>which he would vend for four annas, giving of the proceeds half an anna in charity and the rest to his wife. With the money the woman would buy the usual necessaries and cook meals for the night, which they would both take, the wife keeping something for her husband for the next morning.</p>
+<p>One day, after bringing firewood from the jungle, the wood-cutter rested underneath a Banian tree. While there with the bundle on his back, he saw a pair of royal parrots bringing fruit, and entering one of the crevices of the tree, and evidently feeding their young ones and flying away. The wood-cutter noticed the behaviour of the birds, and inferring that there must be a young parrot, climbed the tree, put his hand in a crevice, and, as luck would have it, discovered a young parrot. Immediately taking it out and putting it in his bosom, he came down carefully, and searching about the tree, came across a creeper from which he made a small cage and placed the bird therein. On coming home, he put the cage in his wife’s hand, and spoke thus :—‘ God has not given us off- Spring for a long time. He has now given us a parrot for offspring. We must bring it up.”</p>
+<p>The wood-cutter and his wife were living in a hut to which there were no doors, and being sore afraid of cats they watched the bird by turns during the night. In the day-time, when the wood-cutter was away, the wife kept a sharp look out on her charge. ‘This wont do,” said the wood-cutter to himself one day seeing the bird yet untaught. Going toa school master in the town, he made the following request giving the bird into his hand, ‘Sir, if you be kind enough to rear the bird and teach him for a few months, I shall be under great obligations to you. I am a poor man and quite unable to pay you any money, but I shall bring and give you a bundle of firewood instead, for the labour of rearing and teaching my child.” - As promised, the wood-cutter would bring with great regularity, a bundle of firewood and throw it into the school master’s compound, and then going to the school master and looking at the parrot lovingly and caressing it, would enquire ‘‘ Has my son began to lisp?”’ The schoolmaster would reply, “I never saw it chirping or making any noise yet.” This state of things continued fer a considerable time, and in the meantime, the parrot, which was kept in the centre of the school room, became the school boys’ pet and they would feed him with different sorts of fruits. The result was that the bird acquired every bit of knowledge which the schoo] master imparted to his pupils, yet it outwardly seemed to be a dumb bird.</p>
+<p>The schoo] master’s order was that every boy, by turns, should watch the parrot after the school was closed and during the interval. On one of these watches, one of the boys whose turn it was to watch, recited as school boys do, a piece of poetry from the Anthology, and immediately the parrot from the cage lifted up its head, called the boy a fool, and corrected the mistake made. The boy was greatly astonished at a parrot correcting him. The next day was the Prince’s turn, and while he was watching, he began to read from one of his books and happened to make a mistake. Immediately the parrot, ‘bawling out, ‘You Prince, fool of a Prince, making such a mistake,’ corrected him. The Prince was greatly astonished at the correction made by the parrot, yet he treasured up the insult, muttering to himself “ Birdie, I will have revenge on you some day.”</p>
+<p>The wood-cutter, after these events, came with his usual bundle of firewood to the school master’s and unloading the bundle in his compound, enquired, ‘‘ Has my son begun to lisp or talk?” “I never heard the parrot talk ” replied the school master, “ but one of the boys says that, not only does it talk but it tries to teach and correct them in their lessons when they go wrong. However, you call over next week.” Hearing this the wood-cutter wended his way homeward. The parrot never knew hitherto that the wood-cutter was its parent, but of course it used to see him bring firewood and make enquiry “Has my son begun to talk?” One day, it dawned on the bird, that the wood-cutter was its parent,so when the next week arrived and the wood-cutter put in his appearance and put the usual question to the school master “ Has my son begun to talk ?” “TI believe so” replied the school master, ‘all the boys say to that effect, nay more, that it is in a position to correct them, but I have not found out the fact for myself. So call over here next week.” “His mother is very anxious to see him,” spoke the wood-cutter. Furthermore she is fretting for him.” So the school master permitted the bird to be taken. The wood-cutter took the cage with great eagerness, and was going home, and the parrot on the way, to the man’s great wonder, began to converse asa human being. “Father dear,” said it, “I did not know that you were my parent. I often saw you, but I thought you might have a son in schoo] after whom you were enquiring from the school master.” The wood-cutter’s wife, on seeing theparrot, ran a few steps in advance, took the bird in her hand and kissing it tenderly, exclaimed, “Son dear, you have now become a great man”. “So am I, mother”, replied the bird, to the woman’s great astonishment. “Don’t you be sorry on any account, I will provide for you both.”</p>
+<p>Now the parrot, as it was a heavenly bird, knew the secrets of the world. That was a gift from God. The wood-cutter’s wife was in the habit of saving a few coppers daily from her husband’s earnings for years, and the bird, having this fact before his mind, spoke unto the woman. “Mother dear. Please bring me the pot wherein you were putting money by way of saving so many years.” The savings were poured out and came to fifty rupees, and the parrot now calling the wood-cutter spoke, “Father dear. Take a few rupees and carry me to the goldsmiths’ street and enquire where the chief goldsmith resides. -I will enter intoa bargain with him to make me a nice good cage.” Accordingly, the wood-cutter took the bird to the goldsmiths’ street and made enquiries after the chief goldsmith. The goldsmith came and asked who was enquiring after him..</p>
+<p>Immediately the parrot came out of the creeper-cage, and saluting the goldsmith spoke :— “Weare poor people, sir. My father is only: a wood-cutter. I would request of you to kindly make a nice and pretty cage for me with lock and key. May I know what your lowest charges would be, considering our circumstances ?” The: goldsmith, who wasastonished to hear the parrot talk in the manner it had done, replied that his charges would be ten rupees, and begged that something by way of earnest money be given him, The wood-cutter, receiving a hint from the bird, tendered the money to the goldsmith, who promised to give the cage within four days from date and at such and such an hour. The woodcutter now wended his way to the bazaar with the parrot, and purchased, as desired by the bird, the necessaries of life with the remainder of the money and came home. The bird now calling the wood-cutter’s wife spoke, ‘‘ Mother dear, you can manage with the provisions for the month and by the end of that time I shall have earned much money.” The wood-cutter’s wife and the wood-cutter, in the absence of a strong cage, watched the bird, since the time it was brought from school, night and day with great care as before; and when the day fixed by the goldsmith came, the wood-cutter and the parrot repaired to the goldsmiths’ street, and immediately the goldsmith brought in the cage. The parrot was greatly pleased with it, and asked his parent, the wood-cutter, to pay up the balance due on a betel-leaf; and the goldsmith observing the respect he was paid, refused to receive any more money, but the bird begged of him to accept it for his labour or trouble, which he dij eventually after much persuasion. The bird now installed itself in the cage, and told the wood-cutter to lock him in and take him home. On reaching home the parrot called the wood-cutter’s wife and said, “Mother dear, just look how this cage is made, so beautiful, so nice, so secure. There’s now no danger to apprehend from cats and dogs.” The next morning it called its father and spoke, “Father dear, take a large and broad sheet of white cloth, and carrying me to the Chowk, spread the cloth and set me down.” The wood-cutter did as was advised, and the bird, now raising a lofty voice, began singing wonderful songs unheard of before, with such effect and feeling that the populace rushed in crowds to the place where the parrot was, and began to listen with rapt attention, and exclaiming, bravo! at intervals. The populace admired the talents displayed by the bird in the histrionic art, as well as the explanations he gave of the snatches of song, and poured out gold mohurs, rupees: and silver pieces without stint. These in a few hours came to thousands of rupees, and the bird now spoke to the woodcutter, ‘‘ Father dear, remove the cloth, collect the money, and carry me home.” The woodcutter, as was required of him, gathered together the moneys with a heart full of joy, and taking: the bird, reached home and showed the moneys - earned fo his wife. The wife was astonished, saying in an awestruck whisper “What! So much money earned in a few hours!’’ She went to the bird and pressed it to her bosom tenderly, while the Parrot spoke, “ Father and Mother dear, there’s now no lack of anything for many a year to come.”</p>
+<p>The next day also, the wood-cutter, at the bidding of the parrot, went to the Chowk, and spreading the cloth on the ground, placed the cage on it, when immediately the bird began to sing wonderful songs as yesterday, and people from all parts of the Chowk rushed in an immense throng to the spot and. were held spell-bound by harmonies of sounds, as much by the newness of the themes as by the masterly spirit in which some of the snatches of songs were explained or rendered, and threw gold mohurs, rupees and silver coins of every value by way of reward.</p>
+<p>While the crowd was still there undispersed, the young Prince happened to return home from school through the Chowk way, and seeing a vast concourse of people, he stopped with a view to ascertain what was the matter. They people immediately cleared the way for him, and the Prince advancing straightway, came to where the crowd was densest and saw the *songster. The bird who was not singing at the moment, at once recognized the Prince, and calling him a sot, enquired what business he had there. The Prince was covered with confusion at the insult offered him in the presence of so many people, and, immediately leaving the place, reached home duly engulfed in sorrow, vowing “I will starve the parrot, and kill it as soon as I become possessed of it.”</p>
+<p>While the Prince was vowing thus in his heart of hearts in his parental home, the wood-cutter winding up his business at the Chowk for the day, reached home with the parrot. The earnings of the day were more than double those of yesterday, and the parrot, inviting the woodcutter’s attention to it,spoke. “ Father dear, we have sufficient funds to last for years. Now call in the best architects, masons, and workmen and build a castle for us.” The wood-cutter gave effect to the bird’s wishes, and the architects, masons and workmen came and laid the foundation of the building in an auspicious hour. The Prince still breathing vengeance went to his father and spoke thus :— “Father dear, there is a wood-cutter in the country. He has a parrot. I want you to buy it for me.”</p>
+<p>“Why ? Why do you want it?” asked the King.</p>
+<p>‘*T want it” replied the son. “If I don’t get it, I will not live, I will put and end to my life. ”</p>
+<p>The Prince being the only son and darling child, the King was prevailed upon to bid the minister to send for the wood-cutter.</p>
+<p>Now the parrot had means of knowing the private affairs of men, and coming to know about the King’s order, he called the woodcutter and said that such and such a man would call on him, and take him before the King ; the King would ask him to part with the parrot for a price, but. that he was to say that he would not part with it for less than the two treasuries, named ‘Rama and Laksman’, and that after speaking so much, he was to keep quiet, and for the rest the bird would manage. The woodcutter mentally noted what was told him, and, in the meantime, arrived the messenger from the King, requiring the wood-cutter’s immediate presence before His Majesty the King. The woodcutter, in obedience to the message, came to the Royal Court. At the time the King was holding a levee, and as soon as the levee was. over, he entered the throne room and ordered the wood-cutter into his presence. The woodcutter made his appearance, and prostrated himself before the King, leaving the cage before the throne. Suddenly the parrot fluttered its wings ‘rup, rup,’ and drooped its head: in other words it pretended to be dying. The Prince was standing by the side of the King at the time, and the King turning to him asked “Is this the parrot you want ?”<sup id="fnref:p116-1"><a class="footnote-ref" href="#fn:p116-1">1</a></sup><sup id="fnref:p116-2"><a class="footnote-ref" href="#fn:p116-2">2</a></sup></p>
+<p>“No father, no, it is simply pretending. You do not know what a cunning bird it is.”</p>
+<p>The. King now looking at the parrot, asked “Well, parrot. Are you going to die ?”’</p>
+<p>Instantly the parrot, as if aroused from a -day-dream, lifted up its neck, and clapping its wings, showed sings of vitality, and reverentially bowing unto the King, spoke in a clear human voice. “ No, King. Ohno. I was simply pretending.”</p>
+<p>Greatly astonished, the King turned to the wood-cutter and asked what price he would take for the parrot. “If it is not displeasing to your Majesty I will speak,” said the woodcutter. ‘‘Say on, don’t be afraid. ”</p>
+<p>‘‘ Unless I be given the two treasuries ‘Rama and Lakshman’ I shall not part with my parrot..</p>
+<p>‘‘ Hardly had these words emanated from the lips of the wood-cutter than the King turned pale and reflected in his mind, “ when we give away these treasuries, we shall turn beggars ”. Casting a look at his son he bade the wood-cutter begone, adding that he would send for him in due time. In the evening he paid a visit to his queen, and in the course of his conversation. spoke :—“ Just look, our Prince is greatly desirous of buying a parrot for which the owner wants our treasuries ‘Rama and Lakshman’. When we part with these treasuries how shall] we live in the world ?” The queen listened, and with tears in her eyes, said ina mild tone :— “ He is our only son. Let him have his heart’s desire. You can send for the man and buy the parrot for the Prince. If God spares our lives, we shall replenish the treasuries in the course of a year or two.”</p>
+<p>The King acquiesced, and very soon ordered the wood-cutter into his presence. The woodcutter came, and the King entered into an agreement with him to deliver his two treasuries ‘Rama and Lakshman’ and to receive in return the parrot from the wood-cutter. So according to the terms of the agreement, the King received the parrot, who on leaving its foster-parents, expressed himself thus :— “Bather dear, mother dear, you must not be sorry on my account. I shall soon return to you after doing untold good to the Prince. With the wealth you acquire, you will be able to live like royal personages, with every facility, comfort, servants and all. So the wood-cutter, now being permitted to remove the treasuries, brought a long line of carts and removed them to his residence. The Prince, in due course, receiving the parrot from his father, spoke to the bird as follows :—” Birdie, I will have my revenge on you for the insults you have offered me. You have come into my possession. I will starve you to death, and be satisfied.” But the parrot spoke not a word. It simply put on an attitude of meditation: it was praying to God. The Prince, true to his word, gave no food or drink to the bird on the first day, gave no food or drink on the second day, gave nothing on the third day, on the fourth day, on the fifth day, on the sixth day, on the seventh day. On the eighth day it was languishing.</p>
+<p>Now all about the place, there spread the rumour that the King had purchased a parrot, giving as its price the two treasuries ‘ Rama and Lakshman,’ and the people were wondering what must be the merits of the bird, and were eagerly desirous of seeing it. The rumour spread in the palace also, and the King’s con- -cubine sent word to the Prince to send the parrot at noon, as she wanted to make its acquaintance. The Prince deferred sending it from day to day for seven days, and on the eighth day reflected on this wise, ‘The message has been coming from my step-mother, for the parrot for the last eight days, every day exactly at noon and the bird itself is now dying. Moreover it is now four o'clock, so let me send it; and resolution thus formed, the prince went to the parrot and spoke, “I want to send you to my step-mother with the cage. Will you go ?” “ There is no use of sending me with the cage,” xeplied the bird.</p>
+<p>“Then I will have your wings clipped and send you.”</p>
+<p>“ T will go there in a trice and return.”</p>
+<p>“¢ But you will fly away.”</p>
+<p>“No, Prince. No, I assure you I will not fly away. I will be your saviour and benefactor nay, obtain for you, the pleasures of the world.”</p>
+<p>Hearing which, the prince opened the cage and let off the bird.</p>
+<p>Now the King’s concubine had been carrying on with the Minister, and four o'clock is the time in which her paramour kept company with her in her palace. The parrot, as soon as it was let off, came staggering and sat in the window of the palace, and what did it see?—The king’s concubine and the minister holding a téte-a-téte without any regard to propriety. The King’s concubine and the Minister at once inferred that that was the bird the Prince was to send, and greatly agitated in their minds, reflected that it would reveal their secret amours to to its master the Prince, who would in turn reveal to the King who would as a matter of fact, put them to death for their criminal doings. While they were confabulating as to how to avoid the impending castastrophe, the parrot returned , to the Prince. He was overjoyed to see it back: he immediately gave it food and drink and asked its pardon for his past inhumane treat-. ment, and seeing that it was in a good frame of mind, enquired, “ What is the news, birdie &gt;”</p>
+<p>“Nothing ” said the bird. “ You will come to know of it ere long.”</p>
+<p>In the night the King went to the concubine’s palace and knocked at the door. A servant-maid appeared. He asked her, ‘ How is your Mistress °’, and receiving a reply that she was unwell, he entered the apartment without announcing himself and what did he see ?— His lady-love presented a sorrowful figure : all the bangles on the wrist were broken, glass scratches about the face, hands and breast were perceptible, and cloth about the chest, torn. The role which the concubine was playing, was the plan which she and her treacherous lover had formed in order to convict the innocent Prince of guilt. Pitying her condition, the King asked her, “ What’s the matter ?” ‘“‘What may I say ?” said she, rising with an effort from her cot on which she was lying. ‘ You seem to have a wonderful son. In the evening the Prince entered my apartment, and made unlawful proposals. I treated them with disdain, and the consequence was that I was subjected to this treatment. Was it right on the part of your son to behave thus towards one who stood to him in the relation of a mother?’ The King on hearing this startling revelation, grew furious and hardly had the day dawned than he issued a decree, ordering that gallows be erected and tom-tom beaten to let people know of the execution that was to take place of the Prince in expiation of the crime he had committed. Accordingly gallows was erected and the tom-tom beat, and people assembled in numbers. The Prince was ordered to make ready to march to the gallows. On: receiving this order the Prince was dumbfounded, as he could not recollect the crime he had commit. ted for which he was to suffer the world’s scandalous form of punishment, that of hanging on the gibbet, proclaiming guilt before heaven, earth and men even after parting with precious life. Instantly calling his parrot he asked “ What is this, parrot dear? My life to forfeit for no fault of mine.” ‘“ You are innocent. You are innocent. I know,” said the bird. “I have known all this beforehand, Don’t you lose heart. Act up to my advice and you will be saved. Now listen. When you come out of the palace with a view to march to the place of execution, you will see a pure white steed grazing on the palace-lawn. It isa celestial animal. Ask the man in whose charge you will be, that you may be permitted to ride on the steed, averring that you are not able to go to the place on foot. When this request is granted, for I believe that this request will not be set at nought, ask that you may be permitted to carry your pet-bird, that is myself with you, giving as the reason that you don’t wish to be separated from your parrot during the few hours that you will have your being in this world. This</p>
+<p>41-8 request also will be granted. The steed will first of all cover some distance, and then soar heavenward and disappear, and after a while, descend into a country, where we shall begin our life anew without coming by any danger.” As stated by the parrot, the Prince, when he got down from the palace and walked a few steps, Saw a pearly white steed grazing on the palace-lawn. He asked his keeper’s permission to ride on that animal, averring that he was not able to walk the distance. The request was granted. After a time, he requested that he be permitted to carry his parrot, as he did not wish to be separated from it during the few hours he was to live on this earth. This request was also granted. Now the steed, after covering some distance in a slow manner, began, all of a sudden, to soar heavenward with the Prince and the parrot—people’s attention being riveted to it, and in the twinkling of an eye, he mounted the highest aerial regions and disappeared from sight ; and in due course, made a descent into _another country, where the party installed themselves in an inn. The inn keeper was a old garrulous lady. Soon after the meals were over, the Prince interrogated her, “ O Grand Ma’, O Grand Ma’. Who is the king reigning in the country? What are the topics of the place ?”</p>
+<p>“Such and such a king is reigning in the country ”, replied she “but what topics may I give you? The principal topic is, that the king of the country has a charming daughter. He had a separate palace built for her, and is keeping her there. I carry flowers to the Princess every day. One who is solicitious of winning her hand, should go to the palace and ring the bell by way of announcement, and a maid in attendance on the Princess, appears and hands over to him a casket of crushed pearls, The condition on which the Princess may be won is that the pearls should be made whole or turned into their pristine state as veritable pearls. Many young and rich princes before you were anxious to win the sweet Jady, but failed, and how could it be otherwise ? Who will be able to make crushed pearls whole ? Moreover the habit of the whimsical king is to weigh his daughter, the Princess, against five flowers every alternate morning.” The Prince listened to this narration with rapt attention, and immediately was lost in pensiveness, and the parrot observing his crestfallen face enquired, “ Father dear, why are you sorrowful] ? Don’t give way to distress like this. Listening to what the old woman had said, you long to have the Princess. Well, you shall have the Princess with the aid of my brother, the celestial steed. Now don’t give way to distress anymore,”</p>
+<p>The following morning the Princess took a bath, and taking her seaton a golden chair on the terrace of the palace, was drying her long ringlets of jet-black hair, when the parrot came and sat before her gazing eyes. The Princess, admiring the extreme beauty of the bird, asked one of her servant-maids to catch it. The maid went to catch the parrot. It dodged. Again, she went to catch. Again it dodged and spoke to the Princess, “There is no use of your servant catching me. You must try to catch me yourself.” Upon which, the Princess rose from her seat to catch the bird. It dodged. Again, she went to catch with great eagerness. Again it dodged. Thus dodging by sitting here, by setting there, the parrot of its own accord, came and sat on the Princess’ shoulder and joined its lips with hers. The Princess in turn pressing it to her breast most tenderly impressed one thousand and one kisses and asked, “ Parrot dear, who are the parents that brought you up?” “My parents are celestials but my present parent is a Prince more beautiful than yourself. I do not suppose he will take a liking for you. But I dare say that, if you were to see him once, you would not like to be parted from him for life,” replied the bird. Upon which the Princess asked where his lodging was. “We are putting up in the inn clese to your palace,” replied the Bird “and I suppose he may ring the bell and announce himself as all the Princes have done in the past.</p>
+<p>Well, with the view that you may distinguish him, I shall bring my father here to night.”</p>
+<p>“That is quite impossible: my palace is well guarded by my father’s retainers.”</p>
+<p>‘‘ Nay, believe me, it is quite possible for we shall come by the skies. I have your permission to bring him, I suppose.”</p>
+<p>“Yes. I shall be very happy to receive him.”</p>
+<p>In the night, when all the people had gone to sleep, the parrot said to the Prince, ‘‘ Father dear, now ride on your steed. We shall go down to the palace.”</p>
+<p>Now all round the palace, sentries were mounting guard, and there was bustle and commotion also, but the Prince and the parrot riding on the celestial animal, noiselesly descended on the terrace in the middle of the night. The steed stood, and they entered the palace with light steps. The Princess immediately awoke from her sleep, and with love already inflamed in her breast, she embraced the Prince who stood before her, and modestly asked him how he had come into the country,and whether pleasure or business had brought him. The Prince satisfied her on the point, and he, in his 4urn, asked how she had come to know about him. “That garrulous but pretty parrot of yours has been telling me all about you” added she. After which they conversed freely and found pleasure in each other’s company anda few hours before leaving her, the Prince said. “My love, to-morrow I will ring the bell, going to send crushed pearls are you as usual ?”” “ No, My Lord. I shall send you whole pearls,” replied the Princess, and they parted with. expressions of regret for the time being.</p>
+<p>In the morning the Prince went to the palace, and rang the bell. Immediately a servant-maid appeared and putin his hand a casket of pearls; receiving which, he returned to his lodging and what was his surprise to find the pearls whole, not crushed. The Princess fulfilled her promise so kindly that the Prince went to the palace in the night and thanked her most cordially.</p>
+<p>Again the next morning the Prince went to: the palace and sent in the casket of pearls. The Princess opening it before her companions, exclaimed in a shrill tone, ‘‘ These are veritable whole pearls. I must acquaint my parents of it.” In the meantime, the king came to weigh the. Princess against flowers but the Princess already advanced with the casket and said, “Father dear, some Prince was here yesterday to ring the bell. We gave him the casket of crushed pearls. Today he brings them whole. Here they are.” The king opened the casket and found to his surprise the pearls whole,* upon which he enquired who the Prince was. “ He is a Prince from a remote country. It is not known who he is, Your Majesty,” replied. one of the Princess’s companions,</p>
+<p>Again he asked “ What is his parentage ?” “T plead my ignorance of it, Your Majesty,” spoke the companion. ‘ Then I am not going to give my daughier to him.”</p>
+<p>Whereupon, the Princess became sorrowful unto shedding tears, yet she could not, for fear, express her feelings. The secret visits of the Prince to her all the same became constant, and to add to her anxiety she was weighed against flowers, and was found not lighter than the prescribed number of flowers put in the balance against her weight, for how could the young lady be lighter, despite her seemingly undisturbed face while she kept company? The father had his doubts, but he remained inexorable in not permitting the marriage to be performed, though his daughter gently hinted once or twice. She informed the Prince of this state of things, and afraid as she was, because of her having conceived, she and the Prince put their heads together and determined to flee the country as a last resource. So one day the Princess made every thing ready ; and in the night the Prince came, and putting her on the celestial steed and attaching the faithful parrot to the animal’s neck, he himself took is seat, mounted the skies, and was high up in the aerial regions where Varuna reigns supreme.</p>
+<p>On the dizzy heights of cloudland from which no land was seen, and from where, look where you will, you see nothing but the wide, wide sea and the green saltish brine, the Princess felt thirsty and hungry, and the Prince, espying a far off island, alighted thereon with the Princess and the parrot attached to the steed’s neck ; and after giving the exhausted Princess refreshments and water and taking some himself he went to sleep.</p>
+<p>Now in the night, while they were sleeping a heavy squall came. The waves rose to a man’s height and the sea overflowed its waters. The steed, seeing the dangers of the island being submerged under the current, rose in the air, leaving the couple ina critical situation. Poor creatures! imagine their trepidation and dismay when the waters, with one sweep of unparalleled velocity, rushed on the unfortunate souls in the pitch dark night while they were embraced in the arms of sleep. In their eager search for some object to catch hold of to save themselves from a watery grave, they, as good luck would have it, found a spar of wood to which they clung and the current carried them along, until a large wave broke on them and separated them from each other. The Prince was carried by the raging current to a distant shore, while the Princess was conveyed to another country and thrown upon the beach in an unconscious state. An old woman, of a morning came to the sea-side to gather firewood and seeing a lady of great beauty lying, took her home, tended her, brought her to life, and looked after her comforts. There was a young king at the time reigning in the country. Going to the palace one day, the old woman informed the King of her having found, some days back, on the sea-beach, a lady of queenly beauty, probably a Princess who, she said, was staying with her. Rewarding the old woman, the king ordered that the lady should be brought into the palace, where he was so allured by her unexaggerated beauty, that he at once expressed a wish to marry her. “No such ,thing, Sir ;” said the Princess “ for six months oh account of certain vows. On the expiration of which, you have my consent to carry out your wish.” Now the habit of the Princess was to get up very early in the morning, throw different sorts of fruits and scatter different seeds of grain on the palace-terrace so that the birds of the air might be attracted to the spot to eat the fruits and grain thereof, her idea being that the Prince’s parrot might be induced thus to come over there, in the company of her species,</p>
+<p>We must now go to the Prince. Poor Prince, as has already been said, was carried away by the force of the current to a distant country where he secured services under a Maniara on consideration of meals and an_ insignificant pay. His business was to hawk about the place for the vend of eatables stuffed with chillies during the day and return in the evenings. His clothes had become shabby for want of wherewithal to buy a second suit. As regards the steed and the parrot: they alighted in a different country, and the king of the country being struck with the nobility of the animal, walked straight up and caught hold of ‘him, and removing the parrot-cage from the neck,. tethered the horse in his stable-yard. The animal would not allow a groom to come near it, and the king himself, at stated times, had green grass and water carried with him and htmself would place them before him.</p>
+<p>Some days after, the king ordered that the parrot cage should he washed entire and while a servant was so washing it by turning it upside down, the parrot flew and quickly going near the celestial animal, and whispering in its ear to be strict even with the king as hitherto, it mounted the skies. From that day its habit was to fly at day time to distant countries in search of its mother—the Princess—and return when the evening shades prevailed to the steed to pass the night chatting with him. Thus it traversed almost all the countries—near and distant—for two or three months in the search and almost despaired of securing success, when one day, in one of its random flights in one of. the directions, it happened to fall in with a large number of its species on the wing. It also went with them and alighted ona palace-terrace, and what was its delight to find the object of her search—its mother the Princesswatching all the parrots with interest ; when all the birds had departed, it came near the Princess and gently perched on her shoulder, and immediately the Princess recognizing the parrot, cried bitterly.</p>
+<p>“Please don’t be sorry. Don’t give way togrief like this. Be not broken-hearted. There will be suneshine. There will be brighter times hereafter. I shall now be in search of father, and find out where he is, in the meantime please dont lose heart. After finding father I will come here with the steed, and take you away from the clutches of the king, only be patient till then.” Speaking thus the parrot flew away and from that day it began revisiting country after country in search of the Prince for a considerable time, but no trace of him was found, and the parrot half persuaded itself to: give up the search as futile, when one noon it took an aimless flight to a country which it had visited twice or thrice before and feeling tired, perched on a tree. Under the self same tree, there was the object of its search, the veritable Prince ; who, after hawking about the palace in the noonday sun, was taking a siesta, the remaining unsold pastries, eatables, chillies fried in oil, being close by him. The parrot looked at the manin rags and tatters intently for a moment, and immediately gave out a cry of delight exclaiming, ‘My father, my father” The man awoke and sat up, and the parrot now perching on his shoulder, kissed him and at once the former recollections, one after the other, rushed to his mind, and he suddenly exclaimed as if he had gone mad, ‘Son dear. How did you manage to find me? The bird replied, “I was in search of you, father, and travelled in all the countries, and was on the eve of giving up the search as fruitless, when I now luckily come upon you. I have already found mother. She is in a distant country, kept in the palace of the king of the country, who evinced a desire to marry her, and she refused, and asked him to wait for six months as she had to perform certain vows—and this is a subterfuge employed to put off marriage.’’ When asked by the bird as to what he was doing, the Prince replied :— “J am engaged as a servant under the Mantara for meals and a trifle. There are no spare clothes to put on nor have I the wherewithal to purchase them,’’ Whereupon the bird spoke, “Now when you go to your master, tell him in plain language, that you won’t work under him unless he gives you five rupees a month. He will, I prognosticate, put you on that pay. Now ‘work on the pay for two months, saving a good deal from it. I will return after the two months and take you with me.”</p>
+<p>True to its word, the Parrot came after the lapse of two months, and the first question it put the Prince was ‘“‘ What have you saved, father?” “Six rupees’ was the reply.” ‘Now let’s go to the tailor,” said the parrot and off they went, and forthwith ordered a plain suit of clothes and a groom’s livery. They went to the tailor next day and got dresses, and after the Prince had taken leave of the Manzara, both set out for the country where the steed was. And after walking and walking for a number of days, they reached the outskirts of the country, where the parrot told the Prince to exchange his dress for that of the groom, and ask the king for work on reaching the palace. The Prince complied, and they both came to the gateway of the palace where the parrot left him, and going to the steed, quietly spoke in his ears, ‘* Our father has come here in a groom’s dress soliciting employment. When you first see him, pretend to kick and bite, and neigh terribly. In other words, show yourself rowdy and then be quieted. He willfeed you, water you, scrub you till such time that he finds an opportunity to take you from the place for the rescue of the Princess who is in a king’s palace in a distant country.” The king, as soon as he heard that a groom was waiting at » the gateway for service, sent for him at once and asked whether he would look after an unmanageable steed. ‘Oh yes,” replied the pseudo-groom. Upon which the king enquired what wages he would demand. ‘ One rupee a day,’”’ was the reply. The king agreed to pay, and the man’s services were engaged ; and when the new groom went before the steed for the first time, it looked at him fiercely and neighing vigorously, began to kick and bite and break the rope with which it was tethered, and the other grooms thought that the last day of the new groom had arrived. But after a while, the steed became quite quiet and the groom placed before it green grass and water, and moreover began to scrub it with impunity at which the king’s other grooms were really astonished. Every day the king used to pay the groom his wages. The groom also used to be interested in his work: he allowed the steed, what to the outside world looked like complete freedom for a few days, then he began to ride on it bareback, and lastly practised riding on it with saddle on in the palace precincts, and when this was continued for a few days, the groom begged permission that the steed be taken outside for a long ride with saddle on, and the permission was given. So the steed was brought out of the palace stables, and the suped groom rode on it with the saddle when it, like a highly vicious animal, raised its fore-feet skyward, and again touching the ground ‘with the feet, it began to move backward and forward in such a restless manner as to make the rider lose his hold or equilibrium for a while.</p>
+<p>Then he began to rise upwards, and the simple king thought that the supposed groom would be killed. He did not know that the steed was a celestial animal, and would be in its element when it went up. In due time, the steed disappeared or vanished out of sight, and the parrot joining it, the trio now came down into the country where the Prince was encamped in a mangoe-tope close by the river-bank. Immediately the parrot ran to the palace and entering the Princess’ chamber informed her: *‘ Mother dear, Father has come with the steed to rescue you. Tomorrow you send word to the king that you will perform your vows, and that before marrying him, you would like to give a dinner in the evening to all the inhabitants of the place, and the dinner will be served out by you.” She did as was advised, and the king, overjoyed at the immediate prospect of connubial bliss with the sweetest of princesses, immediately ordered that all the brass-vessels, utensils etc., should be taken to the riverbank, and very soon the cooking operations began. In the evening, the Princess came and expressed a wish to take a bath in the river before serving out the meals. The king granted her wish, and she taking her bath, served out the meals to each and every one and, espying a beautiful steed on the other side of the river, longed to wide on it. The king at once despatched a messenger to the owner of the steed to enquire whether he would give his steed on hire.</p>
+<p>“Yes” replied the Prince, and this was what he expected ; so when the steed was brought in, the Princess began to be afraid to ride the animal and hence asked the owner to gently put her up on the steed’s back. The pretended owner did so. Again she pretended to be afraid, and again asked the owner to sit at her back. He obeyed, and the steed now cantered to some distance, and then all of a sudden began to rise from the ground as if by superhuman power and was in the welkin. The king seeing this phenomenon, gave out a yell, and exclaiming broken-heartedly, ‘You're gone, you’re gone from me” gave up the ghost. The Prince with the Princess and the parrot came on the steed to his fatherland, where his mother was well nigh unto death, and the father keeping indifferent health and continually brooding over his being the cause of his only son’s disappearance from the country, and the same attiibutable to his having lent an easy ear to the hearsay of his concubine; and when the news was imparted to the king and the queen, that their only son had arrived, their delight knew no bounds. The father at once got up from his bed in spite of infirmities and embraced his son, and asked pardon for the evil he had done unto him in an inauspicious hour, listening to the slander of his concubine. The mother,<sup id="fnref:p138-1"><a class="footnote-ref" href="#fn:p138-1">3</a></sup> ‘despite her dangerous condition, fell on the Prince’s neck and alternately wept and kissed him, and also kissed the Princess and enquired how things had been with him, ill or well, since the time he left the place under the most painful circumstances. The Prince narrated how, mounting the celestial steed by the kind advice of his faithful parrot, he got down in a country with those friends and lived there; how ardently he aspired to the hand of the Princess of the country with success through the instrumentality of the Parrot, and how he had to flee from the country with the Princess, her father not consenting to the union; how he alighted from his steed on an uninhabited island, where overnight the sea overflowed and the furious element carried them away where it willed, the Princess going to one country and he to another, and how for a long time, during which he served in a menial capacity, for meals ; how areunion with the Princess took place, all this was attributable to his constant friends the Parrot and the Steed; and how he lastly came to his mother country. The Queen listened to all this revelation with mingled sorrow and surprise and said in a feeble tone, ‘¢ They are now things of the past. Now the Princess and yourself are to be united by the sacred rites of marriage”, and immediately king and the queen to come and witness their daughter’s marriage with the Prince. They came. The preparations were already made, the pandal towering the skies was already put up; so was the mud platform, as big as the. earth itself, called into existence, and need it be said, that the bridal of the Prince and the Princess was celebrated with great eclat and pomp, all the people assembled ratifying the contract by throwing turmeric-coloured rice on the bride and the bridegroom when the Tali was tied. In due course the Prince was crowned and he reigned in the country with justice and firmness. Now as regards the concubine, she was thrown into a burning lime-kiln; the steed went to Indraloka and the parrot to the woodcutter who hailed its arrival with genuine pleasure.</p>
+<p>The Two Princess and their Sister</p>
+<p>In a country there was a poor woman. She had three daughters. The woman, her husband having died, was serving in the King’s palace in a menial capacity. One day, a fairy, taking the shape of an old woman, came to the woman’s house to beg. The eldest and the: second girl took no notice of her, but the youngest, who was of a kind-hearted disposition, at once sent word to her mother to bring some delicious food when she returned. Accordingly</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0138.jpg" alt="Page 138 of the scan: a picture, a plate or a page with little text." loading="lazy" width="491" height="706">
+<figcaption><strong>Scan page 138.</strong> Page 138 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0139.jpg" alt="Page 139 of the scan: a picture, a plate or a page with little text." loading="lazy" width="489" height="704">
+<figcaption><strong>Scan page 139.</strong> Page 139 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 107–141 of the <a href="https://www.indianculture.gov.in/rare-books/title=Folk_Stories_of_the_Land_of_India/nid=2548364">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p116-1">
+<p>“Yes father ”, replied the son.&#160;<a class="footnote-backref" href="#fnref:p116-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p116-2">
+<p>It is already half-way to Yamaloka”, said he.&#160;<a class="footnote-backref" href="#fnref:p116-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p138-1">
+<p>and then all of a sudden began to rise from the ground as if by</p>
+<p>(See page 96.) super human power and was in the welkin. consulting her husband, despatched fast running couriers to the land of the Princess, inviting the 41--9&#160;<a class="footnote-backref" href="#fnref:p138-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-four-friends.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. The Four Friends">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. The Four Friends
+</div>
+</div>
+</a>
+<a href="the-two-princesses-and-their-sister.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. The Two Princesses and Their Sister">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. The Two Princesses and Their Sister
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

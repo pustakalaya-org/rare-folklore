@@ -1,0 +1,503 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2543649-text/an-incomplete-oblivion.html">
+<link rel="prev" href="a-twilight-epiphany.html">
+<link rel="next" href="a-disjunctive-conjunction.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. AN INCOMPLETE OBLIVION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-an-incomplete-oblivion" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. AN INCOMPLETE OBLIVION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Indian Stories of F W Bain Vol. XI (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-indian-stories-of-f-w-bain-vol-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE INDIAN STORIES OF F. W. BAIN. VOL. XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-twilight-epiphany.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. A TWILIGHT EPIPHANY
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. AN INCOMPLETE OBLIVION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="an-incomplete-oblivion.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. AN INCOMPLETE OBLIVION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-an-incomplete-oblivion" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 AN INCOMPLETE OBLIVION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="a-disjunctive-conjunction.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. A DISJUNCTIVE CONJUNCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="here-ends-a-syrup-of-the-bees-translated-from-the-original.html" class="md-nav__link">
+<span class="md-ellipsis">
+HERE ENDS A SYRUP OF THE BEES, TRANSLATED FROM THE ORIGINAL
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-an-incomplete-oblivion" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 AN INCOMPLETE OBLIVION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-an-incomplete-oblivion">Chapter 2: AN INCOMPLETE OBLIVION<a class="headerlink" href="#chapter-2-an-incomplete-oblivion" title="Permanent link">&para;</a></h1>
+<h2 id="21-an-incomplete-oblivion">2.1 AN INCOMPLETE OBLIVION<a class="headerlink" href="#21-an-incomplete-oblivion" title="Permanent link">&para;</a></h2>
+<p>CHAPTER I Kea then, that this King, who was found dead in the early morning, with a dagger in his heart, was named Arunodaya.’ For his father said, when he was born: This son is, as it were, the sunrise of our hopes. And yet, by the decree of destiny, it turned out altogether contrary to his expectation. For as it happened, his father, in whose family it was an hereditary custom to have only one queen at a time, grew gradually tired of his only wife. But being as cowardly in crime as he was weak in constancy, he did not dare to bring about his wishes by any violence or practice of his own, but lay as it were in wait, for some suitable opportunity or occasion to present itself, by means of which he might succeed in getting rid of her, without incurring any blame, or running any risk. For such souls as his was, think to throw dust in the eyes of Chitragupta,’ not knowing that he does but add cowardice to the total of their guilt.</p>
+<p>So while he waited, time went on, and year<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">1</a></sup> succeeded year. And little by little he and his queen grew gradually older, and his son changed slowly from a boy into a man.</p>
+<p>And then, at last, one day it happened, that the King and Queen were sitting together on the palace roof. And all at once, the Queen started to her feet with a cry. And as the King looked towards her, with wonder and curiosity, she said slowly: Aryaputra,’ know, that I have suddenly recollected my former birth. And now, I long to tell thee all about it; and yet Iam afraid. For this is the law, that if anybody suddenly remembers his former birth, and tells it to another, that very moment he must die. And if I die, I must leave thee: for if not, what could death do to me, since that is the only thing in the three worlds of which I am afraid?</p>
+<p>So as she looked at him, with regret and affection in her eyes-for she was as devoted to her husband as if he had been worthy, as indeed he was utterly unworthy, of her devotion-all at once the King’s heart leaped in his breast. And he said to himself: Ha! Here, as it seems, is that very opportunity, for which I have been waiting all these years: till I thought that my soul would almost part from my body, for sheer impatience and disgust. And in an instant, he also sprang to his feet, exclaiming as he did so, with an ecstasy that was only half feigned: Strange! can it be? For I, too, have suddenly remembered my former<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">2</a></sup> birth: as if this recollection of thine had been the spark required, to set fire to the memory of my own. So now, then, let us very quickly tell each other all, and so take leave together of these miserable bodies, into which we must, beyond a doubt, have fallen, by reason of a curse.</p>
+<p>So then, deceived by the display of his hypocritical affection, the Queen told him very quickly all that she recollected of her former birth. And when she had finished, the King looked at her steadily for a while, and his face fell. And he said, with difficulty: Alas! alas! I was utterly mistaken: and as think, I took fire falsely, out of sympathy with thee. And now [| have fallen unwittingly into an irreparable disaster. For as to my own former birth, I remember absolutely nothing about anything at all.</p>
+<p>So as he spoke, he looked at the Queen, and their eyes met. And in that instant, she understood; and caught, like a flash of lightning, the falsehood in his soul. And she gazed at him, fora while, fixedly, with eyes that resembled an incarnation of scrutiny that was mingled with reproach, till all at once he turned away, unable to endure the detection of his own baseness, reflected as it were in the calm mirror of her own pure gaze. And after a while, she said slowly: Son, not of a noble, but an outcast, know, that thou hast doomed not me only, but thyself. And now, because thou hast betrayed me to my death, thy son also shall die as do, and on the very same spot, by the agency of one who stands to him in the very same relation that I do to thee: and the husband shall pay for the wife. And the consequence of works shall dog thee, in the form of the total extinction of thy race. But as for me, now I see only too clearly that this birth has been a blunder, and a punishment, and a delusion, resembling a scene played upon a stage, whose king turns out, when the curtain falls, to be but a sorry rascal after all. And all the while, I have given my devotion to the wrong husband, and like a foolish benefactor, have wasted alms on a pitiful impostor. I feared, but one short moment since, to leave thee, and to part from thee; but now, thou hast suddenly changed regret into relief. See, whether separation will be thy blessing or thy curse.</p>
+<p>So as she spoke, she tottered, and her soul suddenly left its body, which sank to the ground abandoned, like acreeper that collapses when the trunk it clung to falls, and saying as if to mock him: Seek now forthe core that is gone, within the hollow husk. CHAPTER II S: then, when her funeral obsequies were over, that widowed King, strange to say!</p>
+<p>fell into melancholy, deceiving all his subjects, as if by express design. For they pitied him exceedingly, each saying to the other: See, now, how this good Queen’s death has robbed this poor deserted King as it were of his own soul: as well, indeed, it might. For she was a ‘patidewata,’’ and<sup id="fnref:p39-1"><a class="footnote-ref" href="#fn:p39-1">3</a></sup> a Sawitri, not only in her name but in her nature, and rather than outlive him, preferred togo before. Whereas, on the contrary, that King’s decline arose, not from regret, but from remorse, mixed with anxiety and the apprehension of his coming doom. For this is the way of the weak, that they . yield to evil impulse, and yet repent of their own doings, taking fright at the sight of them, as soon as they are done, and discovering the terrible consequences of works, too late. For a deed that is done, is divided from what it was, before it was done, by all eternity, in the fraction of a second: as this King found to his cost. For even as he gazed at the body of his queen, lying dead on the floor beside him, remorse rose up as it were out of her body and took him by the throat. And at that moment, he would have thrown away his kingdom like a blade of grass, to bring her back to life. And his longing to get rid of her changed, like a flash of lightning, into a passionate yearning to repossess her, dead. And he said to himself, as he looked at her: Where in the world shall I find another resembling her in the least degree, and what shall I do, to save myself from the ripening of her curse? For destiny listens in silence to the prayers of a pure woman, and she, beyond all doubt, was one.</p>
+<p>So then, from that very moment, every thought of replacing her by another queen abandoned him, as if her life, in leaving her, had drawn with it hisown. And all his taste for life at all, and all desires whatever, suddenly left him in a body, as d 17 if out of disgust at his behaviour. And he sank into despair, and pined and waned like an old moon, and grew gradually dimmer, and thinner, and more gloomy, till there was hardly anything left of him at all, but skin and bone. And finally, seeing its opportunity, a burning fever arising from a chill entered in and took possession of all his limbs, as if to give him a foretaste of the flames of his own pyre.</p>
+<p>And then at last, perceiving that Yama had caught him in his noose, and finding himself in the mouth of death, he summoned his prime minister, together with his son. And when they came, he said to them: Since I am on the very point of following my wife, as, had I gone before her, she would have followed me, ‘sati’* that she was, there is no time to lose. Do thou, my son, get married, as quickly as thou canst, for the god of death has clutched us both, as if he was in a hurry, just at the very moment when we were thinking of procuring thee a wife. And as it is, I am sore afraid of going to meet my ancestors, who will angrily reproach me for placing them in jeopardy, by neglecting to provide for them in time. And when they ask me, saying: Where is thy son’s son? what answer shall I make? And therefore, O my minister, I leave this son of mine and his marriage as a deposit in thy hands, which I shall<sup id="fnref:p41-1"><a class="footnote-ref" href="#fn:p41-1">4</a></sup> require of thee in the other world. Postpone all other policy to the duty of finding him a wife: and if thou canst, let her resemble his mother, that was mine.</p>
+<p>So having spoken, in a little while he died, leaving everybody in his kingdom wondering at his affection for his wife. For nobody knew the truth, which was as it were burned up and utterly annihilated by the fires that consumed the body of his wife and his own. And he left behind him a reputation for fidelity that was absolutely false. For none but the Deity can penetrate the disguise of hypocrisy. And yet, though he deceived all the subjects in his kingdom, he did not succeed in blinding the eyes of Dharma,’ who caught his soul in his noose, and doomed it, for his treachery, to be born again in the body of a worm. CHAPTER III S: then, when his funeral obsequies were over, and the due time prescribed by the</p>
+<p>‘shastras’ had elapsed, his son Arunodaya mounted the throne, and became king in his room.</p>
+<p>And no sooner was the crown placed upon his head, and the water sprinkled over him, than the prime minister, who was named Gangadhara, came to him privately, and said: Maharaj, now there is yet another ceremony which remains as it were crying to be performed, with the least possible delay; and that is thy own marriage. And<sup id="fnref:p42-1"><a class="footnote-ref" href="#fn:p42-1">5</a></sup> now it is for thee and me to seek out some maiden ‘that will make a royal match for thee, and lead her round the fire, and so let thy father’s spirit rest. And there cannot be any difficulty at all. For all the neighbouring kings, who possess daughters, are watching thee like clouds around a mountain top, ready to rain daughters as it were upon thy head; since thou art superior in power to them all. And as for the daughters, the painters, and the rumours of thy beauty, have turned them all into so many ‘abhisarikas,’ dying to run into thy arms without waiting to be asked; and the only danger is, that all but the one on whom thy choice shall fall will immediately abandon the body, out of jealousy and despair, as soon as it is made. For everybody knows that even Ananga and Rati’ were envious of thy father and thy mother; of whom thou art compounded into an essence twice as powerful as either was alone, so that not a day passes but my spies bring me news of miserable women who have deserted the body of their own accord, finding themselves, by reason of their caste or condition, cut off from all hope of ever becoming thy wife.</p>
+<p>Then said Arunodaya: O Gangadhara, I am ready to marry in a moment any one of them: and yet, as I think, I shall never marry anyone at all. And Gangadhara said: Maharaj, thou speakest riddles, and I am slow to understand. And Arunodaya looked at him with a smile. And he said: Gangadhara, it is proper that a minister should<sup id="fnref:p43-1"><a class="footnote-ref" href="#fn:p43-1">6</a></sup> know all his master’s secrets, and now that thou art my minister, I will tell thee mine, and make thee my confidant in everything, as expediency demands. For then only will the business of our policy run on smoothly, when we pull exactly together, like a pair of bullocks in a cart. And whether it be with the women as thou sayest, or not, there is a difficulty, unknown to thee, on my part. Then said the minister: What is that? And Arunodaya said: I am already more than half married, and, as it were, bound, by an indissoluble pledge, to an undiscoverable beauty; and unless she can be found, I am, as I told thee, likely to remain unmarried for the remainder of my life.</p>
+<p>Then said the prime minister: Maharaj, everything can be found by one who looks for it in the proper place. And if thy beauty be discoverable, I will undertake to find her, at the forfeit of my head. And who, then, is she? Give me at least a clue; and thou shalt see, that maybe she is not hidden so very far away, after all.</p>
+<p>And Arunodaya said: I will marry no other woman but the wife of my former birth. For I dream of her, and as it seems to me, have dreamed of her, and nothing else, ever since I was born. And so, now, I have revealed to thee a secret, which I never told to anyone but thee: and I leave thee to judge, whether she is able to be found, or not. And if thou canst show me that any one of these kings’ daughters was my wife before, I will marry her again: but this is the indispensable condition; and no matter who she may be, the woman who does not fulfil it must marry some one other than myself. And now, go: and when thou hast meditated sufficiently on the matter, return to me at dawn, and take counsel with me, as to what is to be done. For, as thou seest, this marriage of mine is not likely to be easily achieved. And I resemble one searching on the sea-shore for a grain of sand, dropped there in the dead of night, a hundred years ago. CHAPTER IV S: then, that astounded prime minister gazed at Arunodaya for awhile in silence, and took his dismissal, and went away like aman ina dream. And when he reached his home, he sat for a long time musing, like a picture painted on a wall. And then, all at once, he began to laugh. And he exclaimed: Ha! this, then, was the secret, and now at length I begin to understand, and all is explained. For this young king ‘brahmachari,’’ little as he suspects it, has been under my eye ever since he was born. And this, then, was the reason why he was perpetually wandering about alone, and lying for hours gazing at the lotuses in the forest pools, or looking at the sea-waves, like a rock on the shore, differing totally from all others of his kind, who as a rule resemble ‘must’ elephants, in utterly refusing to have anything to do with dancing girls or women of any kind, as it were wilfully contradicting the design of the<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">7</a></sup> Creator, who beyond a doubt formed him on purpose to prevent Rati and Priti’ from quarrelling, by providing a second body for their common lord. And all the while I took him for a very ‘yogi,’ he was, as it turns out, dreaming, not of emancipation, but this wife of his former birth: and hard as it is, I think that even emancipation would, of the two, be easier to attain. Well might he say, that she was difficult to find. For who ever got at the wife of his former birth, except in a dream. Aye! this is an obstacle to his marriage indeed, that even the Lord of the Elephant-Face would be puzzled to surmount or remove.</p>
+<p>And after a while, he said again: Is it a mere fancy? Or can it be, that he really is haunted by some dim recollection of his former wife, since beyond a doubt the influences of pre-existence do sometimes persist, and like ships, sail without sinking over the dark ocean of oblivion, from one birthisland to another? And what, then, is she like? For could I only discover what she looks like in his dreams, it might be that by policy or stratagem could make shift to find her, or somebody so like her that he would never know the difference. will go to him to-morrow and ask him to describe her, and he cannot well refuse. For how can he expect me to discover her, unless I know what she is like? Or can it be, that he does not even know himself? That would be better still. For then, if, with the assistance of the astrologers, I can manage to devise a scheme, so as to persuade him that I<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">8</a></sup> have lit upon that which he is looking for, how could he detect the imposition? There are only too many kings’ daughters who would think that the very fruit of their birth was gained, by practising so innocent a deception as to pass for the wife of his former birth in order to become in very truth his wife in this. And if I cannot succeed in some dexterous trick of substitution, I shall be almost ready to abandon the body myself, for sheer exasperation. For even apart from the necessity of getting him married, there is not one of the surrounding kings who is not ready to throw a crore of gold pieces at my head, if only I will even promise to become his partisan against all the rest, and marry Arunodaya to some daughter of his own. Out upon it, that with kings’ daughters lying thick as lotuses all round him, and ready and even eager to be plucked, this unhappy longing of the king for an unattainable ‘parijata’ flower should make them all of no more value than withered leaves! O Rider on the Mouse,’ come to my assistance, for without thy help we shall all be swallowed by calamity, in the form of the utter extinction of this perverse king’s kingdom and his race. CHAPTER V</p>
+<p>OW, just at this very moment, it happened, by the decree of destiny, that one of the kings of the Widyadharas,” who was rightly named Mahidhara, for his home was on a</p>
+<p>‘i.e. Ganesha. ? See Preface. mountain top that stood in a far-off island beyond the rising sun, was holding a ‘swayamwara’ for all his hundred daughters. And for ninety-nine days each daughter chose her husband, one a day, from out of the suitors who flocked to the marriage in such numbers that the sky looked like a cartwheel, with lines of Widyadharas assembling from all directions, like vultures, for its spokes. And finally the hundredth day, and with it, the turn of the youngest daughter came, to choose.</p>
+<p>Now this daughter resembled a thorn, fixed by the Creator in the hearts of all her sisters, causing perpetual irritation, like a rebel chief in a united kingdom. For she stood aloof from them all, like a little finger that somehow or other refuses to bend into the closed hand, being not only the youngest, but the smallest, and the most perverse, and the loveliest of all, putting not only all her sisters but every other Widyadhari to the necessity of acknowledging, sore against their will, that the presence of her beauty robbed them of their own, reducing them toconfusion, like so many impostors confronted by the true heir. And her nature was so totally dissimilar to that of everybody else, that she resembled a thing made by the Creator standing as it were upon his head, out of the essence of contradiction: since none of her own family could ever tell what she would or would not say, or do, or even where she was. And even her beauty was as wayward as she was herself. For one of her eyebrows was always as it were on the tiptoe of surprise, arrogantly arching a little higher than e 25 the other; and her eyes were very long, with corners that looked as if they were on the very point of turning upwards, which none the less they never did, as if expressly to disappoint and deride the expectation they aroused, and keep it hovering for ever in an agony of suspense. And her lips always seemed to smile even when they were not smiling, and her head was almost always poised a very little on one side, looking as if it were listening for the far-off mutter of the mischief that lay as it were slumbering in the thundercloud hanging low in the heaven of her huge dark eyes, whose lashes resembled the long grass that fringes the edge of a forest pool. And her limbs were so slender, and her colour was so pale, in the shadow of the masses of her sable hair, that had it not been for the indigo of her lotus eyes and the vermilion of her lips, she would have resembled a marble incarnation of the beauty of death, or a wraith of mist touched as it hovers in a dark valley by the ashy beam of awaning moon. And, strange! her spell seemed made of moods that always changed, yet never varied, compounded half of shy timidity, and half of proud disdain, like an atmosphere of paradoxical fascination, formed of the rival fragrances of sandal-wood and camphor, translated into the language of the soul.</p>
+<p>So then, as those Widyadhara suitors waited in the hall, standing round in a ring, she came in slowly, with the garland of choosing in her hand. And beginning with the first she came to, she walked very deliberately all round that circle of excited wooers, going from oneto thenext inorder, and examining each in turn. And in the dead silence, there was absolutely nothing heard but the faint clash of her golden anklets, as she moved round slowly on little hesitating feet, that trod as it were on everybody’s heart. And as she went, those suitors, as she came to them and passed them, turned gradually from dark to pale, and then again to black, like the buttresses on the king’s high road, when torches pass along.’ And every Widyadhara’s soul abandoned, soto say, his body, on finding that she left him to go on to the next, dooming him as it were to death by carrying further the fatal wreath.</p>
+<p>So, then, having given to all, as if by way of boon, a bitter glimpse of beauty mixed with a momentary ray of hope, dashing the cup from each one’s lip just as it thought it was going to taste, she came to the very end. And then, she stopped dead. And she looked at them all, for a single moment, over the wreath they all desired, and she raised it to her lips, as if to scent its fragrance, saying as it were to all: Very sweet indeed is the thing beyond your reach. And then, with a little pout, she put it round her own neck. And she said, in the Arya metre:</p>
+<p>Tell me, O breeze, is there syrup for the bees?</p>
+<p>Only, alas! when kind flowers please. And then, she went away, leaving all her lovers as it were in the lurch, like a flock of ‘Chakrawakas’ when the sun has disappeared.<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">9</a></sup> CHAPTER VI p ND they all stood, when she had gone, gazing at one another in silence, as motionless as though they had been painted on the walls that stood behind them. And then they all exclaimed, as if with a single voice: What! is not one of us all fit for this fastidious beauty’s taste? And instantly that ring of disappointed suitors broke up as they flew away, and vanished like a mist, for in their fury they would not even so much as wait to take leave of her father, counting it as it were a crime in him to be father of such a daughter, and to have lured them into shame.</p>
+<p>And seeing them go, Mahidhara went himself to the apartments of his daughter. And he said to her in dudgeon: Out on thee! Makarandika;’ for here have all the Widyadharas become my bitter enemies by reason of this insult. Has thy reason left thee? Or where wilt thou find a husband, if not even one of all the kings of the Widyadharas can please thy foolish fancy? Dost thou not understand, that a daughter who is not married disgraces her father’s house?</p>
+<p>Then said Makarandika: Dear father, I am far too ugly to be married. And Mahidhara laughed, and he said: What new caprice is this? Thou ugly! Why, if thou art too ugly, being far the most beautiful of all, what of thy sisters, whose beauty all united is not equal to thy own, and yet have<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">10</a></sup> they all chosen? And Makarandika laughed, and she exclaimed: What! can it be? What! shall the most beautiful of all be content with others’ leavings, and choose only out of what they have all rejected? As if the whole world were not full to the very brim of husbands! Shall my choice be the refuse? Moreover, I do not want a Widyadhara for a husband at all. And Mahidhara said, with amazement: And why not a Widyadhara? Thensaid Makarandika: Widyadharas are fickle, and roaming about in the air, come across all sorts of other women and make love to them, deceiving their own wives. But I will marry only such a husband as never will deceive me.</p>
+<p>Then said her father, smiling: But, O thou very jealous maiden, where wilt thou discover him? For did not even Indra himself play Sachi false? Or dost thou think that mortal men are always constant, when even gods are not? Choose, if thou wilt, a mortal for thy husband, only to discover that Widyadharas are not more treacherous than they are. Thy husband will deceive thee, as it may be, no matter what his birth.</p>
+<p>And lo! as he looked at her, jesting, he saw her suddenly turn paler, and still paler, as if the very thought resembled poison in her ears. And she said in alow voice: Better never to be married at all, than marry a deceiver: better far for me, and better far for him. And her father exclaimed, in astonishment: What! O Makarandika! thou hast not even got a husband as yet at all; yet here thou art already, jealous without a cause! What will it be, when thou art actually married? Truly I fear for thy unhappy husband, whoever he may be. And yet, be very careful. Bethink thee, O daughter, that if thou dost choose a mortal, it will be at the cost of thy condition. For any Widyadhart becoming the wife of amortal man loses all her magic sciences, and is levelled with himself.</p>
+<p>And Makarandika said with scorn: Thy warning is unnecessary, and there is not any risk. For it will be long before I place myself in danger of any such description from a husband of any kind. CHAPTER VII S' that haughty beauty spoke, ignorant of the future, not dreaming that her destiny in the form of a mortal husband was just about to laugh her vaunt to scorn. And leaving her father abruptly, she rose up into the air, and began to fly swiftly like a wild white swan away towards the western quarter, looking down upon the sea, that resembled a blue mirror of the sky that stretched above it, with foaming waves in place of clouds, and water instead of air: saying to herself: Only let me get away, where not a Widyadhara of them all is to be seen. And the wind caressed her limbs like a lover, stealing embraces as she went along, and whispering in the shell of her little ear: Be not alarmed, O vagrant beauty, if I reveal thy outline to the whole world, for there is nobody by to see. And she watched the sun go down before her, and went on all night long, with no companion but the new moon that sank into the sea in a little while, as if ashamed to rival her, leaving her alone with night. And at last, when dawn was just breaking, she saw below her this very temple, standing alone on the sandy shore between the forest and the sea. And a little further on, the King’s palace was standing up like a tower, reddened by the young sun’s rays. So, feeling tired, she swooped down, to rest for a little while. And she settled on the edge of the palace roof, taking the form of a snowy bird, with a ruddy bill and legs, as if to mock and imitate the colour of the sun.</p>
+<p>And at that very moment, Arunodaya came out upon the roof, with his prime minister behind him, like Winter following the god of Spring. And the very instant she set eyes on him, she became as it were a target for Love’s arrow, as if, although invisible, he were there beside his friend.’ And she fell suddenly in love with the young king as he came towards her, and shook with such agitation, that she came within a very little of falling straight into the sea. And she murmured to herself, with emotion: Can this be a second dawn’ appearing just to confound the other? Or can it be Kamadewa, in a body more beautiful than his own? But if so, where is Rati? Or am I only dreaming, having fallen unawares asleep, thinking of husbands and my father’s words? - Soasshespoke, Arunodaya looked towardsher, and presently he said aloud: See, Gangadhara,<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">11</a></sup> how yonder snowy sea-bird has come to me as it were for refuge, tired beyond a doubt by some long journey across the sea! Let us not go too near it, lest out of fright it may take to flight, before its wings are rested. And he sat down a little way off, on the very edge of the terrace, keeping his eye on Makarandika, who laughed at his words in her sleeve, saying softly to herself: There is no fear, Ohandsome stranger, that I shall fly away, since thy arrival, so far from scaring me away, has nailed me to the spot. And the prime minister said meanwhile: Maharaj, here I am, according to thy appointment, to discuss thy marriage with thee, where nobody can overhear. And know, that since thou art absolutely bent on marrying no other than the wife of thy former birth, I do not despair of finding her, if she is able to be found. But who can find anything, unless he knows what it is like? For if not, he will not know that he has found it, when it lies before his eyes. So tell me, to begin with, what this wife of thine resembles; and then I will set to work and find her, without the loss of any time.</p>
+<p>Then Arunodaya said slowly: O Gangadhara, how can tell thee what I do not know myself? And Gangadhara said, in wonder: Maharaj, it cannot be. How wilt thou recognise her, not knowing what she looks like? And Arunodaya said again: shall know her in an instant, the moment I set eyes on her. For at the very sight of her, love, that depends on the forgotten associations of a previous existence, will suddenly shoot up in the darkness of my heart, like flame. For this is the only proof, and no other is required. And yet, there is something else, to give me as it were aclue. For though, strive as I may, I cannot even guess what she was like, yet my memory, as it seems, is not absolutely blank. For I remember, that she was the daughter of a pandit, and maybe herself a pandit; and I seem to listen in a dream, whenever I think about her, to the noise of innumerable pandits, all shouting at the same time some name that I can never catch, mingling with the roar of the waves of the sea.</p>
+<p>And when he ended, Gangadhara stared at him, in utter stupefaction, saying within himself: Beyond a doubt, this King is mad. And presently he said aloud: O King Arunodaya, whoever heard of a woman, suited for a king’s wife, who had anything to do with pandits? What is there in common between pandits and the wives of kings? Certainly, thou art doomed to live and die unmarried: for a beauty who is a pandit is not to be found in the three worlds. CHAPTER VIII</p>
+<p>HEN said Arunodaya: Gangadhara, who knows? But be that as it may, this is absolutely certain, that I will not marry any woman who was not the wife of my former birth. And so, if thou canst find her, well. And if not, then thy prophecy will be true, for I shall live and die without a wife.</p>
+<p>And Gangadhara went away again, more at a f 33 loss than he was before. And when he reached his home, all at once he began to laugh, as if his reason had left him. And he said to himself: Ha ha! Out on this unhappy King, who hears the noise of pandits in the roaring of the sea! Why, even Maheshwara himself could not find a shout of laughter, to match the absurdity of this extraordinary jest. And he went on laughing all day long, till his family grew frightened and summoned the physicians, saying: He is possessed.</p>
+<p>And meanwhile Makarandika remained upon the terrace, watching Arunodaya, as if fascinated by asnake. Andas she listened to their conversation, her heart beat with such exultation that it shook her like wind. And she said to herself: Surely I am favoured by the deity. Well was it for me, that I scorned to choose a husband from among those miserable Widyadharakings: for had I done so, I should have missed the very fruit of my birth. And now, by the favour of Ganapati, I have come here in the very nick of time: and I know all. And no other than myself shall be his wife. And indeed, beyond a doubt I was the very wife he looks for, since everything corresponds, and exactly as he said; love has suddenly burst out flaming in my heart, at the very first sight of him, suddenly recollecting its old forgotten state. But whether I was his wife or not, in any other birth, I will very certainly become his wife in this. And all the symptoms conspire in my favour. For not only is my right eye throbbing, but I actually stumbled in ignorance on his very name, before I ever heard it. And now, I will, as Gangadhara said, set to work immediately without losing any time: for I know, as they do not, exactly what his wife is like. And now, everything will turn out well, so long as he never discovers in his life that I overheard him, on this terrace, before he ever saw me. And that cannot be, for he never.can learn it from anyone but me.</p>
+<p>So as she spoke, Arunodaya suddenly recollected the coming of the bird, and looked round, and rejoiced, to find that it was still there. And he said aloud, as if expressly to chime in with her thoughts: Ha! so, then, thou art not gone, as feared. O sea-bird, from what far-off land art thou arrived? For none of the birds that haunt my palace resemble thee in the least degree. Art thou also looking for thy mate, as am? Or hast thou lost thy way, blown by the winds over the home of monsters and of gems?</p>
+<p>And instantly the bird replied: O King Arunodaya, not so: for I am looking neither for a mate nor a way: but have come here expressly, sent by the god, to tell thee how to find thy own mate, and thy own way.</p>
+<p>And then, as Arunodaya started to his feet, scarcely crediting his own ears, she went on with that human voice: Listen, and do not interrupt, for have overstayed my time, obliged to wait till thy conversation ended and thy minister was gone, and I have far to go. And tell me, first. Is there a little ruined temple, near thy city on the north, standing alone upon the shore? And Arunodaya said: There is. Then said Makarandika: Then it all corresponds, and tallies exactly with my instructions. For only last night, as the sun was going down, I passed by a lonely island in the middle of the sea. And there in the evening twilight, I saw the Lord of Obstacles dancing all alone, throwing up his trunk that was smeared with vermilion into the purple sky. And he called to me as I was going by, and said: Carry for me a message to King Arunodaya, for thou wilt see his palace in the morning, standing up out of the sea, ruddy as my trunk in the early dawn. And tell him that I am pleased with his resolute perseverance: and by my favour he shall find the wife of his former birth. Let him go at midnight, on the fifteenth day of the light half of this very moon, into the ruined temple that stands ontheshore of the sea, and1 will put something in it that will fill his heart with joy.</p>
+<p>And then, she rose from the terrace, and flew away across the sea: while Arunodaya stood still, gazing after her in wonder, till she dwindled to a speck and disappeared.</p>
+<p>And then, he drew a long breath, and murmured to himself: Am I asleep or dreaming? Or can it really be, that the very Lord of Obstacles has been listening to my prayers, as well he might, considering their number, and taking pity on his devotee, has revealed to me the secret, by the means of this white bird: wishing to show Gangadhara, as if in jest, how easily the Deity laughs at obstacles that seem absolutely insurmountable, even to such a minister as mine? CHAPTER IX S then he waited, with a soul that almost leaped from his body with impatience, for the wax of the moon, which seemed to stand still, as if on purpose to destroy him. And he sent, in the meanwhile, a message to Gangadhara, saying: Everything is easy to those favoured by the Deity. And I have found what I was seeking, even without thy assistance, as I will prove to thee, by ocular demonstration, on the day of the full moon.</p>
+<p>And as he listened, Gangadhara was so utterly confounded, that he could hardly understand. And finally, he said to himself: Beyond a doubt, this kingdom will presently be ruined, for the King is out of his mind. And now begin to perceive, that it will become my duty to remove him from the throne, in favour of his maternal uncle, who is waiting and watching to devour him like a crab,’ if only he can find his opportunity. Or is it only, after all, a device, to marry some girl that he has set his heart on, without consulting either policy or me? If so, let him beware! for he shall do penance for despising me, in full. But let me wait, in any case, for the moon to grow round. Yet what can the Lord of Herbs’ have to do with<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">12</a></sup> this matter, unless he possesses a medicine suited to the King’s disease?</p>
+<p>So then, at last, when the moon had gathered up all his digits but the last, as soon as he rose, Arunodaya went out of his palace to wander on the shore, with no companion but his sword. For he said to himself: What if it were all but a dream or adelusion? Then, were it to be known, I should become a very target for the ridicule of all the people in the city. So it is better to keep the secret to myself. And he roamed about the sand of the shore, near the temple, for hours, ready to curse both sun and moon together, the one for his delay in going down, and the other for taking such a time to climb into the sky. And finally, unable to wait any longer, he went directly, long ere midnight, to the temple, and stood for a while, exactly where yonder sleeper lies now, as if making up his mind. And at last, he came up between us, and peeped in, with a beating heart, and saw absolutely nothing inside, but emptiness and dark. And presently he said: Has that Lord of Obstacles deceived me, or is it too soon, for his present to arrive? And how will she come? Yet if that sea-bird was either a liar or a dream, it will be time enough to go away, before dawn returns, at any hour of the night. And he sat down at my feet, leaning his back against me, and looking out to sea, over which the moon was slowly climbing, exactly as it does to-night. And worn out with agitation, and fatigue, and suspense, he went off to sleep unawares. And he looked as he lay in the moonlight like the God of Love resting, after he had conquered the three worlds. CHAPTER X S) then, when at last he woke, he lay for a little while puzzled, and trying to remember where he was, and why. And soas he lay, he heard suddenly behind him in the temple the faint clash of anklets, saying to him as it were: Thou art sleeping, but I am waiting. And like a flash of lightning, his memory returned; and he started to his feet, and turned, and looked in at the temple door.</p>
+<p>And lo! when he did so, there, in a ray of moonlight that fell in through the ruined wall, and clung to her affectionately, as though to say: Here hiding in this dark cave have I suddenly fallen on my sixteenth digit that was wanting to complete my orb: there stood a young woman, looking like the feminine incarnation of the realisation of his longing to find the wife of his former birth. And she was leaning against the wall, half in and half out of the shadow, with her head thrown back against it, so that her left breast stood out in the light of the moon as if to mock it, leaving the other dark: and the curve of her hip issued from the shadow and again was lost in it, like that of a wave that rises from the sea. And he saw her eyes shining, as they gazed at him in curiosity, like stars in a moonless night reflected in a pool, whose light serves only to make the darkness it is lost in more visible than before. And her attitude gave her the appearance of a statue fixed upon the wall, that had suddenly emerged from it, and taken life, half doubtful, by reason of timidity, whether she should not re-enter it again. And she was dressed, like Janaki, when the Ten-headed Demon seized her, in a robe of yellow silk, with golden bangles, and golden anklets, and a necklace of great pearls around her neck, like a row of little moons formed out of drops of the lunar ooze: and in her hair, which shone like the back of a great black bee, was a single champak blossom, that resembled an earthly star shedding fragrance as well as light. And her red lips looked as if the smile that was on the very point of opening like a flower had been checked in the very act, by the hesitation springing from a very little fear.</p>
+<p>And Arunodaya gazed at her in silence, exactly as she did at him. And after a while, he murmured aloud, as if speaking to himself: Can this be in very truth the wife of my former birth, or only a thing seen in a dream?</p>
+<p>And when he spoke, she started, and moved a very little from the wall, with one hand resting still against it, asif it was her refuge. And she said, in a low voice: I thought the dreamer was myself. Art thou some deity come to tempt me, and where am I, ifit is reality and not a dream? And Arunodaya said: It is not I that am the deity, but thou. For who ever saw anything like thee in the world? And yet if thou art Shri, where is Wishnu? or if Rati, where is Love?</p>
+<p>And she looked at him steadily, and after a little while, she said with a sigh: Alas! thou hast spoken truly: where is Love?’ What! can it be? and dost thou not remember me? And Arunodaya said: How could I remember what I never saw before in my life? Then she said: What does this life matter? Hast thou then so utterly forgotten everything of the life before?</p>
+<p>And as he gazed at her in perplexity, all at once she started from the wall and ran towards him, clapping her hands, and laughing, with her bangles and anklets and her girdle clashing, as if keeping time with her movements, and exclaiming: The forfeit! the forfeit! Ihave won! Ihave won! And he said, smiling as if against his will: What forfeit? What dost thou mean? And for answer, she threw herself into his arms, and began to kiss him, laughing in delight, and crying out: I said it, I said it. I have remembered, and thou hast forgotten. Did [ not tell thee, thus it would be, when we met again in another birth? Come, cudgel thy dull memory, and listen while I help thee; and after, will exact from thee the forfeit that we fixed. And Arunodaya said again: What forfeit? For I remember absolutely nothing of it all. And she said: Out on thee! O thou of no memory at all. What! is thy little pandit all forgotten? What! hast thou forgotten, what asI think could never be forgotten, how all the pandits shouted together at our marriage? And he exclaimed: Ha! pandits! Then she said: Ah! Dost thou actually begin to recollect? then I have hopes of thee. But as to the forfeit,<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">13</a></sup> wilt thou actually persist in obstinately forgetting all about it? Must I actually tell thee, and art thou not utterly ashamed? Art thou not ashamed, after all thy protestations, to look me in the face?</p>
+<p>And as she gazed, with eyes filled to the brim with passionate affection that was not feigned, straight into his own, holding him with soft arms that resembled creepers, and as it were caressing him with the touch of her bosom and the perfume of the honey of her lips and her hair, taking him as it were prisoner by the sudden assault of irresistible flattery in the form of her own surrender, Arunodaya’s head began to spin, lost as he was in a whirlpool of bewilderment springing half from her beauty’s intoxicating spell, and half from ineffectual striving to recall at her bidding what she said, so that in his perplexity he could not even comprehend whether he recollected anything or not. And he murmured to himself: Surely she must be the wifel was looking for, for who else can she be? and certainly she is beautiful enough to be anybody’s wife. And as he hesitated, balanced in the swing of indecision, she began to draw her forefinger over his eyebrows, each in turn, saying in a whisper: ‘Aryaputra,’’ this was the forfeit. Give me thy hand, and shut, for a while, thy eyes. And as he did so, saying to himself: Now I wonder what she will give me: all at once he uttered a cry of pain. For she had taken his little finger with her teeth, and bitten it hard. And as his eyes flew<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">14</a></sup> open, as it were of their own accord, she said, with a frown and a smile mixed together: Why didst thou forget me? Was it not agreed between us that the forgotten should exact from the forgetter whatever penalty he chose?</p>
+<p>And at the reproach in her eyes, the heart of Arunodaya began as it were to smite him, saying: Surely thou art but churlish in returning her affection, and refusing to remember her: for she is well worthy to be remembered. And being totally unacquainted with woman, and her sweetness, and her snare, his youth and his sex began as it were to side with her against his reason and his doubt, saying to his soul: What more canst thou possibly require in a wife, than such an incarnation of charm and affection and intoxicating caress. And all at once, he took her and drew her towards him with one arm about her slender waist, that a hand might have grasped, and the other round her head, and he began to kiss her as fast as he could, with kisses that she returned him till her breath failed. And after a while, he said, in a low voice: Whoart thou in this birth, if as thou sayest, I was thy husband in the last? And hast thou fallen from the sky? For thou art altogether too different from the others, to be but a woman.’ And what is thy name?</p>
+<p>Then said Makarandika: Thou art not absolutely wrong: for] am not a woman of the earth,<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">15</a></sup> but a Widyadhart, by name Makarandika. And by and bye I will tell thee all about myself, and my coming here, to rediscover and regain thee; and learn of thee thine. But in the meanwhile, come outside this gloomy temple into the moonlight, where I can see thee. And she drew him out of the temple, and as they stood, looking at one another, she said: Dost thou know, that I am paying a great price for thee? See, a little while ago, I came hither flying through the air. And as came, I said to myself, with regret: I am flying for the very last time: for to-morrow I shall forfeit all my magic sciences, by marrying a mortal. And as my resolution wavered, at that very moment, I arrived, and saw thee, lying asleep in the moonlight, at the feet of Maheshwara yonder on the wall. And instantly, exclaimed: Away with these miserable sciences, for what are they worth in comparison with him, or, worse, without him?</p>
+<p>And Arunodaya exclaimed: What! wilt thou sacrifice all thy condition as a Widyddhari for such aone as me? Out, out, upon such a price, for such a worthless ware!</p>
+<p>And for answer, she took his hand, and put it on her heart, looking at him with eyes that shone not only with moonlight, but with a tear. And Arunodaya said, with emphasis: Thou must be my wife: for how could I think, having seen thee, of any other woman in the world, even in a dream.</p>
+<p>And as he spoke, he started, almost uttering a cry. Forsuddenlyshe clenched the hand she held with a gripthat almost hurt it, and he felt the heart it lay on suddenly leap, as it were, and stop. And as he looked at her in wonder, he saw her turning paler and paler, till she seemed in that white moonlight about to become a stone image, in imitation of ours, just behind her, on the wall.</p>
+<p>And he said in alarm: Art thouill, or suffering, or what? Or dost thou regret thy sciences? And then, all at once, she laughed, and said: My sciences? Nay, nay, it is not that, of which I am afraid. Come, itis nothing, and what amI buta fool? Let us go now to thy palace: and see, I will exert my power, for the very last time, in thy favour, and carry thee through the air. And she sat down on the step, saying : Come, thou art rather a large and a clumsy baby: yet sit thou on my lap. And she took him in her arms, and rose with him into the air, and they floated over the sea towards the palace, resembling for the moment myself and thee roaming in the sky.</p>
+<p>And as they went, Arunodaya said within himself: Surely am only dreaming; and of what is this Widyadhari made, that has claimed me forher own? Isit fire or something else?</p>
+<p>But Makarandika, as they floated, said to herself in ecstasy and exultation: Now, then, I have got him, and it will be my own fault, if I cannot so utterly bewitch him, as to cause him to forget all about his former wife, and take me, as why should Inot have been? for her. And what do! care for her? For she may be the wife of that birth, but I am the wife of this. And why should the wife of the present count for less than the wife of the past?</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0034.jpg" alt="Page 34 of the scan: a picture, a plate or a page with little text." loading="lazy" width="545" height="836">
+<figcaption><strong>Scan page 34.</strong> Page 34 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0035.jpg" alt="Page 35 of the scan: a picture, a plate or a page with little text." loading="lazy" width="544" height="836">
+<figcaption><strong>Scan page 35.</strong> Page 35 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0069.jpg" alt="Page 69 of the scan: a picture, a plate or a page with little text." loading="lazy" width="544" height="836">
+<figcaption><strong>Scan page 69.</strong> Page 69 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 34–69 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Indian_Stories_of_F_W_Bain_Vol._XI:_A_Syrup.../nid=2543649">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p36-1">
+<p>Pronounce ‘daya’ as ‘die,’ with accent on preceding [Skt.] It means ‘the rising of red dawn.’ ? The Recorder, who keeps account of all the sins that each soul must answer for, at the end of every birth.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>ie. ‘son of a nobleman,’ the term used by a queen in addressing her husband.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p39-1">
+<p>i.e. ‘a wife who makes a god of her husband’: the highest of all possible praises. Sawitri is the Hindoo Alcestis.&#160;<a class="footnote-backref" href="#fnref:p39-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p41-1">
+<p>«Sati,’ which means ‘a good woman,’ is always understood by Europeans to refer to what is only the last manifestation of her quality, the burning herself on her dead lord’s pyre. But the term does not necessarily contain any reference to that stern climax of her virtue.&#160;<a class="footnote-backref" href="#fnref:p41-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p42-1">
+<p>Another name for Yama, the God of Death, which we may here take as equivalent to ‘Justice.’&#160;<a class="footnote-backref" href="#fnref:p42-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p43-1">
+<p>i.e, the God of Love and his principal wife.&#160;<a class="footnote-backref" href="#fnref:p43-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>As we might say, ‘bachelor,’ but the Hindoo expression is stricter, meaning, ‘one who has taken a vow of virginity.’&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>The two wives of Love.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>This is from Kalidas.&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>ie. ‘one made of the honey or syrup of flowers.’- Note, that the first syllable rhymes with ‘luck,’ and the third with ‘fund.’&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>‘i.e. Spring, who is Love’s companion. ? This is an allusion to the King’s name-see note, ante-the point of which will presently appear.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>The crabs of Ceylon-presumably the same as those of southern India, whose shores I do not know [Skt.] the most extraordinary things I ever saw. They run like the wind, and jump, over immense spaces and chasms, from rock to rock, better than any horse. ? i.e. the moon.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p64-1">
+<p>«Love,’ in Sanskrit, means also ‘recollection.’</p>
+<p>g 4l&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>A name given only by a wife to her husband, implying the claim.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>The English reader may be puzzled by the difficulty: how a Widyadhartf could ever be awoman. But it is very simple on Hindoo principles. Widyadharas are constantly falling into human bodies by reason of curses, or guilt contracted.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="a-twilight-epiphany.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. A TWILIGHT EPIPHANY">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. A TWILIGHT EPIPHANY
+</div>
+</div>
+</a>
+<a href="a-disjunctive-conjunction.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. A DISJUNCTIVE CONJUNCTION">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. A DISJUNCTIVE CONJUNCTION
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

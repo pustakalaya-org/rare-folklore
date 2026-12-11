@@ -1,0 +1,559 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-2548364-text/the-four-friends.html">
+<link rel="prev" href="the-nymph-of-the-wire-hill.html">
+<link rel="next" href="the-prince-and-the-parrot.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. The Four Friends - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-the-four-friends" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. The Four Friends
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Folk Stories of the Land of India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folk-stories-of-the-land-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+Folk-Stories of the Land of India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="foreword.html" class="md-nav__link">
+<span class="md-ellipsis">
+Foreword
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="classification.html" class="md-nav__link">
+<span class="md-ellipsis">
+Classification
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folk-stories-from-the-land-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. Folk-Stories from the Land of India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="manikkam-and-moothiam.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Manikkam and Moothiam
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-nymph-of-the-wire-hill.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Nymph of the Wire Hill
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. The Four Friends
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-four-friends.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. The Four Friends
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-the-four-friends" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 The Four Friends
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-prince-and-the-parrot.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. The Prince and the Parrot
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-two-princesses-and-their-sister.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Two Princesses and Their Sister
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="puli-raja-or-the-tiger-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Puli Raja or the Tiger Prince
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prince-and-his-brothers.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Prince and His Brothers
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-prince-cucumber-and-rakshashi.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Prince, Cucumber, and Rakshashi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cowherd-and-the-prince.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Cowherd and the Prince
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-snipe-and-the-ant.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Snipe and the Ant
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bird-and-the-king.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Bird and the King
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sun-the-moon-and-their-mother.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Sun, the Moon and Their Mother
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-englishmen-got-a-hold-in-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. How Englishmen Got a Hold in India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="notes.html" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="glossary.html" class="md-nav__link">
+<span class="md-ellipsis">
+Glossary
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+Index
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="opinions-on-the-last-published-book.html" class="md-nav__link">
+<span class="md-ellipsis">
+Opinions on the Last Published Book
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-the-four-friends" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 The Four Friends
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-the-four-friends">Chapter 4: The Four Friends<a class="headerlink" href="#chapter-4-the-four-friends" title="Permanent link">&para;</a></h1>
+<h2 id="41-the-four-friends">4.1 The Four Friends<a class="headerlink" href="#41-the-four-friends" title="Permanent link">&para;</a></h2>
+<p>a life of retirement in the company of his wives and taking no active part whatsoever in the affairs of State.</p>
+<p>III</p>
+<p>The Four Friends</p>
+<p>In a certain country the King, the Prime Minister, the Personal Secretary and the Master-carpenter lived in great friendliness; and they had no progeny for a long time. One day the King, all of a sudden, saw a grey hair in his mustachios and in great trepidation fell a thinking and exclaimed, drawing a long breath. “O what’s the use of this life tome? Iam advancing in years and there is no one to ascend the throne on my death. Calling his councillors, including the Minister, the Personal Secretary and the Master-carpenter, he asked their advice as to what should be done under the circumstances. The councillors could not give any advice, but the Minister, the Personal Secretary and the Master-carpenter, who were also in low spirits as much as the king and for the same reason, proposed that the King should retire to a forest and meditate on the Supreme Being. The King in great eagerness approved of the proposal and retired to a forest, the Minister, the Personal, Secretary and the Master-carpenter accompanying him, and meditated, subsisting on nothing for seven days, his friends doing the same ; and in due course they returned to their country. Now the meditation won the blessing of God and the King’s wife conceived, the Minister’s wife conceived, the Personal Secretary’s wife conceived, and the Master-carpenter’s wife conceived and, in their season, the queen first of all, brought forth a son, secondly, the Minister’s wife brought forth a son, thirdly, the Personal Secretary’s wife gave birth to a male child and fourthly the Master-carpenter’s wife also brought forth ason. In due course the children grew and when they attained their fifth year they were put to school. Like their fathers, they were also living in great brotherly affection. Their daily work was that, after taking meals, the Master-carpenter’s son, would repair to the Personal Secretary’s house and taking his friend, the Secretary’s son would conjointly go to the Minister’s mansion, where taking their friend the Minister’s son, they, would go together to the palace, and calling out the king’s son as their eldest brother, wait for him; and when he joined them they would go together to school. When school was over<sup id="fnref:p87-1"><a class="footnote-ref" href="#fn:p87-1">1</a></sup><sup id="fnref:p87-2"><a class="footnote-ref" href="#fn:p87-2">2</a></sup><sup id="fnref:p87-3"><a class="footnote-ref" href="#fn:p87-3">3</a></sup> in the evening they would return to their respective residences. On the way to their homes, the king’s son would unstring his bow and shoot whatever birds that came across and the other boys would pick them up for him Unfortunately, one day while returning from school, the king’s son espied a parrot of beautiful plumage and variegated colours perched on atree. Quick as thought he bent his bow and shot, and down came the bird witha thud. It managed to soar a little, but the exertion proving too much, it fell in the king’s concubine’s palace-compound, and this the king’s son was unaware of.</p>
+<p>Immediately the King’s son sent one of his companions to fetch the parrot, but the king’s concubine, though she had it, refused to give it up, and the king’s son therefore went in person to the concubine’s palace and demanded the parrot. The concubine in great anger pressed the bird hard in her closed fist, and wrenching its neck, threw it before him saying, “ Here, take it. Am I not worth more than the parrot that you molest me thus? The king’s son saw that the bird’s soul had fled and giving vent to the expression, ‘I do not want the dead thing, I do not want the dead thing,” came away and returned with his companions who entertained grave fears as the incident had taken place in the concubine’s quarter, whose character as an intriguer was well-known. The concubine in the mean time had called her attendants and strongly impressed on them that, incase the king came, they were not to open the door till he was tired of knocking, and when he was very tired and about to retrace his steps they were to call him, open the door, and show him in; and when he asked them as to how their mistress had fared, they were to say that she was very much indisposed. Giving directions thus, the woman, with a view to assert falsely that the king’s son had dealt with her in a shameful manner, broke her bangles, scratched her hands and feet, caused hurts over the body witha piece of bangle glass, and applying saffron paste to the hurts, she waited pensively in her private apartment for the king. When the king came, the maids followed her mistress’ directions to the very letter: they would not open the door though the king was knocking at it for a long time and was tired and exhausted. When he almost persuaded himself to go away and indeed retraced his steps in anger, open the door, flew in walked the king and enquiry was made of the servant as to what was the matter with her mistress and where she was. “She is very much indisposed”, said they, ‘“‘and is in her apart-,. ment.” Thither the king went and enquired how she fared. She spun a long tale,—she told him that his son had entered her palace, without the least delicacy of feeling and brutally outraged her, exhibiting at the same time the scratches on her face, hands and feet in corroboration of her story. The King listened with rapt attention to every thing that his favourite had to say. On returning to the palace he immediately summoned to his presence the executioners and ordered that his son the Prince, at that midnight hour, should be carried to the jungle and there executed. Accordingly they entered the King’s son’s chamber and were just going to carry away the cot on which he slept when the queen awoke and saw to her horror that the executioners were taking away her son to be executed for what crime she did not know. Quickly repressing her feelings she ran to the treasury and, fetching four or five bags of silver, put them on the cot and spoke to the executioners as follows :—“O executioners, take this largesse. If you have mercy on that innocent child of mine, do spare his life. If you are destitute of mercy which is an heavenly gift you can follow your own course.’’ The executioners, who knew that the King was devoid of sense, replied, “ O gracious Lady, know that we shall not do such a murderous deed. We have been eating your salt all these long years. We shall try to save the Prince; we shall leave him in the jungle and bringing blood-marks of some animal, pass them off on the king as those of the</p>
+<p>41—6 executed Prince.” Pledging thus, the hangmen started with the King’s son on the cot, and ‘covering a good deal of distance, they set him down in an unfrequented jungle, and waited for the dawn of day, thinking amongst themselves that if the young man were to be awake in the night he would be frightened. When the day dawned, leaving the money bags where they were, they quietly came away to the metropolis, killing on the way a deer and dipping their handkerchiefs in its blood, produced them before the King in proof that his son was executed. The King believed it and was satisfied and informed the concubine of what he had done, and she was extremely glad to hear of it.</p>
+<p>The King’s son, after the sun was high up over the horizon, awoke and found that he was on his cot true enough, but not in the palace but in the jungle. He could not for the world understand what had brought him there, and moreover he found it impossible to trace his way in that thick jungle leading to the metropolis. At the accustomed hour he felt the cravings of hunger which he satisfied by plucking a few of the jungle fruits and eating them, and quenching his thirst at the running rill. As regards his three companions, they got up as usual and taking their meals came to the palace with a view to accompany the Prince and shouted, “ Brother, Brother.” No answer came nor was the Prince to be found. The Prince’s mother, the queen, however came and calling them aside, asked them quickly what they had done on the road while returning from school yesterday. They explained how the Prince shot a beautiful parrot ; how the fallen and seemingly dead bird got up by its own strength and flew a few paces when its strength failing, it fell in the compound of the king’s concubine’s palace; how the Prince sent them one after the other for the bird andthe concubine, though having it with her, refused to deliver it up ; and how at last the Prince went in person and demanded the bird ; bow the concubine squeezed it in her hand and twisting its neck threw it before him saying, “ Am I not worth this? You molest me thus?” and how the Prince seeing the bird dead, left the concubine’s saying, ‘I do not want the dead bird, I do not want the dead thing”, and how they straightway came away. Reflecting for a while, the queen with tears in her eyes said, “Your brother might have been dead by now. The executioners, as ordered by the king, took him in the midnight hour to the jungle and I do not know whether they have beheaded him or otherwise. Beloved children, you may now go to school.’ Dismissed thus, the boys, after what they have heard, returned to their homes in a confused state, and throwing away their<sup id="fnref:p92-1"><a class="footnote-ref" href="#fn:p92-1">4</a></sup> of the Prince; when they had covered a good deal of distance, and had come into the heart of the jungle, they saw the Prince plucking jungle fruits and berries and eating them. They at once ran to him and embraced him tenderly, protesting that all the things have happened on account of the king having listened to his concubine with regard to the parrot affair. “Let a veil be thrown over the subject, and now tell me,” spoke the Prince, “Are you returning to your homes or do you mean to visit new countries and new places ?”</p>
+<p>“We shall not return to our homes” said the youths. “ We shall visit new countries and new places.” With this resolution, the quartette set out on their travels and came to a village where the King’s son stayed in the encampment, and the Minister’s son, the Personal Secretary’s son and the Master-carpenter’s son, who had always looked to the King’s son from the beginning with feelings of respect, went to the bazar. Cooking delicious viands to the best of their ability, they attended upon the King’s son, and taking meals themselves, they set out againtheir thirst for foreign travel was such—with their friend the King’s son—and thus for years they traversed the land from east to west andfrom north to south. At length they came to aspot where they sawa big stone buried by the side of the road on which was inscribed the writing, “ Beware, beware when a man goes by one road the next man to take another or evil is sure to befall. So kindly note this and don’t depart from it.” The quartette on reading the writing were dumbfounded. Moreover on seeing the four roads emerging out from the main road before them, they wept like little children, saying amongst themselves, “‘ We travelled together for so many years and now we come to be separated by cruel fate”. Hardly had they repressed their tears when they saw flowers of variegated colours growing on the bank of a rivulet. Going to them as if impelled by some inward force they plucked four flowers of different colours and began to exclaim as if they have lost their heads, ‘‘ White flower stands for Prince, blue flower for Minister’s son, green for Personal Secretary’s son, and red for Master-carpenter’s son.”” They entered into an agreement, that if any one of them, separated as they would be, were to be married, an injunction was to be laid on the wife ora condition to be imposed on the bride before marriage, that her husband when he came by death, should not be buried in earth but laid in acradle. Agreement thus made and farewells spoken, the quartette with great reluctance and eheavy hearts took to the four different roads. In due course, the Minister’s son and the Master-carpenter’s son and the Personal Secretary’s son came to find themselves in countries of which they became kings. It was not so with the King’s son. The more he advanced into the interior, the greater the country was marked by the utter absence of hamlets and human beings, and became characterized by impenetrable jungle. It was the habitation of a powerful Rakshasha who had a palace there, in which he was rearing a Princess from her infancy. When the King’s son set his foot on the soil there, the Princess spoke or asked in great alarm, “O what brought you here my friend? a Rakshasha is inhabiting the palace. Run for your life, as he will presently be returning from his foraging expedition and will swallow you up in the twinkling of an eye.’</p>
+<p>“ Let your fears be dispelled, O fair creature, and deign to watch my valour,” replied the Prince, sitting hard by the threshold without being seen. Soon after the Rakshasha came with long strides, and exclaiming, “I smell a man, I smell a man ” stooped low at the doorway to enter the palace, when down came the. sharp sword of the Prince on his neck with crushing force, severing the head from the body. The Princess was astonished and immensely delighted to see the wondrous exploit, yet she sobbed for the fallen giant who, as a father,. had reared her up from infancy in the palace. Soon she stopped her sobbing and requested the Prince to dig a grave and bury the giant in it, which he did.</p>
+<p>Now the Prince, since the day he saw the Princess, was bewitched by her charms and finding a favourable opportunity he began the old language of love and was happily successful in his suit. He married her according to the Gandharva laws of marriage, previously obtaining a solemn promise that, in case he died. he should not be buried but laid in a cradle. The pair lived in the jungle happily. Everything required for subsistence was there. There was grain and pulse in granaries, ghi and other necessaries in the stores, cattle and sheep in the pens and jewels and precious stones in the treasury, which the proudest and richest of sovereigns of the earth had not. They were not in want of anything. In the morning the King’s son’s duty consisted in taking up his bow and arrows and entering the interior of the forest and shooting as many birds as he liked, and returning with the game; at midday he was busy with his parrots of which he had a regular aviary, caressing them, feeding them, coaxing the new ones to talk and making the old ones chat pleasantly and fluently with the Princess and himself. In the evenings the King’s son would speak to his wife about his bosom friends whom cruel fate had separated from him, the Minister’s son, the Personal Secretary’s son and the Master-carpenter’s son. He would tell how the one, by virtue of the science of astrology, could say what happened to individuals, by day or by night irrespective of distance or time ; how the other could call a dead body to life ; and how the third could construct a car that would travel in the aerial regions. One way or other time sped pleasantly at the palace for a considerable number of years.</p>
+<p>Now one day the Princess expressed a wish to visit the river-bank fringing the forest. “Don’t entertain such an idea,” said the Prince. ‘“ Who knows but some unforeseen accident may happen and you may be taken away from me.” Paying no heed to what her husband said, the Princess some days after renewed her request, and again the Prince spoke to her, “ Don’t entertain such an idea. Perchance you may be involved ina difficulty because of your extreme loveliness and I shall be the loser.” Again, paying no heed to what her husband said, the Princess for the third time falling at his feet, requested of him to take her to the river bank. The King’s son could not but take her after so much entreaty. The Princess had a delicious bath in the river, but hurrying to get home, she forgot one of her anklets which she had removed from her person along with other ornaments, previous to her bath and put it on the river-bank.</p>
+<p>Now on the other side of the river, there sojourned an old woman. She espied the ornament which shone in the sun’s rays, and immediately crossing the river and coming to where it lay, she took it up and put it in her lap. Returning to her own country, where she presented it to the King, who seeing it swooned away. Immediately on regaining consciousness, he drew the anklet to his bosom and declared, ‘‘ The beauty of the ornament is such that the wearer’s beauty must be transcendental. To him who brings its wearer I shall grant half of my kingdom and wealth”. Immediately the old woman, taking betel-leaf from the royal hands as a sign of bargain struck, went to the river-bank, and swimming to the other side at the back of the palace of the Prince and Princess, piled up dried sticks, fallen leaves, and tanglewood and set fire to it; and by the side of this burning mass, she sat weeping in a low subdued tone. The Prince and the Princess heard the plaintive cries, and the latter who was of a tender heart told her husband, ‘‘ Somebody is weeping at the back of the palace. We should go and ascertain the cause of it,” “That’s nothing” said the Prince, “ be at ease.” The Princess again expressed a wish that they should go and ascertain the cause, and the Prince, knowing as he did of the Princess’s persistent nature, took her to the spot from whence the cries emanated. The old woman, on seeing the Princess, cried the more bitterly and exclaimed, “ Daughter dear. I had a daughter completely resembling you. Shedied and I am cremating her here.” With this the wily old dame pretended to fall into a state of unconsciousness for a while. The innocent Princess seeing the old woman's tears and her exhausted frame, and believing what she had said to be true, pitied her case and spoke, “You had better come and put up with me, inasmuch as you say that you hada daughter resembling me. Consider me as your dead daughter come to life.’ This was what the old hag required: she went into the palace at once as no second invitation was required, and after keeping quite quiet for a considerable time and watching a good deal, the sorry wretch embraced the earliest opportunity for the accomplishment of her wicked deed of mixing a deadly poison in the wheaten cakes, and placing them before the Prince on his return from the chase. He unsuspectedly ate them and immediately after died. The sorrow of the wife for the deceased had better be imagined than described, For two days she clung to her husband’s body not leaving it, and sobbing, weeping, and wailing all the time. ‘“ What's the use of crying?” said the old hag “God had taken him away. Assuage your sorrow and let’s bury the Prince.” “No. That should not be the case,” spoke the Princess. ‘ My husband advised me to put his dead body in a cradle and suspend it toa beam.” This was done accordingly.</p>
+<p>The moment the King’s son died, the white flower which stood as the emblem for the Prince in the garlands of the Prince's friends, faded away, and the Minister’s son, the Chief Secretary’s son and the Master-carpenter’s son at once came to know that their eldest brother the Prince—for this is the light in which they regarded him from the outset—had died, and immediately they set out from their respective countries. When they reached the junction, the three met, and the writing on the stone permitting in cases of special emergency for more than one person to travel by the same way, they set out by the way by which the King’s son set out first and alone, and made their way into the dreary forest.</p>
+<p>The Princess, by this persuasion and that, had in the mean time so completely submitted to the woman’s control, that in a very few days, the hag enticed her away to her country, and pretending to be going to a friend’s in the Palace, she took her with her and presented her to the King. The King on seeing the Princess fainted, nature so freely lavished on her such sublime beauties, and the duration of the fainting being over, he proposed to marry her.</p>
+<p>“T shall not take the step. No, ohno,” said she with great presence of mind, recognising the position in which she was placed by the false, the treacherous, and the perfidious old woman, whom she had loved as a mother. ‘‘ Not for six months to come, as I have some vows to be performed. After the expiration of the period the King will be at liberty to take me to be his spouse.” The King, complying with her request, put her on the topmost storey of the palace with every comfort, luxury and ease, at the same time putting a strong guard round the palace so that the lady might not escape. The privileged visitor to her apartment was only the old woman herself, who every morning carried a bouquet of flowers which the Princess, being weighed down under sorrow, would throw away without caring to inhale the perfume thereof. Exactly three months after, the Prime Minister’s son, the Private Secretary’s son and the Master-carpenter’s son came to the palace in the sylan wilds, but found none in it except the body of the Prince in a cradle, which they identified unquestionably as that of their friend, the starlings, the parroquets, the parrots and the cuckatoos reared by the Prince, continued to utter the stereotyped words taught them “ King’s son, get up. King’s son, get up.” Without losing time, the Secretary’s son offered prayers to the Great Soul and, unsheathing his sword, touched the body. Immediately the limbs moved or showed signs of vitality, and the Prince getting up, exclaimed” My dear, mye dear.” But his wife was not to be found.<sup id="fnref:p101-1"><a class="footnote-ref" href="#fn:p101-1">5</a></sup> and shed tears in profusion. “Where is my wife? Where is my wife?” enquired he of them.</p>
+<p>“We never saw your wife,” said they, and now at once before his mind’s eye there stood the old-woman and he exclaimed—“ Now I recollect, now I recollect. The old witch! The mar-plot came and poisoned me and has taken away my wife. I told her not to take the old hag into the palace, notwithstanding her protestations of sorrow for the death of her daughter, which I now conceive to be pure fiction.” Saying so, the Prince taking his three friends went to the other side of the river and entered the country of the old woman. Now, the Prince was quite changed in appearance since his revival. So when he entered the old woman’s house and asked her to cook meals for them she answered, ‘I could not, my young ones. There is a new queen come here. She is shortly to be married to the King. I must make a bunch of flowers to be taken to her. So you see I have no time to cook meals for you.” Thereupon they rejoined “ We are very hungry, you prepare for us some food, and we shal] make a bunch of flowers for you.”’ She consented, and the Prince made a bouquet in a curious sort of way, but put inside ita letter informing the Princess of his coming to life and arrival in the country with his friends, and advising her to tell the King to make a car to ascend to the skies to get a view of the country, after which she was to say she would marry the King. Inside the bouquet he put his signet ring also, and a thorn at the end. Making it up thus, the Prince gave the bouquet to the old woman who took it to the palace and presented it as usual to the Princess. The Princess had a great mind to throw it away, as she had done on so many previous occasions, but its curious arrangement of flowers so distinct from the previous ones, attracted her notice. She examined it and found a thorn, which she removed, and immediately opened the bunch, and what was her delight to find her husband’s signet ring and a letter in his handwriting, the contents of which she devoured eagerly; she sent word to the King that, as she wanted to get a view of the country before the immediate fulfilment of her vow and celebration of marriage, she wished a car to be made which would take her into the aerial regions and bring her back.</p>
+<p>The King was overjoyed to find from the message sent by the Princess, that she had made up her mind to marry him after obtaining a view of the country from the car, so he immediately semmoned all the carpenters to his - presence and ordered them to build a car that could go up and down the skies. “It is impossible to build such a car”, said they, and the King now ordered all the people to come forward and declare whether any of them ‘could build a car that could travel in the aerial regions, With these people came the Prince and his friends, the Prime Minister’s son, the Secretary’s son and the Master-carpenter’s son. The people and the carpenters having declared their inability, the Master-carpenter’s son stepped forward and said, “I will build the car, but it will cost you very much-”</p>
+<p>The King instantly tendered the money asked, and ordered that the work of building the car be at once putin hand. In due time the car was built, the first storey of which was to accommodate the princes, the second to accommodate the builders or engineers, and the third to keep miscellaneous things. When the car was taken before the King, he was extremely pleased. The Princess in due time was dressed and bejewelled,and came and ensconced herself on the seat provided for her in the car in the first storey. In the next storey sat the builders or enginers to look after the machinery, and at the foot of the young men sat the old woman saying, ‘I cannot persuade myself to allow the Princess to go alone.” The car began to move, and when it had ascended the skies tolerably high, the builder brought it to a standstill there. The Princess, after asking the Prince’s pardon for persisting in doing what he had forbidden her to do so many times, spoke in loud accents from the high altitude, ‘O fool of aking, don’t try to marry other men’s wives by compulsion, estranging them from their wedded love or against their will,” and immediately disappeared from sight, the car going up and up. The King heard what the Princess spoke and immediately falling on his face, he died of grief. As regards the mischievous old woman, —she was sent down to the nether regions by the Prince, her bones being scattered to the four winds. The Prince with the Princess and his friends, descended into the city of his friend the Prime Minister’s son who was a crowned King of the country, and stayed there enjoying the hospitality offered him and his wife for a considerable time. Then he set out to the city of his other friend, the Chief Secretary’s son who was also crowned a King of another country. After enjoying hospitality there he came into the city of his third friend the Master-carpenter’s son. There after taking all his three friends he set out with an immense army to wage war with his father. The old King, on seeing the large army that had come into his country, became greatly troubled within himself and opened negotiations for peace. Immediately without exhibition of any aggressive spirit on the part of the Prince, the tents were pitched in the open air, the old King called in, and questioned, ‘What made you to murder your son?”</p>
+<p>“ He had behaved disrespectfully towards his mother” replied the King, referring to his courtesan, and immediately the three friends interfered and enquired whether there was any truth in the matter. “So Iwas informed, and I have no reason to doubt’’, again replied the King. The young man now vociferously spoke “Call the woman”. The womancame. They ‘questioned her as follows :—</p>
+<p>“Ts it a fact that the King’s son behaved dis- .respectfully towards you?” She trembled, quivered and was covered with confusion. The guilt was proved and she was ordered to be thrown into the lime-pit. The old King, now coming to know that it was his son whom be had sent into the forest to be killed, and whom his mother had saved, that had come-to fight with him; was sore afraid and asked pardon for his inhumane conduct in the past. The pardon was granted, after which the Prince went into the inner palace and seeing his mother, fell on her neck and wept tears of joy, at the same time expressing that, had it not been for her, he would not have been living then but would have quitted the world long ago for no fault of his but his birth.</p>
+<p>In due course the Prince became King and reigned for many a long year, and amidst his regal duties and family happiness. He did not forget to send for his feathery friends from the sylvan palace. His human friends, it need not be mentioned, were always welcome at his palace.</p>
+<p>41—7</p>
+<p>The Prince and the Parrot</p>
+<p>In a certain country there lived a poor woodcutter and his wife. They had no children. The avocation of the wood-cutter was to go to the forest, and bring a bundle of firewood</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0086.jpg" alt="Page 86 of the scan: a picture, a plate or a page with little text." loading="lazy" width="489" height="704">
+<figcaption><strong>Scan page 86.</strong> Page 86 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0087.jpg" alt="Page 87 of the scan: a picture, a plate or a page with little text." loading="lazy" width="493" height="707">
+<figcaption><strong>Scan page 87.</strong> Page 87 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 84–106 of the <a href="https://www.indianculture.gov.in/rare-books/title=Folk_Stories_of_the_Land_of_India/nid=2548364">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p87-1">
+<p>Na &amp; ed&#160;<a class="footnote-backref" href="#fnref:p87-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-2">
+<p>= sale? y; P ie</p>
+<p>it, fi [Skt.] ry A</p>
+<p>I i 3 “ i q }&#160;<a class="footnote-backref" href="#fnref:p87-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p87-3">
+<p>H f ri ti I a i f</p>
+<p>y hi ‘Here, take it. Am I not worth more than the parrot</p>
+<p>that you molest me thus?’ (See page 47.)&#160;<a class="footnote-backref" href="#fnref:p87-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p92-1">
+<p>books, partook of some refreshment, and taking a -bag of money for expenses, they set out in search&#160;<a class="footnote-backref" href="#fnref:p92-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p101-1">
+<p>. There stood however his three friends, the Prime- Minister’s son, the Private Secretary’s son, and the Master-carpenter’s son, who fell on his neck&#160;<a class="footnote-backref" href="#fnref:p101-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-nymph-of-the-wire-hill.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. The Nymph of the Wire Hill">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. The Nymph of the Wire Hill
+</div>
+</div>
+</a>
+<a href="the-prince-and-the-parrot.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. The Prince and the Parrot">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. The Prince and the Parrot
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
