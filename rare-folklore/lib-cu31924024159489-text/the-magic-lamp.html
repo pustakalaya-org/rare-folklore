@@ -1,0 +1,541 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-cu31924024159489-text/the-magic-lamp.html">
+<link rel="prev" href="contents.html">
+<link rel="next" href="the-two-brothers-jhorea-and-jhore.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. THE MAGIC LAMP - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-magic-lamp" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. THE MAGIC LAMP
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Santal folk tales (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="santal-folk-tales.html" class="md-nav__link">
+<span class="md-ellipsis">
+Santal folk tales
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. THE MAGIC LAMP
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-magic-lamp.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. THE MAGIC LAMP
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-magic-lamp" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE MAGIC LAMP
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-two-brothers-jhorea-and-jhore.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE TWO BROTHERS, JHOREA, AND JHORE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-boy-and-his-stepmother.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE BOY AND HIS STEPMOTHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-kara-and-guja.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THE STORY OF KARA AND GUJA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-and-his-inquisitive-queen.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE KING AND HIS INQUISITIVE QUEEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-bitaram.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. THE STORY OF BITARAM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-sit-and-bosont.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE STORY OF SIT AND BOSONT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-a-tiger.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE STORY OF A TIGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="story-of-a-lizard-a-tiger-and-a-lame-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. STORY OF A LIZARD, A TIGER, AND A LAME MAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-a-simpleton.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE STORY OF A SIMPLETON
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-thief-and-a-tiger.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. A THIEF AND A TIGER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-magic-fiddle.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. THE MAGIC FIDDLE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gumda-the-hero.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. GUMDA, THE HERO
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lipi-and-lapra.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. LIPI, AND LAPRA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-lelha.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. THE STORY OF LELHA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-story-of-sindura-gand-garur.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE STORY OF SINDURA GAND GARUR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tiger-and-ultas-mother.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. THE TIGER AND ULTA’S MOTHER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-greatest-cheat-of-seven.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE GREATEST CHEAT OF SEVEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tht-story-of-two-princesses.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THT STORY OF TWO PRINCESSES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="seven-brothers-and-their-sister.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. SEVEN BROTHERS AND THEIR SISTER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tht-sfory-of-jhore.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THT SFORY OF JHORE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-girl-who-always-found-helpers.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE GIRL WHO ALWAYS FOUND HELPERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-simple-thief.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. A SIMPLE THIEF
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-magic-lamp" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 THE MAGIC LAMP
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-magic-lamp">Chapter 1: THE MAGIC LAMP<a class="headerlink" href="#chapter-1-the-magic-lamp" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-magic-lamp">1.1 THE MAGIC LAMP<a class="headerlink" href="#11-the-magic-lamp" title="Permanent link">&para;</a></h2>
+<p>wept bitterly, mourning the loss of his younger brother. He remained some days in his sister-in-law’s house, at the end of which he said to her, “This lad and I will go in quest of the golden flowers, prepare food for our journey.” Early next morning they set out taking provisions with them for the way. After they had gone a considerable distance, the boy being fatigued said, “Oh! uncle I can go no further.” The merchant scolded him, and walked along as fast as he could. After some time the boy again’said, “I am so tired I can go no further.” His uncle turned back and beat him, and he, nerved by fear, walked rapidly along the road. At length they reached a hill, to the summit of which they climbed, and gathered a large pile of firewood. They had no fire with them, but the merchant ordered his nephew to blow with his mouth as if he were kindling the embers of a fire. He blew until he was exhausted, and then said, “ What use is there in blowing when there is no fire?” The merchant replied “ Blow, or I shall beat you.” He again blew with all his might for a short time, and then stopping, said, “ There is no fire, how can it possibly burn?” on which the merchant struck him. The lad then redoubled his efforts, and presently the pile of firewood burst into a blaze. On the firewood being consumed, an iron trap-door appeared underneath the ashes, and the merchant ordered his nephew to pull it up. He pulled, but finding himself unable to open it, said, “ It will not open.” The merchant told him to pull with greater force, and he, being afraid lest he should be again beaten, pulled with all his might, but could not raise it. He again said, “ It will not open,” whereupon the merchant struck him, and ordered him to try again. Applying himself with all his might, he at length succeeded. On the door being raised, they saw a lamp burning, and beside it an immense quantity of golden flowers.</p>
+<p>The merchant then said to the boy, “As you enter do not touch any of the gold flowers, but put out the lamp, and heap on the gold tray as many of the gold flowers as you can, and bring them away with you.” He did as he was ordered, arid on reaching the door again requested his uncle to relieve him of the gold flowers, but he refused, saying, “Climb up as best as you can.” The boy replied, “ How can I do so, when my hands are full?” The merchant then shut the iron trap door on him, and went away to a distant country.</p>
+<p>The boy being imprisoned in the dark vault, wept bitterly, and having no food,in a few days he became very weak. Taking the lamp in his hand, he sat down in a corner, and without knowing what he was doing, began to rub the lamp with his hand. &lt;A ring,-which he wore on his finger, came into contact with the lamp, and immediately a fairy issued from it, and asked, “ What is it you want with me?” He replied, “ Open the door and let me out.” The fairy opened the door, and the boy went home taking the lamp with him. Being hungry, he asked for food, but his mother replied, “ There is nothing in the house that I can give you.” He then went for his lamp, saying, “T will clean it, and then sell it, and with the money buy food.” Taking the lamp in his hand be began to rub it, and his ring again touching it, a fairy issued from it and said “ What do you wish for?” The boy said “Cooked rice and uncooked rice.” The fairy immediately brought him an immense quantity of both kinds of rice.</p>
+<p>Sometime after this, certain merchants brought horses for sale, and the boy seeing them wished to buy one. Having no money, he remembered his lamp, and taking it up, pressed his ring against it, and the fairy instantly appeared, and asked him what he wanted. He said,“ Bring mea horse,” and immediately the fairy presented to him an immense number of horses.</p>
+<p>When the boy had become a young man, it so happened, that one day the raja’s daughter was being carried to the ghat to bathe, and he seeing her palki with the attendants passing, went to his mother and said, “I am going to see’ the princess.” She tried to dissuade him, but he insisted on her giving him permission, so at length she gave him leave. He went secretly, and saw her as she was bathing, and on returning home, said to his mother, “I have seen the princess, and Iam in love with her. Go, and inform the raja that your son loves his daughter, and begs her hand in marriage.” His mother said, “Do you think the raja will consider us as on an equality with him?” He would not, however, be gainsaid, but kept urging her daily to carry his message to the raja, until she being wearied with his importunity went to the palace, and being admitted to an audience, informed the raja that her son was enamoured of the princess, his daughter, and begged that she might be given to him in marriage. The raja made answer that on her son giving him a large sum of money which he named, and which would have been beyond the means of the raja himself, he would be prepared to give his daughter in marriage to her son. The young man had recourse to his lamp and ring, and the fairy supplied him with a much larger sum of money than the raja had demanded. He took it all, and gave it to the raja, who was astonished beyond measure at the sight of such immense wealth.</p>
+<p>After a reasonable time the old mother was sent to the<sup id="fnref:p15-1"><a class="footnote-ref" href="#fn:p15-1">1</a></sup> in hope of being relieved from the obligation to fulfil his promise, demanded that a palace stited to her rank and station in life be prepared for her, after which he would no longer delay the nuptials. The would-be bridegroom applied to his never failing friends, his lamp and ring, and on the fairy appearing begged him to build a large castle in one night, and to furnish and adorn it as befitted the residence of a raja’s daughter. The fairy complied with the request, and the whole city was amazed next morning at the sight of a lordly castle, where the evening before there had not been even,a hut. The dewan tried to dissuade the raja, but rita effect, and in due time the marriage was celebrated amid great rejoicings.</p>
+<p>On a certain day, some time after the marriage, the raja and his son-in-law went to the forest to hunt. During their absence, the merchant to whom reference has already been made, arrived at the castle gate, bearing in his hand a new lamp which he offered in exchange to the princess for any old lamp she might possess. She thought it a good opportunity to obtain a new lamp in place of her husband’s old one, and without knowing what she did, gave the magic lamp to the merchant, and received a new one in return, The merchant rubbed his ring on the magic lamp, and the fairy obeyed the summons, and desired to know what he wanted. He said, “Convey the castle as it stands with the princess in it, to my own country,” and instantly his wish was gratified.</p>
+<p>When the raja and his son-in-law returned from the chase, they were surprised and alarmed to find that the palace with its fair occupant had vanished, and had not left a trace behind. The dewan reminded his master that he had tried to dissuade him from rashly giving his daughter in marriage to an unknown person, and had foretold that some calamity was sure to follow. The raja being grieved and angry at the loss of his daughter, sent for her husband, and said to him, “I give you thirtcen days during which to find my daughter. If you fail, on the morning of the fourteenth, I shall surely cause you to be executed.” The thirteenth day arrived, and although her husband had sought her every where, the princess had not been found. Her unhappy husband resigned himself to his fate, saying, “T shall go and rest, to-morrow morning I shall be killed.” So he climbed to the top of a high hill, and lay down to sleep upon arock, At noon he accidentally rubbed his finger ring upon the rock on which he lay, and a fairy issued from it, and awaking him, demanded what he wanted. In reply he said, “I have lost my wife and my palace, if you know where they are, take me to them.” The fairy immediately transported him to the gate of his castle in the merchant’s country, and then left him to his own devices. Assuming the form of a dog, he entered the palace, and the princess at once recognized him. The merchant had gone out on business, and had taken the lamp with him, suspended by a chain round his neck. After consultation, it’ was determined that the princess should put poison in the merchant’s food that evening. When he returned, he called for his supper, and the princess set before him the poisoned rice, after eating which he quickly died. The rightful owner repossessed himself of the magic lamp, and an application of the ring brought out the attendant fairy who demanded to know why he had been summoned. “Transport my castle with the princess and myself in it back to the king’s country, and place it whereit stood before,” said the young man; and instantly the castle occupied its former position. So that before the morning of the fourteenth day dawned, not only had the princess been found, but her palace had been restored to its former place. The raja was delighted at receiving his daughter back again. He divided his kingdom with his son-in-law, giving him one-half, and they ruled the country peacefully and prosperously for many years.</p>
+<p>There were two brothers, whose parents died, leaving them orphans when very young. The name of the elder was Jhorea, and of the younger Jhore. On the death of their parents, the two brothers went to seek employment, which they found in a certain village, far from where their home had been. The elder, Jhorea, was engaged as a furm servant, and the younger, Jhore,</p>
+<p><em>Scan pages 13–17 of the <a href="https://archive.org/details/cu31924024159489">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p15-1">
+<p>raja to request him to fulfil his promise, but he, being reluctant to see his daughter united to one so much her inferior in station,&#160;<a class="footnote-backref" href="#fnref:p15-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="contents.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: CONTENTS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+CONTENTS
+</div>
+</div>
+</a>
+<a href="the-two-brothers-jhorea-and-jhore.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. THE TWO BROTHERS, JHOREA, AND JHORE">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. THE TWO BROTHERS, JHOREA, AND JHORE
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

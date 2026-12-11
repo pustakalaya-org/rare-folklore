@@ -1,0 +1,911 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-cu31924024159703-text/notes.html">
+<link rel="prev" href="the-cat-and-the-parrot.html">
+<link rel="next" href="../lib-dli-bengal-10689-15209-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>Notes - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#notes_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+Notes
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The talking thrush (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-talking-thrush-and-other-tales-from-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+The Talking Thrush And Other Tales from India
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+Preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="list-of-illustrations.html" class="md-nav__link">
+<span class="md-ellipsis">
+List of Illustrations
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-talking-thrush.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Talking Thrush
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-rabbit-and-the-monkey.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. The Rabbit and the Monkey
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-sparrows-revenge.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Sparrow’s Revenge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-judgment-of-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Judgment of the Jackal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="how-the-mouse-got-into-his-hole.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. How the Mouse got into his Hole
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="king-solomon-and-the-owl.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. King Solomon and the Owl
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-camels-neck.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. The Camel’s Neck
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-quail-and-the-fowler.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. The Quail and the Fowler
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-of-the-kites.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The King of the Kites
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-and-the-camel.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. The Jackal and the Camel
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wise-old-shepherd.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Wise Old Shepherd
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="beware-of-bad-company.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. Beware of Bad Company
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-foolish-wolf.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. The Foolish Wolf
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="reflected-glory.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. Reflected Glory
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cat-and-the-sparrows.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. The Cat and the Sparrows
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-foolish-fish.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. The Foolish Fish
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-clever-goat.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. The Clever Goat
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-crow-is-a-crow-for-ever.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. A Crow is a Crow for Ever
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-grateful-goat.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. The Grateful Goat
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cunning-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. The Cunning Jackal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-farmers-ass.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. The Farmer’s Ass
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-parrot-judge.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. The Parrot Judge
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-frog-and-the-snake.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. The Frog and the Snake
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="little-miss-mouse-and-her-friends.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. Little Miss Mouse and her Friends
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-jackal-that-lost-his-tail.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. The Jackal that Lost his Tail
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wily-tortoise.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. The Wily Tortoise
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-king-of-the-mice.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. The King of the Mice
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-valiant-blackbird.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. The Valiant Blackbird
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-goat-and-the-hog.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. The Goat and the Hog
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-parrot-and-the-parson.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. The Parrot and the Parson
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lion-and-the-hare.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. The Lion and the Hare
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkeys-bargains.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. The Monkey’s Bargains
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkeys-rebuke.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. The Monkey’s Rebuke
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bull-and-the-bullfinch.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. The Bull and the Bullfinch
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-swan-and-the-crow.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. The Swan and the Crow
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="pride-shall-have-a-fall.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. Pride shall have a Fall
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-kid-and-the-tiger.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. The Kid and the Tiger
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-stag-the-crow-and-the-jackal.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. The Stag, the Crow, and the Jackal
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-monkey-and-the-crows.html" class="md-nav__link">
+<span class="md-ellipsis">
+39. The Monkey and the Crows
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-swan-and-the-paddy-bird.html" class="md-nav__link">
+<span class="md-ellipsis">
+40. The Swan and the Paddy-bird
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="what-is-a-man.html" class="md-nav__link">
+<span class="md-ellipsis">
+41. What is a Man?
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wound-and-the-scar.html" class="md-nav__link">
+<span class="md-ellipsis">
+42. The Wound and the Scar
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-cat-and-the-parrot.html" class="md-nav__link">
+<span class="md-ellipsis">
+43. The Cat and the Parrot
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+Notes
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="notes.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#notes_1" class="md-nav__link">
+<span class="md-ellipsis">
+Notes
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="notes">Notes<a class="headerlink" href="#notes" title="Permanent link">&para;</a></h1>
+<h2 id="notes_1">Notes<a class="headerlink" href="#notes_1" title="Permanent link">&para;</a></h2>
+<p>Told by KAsur PrasAp, village school, Bhing4, District</p>
+<p>Bahraich, Oudh.</p>
+<p>Man sows cotton-seeds in garden—Phudki bird sees him— Makes her nest of the cotton—Goes to a Behana, and says, “Tf I bring you cotton, will you card it, and give me half, keeping half yourself? ”—He does so— Now make it into balls” (Piuni)—Does so on the same terms—A Kori spins thread on the same terms—And weaves it into cloth—Similarly a tailor makes it into clothes—She flies to court and sits on a peg—Says the King, “Give me your suit”—She does so, and says, ‘‘ The King covets my suit”—“ Come here, and I will return it ’’"—She comes, and he catches her—‘“I will cut you in pieces ”—“ The King will cut me in pieces to-day ”—He cuts her up and tells his servant to wash them—‘‘To-day the King is washing and cleaning ”—-Puts her in a pan of oil— To-day the King is frying me in oil Eats her—‘‘I shall go into the King’s stomach ”— The bird puts out its head—Two soldiers attempt to cut it off, and mutilate the King so that he dies.</p>
+<p>The motif is much the same as in No. 2 of the collection. The pieces of the Thrush speak like the fish in the tale of the “Fisherman and the Jinni” (Burton, “ Arabian Nights,” Library Edition, I. 59).</p>
+<p>197 Told by Danxuan Rasna, in the Bhutan Hills. Taken without essential change from Worth Indian Notes and Queries, iv. § 465.<sup id="fnref:p220-1"><a class="footnote-ref" href="#fn:p220-1">1</a></sup><sup id="fnref:p220-2"><a class="footnote-ref" href="#fn:p220-2">2</a></sup></p>
+<p>Told by SuHrupan Cuamar, of Chaukiya, Mirzdpur.</p>
+<p>NIN.Q. iii. 101</p>
+<p>Merchant puts up at house of Oilman—Oilman ties the horse to his mill—Next morning Merchant asks for it—He replies, “It has run away !”—“‘ But what is that horse?”—‘“‘ My mill gave birth to it in the night ”"—Appeal to Siyar Panre, the Jackal—“ Go back and I will come”—He bathes in a tank— Delay—They seek him, and find him sitting by the tank— “Why did you delay?”—“Too busy; the tank caught fire, and I have just put it out."—‘ You are mad; who ever heard of a tank on fire?”—‘ Who ever heard of a mill bearing a foal? ”—Oilman returns horse.</p>
+<p>A parallel may be found in the Buddhist /ataka, No. 219 (Cambridge translation, ii 129), another Version from the Frontier in Swynnerton’s “Indian Nights’ Entertainment,” p. 142. Compare Stumme, Zunisische Marchen, vol. ii., Story of an Oilman.</p>
+<p>5.—How the Mouse got into his Hole Told by BisraM Banya and recorded by Manaraj SINu, teacher of the school at Akbarpur, Faizabad district.</p>
+<p>6.—King Solomon and the Owl Told by Munsuf CuHoré Kun, teacher of the village school at Ant, District Sitapur, Oudh.</p>
+<p>[A new legend of the Fall.]</p>
+<p>Solomon hunts alone—An Owl asks him to receive him— Solomon asks, “ Why do you hoot all night?”—‘ To wake men and women early for prayer: travelling is difficult, for treasure is dearer than life”—‘*Why do you shake your head?”—‘“ To re-mind mankind that the world is but a fleeting show, and to show my disapproval of their delight in worldly things”—“ Why do you eat no grain?”"—“ Adam ate wheat in heaven, and was turned out of it on that account. Adam prayed, and God sent him into the world, and blessed him to be the father of mankind. If I eat one grain I expect to be cast into hell "—“ Why do you drink no water in the world at night?”—“ Because Noah’s race was drowned in this world in water. If I drink, it would be hard for me to live”—Solomon is pleased, and asks the Owl to remain with him, and advise him on all points.</p>
+<p>There is no verse in the original.</p>
+<p>All through the eastern world the owl, from its association with graveyards and old ruins, is regarded as a mystic bird, invested with powers of prophecy and wisdom (Crooke, “ Popular Religion and Folk-lore of Northern India,” i. 279).</p>
+<p>7.—The Camel’s Neck</p>
+<p>Told by BacHAU, a Kasera, or brassfounder, of Mirzdpur,</p>
+<p>North-West Provinces.</p>
+<p>Camel practises austerities—Bhagwdn is pleased, and appears to him—‘‘ Who are you?”—“ Lord of the Three Regions ”“— “Show me your proper form”’—Bhagwan appears in his four-handed form (Chaturbhuji)—Camel does reverence—‘ Ask a boon ”—‘‘ Let my neck be a yojan long”—“ Be it so”—The neck becomes eight miles long—He can now graze within<sup id="fnref:p222-1"><a class="footnote-ref" href="#fn:p222-1">3</a></sup><sup id="fnref:p222-2"><a class="footnote-ref" href="#fn:p222-2">4</a></sup></p>
+<p>This is one of the very common cycle of tales where the fool comes to ruin in consequence of a stupid wish. In the “Book of Sindibad” it appears as the “Peri and the Religious Man” (Clouston, ‘ Book of Sindibad,” 71); La Fontaine has adopted it as the “Three Wishes,” and Prior as “The Ladle.” The Italian version will be found in Crane, “Italian Popular Tales, 221. The four-hand god is Vishnu in his form as Chaturbhuja.</p>
+<p>8.—The Quail and the Fowler</p>
+<p>Told by RaMEswar-PurRI, a wandering religious beggar of Kharw4, District Mirzdpur.</p>
+<p>Fowler catches a Quail—“TI’ll teach you three things, and if you free me I'll teach you a fourth: (1) Never set free what you have caught; (2) What seems to you untrue you need not believe; (3) What is past you should not trouble about ”— He sets the Quail free—Says the Quail, “I have in my stomach a gem weighing 1} seers, and worth lakhs of rupees; had you not let me go you would have that gem”—Fowler falls on the ground in misery—Says the Quail, “You forget my teaching: (1) You set me free; (2) You did not ask how a body so light could contain such a gem; (3) You are troubled about what is past "—Flies away— Fowler returns home a wiser man.</p>
+<p>Compare the “Laughable Stories of Bar-Hebraeus,” E. A. W. Budge (Luzac, 1897), No. 382, where a Sparrow acts as this Quail does, See also the “Three Counsels worth Money” in No. 485.</p>
+<p>g.—The King of the Kites</p>
+<p>Told by R4m Dé&amp;o, Brahman, of Mirzdpur.</p>
+<p>Frog and Mouse dispute, each saying he is King of the Kites —The dispute lasts for several years—They refer it to a Panch (Committee of Five)—The other three are Bat, Squirrel, Parrot— - They cannot decide—A small Kite appears—Carries off both Frog and Mouse, and eats them—The rest depart—The dispute does not arise again.</p>
+<p>The belief that each species of bird and beast has a king of its own is common. Thus, we have a king of the serpents, of mice, of flies, locusts, ants, foxes, cats, and so on (Frazer,<sup id="fnref:p224-1"><a class="footnote-ref" href="#fn:p224-1">5</a></sup><sup id="fnref:p224-2"><a class="footnote-ref" href="#fn:p224-2">6</a></sup> killed—The prince kills it—Snake’s wife goes in search—Enters the court and learns his fate—Vows to make his wife also a widow —Coils round the prince’s neck in the night—He dares not stir— Queen-mother goes to see what is the matter—Sees the snake— Raja sends archers—They prepare to shoot—Snake pleads fair reprisals, and asks that the matter be decided by Panch—They find five Shepherds holding a Panchayat—They all go thither—The men all agree that the Snake is right except one—He asks how many sons has the Snake— Seven ”—“ Then you must wait till the Princess has three more, and then you may kill him.”</p>
+<p>There is a universal taboo in India against killing a snake. When a cobra is slain it is supposed that its mate always avenges its death (Crooke, “ Popular Religion and Folk-lore of Northern India,” i. 226).</p>
+<p>12.—Beware of Bad Company Told by JacaT KisHor, master at the Government School,</p>
+<p>Gond4, Oudh.</p>
+<p>A Swan made friends with a Crow—They fly away from Mansarowar to find some sport—Perch on a pipal tree under which a pious Raja is worshipping his Thakurji (idol of R4m or Krishna)—Crow drops filth on his head and flies away—He sees the Swan and shoots it—Swan says :—</p>
+<p>‘¢K4k néhin, ham hans ham,</p>
+<p>Man karat ham bés;</p>
+<p>Dhrisht k4g ké mél sén,</p>
+<p>Bhayo hamaré nds.” (“I am no Crow but a Swan, dwelling in Ma4n Sardéwar ; being friend of an ignoble Crow I am destroyed ”.)</p>
+<p>The Crow, as in several tales in this collection, is in Oriental folk-lore the representative of all that is thievish and mischievous. Told by MauApeva PrasAp, pupil of branch school, Nau</p>
+<p>Shaharah, District Gonda, Oudh.</p>
+<p>Wolf and Ass were friends—Played as described in text— Boy sees Wolf running away from Ass, and says, “ What a timid Wolf”—Says the Wolf, “You shal! rue it, Vl carry you off to-day ”"—Boy tells his mother—‘‘Never mind, he won’t hurt you ”—Hides stone in loin-cloth— Wolf comes for him—Leaves him in his den for the morrow—Goes to play with the Ass— Boy climbs a tree—Wolf finds no boy—Stands gaping with perplexity—Boy throws stone into his mouth and kills him.</p>
+<p>14.—Reflected Glory Told by MATA Dfn, assistant teacher, Pili-Bhit district, N.W.P.</p>
+<p>A Shepherd had a lame Goat, which he beat—It ran away— Fearing the wild beasts, it sat down beside a cave where were footsteps of a Lion—A Jackal comes up—‘‘ R4m, Rdm, grandfather! I have found food after many days.” “Rdm, Ram, grandson, I was told to sit here by the owner of these footprints."—“ A Lion! if I eat you, he will eat my cubs ”’—He goes—A Wolf comes, and the same thing happens—The Lion comes—Says the Goat, “‘ By the influence of your footprints I have been safe; beasts came to devour me, and I became your man: they fled.” “If you have called yourself my man I will not eat you”—Lion finds an Elephant: ‘I have a lame Goat; let him go on your back and eat the young leaves as you graze”—He agrees, and the Goat says, ‘‘ Khoj pakar liyo baran ko hasti mill hai 4i gaj mastak achchhi charhi ajay4 kopal khaya” (‘By betaking myself to the footprints of the great, I have got an Elephant ”)—Mounting on the Elephant’s head, the Goat feeds well on new leaves. Told by Tuts: RAM, Brahman, of Sadabad, Mathura district.</p>
+<p>For the motif, compare Jataka, No. 333 (translation, vol. iii.</p>
+<p>P. 71). Told by Hari Cuanp or Hem Cuanni, teacher of a village school, Mirzapur district. A variant of the same, told by</p>
+<p>SuEo-DAn, Chamar, Chankiya, Mirzapur district.</p>
+<p>Banya sees Tiger sunk in the mud—Tiger tries him to release him—Swears he will not hurt him or his family—Banya saves him—Says Tiger, “Shall I eat you or your ox ?”—Banya protests —Tiger: “It is the way of my family”—Banya says, “Let the Jackal arbitrate””—Jackal asks to see the place the Tiger was in— Then to be shown exactly how he was—The Tiger goes in again, and the Jackal advises the man to go home and leave him. Recorded by MATA Din, assistant teacher, Pili Bhit district.</p>
+<p>18.—A Crow is a Crow for ever Told and recorded by SAu1p RAm, Brahman, of Nardauli,</p>
+<p>Etah district. The verse is :—</p>
+<p>Kag parhde pinjra: parhi gaye charon Ved</p>
+<p>Jab sudhi ai kutum ki rahe dhed ke dhed.</p>
+<p>‘I kept my crow in a cage, and taught him all four Vedas;</p>
+<p>When he thought of his family, he became filthy as ever.” Told by BixkU Misra, Brahman, Achhnéra village, Agra district.</p>
+<p>Butcher buys a Goat‘ Spare my life, and I will repay you” —He spares him—The Goat goes into the forest and meets a<sup id="fnref:p228-1"><a class="footnote-ref" href="#fn:p228-1">7</a></sup><sup id="fnref:p228-2"><a class="footnote-ref" href="#fn:p228-2">8</a></sup> is a tree—Vows revenge—As Jackal drinks, catches his lee—‘* You fool, you have got hold of a stump by mistake; see, here is my leg,” pointing to a stump—Tortoise leaves hold—Jackal escapes —Tortoise goes to Jackal’s den—Jackal returns and sees the footprints leading into the den—Piles dry leaves at the mouth, and fires them—Tortoise expires.</p>
+<p>This is an unpublished variant of the “ Jackal and the Crocodile” (Temple, ‘“‘ Wide-awake Stories,” 243).</p>
+<p>21.—The Farmer’s Ass</p>
+<p>Told by RAm Sinu, Haidar-Garh, district Barau Banki.</p>
+<p>A Washerman has an Ass that brays on hearing a conchshell, thinks he must have been a saint in a former life, but something went wrong (kahin chuk gaya) and he became an Ass—Names him Tulsi Das—Ass dies—‘‘He was valuable to me,” shaves head, performs obsequies, gives feast to clansmen— Goes to shop of a Banya—‘‘Why are you in mourning ?”— ‘Tulsi Das, who was a great saint, is dead”—Banya shaves, too —Raja’s sepoy asks him why—‘‘Tulsi Das is dead ”—Shaves, too—Comrades ask why—Same thing—Same with the chief of the sepoys—The minister, the raja, all shave—Queen asks why—Raja tells her— But who is Tulsi Das?” ‘A friend of the minister’s "—-So the report is traced back to the Washerman, who says, “ He was my Ass.”</p>
+<p>N.IN.Q., iii. § 104, gives the same tale about an ass named Sobhan (beautiful): told by Shyam Sundar, village accountant of Dudhi, Mirzapur district, recorded by Ahmad Ullah. Compare Temple’s “ Wide-awake Stories,” ‘The Death and Burial of poor Hen Sparrow ;’ Lady Burton’s “ Arabian Nights,” iti. 228, ‘The Unwise Schoolmaster who fell in Love by Report;’ Jacob’s “English Fairy Tales,” ‘Tetty Mouse and Tatty Mouse,’ and note, Pp. 234.</p>
+<p>Told by Maxunp LAL, Mirzdpur.</p>
+<p>A Bird-catcher had a Parrot which knew only two words, Beshak (undoubtedly) and Cheshak (what doubt)—Took it to market, and gave out that it knew Persian, price 5 lakhs of rupees—Nobleman asks it, “Do you know Persian?”—“ Che shak ”—Buys it—Puts it in a gold cage, and gives it good food— King one day began to talk to the Parrot in Persian—It could say nothing but these two words—The owner threw it on the ground and killed it.</p>
+<p>23.—The Frog and the Snake Told by Axgar SHAu, MA&amp;njhi, one of the jungle-folk of Manbasa,</p>
+<p>Dudhi, Mirzdpur, and recorded by Pandit Ramgharib</p>
+<p>Chaubé. V.ZN.(Q,, iii. § 101.</p>
+<p>No change. The King of the Snakes is Vasuki N4ga.</p>
+<p>24.—Little Miss Mouse</p>
+<p>Told by Axpar SHAu, Manjhi, of Manbasa, Dudhi,</p>
+<p>Mirzapur. W.LN.Q., iv. § 19.</p>
+<p>No change in first part. The music-shop is in the original the house of the Chamfar (a caste of labourers and leatherworkers), who gives a drum, which is broken by a woman husking rice, who strikes it with a pestle. The crop in the last scene is rice. Told by PARMANAND TiwArl, student, Anglo-Sanskrit School,</p>
+<p>Mirz4pur. W.ZN.Q., iv. § 17.</p>
+<p>A Kurmi (one of the agricultural tribes) used to go to his field—At noon his wife brought the dinner—Meets Jackal, and all falls out as in tale till the tail is cut off—Jackal returns and finds wife gathering cow-dung—“ Your son (sic) has cut off my tail, and I must bite you.” “He is dead, come to the funeral feast?”—He and his friends come—‘To prevent you squabbling, let me tie you up”—Ties them to the cattle pegs, tailless Jackal with specially strong chain—Kurmi comes out with bludgeon—They break their ropes and flee, all but tailless Jackal, which Kurmi kills.</p>
+<p>This is connected with the Asopian fable of ‘The Fox who Lost his Tail.”</p>
+<p>26.—The Wily Tortoise Told by Briy Monan LAL, second master, High School, Mainpuri, N.W.P. The bird isa Hansa. NIN.Q,, iii. § 295.</p>
+<p>Told and recorded by Basu GaNDHARAB SNH, of Etah.</p>
+<p>Kingdom of Mice—Mouse King and Fox Wazir—All animals of forest did homage—Caravan passed—Camel left behind—Eats the Mouse King’s garden—Fox brings him in—Mocks the King —Nose-string gets entangled—King says he is served right—He begs release and promises service—Mouse gnaws string—Camel serves him—Woodcutters find Camel and take him—King sends to fetch them—Demands his Camel—The Woodcutters tell their King—He refuses—King of Mice collects armies and burrows under Woodcutters’ treasury—Brings all the money out in charge of a detachment of Mice—Wise man sees it—Covets the money—Old Mouse says, “Why do you covet? our King will give you service”—Goes to the King—The King bids him fetch more of his brethren—With these the Mouse King invades the realm of Woodcutters—Mice undermine the walls of the enemy’s fort—Woodcutters’ army flee—King of Mice gets back his Camel, and makes the Woodcutter King his vassal.</p>
+<p>(The episode of the wise man seems to be interpolated, as the men play no part in the attack.)</p>
+<p>Another version in M7N.Q,, iii. § 292, told by THAKUR UmrdAo Sinu of Sonhar, Etah district, N.W.P. For Kings of Animals, compare No. 9 of this book. Told by Wazfran, a Mohammedan servant of Mirzdpur, and recorded by Mirza MuHAMMAD BEG.</p>
+<p>A Podna (weaver-bird) and his mate lived in a tree—The Raja catches the wife—Podna builds cart of reeds, yokes pair of frogs, makes kettle-drum, armed with piece of reed, sets out drumming —Meets a Cat—“‘ Where are you going?” ‘Sarkande ki to gari, do mendak jote jaen, Raja mari Podni, ham hair bisahne jaen ” (“My carriage is of reed with two frogs yoked thereto; the King has seized my Podni; I go to take my revenge”). ‘May I go with your” “Get into my car”—Meets in same way Ants, Rope and Club, River—Drives into King’s courtyard and demands Podni—King orders him to be shut in henhouse—“ Nikal billi, teri bari, Kan chhor, kanpati mari” (“Come out, Cat, your turn now: come out of my ear and hit them on the head ”)—Cat comes out and kills fowls—Next night shut in stable—* Niklo rassi, aur sonte tumhari bari. Kan chhor, kanpati mari ”—Rope ties horses and Club kills them—Next night shut in with elephants—“ Niklo chiunti tumhdri bari. Kan chhor, kanpati mari”—Ants run up trunks and sting their brains—Next night tied to the Raja’s bed —Niklo darya teri bari. Kan chhor, kanpati mdri”—River begins to drown King and bed—“ For God’s sake, take your wife and go.”</p>
+<p>Here, as in other tales of this collection, we have the incident of the Helping Animals, for which see Tawney, ‘Katha Sarit Sagara,” ii. 103, 596; Crooke, ‘‘ Popular Religion and Folk-lore of Northern India,” ii. 202. See VIM.Q,, iii. § 173. Told by Stray Sineu, assistant master of the Kdndhla school, district Muzafarnagar, N.W.P. See V.L.N.Q,, iv. § 430.</p>
+<p>Goat and Hog friends—Goat goes to seek his fortune—Enters shop of a Banya—Eats all he can find—Goes into inner room— Banya returns— Little girl cries for sugar—Goes in to get some— Goat says, “Ek sing anrur ganrur; dusri sing men, soni marhawal. Banya beti awo nahin, dhenruki phoron” (“One of my horns is twisted, one is gilt with gold. Don’t come in, Banya girl, or I will tear your stomach open ”)—Runs out—Father sends for the Kotwal—Same thing—Prays to him—Goat comes out: “T want sweetmeats, ornaments for my head, neck, feet, horns, tail”—Gives them, putting on all the jewels he has in pawn— Goat shows all this to the Hog—Hog goes to try his luack—Knew no verses—No one frightened—Banya drives him out with stick and dogs.</p>
+<p>Told by Bacuau KaseEra, Mirzapur. V.LN.Q,, v. § 72.</p>
+<p>Banker taught his parrot to speak—_A Sadhu passed by—Quoth Parrot, “Salaam, Maharaj, how can I get out?” ‘Let me ask my Guru”—Guru when asked swooned—Sddhu told Parrot what had happened, and apologised for not being able to help—I understand,” says Parrot—Feigns death—Cage opened.</p>
+<p>31.—The Lion and the Hare</p>
+<p>Told by Survapaut, Mirzdpur.</p>
+<p>No change. The verse is :—</p>
+<p>Bind budhi ke b4gh bildnd</p>
+<p>Kharhé san kahiin bagh mardnd.</p>
+<p>Told and recorded by RamEswar-Purl, teacher, Khairw4 village school, district Mirzdpur.</p>
+<p>The Story of Gang4 Birhi (name of the old woman). No change in the incidents, except that the cowherd is grinding corn, and the last sentence is added. The verses are :—</p>
+<p>Wah, jangle men se lakari laya,</p>
+<p>Wah, lakari main burhya ko dinh,</p>
+<p>Burhiya monkon roti dinh,</p>
+<p>Wah rotiya main tokén dinh<sup id="fnref:p234-1"><a class="footnote-ref" href="#fn:p234-1">9</a></sup><sup id="fnref:p234-2"><a class="footnote-ref" href="#fn:p234-2">10</a></sup><sup id="fnref:p234-3"><a class="footnote-ref" href="#fn:p234-3">11</a></sup> (7) The cowherd’s wife gave me a lump of butter. (8) I gave that lump to thee. (9) Wilt not thou give me an Ox?”</p>
+<p>The others are not given, except the last lines :—</p>
+<p>Baj men dholaki dhamak dhfin;</p>
+<p>R&amp;ni ke badle ai tun.</p>
+<p>“O my drum, make sounds like dhémak dhiin: thou art come in exchange for a Queen.” Told and recorded by LALA BuawAni{ Din, teacher of Majhgdon, district Hamirpur.</p>
+<p>A Banya sold milk mixed with water—Earns 100 rupees—Sets out for home—Stops to wash at a tank—Lays the bag down— Monkey takes the bag up a tree—Drops 50 rupees in the tank— Throws down the bag to the man—‘“ You sold half water and half milk: therefore I have thrown half your money into this tank ””—Banya goes home a better man. Told by Panpir JacanndtH PrasAp, master of Marari Kalan village school, and recorded by Pandit Madhuban, second master of the same, Undo district, Oudh.</p>
+<p>Khusat Bird and Bull—The rest as in the story, save that “the Almighty King of the Universe” promises his help to the Lion—Bull tells Bird—Bird says, “Did not I warn you? still I will help ”—Tells him that he has dreamt a marriage has been arranged for himself with Mahadeva’s spouse—They apply to Mahadeva for explanation—Mahadeva thinks, “If I say visions are real things, this Bird will claim my wife ””—So says, ‘‘ Dreams go by contraries: go home and don’t be foolish.”</p>
+<p>See the value of friendship. Told by Léta Swanxar LAL, village accountant, and recorded by CHancan SIN, master of the school at Chamkari, Etah district, N.W.P.</p>
+<p>No change, except Wazir for Judge and Gaya for Jerusalem. The Judge is a Hindu, and the Crow promises to take his father’s bones to the sacred city of Gaya, in Bengal.</p>
+<p>Told by Akbar SHAH, Mdnjhi, one of the jungle-folk of</p>
+<p>Manbasa, district Mirzapur.</p>
+<p>No change. The animal with one eye is supposed to be cunning and uncanny (Crooke, “Popular Religion and Folk-lore of Northern India,” ii. 37, 51). Compare No. 37 of this collection. Told by Axpar SHAu, Ménjhi, and recorded by Panpir RamcHaRfs Cuaust. A favourite nursery tale of the Kharwdrs of Mirzapur.</p>
+<p>Tigress and She-goat great friends—Tigress has two cubs, Goat four kids named Khurbhur, Muddil, Goddil, and Nathil—Tigress thinks: ‘It is hard that I have only two, and the Goat has four: suppose I eat two of hers to make things even ”—-Asks the Goat to let one kid sleep with her-—Only Khurbhur consents—Khurbhur puts one of her cubs in his place—She eats it—Puts a stone in his place—She breaks her teeth—One-eyed Tiger calls—Tells a “story”: “When I eat goats, all the four kids are one mouthful ” —Khurbhur says, “When you come to eat us, Muddil will hold your head, Nathil the fore-paws, Goddil the hind-paws, Khurbhur will cut off your head, if mother holds the light ”—Tiger runs away ——Meets six more—They go to Goat’s house—Khurbhur climbs tree—They jump and miss him—They climb one on another, One-eye at bottom—Khurbhur says, “ Mother, a lump of mnd to throw in his eye”—One-eye jumps—They fall—They run away, and trouble the goats no more.</p>
+<p>The one-eyed animal appears in No, 35 of this collection.</p>
+<p>38.—The Stag, the Crow, and the Jackal</p>
+<p>Told and recorded by Batpfr PrasAp, Brahman, of Mirzdpur.</p>
+<p>Stag and Crow are friends—Jackal covets Stag—Says, “A crow is not a friend for you; choose a denizen of earth like me ” —They become friends—Jackal leads him to snare—Stag is trapped—“I cannot help you, because there is leather in the snare, and it is the Ekddashi (eleventh day of the lunar fortnight) when I fast’’—Crow advises him to feign death—He does so, and escapes. Told by Sariju PrasAp, teacher of the school at Subhikha,</p>
+<p>Bahraich district, Oudh.</p>
+<p>Crows built nests in a cotton-tree (sema/)—In the rains a Monkey arrives soaking—Said the Crows, “We build nests with only a beak: can you not make a better with two hands and two feet?” ‘ Wait till morning”—Then he tears down their nests—“ Good advice given to a fool only kindles his malice.” Told by Devi Din, student, and recorded by Bapari PrasAp, of the school at Musanagar, Cawnpur district.</p>
+<p>No change. The lake in the original is the famous Mana Sarovar lake in Tibet. The Swan at the end repeats this couplet :—</p>
+<p>Bit chhoto, chit saugun, bit men chit na samde:</p>
+<p>So murak binsat sadan, jimi bakuli nariyar khae. (“Desire is one thing, capacity is another. The desire exceeds the power. Thus die the foolish, as did the Paddy-bird when she tried to eat the cocoa-nut.”)</p>
+<p>The Paddy-bird is the Bagla or Bagula, a sort of small heron (Ardea forra), which frequents the banks of ponds and catches little fish and frogs. In folk-lore, from its quaint appearance, it is the type of demure cunning, and a sanctimonious rogue ascetic is often compared to it.</p>
+<p>Compare a similar tale of a crane: /Jataka, No. 236 (Cambridge translation, ii. 161).</p>
+<p>Told by Surss4 Sinn Gaur, Brahman, resident in</p>
+<p>Saharanpur, N.W.P.</p>
+<p>No change, except that the order of the animals is Elephant, Camel, Ox.</p>
+<p>Another version makes the man a carpenter—He goes away and makes a cage—Induces the Lion to enter—Leaves him to starve.</p>
+<p>The complaints of the animals against men form the subject of a very amusing Hindustani book derived from the Persian, the Akhwdn-us-safa., Told by SHaiku Farfp AuMaD, and recorded by the teacher of the village school, Barhauli, district Bahraich, Oudh.</p>
+<p>No change, except the Wound is dealt by the Woodman’s<sup id="fnref:p239-1"><a class="footnote-ref" href="#fn:p239-1">12</a></sup> ielighets Be eehed Lt Saar</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0217.jpg" alt="Page 217 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="770">
+<figcaption><strong>Scan page 217.</strong> Page 217 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0218.jpg" alt="Page 218 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="770">
+<figcaption><strong>Scan page 218.</strong> Page 218 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0240.jpg" alt="Page 240 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="770">
+<figcaption><strong>Scan page 240.</strong> Page 240 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0241.jpg" alt="Page 241 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="770">
+<figcaption><strong>Scan page 241.</strong> Page 241 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0242.jpg" alt="Page 242 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="770">
+<figcaption><strong>Scan page 242.</strong> Page 242 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0243.jpg" alt="Page 243 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="770">
+<figcaption><strong>Scan page 243.</strong> Page 243 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0244.jpg" alt="Page 244 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="770">
+<figcaption><strong>Scan page 244.</strong> Page 244 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0245.jpg" alt="Page 245 of the scan: a picture, a plate or a page with little text." loading="lazy" width="529" height="770">
+<figcaption><strong>Scan page 245.</strong> Page 245 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0246.jpg" alt="Page 246 of the scan: a picture, a plate or a page with little text." loading="lazy" width="528" height="796">
+<figcaption><strong>Scan page 246.</strong> Page 246 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 217–246 of the <a href="https://archive.org/details/cu31924024159703">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p220-1">
+<p>3.—The Sparrow’s Revenge Told by Surin Sant, teacher of the village school of Dayarhi</p>
+<p>Chakeri, Etah District. Another version of the Podnd and</p>
+<p>the Podni, N.I.N.Q. iii. 83. Compare the Vahant Black-</p>
+<p>bird, No. 28 below.</p>
+<p>Hen Sparrow tells her husband to go into the jungle and fetch firewood to cook AA#r (rice milk)—A Chamér kills him— Hen makes carriage of straw, yokes two rats to it, and drives off to take vengeance—-Meets a Wolf—‘“ Where are you going ?”— “To take vengeance on the Chamér who killed my husband ”—&#160;<a class="footnote-backref" href="#fnref:p220-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p220-2">
+<p>May I help ?”—“‘It will be kind "—Meets a Snake, who salutes her with, ““R4m! Ram! Whither away ?”—Replies as before, and same thing happens—So with a Scorpion—They arrive at the house of the Cham4r—Wolf hides near the river—Snake under pile of cowdung fuel—Scorpion under the lamp—The Sparrow flies up to the eaves and twitters—Out comes Chamar—Says she, ‘A friend awaits you near the river.” To the river he goes —Wolf seizes him—His wife goes to the heap for fuel—Snake bites her—She calls to her son, “Bring the lamp ”—Scorpion stings him—They all die—Hen Sparrow gets another mate, and lives happily ever after.</p>
+<p>It is part of the Faithful Animal cycle (Temple, ‘‘ Wide-awake Stories,” 412; Clouston, “ Popular Tales and Fictions,” i. 223 segg.) This form of tale, in which the weaker animal gets the better of its more powerful oppressor, is common in Indian folk-lore. Compare No. 1 of this collection.&#160;<a class="footnote-backref" href="#fnref:p220-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-1">
+<p>a radius of four miles (séc)—It rains—He puts his neck in a cave—A pair of Jackals eat his flesh—The Camel dies—A wise man says—&#160;<a class="footnote-backref" href="#fnref:p222-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p222-2">
+<p>Alas dékh mahdn, dekhyo phal kais4 bhayé;</p>
+<p>Yatén tnt ajin, maran lagyo nij karm se.” “Tdleness is a great fault: see what was the result of idleness. By this the foolish Camel died, simply owing to his own deeds,”&#160;<a class="footnote-backref" href="#fnref:p222-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-1">
+<p>Pausanias,” iii. 559). Also see No. 27 of this collection.</p>
+<p>10.—The Jackal and the Camel</p>
+<p>Told by Har PrasAp, Brahman, of Sardya Aghat,</p>
+<p>District Etah, N.W.P.</p>
+<p>Camel grazing, entangles nose-string in a tree—Confused in mind, appeals to Jackal—“ Brother, I will free you for one seer of flesh”—He agrees—Jackal asks the tongue—‘ Have you a witness ?”—Jackal tries all the beasts, offering half of all he gets— Wolf refuses—Jackal explains that the Camel will die, and they will get all his body—He then agrees, and swears it—Camel opens his mouth, curls back tongue—Jackal cannot catch the tongue— Wolf tries—When the head is well in, Camel closes his jaws— “OQ Dédé (father), what is this?”—Says Jackal, “The result of lying,” and runs away—Wolf dies.</p>
+<p>In Oriental folk-lore the jackal takes the place which the fox occupies in the Western world, and numerous tales are told of his cunning. This fact has formed the base of an argument to prove that the European Beast tales originated from the East (Tawney,&#160;<a class="footnote-backref" href="#fnref:p224-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p224-2">
+<p>Katha Sarit Sagara,” ii. 28).</p>
+<p>11.—The Wise Old Shepherd</p>
+<p>Told by Munsui [Skt.] Karim of Mirz4pur.</p>
+<p>A Naga (Snake) goes out of his hole to take an airing—Enters the Raja’s court—All flee in terror—Raja orders the snake to be&#160;<a class="footnote-backref" href="#fnref:p224-2" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-1">
+<p>Jackal—"I am going to eat you.” ‘Wait till I get fat in the forest.” ‘Good : look out for me when you come back ”—Meets a wolf—Same thing happens—Finds a temple of Mahddeva—In it are gold coins—-Swallows them—Goes to a flower-seller—‘ Cover me with flowers ”—-He does so, and the Goat voids two mohurs— Sets out to return—Meets the Wolf— Have you seen a Goat?”&#160;<a class="footnote-backref" href="#fnref:p228-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p228-2">
+<p>No”—Meets the Jackal—'' Have you seen a Goat?” ‘Yes, some distance back ”—Proceeds to the Butcher, and voids the rest of the coins—The Butcher is grateful, and never kills him as long as he lives.</p>
+<p>Agra district. Tales of animals spitting gold are common, as in Grimm’s “ Three Little Men in the Wood ” (‘ Household Tales,” i. 56) and in Oriental Folk-lore (Tawney, “ Katha Sarit Sagara,” ii. 8, 453, 637; Knowles, ‘ Folk-tales of Kashmir,” p. 443).</p>
+<p>20.—The Cunning Jackal</p>
+<p>Told by Bat-Birz PrasAp, teacher of the school at</p>
+<p>Sult4npur, Oudh.</p>
+<p>A Jackal sees melons on the other side of a river—Sees a Tortoise—‘' How are you and your family?” ‘I am well, but I have no wife.” “Why did you not tell me? some people on the other side have asked me to find a match for their daughter.” “Tf you mean it I will take you across”—Takes him across on his back—-When the melons are over the Jackal dresses up a jhau-tree as a bride—‘There is your bride, but she is too modest to speak till lam gone”—Tortoise carries him back— Calls to the stump—No answer—Goes up and touches it—Finds it&#160;<a class="footnote-backref" href="#fnref:p228-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-1">
+<p>Kya tun mok6én mataki na dega? “Hullo! I brought fuel from the forest. (2) I gave it to the old woman. (3) The old woman gave me cake. (4) I gave that cake to thee. (5) Wilt not thou give me jugs?”&#160;<a class="footnote-backref" href="#fnref:p234-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-2">
+<p>U roti main kohra ko dinh,</p>
+<p>Kohré monkén metuki dinh,</p>
+<p>U metuki main tokén dinh,</p>
+<p>Kya tu mujhko makkhan na dega ? “T gave that cake to the Potter. (5) The Potter gave me an earthen vessel. (6) I gave that earthen vessel to thee. (7) Wilt not thou give me butter?”&#160;<a class="footnote-backref" href="#fnref:p234-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p234-3">
+<p>Wa4h roti main kumharé ko dinh,</p>
+<p>Kumhara monkon metuki dinh,</p>
+<p>Wah metuki main gwalin ko dinh</p>
+<p>Gwé4lin monkon londi dinh,</p>
+<p>Wah londi main tokén dinh,</p>
+<p>Kya tu monk6n ek bail bhi na dega?&#160;<a class="footnote-backref" href="#fnref:p234-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p239-1">
+<p>axe, at the command of the Lion, when first he visits him after the sickness. The verses are—</p>
+<p>Samman dhaga prem ka jin toryo chatkay</p>
+<p>Jore se na jurat hai, aut ganth par jay.</p>
+<p>43-—The Cat and the Parrot Told by BisesHar DayA1, Banya (or corn-chandler), of Bindki,</p>
+<p>district Fatehpur, N.W.P., and recorded by Panpir BaLDEo</p>
+<p>PrasAp, teacher of the Tahsili school, Bindki.</p>
+<p>No change, except the Parrot says, ‘I am sitting on the branch of a mango-tree and getting a bill made.” Number of cakes not given. And after meeting the Raja, the Cat meets (1) four young of the wild cow (Surahgdya), which she eats, and (2) a pair of Surahgdya, which fall upon her, and tear her stomach open, when all those she has eaten troop out.</p>
+<p>Here, as in other tales of this collection, the Parson is the Guru or spiritual adviser of pious Hindus.</p>
+<p>Printed by Battantyne, Hanson &amp; Co,</p>
+<p>Edinburgh &amp; London&#160;<a class="footnote-backref" href="#fnref:p239-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-cat-and-the-parrot.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 43. The Cat and the Parrot">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+43. The Cat and the Parrot
+</div>
+</div>
+</a>
+<a href="../lib-dli-bengal-10689-15209-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
