@@ -1,0 +1,687 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-240001-text/the-young-herdsman.html">
+<link rel="prev" href="the-love-of-the-washer-maiden.html">
+<link rel="next" href="kanchanmala.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>2. THE YOUNG HERDSMAN - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#21-the-young-herdsman" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+2. THE YOUNG HERDSMAN
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Eastern Bengal Ballads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eastern-bengal-ballads.html" class="md-nav__link">
+<span class="md-ellipsis">
+EASTERN BENGAL BALLADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-love-of-the-washer-maiden.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE LOVE OF THE WASHER-MAIDEN
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+2. THE YOUNG HERDSMAN
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-young-herdsman.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+2. THE YOUNG HERDSMAN
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-young-herdsman" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE YOUNG HERDSMAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="kanchanmala.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. KANCHANMALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="santi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SANTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tale-of-bhelua-the-beautiful-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE TALE OF BHELUA, THE BEAUTIFUL ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-rani-kamala-devi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE BALLAD OF RANI KAMALA DEVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adventurous-career-of-a-young-dacoit.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE ADVENTUROUS CAREER OF A YOUNG DACOIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-on-the-santhal-insurrection.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Ballad on the Santhal Insurrection
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-nizam-dacoit.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE BALLAD OF NIZAM DACOIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="isha-khan-mashnadali-of-jangal-bari.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ISHA KHAN MASHNADALI OF JANGAL BARI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-comparative-review-of-the-genealogical-records-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. A Comparative Review of the Genealogical Records of the Dewan Family
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancther-short-history-of-isha-khan.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Ancther Short History of Isha Khan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="surat-jamal-and-adhua.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SURAT JAMAL AND ADHUA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-dewan-firoj-khan.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO DEWAN FIROJ KHAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="firoj-khan-dewan.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Firoj Khan Dewan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#21-the-young-herdsman" class="md-nav__link">
+<span class="md-ellipsis">
+2.1 THE YOUNG HERDSMAN
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-2-the-young-herdsman">Chapter 2: THE YOUNG HERDSMAN<a class="headerlink" href="#chapter-2-the-young-herdsman" title="Permanent link">&para;</a></h1>
+<h2 id="21-the-young-herdsman">2.1 THE YOUNG HERDSMAN<a class="headerlink" href="#21-the-young-herdsman" title="Permanent link">&para;</a></h2>
+<p>(THe, Frrst VERSION).</p>
+<p>The ‘ Mahishil Bandhu’ (hit. ‘the friend, in charge of buffaloes,’ which I have rendered into a simpler form and called the Young Herdsman) was once very popular in the eastern parts of Mymensingh. Indeed the spirit of romance, pervading the song and its deep heart-stirring pathos have a great appeal. We annex two versions of the ballad. The first one ends where Sujati, the beautiful bride of Dingadhar, is forcibly carried away by Meghua, the merchant. The second one repeats the story told in the first, with some material points of difference and carries it to where Raja Fengu of Chittagong holds his Court and passes the sentence of death by impalement on Dingadhar.</p>
+<p>Both the versions, of which texts are given in this volume, are evidently incomplete. Babu Chandra Kumar tried his best to secure the last portions but could not. I have not, however, lost all hopes of recovering them.</p>
+<p>The reason why so popular a song ison the verge of running into oblivion will not be far to seek. Hindu orthodoxy must have tried to suppress it in later times, just as it did in the case of the ballad of Mahud. The songs of Bhelua and of the Washer-Maiden, which are also published here, breathe the same air of free love and sexuel romance, which could not be evidently tolerated by the Brahminic school. Hence it is that though in subject-matter and in spirit, these ballads are essentially Hindu, describing tales of pure Hindu life, their singing is now restricted amongst Muhamadan rustics, and these once favourite songs of pastoral love are running out of fashion.</p>
+<p>We may now easily find in these songs echoes of those tender emotions, which, in a later epoch, became the distinctive characteristic of the Vaishnava school of poetry. Chronological data should not be used as tests for ascertaining the school, to which they belong. These songs, as we have said elsewhere, represent, whate ver the date of their composition may be, the prevailing features of a school of poetry that preceded the one of the melodious bards, who followed Chandidas and made Bengal “a nest of singing birds.’’ The dashing courage of Sujati, Bhelua and the washer-maiden Kanchan, the exquisite emotions that invest their nature with an indescribable sweetness, their idealistic renunciation and intensity of love and sufferings forebode the coming epoch of emotioned felicity, full of mystic import and spiritual love, which marked the. Vaishnava lyrics. In fact in the literature of this rustic poetry, one sometimes comes across, though in a somewhat crude form, the very words and phrases, which have lent supreme interest to Vaishnava poetry. This shows that the essentials of Vaishnava emotional poetry were already in the air, and that the poets, like Chandidas, Jnana Das and Govinda Das, derived much of their exquisite ideas and inspiration from the soil in which they were born. They only embellished them, whereas the ballad-makers gave them in their original crude form. This literature of the ballads has, therefore, shown us the link, which binds the old school with the new, proving the homogeneity of the Bengal aesthetic culture.</p>
+<p>The two versions, as I have already stated, while founded on the same story and showing their likeness in the essentials of the plot, differ materially in respect of some of the details. The first version evidently bears the trace of an interpolator’s hands. The story of the love of Dingadhar with the maiden Sujati, of course, constitute the central plot of the ballad. But the first version appends to the poem the early career of Dingidhar, which is not quite relevant to the point and also brings Balaram on the scene unnecessarily introducing ramifications to complicate the plot. It also shows a little pedantry in describing the beauty of Sujati and gives, here and there, philosophical reflections, which do not fit in well with the spirit of the simple love-tale that it is. (Cantos I, L 36-40 and IJ, L 30-36.) But if the interpolator has handled the story and added to its length, it must be admitted to his credit that he is not an unbearable pedant like Abdul Karim of Galachip&amp;’ who has recast some of the historical ballads on Isa Khan and his descendants. The poet who has added some passages here.seems to be also a rustic bard and gives his added tales with almost the same unvarnished simplicity that we find in the original poem. The second version has none of these superfiuities, which have been unnecessarily engrafted upon the main story. Dingadhar is not afflicted here by the loss of his parents, nor is he embarrassed by his father’s death and obliged to bear a galling servitude, The ballad-maker leaves no margin, even for the sake of humour, for the advent of Asharia Mandal on the scene. Had such a Shylock actually existed in the original ballad it would not be easy for a later recensionist to do away with it. Though we miss much of the humour and poetry of the added cantos, in the second version, yet we find in it a greater compactness, a keener eye to relevancy, and a homogeneity, which undoubtedly prove it to be the original ballad. It is a pity that the entire poem could not be secured. From the concluding lines of the second version, we are led to believe that Sujati did some wonderful heroic act, which probably redeemed the fate of her lover and raised her to the status of a real heroine. But the reader’s curiosity will be nipped in the bud on coming to the last passage of the text, which closes abruptly, leaving the reader’ S imagination to grovel in the dark as to the fate of the lovers. One thing strikes me as somewhat anomalous in the second version. It is difficult to understand why Dingadhar married Mayna. But in some of the ballads and folk-tales, we have already found the hero of the tales taking more than one wife—a practice not at all condemned by the social ethics of the Asiatic races. It is hinted (by line 22, Canto 7) that Dingadhar had also married Sujati. But as we have found the ballad in an incomplete form, we would not like to risk any further comment on the point.</p>
+<p>The special charm of.the song. lies in its description of the dawn of love on the pair. The lines “acacs 28a Fata ASST TA AI ca SHS GZ rigQety We 1” (Canto Lines) are exquisite—indicating, as they do, the precious experience of first youth—the first happiness in woman’s bosom, which, without any sense of guilt, makes her shy, suffusing her face with red colour. Unlike all that is known of our girls, given to husbands at an age when they have no power to choose, here is the value of marriage, based on mutual selection, so beautifally emphasised in the line, “44 coca afte tea acatalata afs” (Canto 4, Lines 95-96). ‘There can be no joy, greater in the mind of a bride, than that of getting a youth for her husband whom she has chosen for herself.” Let the orthodox Pandits, who have curtailed all freedom of our womankind learn from this that they have no power over the minds of their victims, and let them feel the force of this free expression of the rustic mind, which quotes no other authority than that which nature has stamped on the human soul.<sup id="fnref:p80-1"><a class="footnote-ref" href="#fn:p80-1">1</a></sup> manner. Balarim contracted a debt of five hundred rupees—* 4 wR Bf” by a mere oath in the name of Virtue, and though Asharia Mandal, the money-lender, is an exceedingly stingy and exacting man, he accepts this oath as a conclusive surety for the money he lends. Unless a people were extremely God-fearing and honest, such a Shylock as he would not be satisfied by a mere oath of this nature. Loans were not barred by limitation, nor were the pleas of insolvency urged in defence. For Dingadhar had no property which could be seized by the money-lender, Balaram. Ue came to recover the money, thirteen years after the death of the boy’s father. So great was the fear inthe popular mind of keeping a debt, contracted by one’s father unliquidated, lest the father should visit hell, that Dingidhar was overcome with a great despair, when he found it impossible for him to satisfy the creditor. He went to Balaram and offered his services in the pasture-ground, so long as the debt might remain undischarged. Balaraim agreed to the offer but stated that it would take him six years to clear the debt by serving in-that-capacity. “au grat forte aif seat yx 1” Six years’ thraldom was no joke! It was a disaster to spend the most precious part of one’s youth in such humiliating servitude. But Dingadhar was:happy at the thought that his father’s debt would at last be cleared, and forgetting all his distress, he smiled with a sense of relief. This smile illuminates the characteristic honesty of the Bengal peasantry of the olden days.</p>
+<p>The picture cof agricultural Bengal—-the Bengal of marshes, swamps and large rivers—of rustic huts and large ships laden with merchandise, showing the great commercial activities of the people,—of purity of rustic life, and above all, of the sweet emotions of abiding love, which makes the mind ready for martyrdom and great renunciation—is mirrored in this poem in @ll its true colours and vivid grandeur. Atthe same time, the autocratic, cruel and arbitrary nature of the men in power, which is proved in other ballads also, is in clear evidence here in the account of Fengu Raja of Chittagong and of the perfidious merchant Meghna.</p>
+<p>We cannot make any guess as to the time when this ballad was composed. The original might have been composed before the advent of the Mahomedans, as throughout this long poem, there is no mention of any Mahomedan men or women. The accounts show that the ballad belonged to a country ruled by the Hindus and inhabited by these people alone. The few Urdu words that have crept.into the song were probably later interpolations. In most of the ballads, there are clear proofs of the existence of Mahomedan elements in the incidents described. But neither in the poem of Bhelua, nor in this one, there is anything suggesting such an element. The evidence of vocabulary is not important, since, in the course of recitation of the songs, through long generations, foreign words) would inevitably find their way into the body of the songs. The ballads were generally sung by low-class Hindus, and also by Mahomedans. The present Mahomedan rustics, as I have said elsewhere, were mostly recruited from the Hindu community. It is no rare phenomenon to trace the modern Mahomedan singers, to be mostly the descendants of Hindu ancestors, who had originally composed or sung a particular ballad. Hence Persian and Arabic words gradually entered into these songs, in later times.</p>
+<p>It appears that the story had some foundation on facts. Apart from the local geographical accounts, given in both the versions, which breathe an air of truth, the incidents of both practically agree in giving a villainous character to Meghua and in describing the vicissitudes in the lives of Dingadhar and Sujati. It seems, therefore, that the story is to be traced to some unknown historical source of olden times, to which local bards gave colourings, according to their choice, introducing some new features and omitting or changing the old narrative in some points. But the characters, as originally conceived, have remained true to the old historic tradition, though the ballad-makers have recast the story from age to age.</p>
+<p>The town of Singapur and Rangechapur, where some of the principal incidents are said to have taken place, and the canal Singakhali, on the bank of which stood the home of Dingadhar may be pointed on the maps of Mymensingh and of the neighbouring districts. It appears from the description that the merchants used to have commercial transactions with the Burmese by means of ships. They also went, far beyond the northern part of Mymensingh, to countries, inhabited by Garos and Kukis. When in the first version, we find mention of the woman folk, taking lead in the traffic of the market and as fond of dried fish, we are naturally reminded of the Burmese. The “ Kamoonir Desh” referred to in the second part, seems to be Kamakhya or Pragjyotishpur (Assam).</p>
+<p>The description of a storm on the courses of the river Surmai, given in the second version, is an animated and picturesque one. It is interesting to note that when a rustic poet describes a scene, he reproduces his impressions based on personal observation—without trying to remember, and mostly without any knowledge of, what the earlier poets wrote on the subject. It is for this reason that the account the poet gives here is so life-like and graphic. I quote an extract here, to single out, from the ballad, a passage of rare force of style. It brings a scene of solemn grandeur to the mind’s eye.</p>
+<p>“ficaa Sl rere cre TSTMS CATA</p>
+<p>Sra Sea air wfaata eA I</p>
+<p>“He AS StH cow Baresi Vier</p>
+<p>CH GCA GAN EN BSA SUE CHA I</p>
+<p>COT MBE OTe frm Fea Teaco</p>
+<p>Bay sees WN ba BS AH II</p>
+<p>Sei Stora ate acs Reg AES ape Ros ate ota ae ath 0”</p>
+<p>The rural phraseology of the boatmen of the countryside, the words of East Bengal dialect, such as Gia, ofan, weafsal, etc., conjure upascene of wildstorm, which are now and then witnessed on the big rivers of Eastern Bengal.</p>
+<p>Chandra Kumar De-was informed, about the middle of January, 1928, that the Ballad of the Herdsman was known to one Golak Viswas of Gopalgram. By the last week of October, he collected the first version from three persons, viz. (1) Chandra Kumar Sarkar of Sutrakona (P.O., Fatehpur), (2) Kullar Abbas, a Mahomedan cartdriver of Rayer Bazar and (8) Nidhu Byapari a jute-merchant of the village Sohagi. Hs sent me the first version on the 7th of November, 1923. He got information about a second from one Mahesh Ch. Sarkar of the village Maydulai and secured it from three sources :— (1) Gaya, a Namasudra by caste a native of the village Uchhigram (Perg. Bhowal), (2) Mahajia Shaik, a Mahomedan of the same village and (3) Gachhuni Shaik, a Mahomedan peasant of the village Katgharaé. Babu Chandra Kumar sent me this poem on the 7th of January, 1924.</p>
+<p>The first version contains 494 lines and the second version 546 lines.</p>
+<p>It is probable that the whole ballad may be secured from Jagaddal, a village in the Kishoregunj Subdivision of the district of Mymensingh,</p>
+<p>3.8. I2. D. C. SEN,</p>
+<p>There flows the river Singakhali, whose greedy waves devoured the crops on her bend, last October. Here dwelt once an honest householder, whose story I am going to relate to you to-day.</p>
+<p>He tilled thirteen arhas of land with the help of his buffaloes and every season he stored his granaries with rice of fine quality. He had an only son, fair and bright as the full moon. The parents endearingly called him by the name of Dingadhar or Master of the ships. In his tenth year, when, a mere lad, he whistled and wandered about the village-paths with a gladsome heart. His mother died suddenly. Other calamities also overtook the house, The large house of his father, divided into three spacious compartments, caught fire and was burnt to ashes. It seemed that the goddess of luck deserted the family. The buffaloes in the pastures and the cows in the shed died of infectious diseases and the flood of October * washed away the ripe crops on the banks of the Singakhali. None was there to sympathise with them in their distress. The old man had not a cowrie left to him and he was at his wit’s end as to how he would find means to plough his lands on the river-bend.</p>
+<p>After much hard and oppressing thought, he at last made up his mind. And one day, carrying a small bundle of some fried rice, as provision for his journey,<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">2</a></sup> he set out for the city of Singapur. There lived a rich money-lender named Balaraim, who used to lend money to the needy people on interest. He had become well off by this avocation. Thirteen festivities he performed during the twelve months of the year, especially the Doorga Puj&amp;i with great éclat. In the month of November, he worshipped the god Kartikeya, and in December, he performed the Puja of the harvest-goddess Lakshmi, with offerings of the new rice of the season. He was, in fact, a very prince among the peasantry of the village. Dingadhar’s old father applied for help to this money-lender. He said, “I am in great distress, my lord. My fertile lands, which yield golden crops each season, are lying fallow. I have no plough, no bull. If you kindly lend me some money, regularly shall T pay you the interest. This help will save me from ruin.”</p>
+<p>He got a loan of Rs. 100, and after executing a bond, returned home with a cheerful heart. He now built one or two houses as the old ones had been burnt down and bought a pair of buffaloes for ploughing the fields. In the month of March, he tilled the land and sowed seeds. April and May rolled by. In June his rice was ripe, but just when he had begun to reap the harvest, the poor man caught fever and suddenly died. ‘This is the course of this world. When after many days’ hopes, the prospect of fulfilment comes, alas, one is taken off from his scene of action, showing how frail are human expectations. (LI. 1-44.)</p>
+<p>Dingadhar, the young lad, lamented wildly. ‘ Alas,” said he, “My mother died only the other day and you, my father, you, too, have left me thus! Who is there now to logk after me? J have no friend, no kinsman in this village, on whose help I may count.” The neighbours came and said, “No one lives with his parents for ever” and spoke many a word of sweet consolation, but he would not be consoled. Again aad again he cried and said, “ Alas, who will now help me? I am utterly helpless, and an orphan in the fullest sense of the word.”</p>
+<p>He sold the buffaloes and performed the funeral rites of his father with the money. Thirteen years he lived in his village, earning his bread, with difficulty, by stray occupations. He was a mere child when his father died, and knew nothing of the debt his father had contracted. All on a sudden, after thirteen long years, Balaram, the money-lender, paid him a visit and said, “ Your father was a good man with a religious turn of mind. He was a man of character. I was extremely pained at the news of his death.” He then produced the document and said that falliag into distress, Dingadhar’s father had taken a loan of hundred rupees from him. “ Here is the document,” he said, “and all the people of our village know about this loan. Now tell me if you are willing to pay your father’s debt.”</p>
+<p>Asifa thunderbolt had fallen on Dingadhar’s head! He prayed for two month’s time, which Balarim readily granted.</p>
+<p>Dingadhar now wept day and night, without being able to devise means to pay the money on the promised day. The scriptures say, if a man dies without clearing his debt, he finds no place in heaven but straightway goes to hell. If such a man is reborn in this earth as a tree, the loan pursues him as a wild creeper and holds him tight in its grip, giving him no rest. No escape there is from the hands of the man, to whom one is in debt. The pursuit goes on through all future lives, Often the debtor is born as a bull and drives the plough on his creditor’s rice-fields. Loan is worse than fever or headache. Its pain increases day by day. The moneylenders are, as a class, heartless. They do not remit a single cowrie of interest. Just as aman, passing by a bee-hive and stung by the bees, becomes mad with pain, even so is the debtor, and he considers the pain of debt the worst of all other ills of life.</p>
+<p>His father, before his death, had disposed of most of his lands, hard pressed by want. His houses were now at the point of crumbling down, the roofs out of repair and the posts ina half-shattered condition. The buffaloes were sold long ago to meet the expenses of the father’s sradh. How could he now clear the debt, swollen into a large amount with interest? What would Dingadhar do under the circumstances? Seeing no way out from his growing anxieties, he left his home and went to Singapur and one afternoon presented himself before Balaram. (LL. 1-40.)</p>
+<p>Dingidhar had not bathed, nor had he any meals that day. In great distress he appeared before the money-lender. He found Balaram, seated in his outhouse, and approaching him, humbly laid his hands upon his creditor’s feet and said, “J have come to clear my father’s debt—if only you would kindly help me todoso. &lt;A father’s debt is the son’s; and I do not wish to shirk my responsibility.” Balaram was moved. He said, ‘What amount have you brought with you, my child? Let me find out what the dues are, from the account? Give me the sumT[ lent. I will not charge any interest.”</p>
+<p>Dingadhar stretched forth his empty hands and began to cry. “Just see,” he said, “Ihave nothing with me. Tama beggar. Know me to be your slave. I have come with great hopes. Kindly engage me as a servant in this house and thus release me from my father’s debt.”</p>
+<p>Then Balaram thought over the matter for a while and said, “I have need of a young servant. All right. I give you the charge of my buffaloes. If you can do this work for six years, I will release you from your father’s debt and tear off the bond.”</p>
+<p>Though distressed to think of his long years of servitude, a smile still broke upon the lips of young Dingadhar at the thought-that he would at last be able to clear his father’s debt ata future time. (Ll. 1-20.)</p>
+<p>Let us, for atime, pass from the topic of Balarim and Dingadhar to that of the maiden Sujati.</p>
+<p>Balaram had a youthful daughter in his house, beautiful as the evening-star. She, looked like the very lamp of the house and spread a halo of light around like the moonbeams. The crow is dark, the cuckoo, a shade darker. And darker still is the water of the river Singakhali. But the fine hair of the damsel was praised as the darkest of them all. Her figure was symmetrical and fair ; and fair was the smile on her lips. Indescribable was the beauty of that sweet face. Its only comparison was the full moon. Balaraim was anxious to find a bridegroom for Sujati the only child of the house. The best flowers from the garden were plucked every day and with them his wife daily worshipped the goddess, Mangal Chandi, praying for a suitable husband for her daughter.</p>
+<p>Now, hear what took place next by a mere accident.</p>
+<p>Herdsman Lovet “Why does that sound forcibly capture my heart to-day.” P. 47.</p>
+<p>Sujati one day, went to the bathing-ghat of the-river for taking her bath. The perfumed oil from her head spread its soft fragrance, and with a pitcher of water in her arms, she slowly went to ghat all alone.</p>
+<p>The black clouds were broken and dispersed on all sides by the wild gusts of wind, which madly ran through the summer sky. Alone she stood on the landing steps, gazing at them. The waves of the river violently struck against the banks in their mad fury. There was no passer-by, no traveller, in that lonely region. So freely did she come down to knee-deep water and there washed her fair limbs. She descended still deeper into the river and washed her fair body. Then. going down still deeper, with her neck outstretched, she looked on all sides with curious eyes. Just then she perceived that her pitcher of bell-metal was carried away by the waves into the mid-river. ‘‘Who will bring back to me my pitcher? Whom should I ask for it?” she thought, “There is no friend, none to help me here.”” The waves carried the pitcher far away from her, “Alas who will help me to get my pitcher back? ,.Idonot know how to swim. It was my fault that I came alone and this is the penalty IT have paid. I have lost my pitcher. My parents will blame me. Itis now high time to return. They will find fault with me for having come alone and lost the pitcher. How shall I return home with empty hands? O the winds, and the gods of heaven, may you graciously make the current blow to the contrary course, so that I may get my pitcher back.”</p>
+<p>The Herdsman.</p>
+<p>“The winds, O fair girl, will not obey yourorder. But here is one, who will. Iam getting back your pitcher for you. So return home and think no more of it.”</p>
+<p>She was alone there and now they became a pair. On the landing-ghat of the river, four eyes met for the first time. She recognised the youth to be in charge of the buffaloes in her father’s pastures, and then analysed her own feelings in sezret. The colour of the Jaba flower reddened her face. This was her first youth and the dawning of the first happiness on her maidenly soul.</p>
+<p>The young man brought the pitcher back and she carried it home, filling it with water.</p>
+<p>He played on a reed-flute eight inches long, with pores at intervals; the burden of his song was, “O my own dear Radha, the abused one.” Singing the song through his flute, the youngshepherd returned to the pastures, after handing over the pitcher. Why is it that the maiden turned her head, again and again, to cast a glance at him to-day ?</p>
+<p>“* T have seen you often. But to-day I discover graces in you, which are altogether new. Why does your flute like an enemy, seems to call me away from the duties of home to-day, to dazzling heights of pleasurable thoughts? Day after day have I seen you... But how is it that to-day the sight of you overpowers me with a strong emotion, as if my life would be unsupportable without you? ”</p>
+<p>In a room on the second floor of the three-storeyed house did she now enter to change her wet clothes, but her mind knew no rest at the sound of the flute.</p>
+<p>“ Many a time and oft have I heard the young herdsman sound his flute. But why does that sound forcibly capture my heart to-day? Is it not the same flute ? But the tune to-day seems to be a new one. O my helpless lad, do you also bear a death-like pain in your heart in that lonely pasture-field as I do here, in this hall of my father? O my friend, let your buffaloes graze freely in the pastures on the banks of the yonder stream, Be alone fora moment and hear me. Your flute has captivated a poor woman’s heart. Why do you, my poor friend, expose your bare head to the scorching rays of the sun? Why do you allow yourself to be wet with rain? In yonder swamp grows many a lotus-plant. Get one of its large leaves and protect your head. Difficult it is to have a friend—a lover after one’s mind. When such aone is found, many a trouble may have to be borne. One bears hurts from the thorns, when one stretches one’s hands to pluck a lovely flower. A helpless woman am I, bearing a pain in my heart which cannot be expressed. Like unto a shoal, formed out of the sands of the bank, but unconnected with it, I live unattached to my family, though [was once part and parcel of it. For shame I cannot open my lips to express what I feel. I would have torn out my heart, if it were possible to show you its deep wound. I cannot express my pain to my parents either. . A feeling of shame holds my tongue. From the day we first met on the landing-ghat, your flute has maddened me. How ean I meet you, being a woman of the harem, always caring for society and its restrictions ? The secret pain is unbearable. I try to advise my heart to reason and dissuade it from this mad attachment. But the mind’s course cannot be stopped. My youth alas is waning away in deep anguish. No friend of mine knows my innermost thought; nota fly, nota worm has a knowledge of it. Reservedly do I keep my feelings confined to my heart. Were J a bird, how happy would I be, to see your face, sitting on a bough or flying in the air? Fain would I cut off all the ties of the family and would be near you, ministering to your comforts. How gladly would I wander with you, wherever you would go! And if the sun sent its burning rays, I would hold up a lotus-leaf to protect your head. How long shall I deceive others and deceive myself in this way ! My parents discuss the question of my marriage. Ah me! they do not know what isin my mind. If one’s mind becomes madly devoted, what will social considerations do? Sweet is the cool water of the river, sweeter still the air, that gently blows over it. The milk of green cocoanuts is even sweeter than that air. Greater than these and immeasurably sweet is the first love in woman’s heart. But the sweetness of getting a husband after one’s own choice, one whom the heart elects, surpasses all other good fortunes of life. Just as the river sends sprays up in the air and in the blue azure these white little things shiningly play together, even so, above this dark human life do such a pair enjoy their blissful love. There is a plant of Champa, on which hang flowers, looking like a garland or like the smile of a sweet face. They are in full bloom and neither decay nor drop from the stalks. My heart yearns to prepare a wreath with them to be presented to you as a symbol of my constancy and love. Alas, I am reminded that I am not allowed to go out of this house! It is then that I feel how helpless I am.”</p>
+<p>These are some of the stray thoughts—the secret laments of the maiden’s heart. (LL, 1-102.)</p>
+<p>Now let us see what the youth is doing in the pastures with the buffaloes in his charge.</p>
+<p>When the clouds are rent by gusts of winds and the stars appear growing brightly from their midst, the young man thinks that they are beautiful like the eyes of the maiden..</p>
+<p>The dark clouds fly above, spreading themselves rapidly over the azure,--the young herdsman imagines the maiden to be going to the river-ghat, covered with her dark sari.</p>
+<p>The winds raise waves over the river in quick succession,—the youth is reminded of the wavy dance of the long flowing hair on the fair damsel’s head.</p>
+<p>The lotuses are in full bloom on the waters,—the young man imagines that the face of the girl is made of their soft blossoms.</p>
+<p>Thus indulging in mad reveries, he became careless about his duties and did not watch the buffaloes in his charge.</p>
+<p>Now hear what happened one day.</p>
+<p>These beasts ate up the crops of the river-bank. The watchman reported to the Raja that Balaram’s buffaloes had eaten up all the crops of the river-bank, belonging to His Highness</p>
+<p>The constables with long bam boo-clubs in their hands appeared before Balaram and wanted him peremptorily to present himself before the Raja’s court. Balaram, with tears in his eyes, approached the palace of the Lord of the village in slow steps, while his wife and beautiful Sujati trembled in fear as to what punishment Balarim would receive at the hands of thednfuriated Zemindar.</p>
+<p>Balaram now came near the gate-way of the court, where many soldiers, with their loin-cloths bound tight round their waists, brandished their long sticks and swords. They put him into a dungeon and there he remained for some time. Meanwhile Dingadhara approached the Raja with joined palms and thus submitted his prayer, “Do not, O lord, punish my master. In the name of God, Task you not to take any violent steps against him. Be pleased to have me arrested in his stead, and I will make up for the loss Your Lordship has sustained, by serving you for full six years.”</p>
+<p>The buffaloes were confiscated to the State and Dingadhar’s services were transferred to the Raja’s pastures. The compensation being thus paid, Balaram was released, by the order of the Kaja.</p>
+<p>The maiden secretly lamented in her lonely apartment. “Alas, my friend, you have left our house for good! Helpless as I am, what can I do to save you? If it were possible, I would sell my nose-ornament and make up for the loss, caused by the buffaloes.”</p>
+<p>When called to dinner, she scarcely ate anything, and when retiring to sleep, she could scarcely close her eyelids. The soft cushions she did not like, but spread the long flowing ends of her sari and lay herself down on the bare floor. The father did not. know her anguish; nor even her mother. Like fire smouldering in the sawdust, grief burnt her heart slowly, unseen by others. This fire was not to be extinguished by water. “ Else, my constant tears would have done it. Like the flow-tide is this youth of woman. If either crosses its limits, there is that general whisper and alarm.” She thought.</p>
+<p>Asharia Mandal is a notorious miser. When he sat to dine, he used to chain his cat, lest it should come too near and steal a morsel. His wife was almost in a state of nudity, yet he would not buy new clothes for her. His brother, in rage, would often slap him on the face for his extreme stinginess, and his son would abuse him and call him a contemptible mad fellow. But his character was not reformed. He slept on the bare floor and would not buy a mat. He wore a ragged loin-cloth and day and night counted his interest. He was a very “crocodile of wealth,’ * and when he gave a loan to anybody, he would not remit a farthing of the interest. If any one came to him to clear his dues, he looked intensely into his account-books and calculated the interest minutely and exacted every farthing. Ue scarcely ate two meals; one was sufficient for him. No one saw him spend money for oil. When night came, he gathered a heap of dry leaves and made a fire to serve the purpose of a lamp.</p>
+<p>After thinking wildly over his distressed condition, Balaram saw no way out of his difficulty, and applied for a loan to Asharia, who gave him Rs. 500, making him swear, on his honour,.to fulfil_his strict conditions in due time.</p>
+<p>Balaram paid a compensation to the Raja with the money and thus got his buffaloes released.</p>
+<p>Out of kindness, the Raja granted a release to Dingadhara, after he had served for six months. But the youth had not the courage to return to Balaram’s house. (LJ. 1-17.)</p>
+<p>The river, in June, presented a wild spectacle of furious waves. Knowing not what course to follow, Dingadhar wandered about the bank with tearful eyes. He had no father, no mother, not even a brother, and his home on the Singakhali lay deserted, there being none there to light the evening lamp.</p>
+<p>He attempted to cross the river by swimming. Buta great storm overtook him in the mid-river, and he was knocked at the head by the dashing waves and rendered unconscious. The river was very deep there and he was about to be drowned hopelessly. Fortunately, however,<sup id="fnref:p98-1"><a class="footnote-ref" href="#fn:p98-1">3</a></sup><sup id="fnref:p98-2"><a class="footnote-ref" href="#fn:p98-2">4</a></sup> a merchant from the east was passing that way with seven ships, laden with salt, molasses, rice, mustard, chilly, pepper, ginger and other agricultural products. His ship was manned by %2 oarsmen. He espied the struggling youth about to be drowned in the Surma river and out of kindness, offered him help in time. He was brought to the ship. The merchant found his breath almost gone, and he was for sometime in doubt as to whether there was life in him. But the youth slowly rallied.</p>
+<p>Dingadhar spent a year with the merchant, who treated him with great affection. In fact he enjoyed the position of the merchant’s,sonmin that house. The merchant one day told him, “ This house, my boy, is yours. I have no children, nor any landed estate. These seven ships are all my property. And you have seen that I live by trade in countries, far and near.”</p>
+<p>Not long after, the merchant caught fever, due to exposure to northern breeze, and died. Dingadhar now became the master of the seven ships.</p>
+<p>With these he made a voyage through the river Surmé and after many days, returned to his own native village on the bank of the Singakhali. He constructed many goodly houses there, with doors open to the south. After being thus settled at home he remembered the beloved maiden Sujati, whom he had not seen for the last five years. ‘“ How is she doing?” He asked to himself, “‘ Has she been married by this time ? Does she still think of me, after the lapse of so many years?”</p>
+<p>He took a bag on his shoulders and a staff in his hand and thus disguised as a Fakir, went to Singapur, the native place of Balarim.</p>
+<p>The big houses he saw there on the point of collapsing. Balaram was dead and his home looked desolate and deserted. From the unprotected roof the thieves stole straw, and the hedges and walls were broken by trespassers. The mother and the daughter occupied a corner of the house and lived in great fear, crying day and night. Dingadhar saw their miserable condition and his heart bled in sympathy.</p>
+<p>He shouted like a beggar, asking for charity. Alas! they had not even a handful of rice to offer to the seeming Fakir. The maiden looked at him with tears in her eyes. She was herself a beggar, how could she help a beggar ? There were a hundred patches in her ‘sari’ and she looked pale, like fire half hid in ashes. Dingadhar’s heart broke at the sight. A silent cry rose in his heart, like when a spark of fire touches the store of gunpowder. (LI. 1-50.)</p>
+<p>He returned home, convinced that Sujati was still unmarried. He sent a match-maker to Balaram’s house. The mother offered him a wooden seat and received him with respect. He addressed herjand said, “ Your daughter, I see, has stepped into her youth. She is exceedingly handsome. In fact, I have not seen a girl so beautiful in the locality. I ama match-maker and travel far and near in quest of brides. If you wish, I may try to secure a bridegroom for your daughter. Now tell me your views. 1 have, on my list, a score of suitable youths, ready for engagement, Say what conditions would you like to propose.”</p>
+<p>The poor mother’s eyes were almost blinded with tears. She saw darkness all around her. Slowly did she say. “The merchant Balarim died, leaving a debt of Rs. 500; a marriage-proposal has been forced upon us on account of his debt. All the buffaloes and our pastures have beer mortgaged to the money-lender. We have thus been able to clear half of our debts and prayed for a little extention of time, Six months was granted, during which the remaining money must be paid. Should we fail to do so, Asharia would seize our house and property and forcibly get my daughter married to his son. Thus the poor girl is to be given away in lieu of her father’s debt. Asharia belongs to a low-caste Urumbaria community. He is resolved to ruin our social status in this way. But know, my dear sir, before I agree to this dishonourable proposal, I will cut my daughter to pieces with my own hand and float the corpse in the river, and then drown myself.there., There is only one week in hand; so the time has nearly expired. We do not know what will befall us in the interval.</p>
+<p>The Mateh-maker.</p>
+<p>“I will get your house and property released by clearing your debt. Within seven days you will see it all done.”</p>
+<p>The match-maker returned on the fourth day and cleared the debt with interest to the last farthing, The property was released and the house thoroughly repaired.</p>
+<p>The match-maker raised again the question of marriage, but did not disclose the name of Dingadhar. The maiden Sujati now thought over the matter. The date of marriage could no longer be put off. She took recourse to a pretext and said to the match-maker, “There was a young man in charge of the buffaloes of our house in my father’s time. He was appointed for six years, but having served us only for six months, left this house. I do not know his present whereabouts, nor the name of his native village. The condition of my marriage is this. This youth should be found out. Myself and my mother are helpless women. Who will take charge of our buffaloes ? We cannot go to the pastures and keep watch over them.</p>
+<p>The match-maker went to Dingadhar with the message.</p>
+<p>When he heard this, Dingadhar disguised himself as a match-maker, and went to the house of the maiden. He bound his long hair into a knot, after the manner of a match-maker and spread an umbrella of split bamboos over his head. Arriving at Singapur, he approached the maiden and made a hurried speech to this effect. “I ama brother of the match-maker, who lately called here. We have now heard of your strange condition. You-should have told of it beforehand. We have repaired and reconstructed the houses and paid off your debt to Asharia. The marriage is fixed. The bridegroom has already come here and is staying on his boat in the river. Now what pretexts are these? Where can you expect us to find out your young herdsman ? Who is he? We do not know. However, I am prepared to take charge of your buffaloes and serve as your servant from to-day. Now be true to the engagement and consent to the marriage.” Saying so, he threw away his false hair and the guise of a match-maker. He became once more the young herdsman he was, by wearing a cap on his head and taking the shepherd’s crook in his hand. The maiden looked intently at the youth and now recognised her herdsman-lover. He had thesame flute in his hand, and sang a song—that old song, which had captivated Sujati’s mind on the bank of the Surma.</p>
+<p>‘The drums and tabors were beaten and the music of Sandi’s note was heard from afar. Beautiful Sujati was thus married to Dingadhar.* (LI. 1-82.)<sup id="fnref:p102-1"><a class="footnote-ref" href="#fn:p102-1">5</a></sup></p>
+<p>Meghua, a merchant of Chittagong, was passing by the river Surmai with his five ships. The oars were coloured red and blue, and as they struck the waves, a musical note arose, filling the air with the sound, The river, struck by the oars, was in commotion, presenting a spectacle of wild turmoil.</p>
+<p>The oarsmen and the Captain asked the fishers, who were throwing nets into the river, “ Will you tell us, friends, the name of this country?” “Go a little up,” said they, “and you will find the landing-steps, known as Dingadhar’s ‘pat,’ near the bend of the river.”</p>
+<p>The landing-steps were made of stone. Here the young wife Sujati was bathing. She looked beautiful as the full-moon. She was dressed in her blue ‘savi,’ through which the lustre of her body shone forth in bright contrast. There, sitting on the landing-steps, she opened the five-fold braids of her chignon and with the end of her ‘sari’ wiped away the red dye from her feet.</p>
+<p>Staying in the mid-river,..Meghua looked at her beauty and was charmed. She looked like a fairy with her blue ‘sari, her moon-like face and the curling hair which fell loosely round her head. She was busy with her toilet-articles on the landing-gha7, but when she saw foreign people coming on a ship, she hastily took the pitcher in her arm and in slow steps walked towards her home.</p>
+<p>She went all alone. Meghua ordered his ships to cast anchor there and, for sometime, sat musing, forgetful of himself. When evening came, he set out for Dingadhar’s house.</p>
+<p>In a pleasure-house, raised in the midst of a tank, Dingadhar sat in a happy mood, when Meghua paid him a visit and offered himself as a guest of the house for the night. On pretext of friendship, he spent the night there. He incidentally talked over many matters, concerning the prospects of his trade and said, “In the north there is a place ¢alled Arang. I am going there for trade. lt is a strange place. -In exchange of rice, they give us large quantities of gold. They are greatly fond of dried fish, which is not available in that country, For some quantity of dried fish, they would give us a golden cup. For shaddock they would offer precious stones. In their country there are no betels or nuts. If they get these, they would gladly give oyster-pearls. They accept banana, cocoanut and other fruits in exchange of gold-leaves.”</p>
+<p>These accounts inflamed the imagination of Dingadhar and he started for that northern city for trade with his false friend. He took leave of his wife Sujati and in great speed, in six days, he performed a journey, which, in usual course, would take six long months.</p>
+<p>It was evening and the sun was setting with glittering rays. The ships were going fast over the waters, aided by the playful winds. At a certain place, Meghua ordered his boatmen to cast anchor with a foul motive. Dingadhar entered his friend’s ship for the purpose of playing at dice. There after playing for hours, Dingadhar fell asleep ia his friend’s cabin.</p>
+<p>Now the wicked Meghua cut off the ropes of his ship which went straight to the sea with Dingadhar, carried by the current; and the oarsmen and others on Dingadhar’s ship lay unconscious in.deep sleep and the people of Meghua, at a signal from their master, led the other ship against the tide, which, aided by favourable winds, marched off, with sails unfurled. (LI. 1-60.)</p>
+<p>In the morning Sujati was taking rest in her own compartment, accompanied by her female attendants. Buddhu, a servant of the house came with the report that a rumour ran in the city to the effect that the master of the house was coming back. - Sujati, when she heard it, went to her toilet-room and wore a ‘sdri,’ gorgeous like the tail of a peacock. In her arms, she wore bracelets and an armlet. She adorned her chignon with a garland of Champa-flower and over it put some golden bees. Near her forehead, she wore golden stars, and a Jesa»adorned her nose. A pair of golden pendants of the pattern of ‘ Jhumka’ flower hang from her ears; and when she wore the red sign of luck on her forehead, verily did she look like Lakshmi, the harvest-goddess, On her feet sounded her anklets, making a merry jingling sound.</p>
+<p>She made ready a flat basket with sacred articles, chiefly blades of grass, a handful of rice and some sacred things, which were first offered to the goddess ‘ Bana Durga.’ Her husband had returned after six months, and she was there to give a due reception to his ships, performing the sacred rites. She came to the river-ghat and recognised her husband’s ship. She was now to take the goods and treasures from it, observing the usual ceremonies. She came down to the river and first made a sign with vermilion on the prow and placed on it the blades of grass and a few grains of rice. After long days her husband had returned. Her heart was full of joy and a smile adorned her lips, At this stage, the devil of Meghuaé appeared there and with the suddenness of a vulture, which swoops down upon a fish, about to be cut by the fisher’s knife, seized Sujati and carried her to the ship. Then at asignalfrom him, his men immediately started the ships, which being favoured by the strong current, flew off like a flash. The clouds were roaring in the sky and the sails were aided by high winds. The people on the bank stood stupified by the suddenness of the action. In an instant the ship went out of sight so fast that they could not believe that such a thing hat really happened before their eyes. Sujati was seen last time striking her head with her hands. It was like the Rakshasa carrying off Sita from her sylvan home. (LL 1-35.)</p>
+<p>INCOMPLETE. (A Suconp VERSION.)</p>
+<p>“O my youthful herdsman, O my friend, my heart weeps for you! From where do you sound your flute? TI look on all sides in vain and see you not on the banks of the Surmai.”</p>
+<p>“On one side of the Surmai, I see the bank, risen to great height, all black, and off on the other, it is all white with sands. Between her black and white banks, flows the Surmai. From where dost thou sound your flute in this region ? I cannot see thee. The Hijal-tree stands high there, I ask it, “ Will you tell me, my good tree, who sounds the flute so sweetly ?”</p>
+<p>“The blossoming. Champa and the flowers of the screw-plants adorn this bank of the river. Here have I lost all control over my heart atthe sound of your flute. My social ties, my family honour have now no meaning for me.”</p>
+<p>Her pitcher which was full tothe brim, she empties and, on pretext of fetching water, she goes to the river-ghat and gazes around.</p>
+<p>The water, which is emptied from the pitcher, is sucked by the earth and, with it, the tears that fall from her eyes. She cannot see the path through her tears and says, ““O my bee, why do you not come to the flower, which has bloomed for you.” (U1. 1-16.)</p>
+<p>So indifferent was she to everything else, while listening to the flute, that she knew not that her pitcher had been carried away by the current and floated for off. The sound of the flute captured her heart completely. She sat on the landing-steps and opened the five braids from her chignon. From under her wet sari, her dazzling beauty appeared like a flash. With the help of a gilla (seed of scandres), she cleansed her body and wiped away the dirt with the end of her flowing sar%, The red dye of her feet was washed away by the waves of the river. She came down to knee-deep water and washed her fair feet; she descended still down and washed her fair limbs and then coming down still deeper, her body fully merged in water,—with her neck stretched out,—-she cast her glance, full of curiosity, on all sides. From the other bank of the river, came floating at this moment the sound of the youngman’s flute. The air was sporting and became resonant with the sweet music. The girl found her senses completely subdued by the flute’s appeal. The black clouds were moving wildly, driven by the winds. from what depth of the forest was the. flute singing so sweetly ?</p>
+<p>“Day by day have) 1 heard the sound of this flute. But never felt its maddening effect as greatly as to-day. Ye, bees, that are flying from. one flower to another in the grove of the screw-plants, in quest of honey, will you tell me, who it is that plays on the flute? Show me the path, so that I may find him at last. My eyes are nearly blinded with tears. Every day I come to the ghat in quest of him. I came yesterday, and have come to-day. But in vain goes my search fcr the player of the flute. Had I known how to swim, fain would I eross the river and catch him on the other bank.”</p>
+<p>The western clouds. went flying to the eastern sky. The pitcher of bell-metal was carried by the “current far off. Her day-dream vanished, and coming back to her senses, she perceived the helplessness of her situation. Who would help her to bring the pitcher back? It danced on the waves and went far away. She did not know how to swim. What should she do now?</p>
+<p>“ At an evil hour did I come to the ghat. My pitcher is lost. My parents will take me to task. It is high time to return. I shall be rebuked for coming to the river ali alone and losing the pitcher in this way. How shall I return home with empty hands? O the winds, and the gods of the sky, order the current to take the contrary course, so that it may bring my pitcher back to me. O river, so cruelly sportive have you been; flow with favourable tide to get me back my lost thing.”</p>
+<p>The Herdsmat.</p>
+<p>“ The winds will not obey your orders, nor the river. But here is one who will. [ will get for you the pitcher back, you may return home quite at ease.”</p>
+<p>It was midday. He came to me with a cap on his head and a shepherd’s crook in his hand—a_ perfect stranger tome. I had been alone, but now we became a pair, This meeting was ordained by Providence, and so we met.”</p>
+<p>A sense of shame coloured her face with the scarlet hue of the Java flower. This was her first youth and this was the dawning of the first happiness on her maidenly soul. The bee imprints a kiss on the flower and leaves a sign. The impression of this meeting, likewise, made a sign on her heart, never to be effaced.</p>
+<p>The youth brought her back the pitcher. And she filled it with water, and carrying it on her arms, she was about to return home, when she softly said, “ Who are you, handsome youth? I never saw you before, nor heard of you. You have really offered me a great help to-day, when J needed it most. The sound of your flute and the sweetness of your smile have such a cHarming effect on my mind! TI cannot resist it.”’</p>
+<p>The Herdsman.</p>
+<p>“JT tend my cattle on the other bank of the river. My buffaloes graze in yonder pasture. In that unprotected land, scorching rays of the sun burn me, and when rain comes, J become drenched with it. Sodo I sing a song of my sorrows through this flute to assuage the pain of my heart—-not that others would hear it. From to-day I will wait in yonder avenue of hijal trees and you wil] come with your pitcher for water here. I will stay on the other bank and you will be here. It will be only for a sight of your face—nothing more.”</p>
+<p>He carried with him a reed-flute, eight inches long, with holes at interval. On other days, he used to sing the name of Radha through his flute. But how is it that a strange tune sounds from his flute to-day ?</p>
+<p>The Maiden’s Soliloquy.</p>
+<p>“Why to-day has such a change come over your spirit, my friend &gt; Your flute, it seems, is pursuing me like an enemy, calling me away from home, to an uncertain life of danger. From day to day have I heard the sound of your flute, but its music comes to-day with a strange message for me. It seems, a great trouble it will bring to my life.”</p>
+<p>When she was robing herself after her bath in her pleasure-house, rich with floral wreaths, she listened with all-absorbing attention to the music of the flute, that came from the far-off groves of screw-plants.</p>
+<p>“ How plaintive is the sound! Is it the same flute on which he used to play before or another? The pathos of the sweet music fills the mind with alarm; is the poor youth going to die of despair?</p>
+<p>“ Leave your buffaloes, dear lad, in the pastures on the bank of the milky river. Do you know that your flute has charmed the soul of a helpless woman ? Why, my beloved, why do you expose yourself to the alternate freaks of the season---to the burning rays of the sun, or to the incessant rain, that drenches your body ? Why not secure a leafy branch from yonder tree and thereby protect your head? How helpless am I! Fain would I wipe away the drops of sweat on your brow, caused by the sun and minister to your comforts !”’</p>
+<p>Thus did she lament im awild manner in her lonely chamber. Now hear what happened to the herdsman in the pastures. (EL. 1-84.)</p>
+<p>The bright stars peeped through the clouds, torn by the gusts of wind in the azure, the youth looked at them and became reminded of the soft eyes of the maiden. And when the dark clouds flew in sportive ways, spreading themselves over the sky, the youth thought of his love, clad in her dark-blue sii, sportively going to the river-side. The playful winds created an array of flowing waves on the river and this reminded him of the wavy dance of the long curling hair, that fell on her back. The beautiful lotuses, that bloomed in the water made him think of the maiden’s sweet face, which he fancied to be made of soft petals of lotus.</p>
+<p>Thus thinking always of the maiden he became indifferent to everything else and forgot his duties to watch and tend the buffaloes. Now hear what took place one day.</p>
+<p>The buffaloes, uncared for, in the pasture made a raid in the corn-field near the bend of the river and ate up the crops. The field belonged to the Raja of the place and his men reported to him of the damage.</p>
+<p>The constables and peons, with long bamboo-clubs in their hands, marched to the place, bound the youth, hand and foot, and brought him to the Raja, who took possession of all his buffaloes and ordered him to be banished from his country.</p>
+<p>The river Surméi looked menacingly in June and flowed in its mad course. ‘The young herdsman wandered about its banks ‘in despair. No mother, no father had he, nor even a brother or-friend. Whither he was to go, he knew not. He was like a bird, flying in the infinite sky without aim or destination.</p>
+<p>“QO river, your course is towards the southern places; tell my love, if ever she happens to come to your banks, that her friend, the youth has drowned himself. Ye, black bees, that hover in the sky, tell her that the herdsman is no more. Ye,—kites, that fly above the tops of the bamboo-groves and ye, crows that croak, sitting on the boughs of yonder tree, tell the maiden that her beloved friend has died of unbearable grief,”’</p>
+<p>The herdsman tied his clothes like a rope round his neck and jumped into the river. The waves came on, furiously dashing and well nigh drowned him. The river was very deep at this spot. But providence wished it otherwise. A merchant from the east was going by that river with seven ships, which were laden with rice, chilly, salt, ginger and other agricultural products. The merchant’s residential ship, which was the biggest, was plied by 22 oarsmen. rom the water, they picked up the half-dead youth.</p>
+<p>Thus saved from death, he stayed with the merchant and learned from him the secrets of his trade. The merchant gave him the name of Dingadhar or master of the ships. After a time Dingaidhar was sent by his master to the Garo Hills for trade. When he was returning, he saw on the way large bamboo-groves. He cut a bamboo and made a flute with it. (LI. 1-48.)</p>
+<p>Let me here revert to the story of the maiden’s love. Separated from her young lover her beauty faded away. Her rich hair became knotted and wild like jute. Careless of her apparel, she ate little and had scarcely any desire for toilets.</p>
+<p>The parents tried to assuage the pain of her heart, not knowing what it was, but all in vain. The very beasts of the forest and birds of the air seemed to feel a sympathy for her; while all alone, she lamented thus.</p>
+<p>“IT am a feeble maiden, O my friend! and feel as if my heart is on fire, Like a shoal, produced by the sands of the bank but owned neither by the river nor by the bank, I find myself cut off from all, Alas, I began to love as a child but felt its pain at the threshold of youth.”</p>
+<p>“ How difficult it is to select the object of one’s love! It one wishes to get a lovely flower, one should be prepared to encounter thorns. I feel shame in expressing my sentiments. To whom may I open the doors of my heart and show my innermost thoughts ?</p>
+<p>“The sportive winds play with the flower and tear its petals. Even so has Fate rent my heart. It is a great pity that [ cannot tell my sad tale to my parents.</p>
+<p>“JT cannot go out of my house, lest people should blame me, but like a bird, sickened in the cage, my mind distressed by its environment, fancies itself flying in the free air.</p>
+<p>‘“* How sincerely do 1 try to dissuade my mind from this mad course, but in vain. The pitcher of my life, once full, is gradually losing its liquidtreasure. The beasts of the forest know it not, nor do the birds of the air know what my grief is. Insupportable is this grief of mine unshared by others.</p>
+<p>“ Had I been a bird, I would have sat on a bough of the tree and seen your face,day and night, to my heart’s content. No more can I thus deceive myself. My parents are discussing the question of my marriage.</p>
+<p>Sweet is the air that blows over the waters. Sweeter still is the milk in a cocoanut. But sweeter than that is the first love in the dawn of youth. Sweeter than all these and immeasurably sweet is to a woman the husband of her own choice.</p>
+<p>The playful waves rise yhigh, driven by the winds. They send forth white sprays in the dark azure, which look like white flowers in the midst of dark ones. Verily are the lovers like these white sprays, living in bliss in the midst of dark evils attending life.</p>
+<p>Look at the blooming Champa flowers! From whose neck has a garland dropped on the plants? Whose smile is it that shows itself in these full-blown flowers? They do not drop from the stalks, nor do they fade. When I go to the garden to pluck these, my eyes grow tearful. When I sleep in the night, I see in my dreams a figure sweet as yours,—-my young friend.”</p>
+<p>Thus did the beautiful maiden lament day and night.</p>
+<p>(LI. 1-44.)</p>
+<p>Now my topic will be the story of a merchant, named Meghua, a native of Chittagong. He was going by the river in a pinnace plied by sixteen oars. Meghua heard the sweet sound of a flute, when he was near a bend of the river. It was so sweet that the very current seemed to flow in a contrary direction, in order to listen to the music.</p>
+<p>Dingadhar and Meghu&amp;é met there and both were pleased with one another. The merchant said to the youth, “My home is at Chittagong. Let us both go there. I would ask you to-stay at my home for a full year. Then both of us will setvout for some foreign country for trade.”</p>
+<p>From the bough of. a. tree, the cuckoo’s note was heard and the night bade its farewell at this sweet signal. On the floor of her room the maiden laid herself down, lamenting her separation from the youthful herdsman.</p>
+<p>“Why is it, O cuckoo, that your note has lost its usual charm? And who is it, O sky, that has robbed thee of the glory of moonbeams? He went away long ago. Meantime, many a flower bloomed and faded away. Just as the honey of a blooming flower dries within itself, the well of my happiness has become dry within.”</p>
+<p>One night she rose up from her sleep—all startled. It was the sound of Ais flute, no doubt of it, that she heard.</p>
+<p>She did not say anything to her father, nor to her mother. She had become completely fearless and cared not what the consequences of her action would be. In the morning the parents would fill the air with their laments and the neighbours would abuse her as an unchaste woman. But she thought neither of this nor of that, As soon as she heard the sound of the flute, she straightway made for the landing ghat. The sky was covered with clouds and the night wore the hue of collyrium. ‘The moon had completely disappeared behind the clouds. To the river she went, following the sound of the flute. Yea, the neighbours would call her a bad woman and revile her. The parents would be overwhelmed with grief. But she thought neither of this, nor of that. With her herdsman on the boat of his friend, she left the country.</p>
+<p>It was like a bird, cutting by its beak the bars of its cage. She thought of the frantic sorrow it would cause to her mother and of the grief of her father. She shed a few drops of tear at the recollection. When the neighbours would call her a bad woman, what would be the feelings of her poor mother? How will she bear it ?</p>
+<p>With sixteen oars the pinnace of Meghua flew like a bird over the river. They shortly reached Chittagong, the native place of the merchant.</p>
+<p>One full year rolled by. The maiden could not be traced by her parents. Her beauty smote Meghua with love. She was neither tall nor short-statured. Her hair was soft and curling. Meghuaé became mad as he gazed on her beautiful figure. (U1. 1-47.)</p>
+<p>Meghua (to the Herdsman).</p>
+<p>“ Hear me, O friend, how long shall we pass our time at home in this idle manner? I engaged carpenters to repair my ship. ‘They have made it ready for a sea-voyage. Let us go to the north for trade. You are not probably aware of the prospects of trade in those regions. I will tell you something of them, which will be interesting to you. The womenfolk there earn money by hard work. The males are lazy fellows and sit idly at home. In the public market, you will see women only as sellers and purchasers. In their rivers, pearls and precious stones ave found in abundance. These they secure by nets. So great is their number that they store them without counting. In exchange of very ordinary goods, they give very large quantities of gold. If you can supply dried fish, they will give you hoards of money, measuring in the scales, They are madly fond of tortoise and goat. If we take with us some of these animals, we are sure. to get countless gold and silverinveturn. Let us secure these and try our luck. [ff a person goes to trade to that country but once, he will hoard up so much wealth that his sons and grandsons will not be in need of going abroad for trade. The money acquired by a merchant, will make the family well-off for at least three generations.”</p>
+<p>After having made the head of his friend Dingadhar giddy with this false and exaggerated report, Meghua went into the inner apartments of his house and saw his sister Mayna.</p>
+<p>Meghua,</p>
+<p>“ Hear me, my dear sister, I am going to the North for trade. The moon-faced maiden, we have secured, I leave to your care. Cover her with your flowing sari just as you would doa dearly prized treasure. Keep her in close custody—shut up within the walls of this house, so that even the sun or the moon, not to speak of any outsider, may not have a peep at her. I will return after six months and then shall I find a suitable bridegroom for her and think of her marriage. I will make for her a gold necklace and purchase a saré as white as the waves of the Ganges. She will, moreover, have nose ornaments, and gold bracelets for her arms, and anklets for her feet.”</p>
+<p>With these allurements, he tried to please the maiden, and set out on his voyage, accompanied by his friend,</p>
+<p>The boat of Meghua was plied by sixteen oarsmen, and that of Dingadhar by thirteen. Meghua’s boat went ahead, and the Jatter’s behind.</p>
+<p>In the North there is a large tracb of land, inhabited by the Garos and the Kookis. ‘These men are fierce lke the Rakshasas and eat human flesh. No one, who travels there, has a chance of returning to his native country. Meghua, determined to. send his friend thither on some pretext. After crossing thirteen, bends of the river ‘Surmai’ they came near a janetion, and Meghua here addressed his friend and said, “'lhere are two courses of the river here. Yonder dark and furious stream leads to the land of the Ka@wunis) (Kamaksya). You had better proceed by it, against the tide. You will reach a place, full of fabulous wealth, Twill go by the other stream, which leads to the country ef Bharais. Now let us try our luck in two opposite directions for a period of six months. If you happen to come earlier, let your boat be moored here at this junction and please wait for me. Tf I come earlier, you will find me waiting. Both of us will go home together from here.”</p>
+<p>Thus they followed the two different streams. Now hear of the misfortune, brought on by Providence.</p>
+<p>The clouds which had the look of the brownish knotted locks of Siva, the God of Destruction, rolled on menacingly in the sky. The winds with the furious voice of a challenge blew over the river. YVhe turbulent waves broke the binks as high as hills and jumped like wrestlers. Who knows where wisked Msghui was carried away, dashed by the waves? Dingidhar thought “ Meghua, like a traitor, has certainly led me astray.”</p>
+<p>The thirteen oarsmen cried out in one voice, * Master, if is impossible to go against the tide. Shall we return homeP Kindly give us order to do so.” The ropes of the sail were all torn and the helm was on the point of breaking. They could no longer control the boat. At this crisis, Dingidhar complied with the wishes of his men, and orderel them to ply homewards. It would take six months in going ahead against the tide. But the same distances could ba traversed in thirteen days, if the boat followed the current.</p>
+<p>He went to Meghui’s native country in quest of the maiden. Meantime, a rumour spread there that Meghua’s boat was capsized by sterm. Three years passed and Dingadhar stayed at MeghuYs home, waiting for his return. Butas he did nof tura up within this long time, Dingadhar fell sure that he must have died, So after some waverings and hesitancy, he married Muayna, the merchant’s sister. (Lil. 1-72.)</p>
+<p>There was a Raja in Chittagong whose name was Kengu. He was a tyrant and oppressed his subjects. He had seven hundred good-looking women in his harem. But even this number did not appease his desire for the fair sex. He was always in lookout for handsome women, and ready to marry any number of them.</p>
+<p>Four years rolled by, and the fifth was also going to expire, when Meghu&amp; returned home, a wreck of his former self. His body looked like a thin piece of wood, and his beard had grown grey. On returning home after these long years, Meghua saw what had happened in his family during his absence. Oe was inflamed like a blazing fire, fed by butter. He called all his meighbours and friends to his house and wanted an explanation. They all said that their information was that he had been drowned. Most of them failed even to recognise him. His hair, which had been jet-black, was now grey. Some of them thought that Meghua had died and that it was his ghost that they saw before them. So they tried to drive him away from the village. Some wanted to have him arrested for false personation. Others advised patience and a full consideration of the matter before taking any steps. Those, who had borne him a grudge, now availed themselves of this opportunity and gave him some blows.</p>
+<p>Being dealt at home in this rough manner, Meghua went to Raja Kengu and lodged a complaint that his friend nad played false with him. He had left his wife at home and gone for trade. ‘This friend now turned into an enemy and took. possession of his wife. He besides, married his sister Mayna. With the two women, the wicked man was enjoying himself in his home, He drove him away by force on hisreturn. With this complaint Meghua stood before the Raja, supplicant for justice.</p>
+<p>Now I am going to describe to you how the Raja disposed of this case. He took a great interest when he heard of the two women. It was reported that they were exquisitely handsome ; so he forthwith sent constables to bring them up before him. They were now presented before the Raja, who passed the order of death by impalement on Dingaidhar. At this stage, listen to what Sujati, the maiden did.</p>
+<p>“He is my brother but has become my enemy,”’—. cried Maynad and her laments made even the beasts of forest and birds of the air sad. (Ll, 1-34.)</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0075.jpg" alt="Page 75 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 75.</strong> Page 75 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0076.jpg" alt="Page 76 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 76.</strong> Page 76 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0090.jpg" alt="Page 90 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 90.</strong> Page 90 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0091.jpg" alt="Page 91 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 91.</strong> Page 91 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0107.jpg" alt="Page 107 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 107.</strong> Page 107 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0108.jpg" alt="Page 108 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 108.</strong> Page 108 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 75–122 of the <a href="https://www.indianculture.gov.in/rare-books/title=Eastern_Bengal_Ballads_Vol._II_-_Part_I/nid=240001">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p80-1">
+<p>The integrity of the people finds illustrations throughout the narrative in the first version in a clear and forcible&#160;<a class="footnote-backref" href="#fnref:p80-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>[have roughly given English names for the corresponding Bengali months,&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-1">
+<p>*One who has hoarded great riches is generally called in this country a&#160;<a class="footnote-backref" href="#fnref:p98-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p98-2">
+<p>crocodile of wealth.”&#160;<a class="footnote-backref" href="#fnref:p98-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p102-1">
+<p>After this we have some lines, composed by the ministrel, who sang this ballad, to this effect -— “When this part of the poem was sung, the audience became excited with joy. The night is far advanced. Will you give usa ‘ Silim’ of tobacco? After a little recreation and smoking we will resume the story.&#160;<a class="footnote-backref" href="#fnref:p102-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-love-of-the-washer-maiden.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 1. THE LOVE OF THE WASHER-MAIDEN">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+1. THE LOVE OF THE WASHER-MAIDEN
+</div>
+</div>
+</a>
+<a href="kanchanmala.html" class="md-footer__link md-footer__link--next" aria-label="Next: 3. KANCHANMALA">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+3. KANCHANMALA
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

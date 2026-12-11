@@ -1,0 +1,790 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-240078-text/the-ballad-of-bhelua.html">
+<link rel="prev" href="coffin-stealer.html">
+<link rel="next" href="the-ballad-of-hatti-kheda-or-elephant-capture.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. The Ballad of Bhelua - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-the-ballad-of-bhelua" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. The Ballad of Bhelua
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Eastern Bengal Ballads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eastern-bengal-ballads.html" class="md-nav__link">
+<span class="md-ellipsis">
+Eastern Bengal Ballads
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+General Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-manjurma.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. The Ballad of Manjurma
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="coffin-stealer.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Coffin-stealer
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. The Ballad of Bhelua
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-ballad-of-bhelua.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. The Ballad of Bhelua
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-ballad-of-bhelua" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 The Ballad of Bhelua
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-hatti-kheda-or-elephant-capture.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Ballad of Hatti Kheda / Or Elephant Capture
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ayana-bibi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Ayana Bibi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-kamal-the-merchant.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Ballad of Kamal the Merchant
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shyam-ray.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Shyam Ray
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chaudhuris-larai.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chaudhuri’s Larai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gopini-kirttan.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Gopini Kirttan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lament-of-the-daughter-of-shah-shuja.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Lament of the Daughter of Shah Shuja
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lay-of-the-twelve-shrines.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Lay of the Twelve Shrines
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fight-at-manipur.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Fight at Manipur
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-the-ballad-of-bhelua" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 The Ballad of Bhelua
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-the-ballad-of-bhelua">Chapter 3: The Ballad of Bhelua<a class="headerlink" href="#chapter-3-the-ballad-of-bhelua" title="Permanent link">&para;</a></h1>
+<h2 id="31-the-ballad-of-bhelua">3.1 The Ballad of Bhelua<a class="headerlink" href="#31-the-ballad-of-bhelua" title="Permanent link">&para;</a></h2>
+<p>THE BALLAD OF BHELUA</p>
+<p>In the second volume of Eastern Bengal Ballads we have included a ballad of Bhelua which, I should say here, is altogether different from the ballad of the same name going to be published now. Bhelua is the name of a heroine of more than one tale and the similarity of name should not confound our readers. The present ballad has nothing in common with those prevalent in the Eastern part of Mymensing andin Sylhet of which the heroine Bhelua seems to bea legendary rather than an historical figure. These ballads show us strange customs and manners in which the rules and canons that govern Hindu homes are more often honoured in. breach than in observance and women are found indulging in a spirit of latitude, on which the influence of the ‘libeto-Burman, the Koch and other hill-tribes is clearly marked. [ have discussed these points in my preface to the ballad of Bhelua published in the second volame and [ need not dwell on them again.</p>
+<p>The ballad of Bhelua published) here has a distinctly historical origin. We have altogether got four versions of it, three of which are printed. The first version was published by Hamidulla, which I mentioned in my Bangabhasa-o-Sahitya in 1896. This poem is a bulky volume and the author in his eagerness to display his little learning has marred the simplicity of the original, and given us a hybrid tale consisting of some elements of the indigenous ballad, distorted by village pedantry and vulgarism which, not unoften, pass for wit in the eyes of the rustics. Nowhere else than in the printed editions of these ballads the truth of the saying, ‘‘a little learning is a dangerous thing appears more forcibly. We dismiss the poem of Hamidulla with this observation.</p>
+<p>The next tale told by Munshi Moazzemali was published at the Hamidia Press, Churihatta, Dacca, about the year 1920. It has attempted to preserve the siimplicity of the original ballad, though in an abridged form. But wherever the village pedant touches a rustic song, his affectations and vulgarities are sure to be im evidence ; and though in this short poem such defects are much less than elsewhere, Munshi Moazzemali is not altogether free from the characteristic blemishes of a ballad-publisher. I will describe one of his attempts at humour. The young hero is going to take leave of his wife who does not wish to be left behind. When in a somewhat sour mood, contemplating the departure of her husband, she does not carry out his order to bring a little fire for smoking, her conduct irri tates him and he gives her such a blow with the pipe of his hubble-bubble that she falls senseless on the ground. Taking advantage of her unconsciousness, he leaves her and goes on a sea voyage. These authors every now and then introduce episodes of this nature for displaying their humour. It is curious that such incongruities and perversion of wit are seldom found in the better class of the rural ballads. The unlettered peasants use a far greater art in handling the points of their narrative than these writers with a smattering of the Bengali alphabet.</p>
+<p>The third version written by one Makbul Ahmed, an inhabitant of Nayapara, P. O. Gujra, in Chittagong was published at the Noakhali Yantra. It passed through a sixth edition about the year 1920. Itis shorter than the poem of Munshi Moazzemali and has the characteristic defects of the printed recensions of an old ballad.</p>
+<p>But the poem of Bhelua which is published here is a genuine old ballad, taken down by Babu Asutosh Choudhury when recited by some old minstrels. It possesses the simple charm of a rural song and has none of those incongruities marked in the printed versions. Its descriptions are poetic and its situations quite dramatic. It is besides absolutely free from all irrelevant matter. The pathos created by the account of the love-lorn youth, playing on his charmed violin, which gives out the name of his ladylove as often as he applies the bow to its string, produces a singularly happy effect by its lyrical appeal. All that is true and beautiful in love becomes vivid in the sketch of the Fakir with the violin in his band and tears in his eyes. Madness, fast, vigil and wanderings due to a most romantic form of love have been made remarkably effective towards the end of the poem. Wars, voyages on stormy seas, strategems of the wily, administration of the Kazi and the anarchical crimes of those days are so vividly brought out im this narration that the local historian wishing to find material for writing the social narrative of his province would find ample matter from these sketches. Here the poet’s sense of Humour is not at all blunted as we find it to be the casein, printed versions. When the maidservant is commissioned to see that the young merchant’s fingers are cut off, she creates a comic situation by her humorous report that the merchant has got no fingers in his hands (Canto VI, |. 82). The description of the old Kazi and his lust for the fat. sex is another instance of the poet’s power to create a scene of humour (Canto XVII, lil. 1-24). In a passage of remarkable beauty does Bhelua crave her husband to stay at home assuring bim that she would sell her baju, sapteswari har, hasuli, kankan, sonar dana, earrings and other ornaments in order to be able to live in comfort with him (Canto IX, ll. 39-44). We need not doubt the sincerity of these women. Malua practically did what Bhelua showed herself willing to do (Vol. I, Pt. II, p. 75). The love of a Bengali wife is always in evidence in these ballads and shows the charm and the inducement that the Bengali husband has constantly to face, making him a home-staying individual. Another poetical scene which recalls a beautiful passage in the ballad of Santi (Vol. I, Pt. II, p. 127) captures our fancy by the reply given by Bhelua to the report of death of her husband. She nods her head to express her disbelief and says, ‘‘ Had any evil befallen my lord, as this wicked man says, the red sign of luck on my forehead would have grown pale, my heart by its secret beatings would have conveyed to me the report before any information reached me from outside. My eyes would have felt a tremor indicating the evil’? (Canto 12%, Il-75-80). The ballad is void of all superfiuity and is fold in one breath, causing no wearisomeness or monotony. Hach page presents us with some sketch or other of an all-absorbing interest, not only dealing with relevant topics in regard to the incidents or characters described, but unravelling contemporary history and social condition. In, this ballad alone we find the hero rising to as great. a prominence as the heroine; nay, he wins our Joving regard evem more than the heroine by his extraordinary virtues. I shall here refer to one point that strikes me in regard to the course he took on hearing that his wife was dead. He dug the grave and found it containing the carcase of a black dog. Knowing this to be a foul play on the part of his sister, done with the knowledge of his parents, he abstained from taking any step by way of retaliation, but left home as an ascetic in grief. In western homes such acts of forbearance could not have been expected. The wrong inflicted by elders and those who are near and dear to us is suffered in silence in Hindu and Moslem homes in this country under the chastening influence of the joint-family system. The youth Amir loved his wile with all the might of his soul but he does not deserve the censure which his sister passed on him, of being a henpecked husband. His words, ““My hand trembles as I lift to my lips the food not earned by me,”’ and his resolve to live by his own earnings show that in spite of his tender feelings, he was full of masculine strength of character, and when (Canto XVI, I]. 45-46) his wife asked him to fly away with her from the clutches of the wicked Bhola, the same manliness of his character made him give the reply, ‘‘No, wife, I am not the son of a thief.’’ All this clearly shows a towering character as great in the dignity of manhood as in the inherent emotional felicities of nature on which love stamped its own sweet and abiding seal.</p>
+<p>This tale with all its-poetical excellence is based on an historical event. We find traces of the historical side of the ballad from a book written in Persian named Tarikhi-Hamidi by Hamidulla Khan. The incidents of the tale are said to have taken place during the reign of Nasrat Shah, son of HossaimShah (sixteenth century). In the Persian treatise we find the main facts of the story written in an abridged form. The ‘Chor Sadagar’ (the thief Bhola who took away Bhelua) is prominently mentioned in the Tarikhi-Hamidi and the war between Amir and the abductor of his wife at the port of Kattant is fully described in it. I think the account given in this Persian work is entitled to credit. Babu Purnachandra Chaudhury has also written some notes on the history of this ballad. According to him, the events happened in: the reigw of Nasrat Shah. He, however, gives the name of Adaichand to the merchant called Manik Sadagar in this ballad. He also refers to the fact of a large pond known as Bheluar Dighi being excavated by Bhola under compulsion asa punishment for his abducting the girl. There is fundamentally very little difference in the history of the tale traced from all these different sources. But Purna Babu strains his imagination too far in his attempt to identify 1@aichand (a name he got from some source unknown to us) with Chand, the redoubtanle merchant of Ujani, who is, after all, a legendary character. Pursuing his fancy a step sti}l further, he considers Bhelua to be none other thaw the mythical heroine Behula. This is gibberish ; for, while assigning the events to the reign of Nasrat Shah (16th certury), he brings a imythologteal and pze-historic tale to bear upon the topics of an historical period,</p>
+<p>The historical origim of the ballad is clearly proved by the geographical references in it which show that the incidents of the tale are confined to a particular locality in the district of Chittagong. -Alh the ballads give the same references in regard to the dwetling places and whereabouts of the chief characters.</p>
+<p>The port of Seflapur-—the home of Amir, the merchant prince—stil! flourishes in the small] island of Mobishkhali. At one time this port was in the, hands of the Portugeuse, whose power decayed with the rise of Mcslem supremacy in that place in the sixteenth century. The home of Bhelua’s parents, Telenvapuris vow knownas Telya Dawip. It stands at the junction of che Sankha and the Bay within the Police statiom of Anwara. Bhola, the merchant, lived in the town of Ketiant which is not far from the town of Chittagong. There the historic pond known as the Bheluar Dighi stil] exists, as a symbol of humiliated pride and rightly deserved punishment inflicted on the miscreant Bhola for bis heinous deeds. Tona Barui, the musician, who could hil ferocious apimels to sleep by the melodions sound of violin lived in Syednagar within the jurisdiction of the Police station Rangunin, A movnd is still pointed out there ss the spot where once lived the famous musician. A man named Ujir Ah, living in the locality, claims descent from Tona Barui. Near the pond Bheluar Dighi at Kattani is the historic spot where Kazi Munap used to hold his court. ‘he hilly range of Debang mentioned in the ballad stretches from the junction of the Karnaphulh along the southern coasts of the Bay, and the Kudali mura with tts head like s spade thet gives it the name, overlooks the stream of the Karnaphulli at its base twenty miles from the town of Chittagong. A little to the north-2ast of this bill lies the dreaded whirlpool named Kanakhali’s pak where the tarbulent waters of the Karnaphulli move with terrible force and constantly revolve, sreating a wild, circulating rush. The rivers mentioned in this ballad are the Machai or tue Harnaphalit, the Sankha, the Strmat or the Se eomati and the Ic2hamati—all of them too well known in Chittagong to require more than a passing notice. hore 15 Laas of a village-stream which used to be called the Khulshir Dhala. It is now known as the Tiger port.</p>
+<p>The whole of the district of Chittagong is full of historical associations of its favourite heroine Bhelua, and the geographical notes given above, materially substantiated by every ballad-writer, prove beyond doubt that the poem relates to an papa event over which the drop-scene has not yeb falica but which is cherished in loving memory by the rural people of the district down to the present day. Popular fancy is still at work, bringing out new recensions, giving mow forms to the tale and the few printed versions and this one which never saw the light before are not the only poems consecrated to the holy name of Bhelua.</p>
+<p>Tn some versions of this poem not yet printed there is a wild play of imagination which, T am glad to say, does not damage the simplicity of the present ballad. Tn one of them, Bhelua is made to pass through extraordinary ordeals tor having lived for some time in the houses</p>
+<p>S68 of Bhola the merchant and the old Kazi. She is made cars to undergo the fire ordeal, requiring her to be put within eighty maunds of cotton with the same quantity of clarified butter to act as combustible and then fire is set to it. In others ordeals by iron are introduced, not a whit less crude or ultra-natural than the fire ordeal. These ordeals are not novel features in the old literature of Bengal. We have such things in the account of the dowager queen Mayanamati and in those of Khullanva and Behula. There is aclass of ballads which deals with the supernatural legends of Tantrik and esoteric practices. The Mayanamati song is the typical ballad of that class, but the less ambitious peasants have always abided by the result of their own observations of nature, and the ballads of their composition are the gems of purest ray serene in the rural literature of Bengal.</p>
+<p>Now I am going to give a short history as to how this ballad was collected by Babu Asutosh Choudhury of Chittagong.</p>
+<p>Owing to the ballad being published in a distorted and abridged form by Munshi Mozzemali of Tipperah and Munshi Makbul of Chittagong, the older and the more genuine version in the indigenous dialect which the unlettered peasantry of Chittagong and adjacent localities used to sing in bygone times has grown scarce, the minstrels finding it by far an easy task to commit to memory from the printed versions which are available everywhere. But Asu Babu, whose zeal in the pursuit of ballads is unflagging, could not for obvious reasons be satisfied with these printed ballads. ‘‘ Many a day,’’ he writes to me, ‘“have I sat by the side of the pond Bheluar Dighi near the Pahartali Station onthe A, B. Ry., its crystal waters proving an irresistible fascination to my eyes. Men and women who came to fetch water from it told strange stories about Bhelua and the whole locality is full of romantic<sup id="fnref:p140-1"><a class="footnote-ref" href="#fn:p140-1">1</a></sup> the admiring love of the people for Bhelua which is deeprooted in their mind. An old Mohammedan told me, ‘ Even now, dear sir, I canswear to you, people sometimes see in the depth of night a golden boat appearing from the pond with Amir and Bhelua seated on it embracing each other.’’’ Asu Babu got fragments of the original ballad from Jebal Hossein of the village Bagnan (P. S. Raujan) and from Ismail of Sambarghat. But these were so meagre that no connected story could be made out from them. ‘‘ But,’’ writes this indefatigable balladhunter, ‘‘ I happened to learn that the whole ballad in its original form is known to an old minstrel of the village Pombra (P. S. Rangunia)es, I immediately started for Pombra and met this old man who seemed to me to be a remarkable person. He is seventy years old and his name is Omar. He is generally called Omar Vaidya or Omar the physician. He is a dentist of the old school and earns his living by quackery, Absolutely without any knowledge of letters, his memory at this old age isa wonderfully striking thing. Many ballads he can reproduce from memory from beginning to the end and he plays on aviolin while singing them. It is difficult to say whether the violin or his voice is the sweeter. He lives in a wretched hut and he could not give his children and wife better thingsthan glass bracelets,—so pooris he. But he has plated the ears of his violin with silver. Seated in his hut overlooking a hillock covered with rich green, he told me his life-story which is full of interest and is strangely pathetic. In his early years he had long hair and a girlish grace; he used to dance and sing in the party of some famous minstrel who sang the country ballads. His teacher in music, late Hasin Ali, used to take him to the hills where the dancing boy enjoyed much favour with the Chakmas, the Kukis and other hill tribes. ‘‘ On the 18th of October, 1926, I made bim sing the ballad of Bhelua which he did from 6 P.M. to 12 a.m. of the next day incessantly. Occasionally his voice rose higher than the sound of his viol and the pathos created was so great that I could not restrain my tears at times. This ballad of Bhelua may verily be called a gift from the fountain of tears that Omar had made to flow. When he sang—‘ the Fakir played on his violin and as he played he shed incessant tears overflowing his cheeks’ (Canto XV, Il. 16-20), it seemed that he himself resembled the hero of his tale.”’</p>
+<p>This ballad is sung by Mohammedan women of lower classes as a bridal song and belongs to the class known in the country-side as Hanhala song. The word seems to be a corruption of the word Sahala (maidenly). The life of chaste women was considered formerly as a fit subject for ballads to be sung during marriage ceremonies.</p>
+<p>T have already said that many versions of this tale were current in the country afew years ago. Sir George Grierson quotes a passage as a specimen of the Noakhali dialect in his linguistic survey of India, which is evidently taken from one of the versions of the ballad of Bhelua. I quote it below :—</p>
+<p>“aeica aly atfiaca at wrt Ste BLT wird SCG WSaica Atfara Aly OSA aicaq DTT Het</p>
+<p>Cartier CVA CHAA GAIA ATMNATA Sta</p>
+<p>RAs atte water Ay Stfafecaa ws lisi</p>
+<p>Prater Wes Aly Samay sfaar</p>
+<p>CHSAC is Bars me cwfeaica FSA wi creaca cafaca aty ate att te</p>
+<p>CHE ACA ATTA ONS SAA HSA thet</p>
+<p>Aaes Alea Bifaa cata Sta Shar catata winced atfta Siwa aA ily oH fastata atin xfaca of a ati wife te atfcaya etaca cuarata cuftaica Sty tissu cre ata mealea Aly atew Gia ot</p>
+<p>SSCS ARICA AMY FoACS AAT tral”</p>
+<p>The linguistic peculiarities of the dialect of Noakhali and Chittagong present niany interesting forms. The letter ‘4’ often takes the form of ‘2’ in Hast Bengal dialects. But the contrary of it is scarcely seen. Here, however, in ‘ casita’ we find rather a rare instance of it. The profuse use of ‘@’ for ‘4° and‘ G’ for ‘B’ is in evideice in this small passage as well as in the body of the text.</p>
+<p>Tur Port or SAFLAPUR.</p>
+<p>The port of Saflapur is a picturesque town. On its west is to be heard the incessant roar of the sea, On the shore lie anchored ships and boats of various. sizes and shapes, and the sailors and boatmen are frequently heard to sound their horn in the night. Hundreds of men are busy there—selling various goods in their shops and hundreds of purchasers crowd there for shopping. Hundreds of men are seen walking in the main roads, busy with their own occupation, not caring a bit for others. The country boats are innumerable. From foreign ports are pouring in, continuously, ships laden with cargo. They rush over the sea with great uproar, and with their sails unfurled in the sky.</p>
+<p>The port belongs to a merchant Manik by name. His house is the abode of Fortune, abounding in riches. On the bank of a river stands his beautiful rest-house, where the merchant frequently spends his time enjoying the pleasant river-breeze. The house smiles with the light of chandeliers and lamps dispelling the darkness of night. The merchant enjoys landed properties, annually fetching him many lacs of rupees and many more are earned by his flourishing trade. He has a large retinue of soldiers and troops besides revenue-collectors and officers. Fakirs and poor men are daily fed sumptuously at his house and visitors high and low daily call on him to pay their respects.</p>
+<p>Manik has a son resplendent as the moon. His name is Amir. An amiable disposition he has and a liberal and sincere mind. Skilled in fourteen arts is he, and a rare practical knowledge of worldly affairs he possesses. He has thoroughly mastered the Quoran and other sacred scriptures. Manik was right glad to have such a son whose reputation had spread far and near. With his wife, son, relations and dependents, the merchant was having a happy time of it for many years. (L1.-1-28.)</p>
+<p>Tl. Huntina Excursion.</p>
+<p>April came and with &gt;it the gentle southern breeze. Amir expressed a desire to go abroad for hunting. He went to his mother and said, “‘T’o-morrow I must go for hunting in the morning, JF want the ship ‘Kaladhar.’ Cagtain Goural Dhar is to accompany me. You should kindly secure me, dear mother, the consent of my father.”’</p>
+<p>Mother.</p>
+<p>‘* April is not safe for a journey by sea, my child. This month I cannot allow you to go by the rough sea. You are my only son, the only lamp of this house, prized as the black paint in a lady’s eyes and dear as a rib of my breast art thou, my darling.”’</p>
+<p>Amir.</p>
+<p>‘* By my life, you must give me permission. The time is short. Make yourself firm. My business will now be to visit foreign lands for trade. Iam not a farmer that I should be at home ploughing lands close by, nor am I the son of a fisherman that my work will be with the nets and fishing rods by some near canal or river, I am a trader by birth. A trader has no home other than the sea. Be up, mother. Do not detain me. I crave your permission without delay.”’</p>
+<p>When the mother and the son were talking in this way, Manik, the merchant, came to the place. He heard their conversation and gave speedy orders for getting the ships ready.</p>
+<p>The sailors and the captain became ready. Goural Dhar himself took charge of the helm. Sails of various colours and patterns, cords and ropes, anchors and bamboo poles, (logis) were carried to the ship. Provision that would last for half a year was stored. Arrows, bows, guns, gunpowder and bullets were taken in abundance.</p>
+<p>The ‘ Kaladhar ’ ship was magnificent to look at. At the helm stood Goural Dhar himself. Manik the old merchant came to see the ship going and gave these directions.</p>
+<p>‘* Steer the ship carefully keeping close to the coast as far as possible. If you apprehend high winds, steer the ship with care. I place my son, dearcr to me than life itself, in your custody, Captain Goural Dhar."’ The father placed his hand on the son’s head, and blessed him a hundred times, Amir paid his respects and salaams to his father and then went on board the ship, ordering the captain to start with all speed.</p>
+<p>The trumpet sounded, and “‘ply on’’ was the word heard on all sides. The anchor was carried to the ship and the sailors cried ‘‘ Badar.’’ Speedily did the ship march through the deep ; the southern wind was favourable and the sails were ull unfurled. The ship plied her course with a graceful motion, and true to the master’s word, the captain kept to the coast as far as possible.</p>
+<p>Amir</p>
+<p>‘* Hear me, oh captain. We must go into the midstream if only to have a look at it. Do not like a coward continuously cling to the coast. Do not fear turn the helm and steer the ship across the mid-stream.”’</p>
+<p>Gaural Dhar.</p>
+<p>‘* Remember, young ford, the caution given by your father. I must take the course that is safe and I know my business well.”’</p>
+<p>Being young in years, the merchant got angry at his words. He himself ran to the helm and turned it towards the mid-ocean. The ship wentbriskly on to the mid-sea, It is God’s will, brethren.’ Human. agencies are of no avail. Inthe mid-sea the ship lost its way. The rough winds blew, making a moaning sound and the crew could not ascertain if they were following the current or going against it. The sails. were about to herent. At one moment the ship seemed to rise so high over the waves as almost to touch the sky and at the next it went down and seemed to descend to the very botto:n of the sea. The North and the South, the East and the West were all confused. The ship ran swiftly over the deep, and no one could say what direction it took. Jt was all whirl and confusion. The captain of the ship was stunned as if struck by thunder. Some cried for the help of Allah and others of Saint Feristha. In the illimitable deep the waves assumed a terrible shape. Some of the crew and sailors fell flat on their backs and others felt vomiting tendencies. Some tried to stand up and reeled and fell on their sides or backs. The roaring of the sea made Amir the young merchant tremble in fear. He cried out, ‘‘1f we can reach the shore this time, I will pay a thousand Rupees to the Darga of Gazi Kali (saint). The sailors and khalashies raised an incessant ery of ‘ Badar.’ But the stern helmsman Goural Dhar wag unmoved. He held the hehn firmly and thinkime of God and His mercy, steered the ship towards the North. The ship flew like a bird and after a day the eyes of all were gladdened by the sight of land.</p>
+<p>Anur.</p>
+<p>** My brother Goural Dhar, you have certainly got angry at my rashness. Now I ask you to lay the anchor on the eastern side of the land that is in view. We shall land there and go hunting in the forests. I cannot see the land, it is so misty ; but it appears that we are near some hill which evidently abounds with beasts of prey.’’</p>
+<p>Goural Dhar.</p>
+<p>‘* Wait, my young lord, wait just for a day. It seems to me that we are near the hill called Debanga, but it is certainly not so near as it seems. It is at a considerable distance even now, and we shall haye.to. walk a long way. Look at the red sun of the evening. It is sinkimg in the sea, painting the crests of the waves with its golden rays.’’</p>
+<p>(Li. 1-94.)</p>
+<p>They cast anchor there and in the morning landed for hunting. The young merchant went forward and next came Goural Dhar. In front of them lay a beautiful garden of flowers. On the trees sat a number of pigeons. No one will, I am afraid, believe me, but still it is a fact that one of the pigeons recited the hymns of Kalma and the sacred scriptures. Struck with astonishment, Amir thought that he must by some means or other secure this wonderful pigeon which could recite bayets from the sacred Quoran. But the bird was very quick and evaded its pursuers each time by flying away from place to place. oural Dhar applied glue to each tree of the locality and bringing nets from the ship spread them over the garden. The young merchant lay concealed behind a tree, watching the pursuit. The bird was fatigued and attempted to fly away from the place. At this stage Amir aimed an arrow from his bow and struck the pigeon.</p>
+<p>Near the garden in her rest-house sat Bhelua the beautiful one, and the bird, struck by the arrow and seized with terror, flew on to her breast in agonising pain.</p>
+<p>The girl fondled the bird with care and wept saying, ‘Who is that enemy of mine that has struck my pet bird.’’ She began to beat her breast, crying again and again, ‘‘ Oh, my dear Hirani, oh, my pet one;,who has struck you dear?”’ Hearing her lament, her maids all hastened to the spot.</p>
+<p>(Li, 1-26.)</p>
+<p>TV, Wao was BHELUA ”?</p>
+<p>She was the only sister of seven brothers. So beautiful was she that she looked like a nymph of Indra’s heaven. Tf one came to see her closely, she appeared like a statue made of gold. One of her many charms lay in her sidelong glances. The stars of her eyes were so lovely that they looked like bees sitting on full-blown lotuses. When she smiled, her face was lit up as though with heavenly light. Her curly hair touched her very ankles and her hands and feet were fine as though made by a sculptor’s chisel. Her complexion was of the ripe banana fruit and the face bore the glow of moonlight and the purple of her lips reminded one of bandhuli. She had passed her twelfth year, but not yet her thirteenth. She lived in a Jore mandir house set apart in her father’s palace for her. Her father Manohar was a.rich merchant who had recently died, leaving seven sons. The town was called Telanya, The mother of Bhelua was a lucky woman who justly pride. herself on her seven sons, all accomplished and handsonie, and also on her daughter who was such a paragon of beauty. The mother held Bhelua dearer than life.</p>
+<p>The city of Telanya was a small island surrounded on all sides by the sea. There the seven brothers had_ built magnificent houses. Om the coast of the sea they had raised a tower two hundred and forty feet high. Bhelua went there every day and spent hours enjoying the sea breeze. On the west the waves of the sea were dancing eternally and Bhelua every day enjoyed the superb sight all alone,</p>
+<p>At this moment of life when all was happiness and peace, suddenly came Amir the young merchant and killed her pet bird. ‘The whole air rang with her lamentations. Tears dropped from her eyes mecessantly. ‘* Oh, my dear Hirani, oh my lovely bird, where hast thou gone leaving me and who is that rogue amongst men that has killed thee ? May divine wrath overtake him and thunderbolt fall on his head,’’ eried she and the agony of her heart gave her no rest.</p>
+<p>When the brothers heard that Bhelua was grieving in that way, they hastened to the tower and asked her the cause of her sorrows.</p>
+<p>‘(This pet pigeon of mine, Hirani, has been shot dead by some cruel man. [I have not been able to find out the wicked fellow.”’</p>
+<p>The seven brothers were aflame with rage. They looked like a magazine set on fire. They made immediate enquiries and came to learn that a merchant from a foreign land had done the foul deed. (Ll. 1-46.)</p>
+<p>V. PUNISHMENT.</p>
+<p>They came to the sea-coast and saw the ship of Amir anchored there.</p>
+<p>The Brothers.</p>
+<p>‘(Who are you and why have you dared to kill our pigeon? You seem to be a downright thief or rather one whose business is to steal and rob in the localities where you cast anchor and land.”’</p>
+<p>Goural Dhar, the captain_of the ship stepped in and said,</p>
+<p>‘* Hear me, brethren. You need not quarrel over this petty matter. We are prepared to give you proper compensation for the pigeon.”’</p>
+<p>The seven brothers indignantly retorted, ‘“‘ You have no wealth with which you ean pay for the pigeon.’ Amir, the merchant, came forward and said, “‘I care not a straw for your threat, vain fellows. The pigeon I have indeed killed. Do whatever lies in your power.’’</p>
+<p>‘« Just see,’’ replied the brothers, “‘ what we can do. We will presently arrest you and send you to our prison.”’</p>
+<p>The brothers ordered the ship Kaladhar to be dragged up to the coast.</p>
+<p>Chorus.—Oh young merchant, your life isin danger.</p>
+<p>From all sides soldiers and armed men came rushing and they bound the young merchant in chains.</p>
+<p>In the prison they kept him, putting on his breast a piece of stone weighing seven maunds. He was in a sorry plight and it seemed that his ribs were about to break. The young man cried aloud in pain, saying, **Oh my father, oh my mother, where are you now ?”’ His sorrows were great. Tears fell from the eyes of the youth who had never shed tears before. The sight made fishes of the waters, the beasts of the forest and even the inanimate trees melt into tears. It seemed that the very stone on his breast melted in sympathy. ‘‘ Oh my father, oh my mother,’’ he cried again and again, ‘‘ had you seen my condition, you would have drowned yourselves in ariver. You would have turned this city of Telenya to a heap of ruins or sunk it in the sea.’’</p>
+<p>The lament of the merchant drew the notice of Manai, - the widowed mother of Bhelua. She was very old and with the help of a staff-slowly came near the prison and began to listen to Amir’s lamentations. She heard these words, ‘‘Oh, where is my father Manik, the merchant and where is Sonai my mother? Alas! you have no knowledge of what has happened to your dear son.”’</p>
+<p>Tn slow steps did the old) woman approach the young man who appeared like’a handsome statue of gold rolling on the ground. She took pity on him and asked,</p>
+<p>‘* Where is your home, young, man, and who are your parents? ”’</p>
+<p>Amur,</p>
+<p>‘* My home is in the port of Shafla. My father Manik Sadagar is a well-known merchant there. My mother’s name is Sonai. I came for hunting and here am J in this plight, as you see, with death staring me in the face.”’</p>
+<p>When she heard this, the old woman burst into tears and said to her sons, ‘‘ Take away the stone from my darling’s breast. You are about to kill the son of my own sister.”</p>
+<p>The stone weighing seven maunds was removed and the old mother went direct to her sister’s son and embraced him,</p>
+<p>She said to her sons, ‘‘ Not knowing who he is, you have thus punished him. T have a sister who was married to a merchant in the port of Shatla. My young sister, the constant companion of my childhood and dear as_ life to me, is Sonai, the mother of this boy, whom you have bound in fetters. See, dear sons, the beautiful colour of the lad has grown pale. The weight of the heavy stone has well nigh broken his ribs. Now you must procure him good medicated oil to be rubbed over his breast,’’</p>
+<p>They were ashamed at the words of their mother and with clasped hands begged pardon of their relation. Right gladly they exchanged embraces with him and salaamed him, calling him their dear cousin. He was seated on a couch and « rich-banquet was made ready for him, He was shown every kind of hospitality. (il. 1-72.)</p>
+<p>VI.—-MARRIAGE.</p>
+<p>Chorus.—Cry ‘‘ Joy and Victory’ now.</p>
+<p>A maid came to Bhelua.and gaye her the information that the merchant who had killed the pigeon was arrested, bound in fetters and led into prison.</p>
+<p>She was highly pleased at the news and _ said, “It is all right now and my wish, which must be carried out at once, is that the hand that shot my pet bird dead should be shorn of its fingers. You are to bring the fingers before me so that my grief for the loss of Hirani may be assuaged to some extent.”’</p>
+<p>Now the mother spoke in private to her seven sons, ‘‘ You are to attend seriously to what I am going to tell you now. The marriage of Bhelua should be immediately arranged. I and my sister are bound to each other by a vow that if she got a son and Tadaughter, they should be married. I am not going to listen to any objection in this matter. God heard what we two sisters promised in His holy name and this must be carried out.’</p>
+<p>Saying this, she looked at her sons wishing them to speak. The maid-servant sent by Bhelua overheard this part of the conversation.</p>
+<p>Going to the outer rooms, she saw the handsome young man, looking glorious like the sum, seated on a couch. He was richly attired, wearing on his head a cap worth a thousand rupees. He wore a rich coat, made of the precious stuff of Cashmere (shawl).</p>
+<p>He was robed in a fine dhuti and his shoes were rich Chinese. She was charmed with the handsome appearance of the young merchant and thought that Providence had graciously vouchsafed such a groom to Bhelua. They could not expect such a one for her even if they spent lacs of rupees.</p>
+<p>She came to Bhelua and said, ‘‘Surely, it must be a mistake of God. He has not given the young merchant any finger.’’ So saying, she burst into.a loud laughter. Bhelua was stupefied by the conduct of the servant and did not understand the meaning of her remark.</p>
+<p>The seven brothers again called on the young merchant. They salaarmed him and embraced him all tenderly.</p>
+<p>The Brothers,</p>
+<p>‘* We caused you great pain by placing that stone on your breast. You must marry our dear sister Bhelua. This is the reward that we can offer you. My mother and yours are bound in promise for this marriage and the words of the two sisters were heard by the great Judge who sits overhead.”’</p>
+<p>Amir took a little time in thinking over the matter and at last consented to the proposal. The auspicious day and hour were fixed, when with due pomp and eclat the function was celebrated.</p>
+<p>The bride and bridegroom gave mutual consent before the Kazi who made them recite proper verses from the sacred scriptures. After the verses were recited, the bride and the bridegroom were shown their room. The union was like that of the sun and the moon. Lovingly they met each other and were bound in sweet embrace. They spent their hours in happiness all the time. When the marriage was over, Amir made preparations for returning home.</p>
+<p>The wives of the seven brothers now assembled to robe the bride and bedeck her with ornaments. They first combed her beautiful, curly hair and over it spread a net of pearl-strings. She was made to wear a hansuli around her neck and a necklace on her breast. She wore a nose-ornament and rings on her ears. On her arms she was made to wear toraul torol, and on her wrists a pair of golden bracelets. Her hair was scented with sweet attar and on her head was placed a crown. She wore anklets on her feet. How wonderful did she look when she was fully decked! Thus robed’ and adorned with ornaments, she slowly advanced her steps and merrily did the ornaments make a jingling sound.</p>
+<p>When bidding adieu, the mother wept and said, “Oh my son, my darling, I place the treasure of my heart in your custody. She is held dear by everyone and was the pet girl of the house. With great affection and tenderness have I brought her up all these years. You must take every cate of her and if she does any wrong, you are to pardon her for her faults. Do not allow her to touch<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">2</a></sup><sup id="fnref:p155-2"><a class="footnote-ref" href="#fn:p155-2">3</a></sup> handle chilly in the kitchen ; it will cause her burns. Do not allow her to fetch water from the river ; it will give pain to her waist.</p>
+<p>‘* Here do I place in your care the treasure of my heart. See that she enjoys every comfort regarding her daily meals.’’</p>
+<p>Amir salaamed his mother-in-law Manai, and having boarded his ship with his beautiful bride, ordered the captain to set out for home. (LI. 1-78.)</p>
+<p>VII. A Typican SISTER-IN-LAW.</p>
+<p>Amir had a sister named Bivala. Her body was a mere skeleton covered with skin. There was hardly any flesh in it. She was of a pale yellowish colour without any sign of blood. Her arms and legs were covered with profuse hair, just as we now and then see in the male sex. She was twenty years old, but curiously enough there was no sign of youth in her» She looked like a pomegranate tree that bore no fruit. Fler eyes were long and sparkling. In a word Bivala did not possess a jot of the loveliness that usually belongs to the youth of her sex. She had a long face that looked like the cloudy sky of July and there was not a person in the whole world with whom she was on terms of amity and peace. Her words were bitter like the juice of chirata plants. She used to give wicked interpretation to the simple utterances of others, and thus picked up quarrels. The servants of the house shook with fear when they had to approach Bivala. Her heart was full of gall, and her breath poisonous. Hence it is that no suitor came to seek her hands. Inspite of all these, she was a pet child of the house. The mother loved her, excusing her<sup id="fnref:p156-1"><a class="footnote-ref" href="#fn:p156-1">4</a></sup></p>
+<p>At this time a heavenly fairy seemed to come down, flying to the house of the merchant and it became radiant, as it were, with a heavenly light. The citizens of port Shafla whispered amongst themselves, ‘‘ How lucky is the merchant Manik Dhar. His house now is lit up with golden moon-beams.”’</p>
+<p>Amir’s mother was right glad to get the beautiful daughter-in-law at her house. She remembered her sister Manai and the promise they had made to each other in childhood. The old merchant was happy beyond measure and so were the kinsmen and the neighbours. But a fire of jealousy was kindled in the mind of Bivala. If there be an unmarried sister-melaw inthe house, the new wife can hardly expect to find peace of mind.</p>
+<p>Some months passed ijn happiness, but evil befell young Amir through intriguing Bivala. In raptures of delight did he spend his days, caring not for the world or its concerns, when Bivala one day approached ber mother and counselled her thus:</p>
+<p>‘“The ships are lying moored onthe river bank and they are getting rusty and rotten for want of use. The rowers und sailors are getting their pay every month without doing any work. My brother is a henpecked fool, pandering to the wishes of the new wife and cares pot as to how the world is going on. This is the curse of marrying a beautiful wife. He passes his time hke « woman within the confines of the house.”’</p>
+<p>She went on buzzing like a fly, and the mother began slowly to realise the truth of what she said.</p>
+<p>This is the way of the world, my friends. The son who yields himself to the fascination of his wife loses the favour of his parents.</p>
+<p>Amir spent his time im pleasure in the company of his wife. Often did his parents and sister pass sneering remarks on his mode of life. Nor did this end here. One day Amir’s mother openly charged him in this way</p>
+<p>‘‘Tuistem to me, lad. You are sunk in the lowest pit of pleasure, and have lost all sense of duty. The ships are lying moored on the river ghat and are being wasted for want of use. The rowers and sailors are receiving their pay every month without doing any work. You do not care to know where your ships are. Damaged and wasted are our goods in the store rooms attached to this house. If even an emperor does not seek to increase his income but spends from his treasury, it becomes exhausted in times If a young man __ loses his head over the charms of a girl, Imow that it means the ruin of his fortune. You have compromised the honour and prestige of your noble house. You have ruined the commercial traditions of our family, sittimg close by your wife and fondling her day and night in this way.”’</p>
+<p>When Amir beard these words of his mother, he remained silent with downeast eyes, his mind was harrowed with stings of remorse and pain. He shed tears silently. Like one struck by thunder, he became stunned with grief and blood began to flow rapidly in his veins, He begam to reflect thus, ‘‘ This world is vain. Vain is the affection of parents. It was only a few days ago that my mother wept bitterly, thinking of separation from me, when I was about to go a short while for hunting, but to-day she charges me in this way. Ifeelasif my body is on fire. The stings of this insult I cannot bear.”’</p>
+<p>Thinking for a time in this manner he came to the house of Captain Goural Dhar.</p>
+<p>Anir.<sup id="fnref:p158-1"><a class="footnote-ref" href="#fn:p158-1">5</a></sup> The ship must be made ready by the morning of to-morrow. Call the rowers and sailors and make preparations.’’</p>
+<p>(Ll. 1-72.)</p>
+<p>VIII. FAREWELL.</p>
+<p>Chorus.—Who is it that has roused me from sweet sleep, disturbing my dreams of Paradise ?</p>
+<p>Bhelua was busy preparing meals for her husband. She filled a plate with khurma, grapes and dates and mixed them with a very fine species of rice—the Dudhkamal. She cooked Khirsa with the milk of cocoanut applying some sugar to it. She sat near the threshold of the room with her preparations, waiting for Amir who duly came there in the evening. His eyes were swollen and he looked pale and morose. Bhelua wandered and cast her glances again and again at him in an inquisitive way.</p>
+<p>Amir.</p>
+<p>‘‘T am not earning a pice. How long shall I spend time in this way ? You must be prepared for parting, my beautiful wife. If our saving be exhausted and we are rendered poor, everyone will cry woe unto us. Without riches one finds one’s lot hard to bear. Such is the world. Be it mother or father or even one’s beloved wife, no one cares for the man who earns not and leads his life idly. My mother’s sneers and angry words and my sister’s derision have become unbearable to me. I find it impossible to stay in the house. What can I say? Iam the most unlucky of men—TI have resolved to leave this city to-morrow morning. I will go to Ujjaim for trade. Now, my dear wife, come up with a smile to bid me adieu.’’</p>
+<p>When she heard these words of her husband, the plate of meals fell to the ground unheedingly from her hands, She wept and said, ‘‘ My senses run out at the thought of parting from you. Iam your pet bird and how can I live without you ? What is my fault that you wish to be so cruel ? This house will be too hot for me, if you leave it. Prepared am I to go with my dear husband. Wherever you would go, I would be your companion and _ slave. Pray do not go alone, my beloved.’’</p>
+<p>Amir,</p>
+<p>‘* Where will you go, my dear? Youare a young housewife. How can you dare a journey through the high seas where the roar of waves deafensone’s ears. No, no, that cannot be. Wait patiently fora little time. TI shall try to return home as early as good luck will allow it.’’</p>
+<p>That night was a night of farewells. They lay bound in each other’s arms in close embrace. The merchart gave her many sweet betels, and the night passed in conversation. In the morning, young Amir became bound for distant shores.</p>
+<p>He came to the ghat.and,called aloud the sailors and rowers. Some ofthem uttered the name of Allah and others of Badar.t It was the month of January and the cold was very severe. The young merchant came on board the ship and ordered the captain to start. With the speed of lightning the ship marched on, piercing the very breast of the sea; the rowers rowed on and poor Bhelua caught the sound from her room.</p>
+<p>A thick mist had covered the sky and the captain was at a loss to discover the way. For four days they thus<sup id="fnref:p160-1"><a class="footnote-ref" href="#fn:p160-1">6</a></sup> went on without knowing the direction they were taking, and on the expiry of the time the beautiful ship came to a landing ghat. The captain, unable to see things through mist, cried out to a mam standing there, ‘‘ What is the name of this port ? Whose jurisdiction is it ?”’</p>
+<p>The man in charge of the boat burst out into a loud laughter saying, ‘‘The sailors of Armir’s ship have lost their head.’’ Said he, ‘‘ Goural Dhar, my expert captain, must know that this is your own port of Safla. You have returned to your own landing ghat.”’</p>
+<p>The merchant looked closely on all sides and was ereatly ashamed to discover that it was his own port where they had arrived again after four days, unable to know it owing to the mist (Li. 1-52).</p>
+<p>At night slowly like a thief Amir went to his house and stealthily did he enter his own bed-room. The sorrows of Bhelua at parting with her dear husband pass all description. She bad-net;touched any food these four days. She had wept the whole day and was now asleep in deep sorrow. She was dreaming a dream in which she saw her dear lord's face.</p>
+<p>With some hesitancy and fear, lest it should attract the notice of others, Amir slowly knocked at the door. Once, twice, thrice did he call out but got no reply. But when he called a fourth time, she became awake, rubbed her eyes and sat up in her bed. Distinctly did she now catch ¢he voice of her husband and quietly removed the bolt of the door, Maddened with joy, did Amir embrace her and felt restored to life like a fish that had been drawn out to the bank and again flung into the water. They remained fora time locked in close embrace and from their eyes dropped incessant tears of joy. Bhelua threw herself into the bosom of her lord, and made it wet with her tears. She murmured, “‘I have known sorrows during these four long days that I cannot describe. A burning fire seemed to consume me day and night. I had no sleep in my eyes for these days. It was for the first time to-day after these long hours of sleepless pain that my eyes had closed a little. Severe is the headache that Iam suffering from. It seemed to me that I would not be able to bear this life deserted by you.’’</p>
+<p>Amir.</p>
+<p>‘* Bear up with it a little while when I state my case. My parents are angry with me. How can I stay in this house facing their anger ?. No right have I over my father’s riches, and cursed will be my life if I cannot earn my own living. I hate to sit idle and enjoy my father’s earnings. My hand shakes with disgust when I touch meals not earned by me.”’</p>
+<p>At these words of her husband she fell at his feet and began to cry saying, ‘“ Do not go, Oh my lord, leaving me alone in this house. My Baju (an ornament for the arm) I will sell and live on its price for sometime. Don’t refuse my earnest request. My seven-stringed necklace (A@Bf#4 ata)’ I will sell and the price will keep us going for some time more.</p>
+<p>‘* Harnestly do I request you not to go to foreign lands to court dangers unknown. The string of golden beads (catnta atal) that adorns my neck, I shall sell for your sake and this will make us live in comfort for a little time more. Oh my beloved, oh jewel of my heart, do not go, I pray. For your sake shall I sell the golden bracelets (cattta #4) of my hands and this will make us live in comfort for a further term. Oh my beloved, oh my dear one, you too, I know, are mad for love;<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">7</a></sup> do not go, my hansuli (the garland of gold) and my ear-rings shall I sell for your sake and thus live in comfort for a little time more.</p>
+<p>‘‘Do not leave me, my love. My valuable Sadi and my gold-embroidered chaddar shall I sell for you. This will maintain us for a further term.</p>
+<p>‘* When all these sources will fail, I will beg from door to door and thus live together but, oh my dearest, do not talk of parting.”’</p>
+<p>Antir.</p>
+<p>‘The night is drawing to a close. Have you got anything to offer me ; [am so hungry ! ”’</p>
+<p>She had fruits, khorma and nuts in the room with which she filled a plate and offered to her young lord. After taking his repast, the merchant went to bed.</p>
+<p>From the Shimul tree, the osprey sounded its solemn note. Amir knew from this that the night was over. The eastern sky became aglow with purple light, and birds on the neighbouring trees sang their morning notes. The stars looked dim and faint like’ lamps with oil gone out. The happy night was thus gone. Bhelua lay unconscious in deep sleep. Amir was afraid that there had already been delay. So he hastened to the place where his ship lay anchored. He called aloud the sailors and within a few minutes the ship was let loose upon the waters of the deep.</p>
+<p>Now hear what transpired next. The young merchant had gone away, leaving the doors of his room open. When he went away, Bhelua was in deep sleep and did not know of it.</p>
+<p>In the morning Bivala rose from her bed and saw that the doors of her sister-in-law’s room were kept open. Her mind had already been embittered by suspicion. Now grim doubts rent her mind. She tore off her own hair in great rage. There lay Bhelua like a nymph _ of heaven asleep in her bed. Bivala’s braim was the devil’s workshop. For a time she was at a loss to decide what todo. Sonai, the mother-in-law of Bhelua, came to the spot and saw that Bhelua was still sleeping, though it was high time to wake.</p>
+<p>The crow from the roof of the house crowed and on her body had fallen the streaks of the morning sun. Her sweet dream was shattered, and Bhelua, with eyes still laden: with sleep, awoke and was startled to find Bivala standing near her with a sour face.</p>
+<p>Bivala.</p>
+<p>‘Oh, wicked woman, thou hast brought infamy on our house. IT will tear off all your curly hair one by one. It is only four days that my brother has left home. Who was it that revelled here all night so that your sweet sleep has not broken so late in the morning to-day.</p>
+<p>Bhelua bowed her head low and said weeping, “‘ My husband came here last night. I, can swear by the Quoran and the sacred scriptures that he alone is my lord. A second man I do aot know.’”’</p>
+<p>The whole house was astir at this statement. ‘They said in one voice. ‘‘.How isit that your husband came? Only four days ago he set out for foreign lands.”’</p>
+<p>‘*T do not know anything except this that I have spoken the truth.”’</p>
+<p>Nobody believed in her words. Some suggested that she should be subjected to some cruel punishments. Others said, “‘ A pit should be dug out in a near place waist-deep and she must be thrown into it and bulldogs set on her.””</p>
+<p>Sonai, the mother-in-law, intervened at this stage and said, ‘‘ Let her be treated as a servant of the house engaged to do menial work.”</p>
+<p>Chorus.—Ob ill luck !</p>
+<p>As a menial of the house she worked night and day and had only two meals a day. The sister-in-law came to torment her with the weapon of her sharp tongue every time. The baju (ornament of her arm), the necklace, the flame-coloured sadi, the bracelets, the hansuli (the golden ornament of the neck), the golden pendants of the ears were all taken away one by one.</p>
+<p>In the morning she rose and cleared the dung of the cowshed. Them she set herself to dust the compound of the house. She cleansed the room and brought water from the river, covering her beautiful person as best as she could with torn cloths, One day Bivala ordered her to orend eight pounds of raw chilly, In deep anguish Bhelua shed tears but did the task all the same. Her hands got burnt with the stringent spice and Ler heart palpitated in great pain. Over and above all these, Bivala showered abuses on her.</p>
+<p>She was scarcely given any meals worth the name. Night and day she wept. But when she was alone in her room, she sang the baramasht song to assuage the pain of parting from the lord of her heart. (Ul. 1-117.)</p>
+<p>Xx, Tae BARAMASHI,</p>
+<p>‘The new year has come with April bringing fresh beauties of Nature. Alas ! where is the husband of my heart gone! In my own home, I am as one homeless. There is none here whom I cani call my own. Alas! in what shores are you roaming and of what seas are you counting the waves when I am pining away for you here?</p>
+<p>‘* Tn May the fruits are ripe. They hang from the boughs of trees. Who will, alas! fill the basket with mangoes and jacks to present them to me. Had IJ been a bird, oh my love, I would have gone flying to know your whereabouts.</p>
+<p>‘* Now it is June. The clouds are pouring fresh waters on fields and rivers. Oh my love, a torn cloth IT wear and that is wet with my tears. None is there to whom I may open my heart, and my grief is not such as can be told to others.</p>
+<p>‘In July, the peasants.are busy sowing seeds near swamps and marshes. -On such a day did you bid farewell to me, leaving the doors of the room open. That unfortunate day I can never forget when my sweet parrot cut the chain off its feet and fled from the cage.</p>
+<p>‘“Tn August, the rays of the sun are piercing and more so are the words of my sister-in-law Bivala. I go to the landing ghat to fetch water and often do I cast my glances at the river fully swollen and strain my eyes in the hope of seeing my beloved come again.</p>
+<p>‘Tn September, the moon smiles bright in the sky. In my heart I perceive the tender call of love sweet like the sound of a flute. Oh my love, my colour once so fair has faded. ‘There is none who cares for me. In my dreams I see you and my heart bursts in grief when I awake to find that it was a mere dream,</p>
+<p>‘Tn October, the milk within rice is thickened and takes the form of seeds. My mind yearns for you night and day. The flower of my youth will ere long fade ; before it does so, will you not, my gay bee, pay me a visit?</p>
+<p>‘Tn November, the rice in the fields becomes ripe. Alas! where hast thou gone, oh my Jove, leaving one who was so dear to you. I am now a servant in the house and they do not give me sufficient food to appease my hunger. Grinding the stringent chillies, my hands have got burns. Come, O lord, to see how miserable I am.</p>
+<p>‘* In December, the biting cold is unbearable without you. Beautiful and warm blankets, their inside filled with warm cotton, I had im plenty. They have taken them all away and given me torn rags (kanthas) im their place.</p>
+<p>‘* In January, the bitter cold attacks me with redoubled severity and causes the very tigers to howl in their wild homes. Need I say how miserably do I pass the month ? I burn charcoals in my bed-room and thus warm myself a little. The inclemencies of the season may be put up with, but how can T bear the mental anguish which burns me like fire ?</p>
+<p>**Tn February, the southern wind blows, the cuckoo sings, causing me unbearable grief. Oh when will luck smile on me and you will come back to meet me ?</p>
+<p>‘‘The year has drawn to a close and it is now March. Where and when may I find you isthe one thought of my mind. To what shores, to what port, hast thou gone for trade ? Who will tell me ?” . (Ll. 1-48.)</p>
+<p>XI. On tue River Bank.</p>
+<p>One day Bhelua went in slow steps to the riverside for fetching water. She was all alone. She was weak as she had no meals that day. She walked through the village path. Her left eye felt a tremor and her breast beat in fear, indicating the approach of some danger unknown.</p>
+<p>When she came to the landing ghat, she fell an uncontrollable fear and began to cry loudly, ‘f Oh my love, by this stream have you gone to foreign land. Why did you not take me with you as I had prayed ? I am weak and cannot bear the weight of this heavy pitcher filled with water. You left me in the custody of your mother and sister. Just see what plight they have put me to.” She recollected the home of her childhood. Sister of seven brothers, she was seldom required to do any work. She used to put on a chaddar embroidered with gold. A hundred maid-servants there were to carry out her most trifling wishes. Now is she the servant of Bivala—alas ! how hard is her lot. Valuable couches she was accustomed to sleep on and now her lot is to live in a cowshed. Accustomed to scent herself with attar and other perfumes, now she has her body lying soiled with dust and mud. She used to live in the secure confines of the inner apartments where even the sun and the moon dared not have a peep at her face. Now, alas! it is her lot to come to the river ghat for taking water without a companion and through the public road !</p>
+<p>‘‘Oh my dear merchant, oh my love,’’ cried she, ‘“come and behold your dear wife, sent to the river ghat like a menial to fetch water.”</p>
+<p>She placed the pitcher on the bank and got down to bathe. Her luxuriant hair so profuse om her head was caught by the tide and it seemed to require some effort on her part to gather it together and free it from the hold of the strong current. When she rose, her hair fell to her feet and she remained standing in the sun for some time for drying it. (Ll. 1-82.)</p>
+<p>XIT. Broa THRE MERCHANT,</p>
+<p>Now I am going to describe Bhola, the merchant. He had travelled to the port of Masli Bandar. There he had filled his ship with cargo and was returning home, He had journeyed by land, had crossed rivers and canals and was now near the port of Safla.</p>
+<p>Chorus.—Your youth is passing in vain, oh maid.</p>
+<p>Coming to the landing ghat, he cast his eyes on all sides, and spied a damsel of surpassing beauty who looked like a fairy descended on earth. ‘‘ We all know that there is the moon in the sky without a peer, but how strange it is that we should find another shning on the riverside,’ thus reflected he.</p>
+<p>Mad with a desire to secure the beautiful one, he discussed with his sailors as to how he could carry out his wicked end.</p>
+<p>Who, alas! can fight with ate ? Bheluawas forcibly carried off by Bhola.</p>
+<p>The ship flew with the speed of lightning and unfortunate Bhelua lay stunned with grief at this new danger. She beat her head against the mast til! it bled. She attempted to drown herself im the river but the rowers caught hold of her by force and prevented her from doing so.</p>
+<p>Chorus. —O God, how unlucky is the girl!</p>
+<p>‘* Oh pigeons that fly in the sky, travellers of the illimitable expanse are ye. Tell my love, if ye see him anywhere what has happened to me. Oh river flowing to distant lands, you may chance to meet my love. Tell him all about my sufferings. Oh waves who are in perpetual hurry to see new shores and are dancing in glee, tell him if you happen to meet him, that poor Bhelua will no more be allowed to seek his sweet embrace. Oh winds blowing in the south who visit the whole world in the twinkle of an eye, give an account of this miserable one, if you happen to meet him. Oh bad luck! why did I come to the river ghat The wicked Bhola has seized me finding me al] alone.”’</p>
+<p>Bhola, the merchant, approached her and said, ‘‘ I am here, oh beautiful one, to tell you that Iam going to take you to the city of Kattani. I amthe master of a large property and have a house which is like a palace. I am going to marry you under the Nika system and I shall spare no pains to make your life happy. Like a flower bearing in its bosom a sweet treasure of honey, why should you live alone ? I will give you a couch of gold to rest on. Pray, do not waste your youth in vain but consent to my request and you will be the happiest of mortals,’’</p>
+<p>She began to weep as she heard these words. ‘‘Alas ! Where is my beloved Amir gone, why did I not die before listening to these foul words?’</p>
+<p>When Bhola heard her mention the name of Amir, he said, ‘‘ Believe me, oh damsel, Amir died the other day in the port called Masli Bandar. We were all present at his funeral and he was buried in our presence. Itis no use, sweet damsel, lamenting over him now. Come with me to my house, and you will find me Just the man for you. Your slender body will be covered with gold ornaments. For your chandrahar (waistbelt). will spend a lakh of rupees. Fie, you are wearing a torn rag. I will give you a nilambart (blue-coloured sadi) of the finest quality. You will have gold ornaments for your nose and ears, and your necklace will be a string of the largest pearls to be found in this side of the country. Your handsome figure has charmed me and you must note that I have known your real value as a jeweller knows the price of his jewel. Wealth, riches and all thatI have I will offer you and I will cut off all connection with my other wives by divorce. But, should you like it, they will be your maidservants, ministering to your comforts. When you will be at your meals, they will wash your hands. Your meals will consist of fine chickens, curry and first class rice called the tulstmala, Tn my inner apartments there is a smiling flower-garden where you and myself will delightfully ramble in mornings and evenings. On the second floor of my palace I have a rest-house to enjoy the breeze. There is a golden couch in that room, on which is spread a soft milk-white bed. We shall both be very happy there. You will prepare sweet betels and put them into my mouth. It is very well that the young merchant Amur is dead. You will find an infinitely better husband in me.’’</p>
+<p>Bhelua did not set a cowric’s value to the words of this licentious wretch and began to reflect thus with ber head bent low, ‘‘ Had any evil befallen my lord, as this wicked man says, the red sign of luck on my forehead would have faded. My heart by its secret beatings would have known of it before any. information from outside had reached me. My eyes world have felt a tremor indicating the evil.”’</p>
+<p>She took her firm resolve, and cared not for what the result would be. When Bhola approached her again with his wicked proposal, her eyes wore the purple hue of anger and became like a flaming Java flower. She said, ‘‘A great mishap is awaiting thee, vile man, as thou hast dared carry me by force in this way. ‘The evening lamp will no more burn in thy house. This is my curse and for immediate reward, here do I kick at thy wealth and all that thou hast to offer.’’ Bhola retorted, ‘‘ The bee does not leave a full-blown flower, because there are thorns. Know me to be such a bee maddened by your charms. You are now in my clutches and there is no escape this time.’’</p>
+<p>One night when all were in profound slumber and the ship lay moored on the shore and only the snorings of the oarsmen were heard disturbing the general silence, did Bhola approach the cabin where Bhelua Jay in her bed. He felt that tremor of heart which all sinners and<sup id="fnref:p171-1"><a class="footnote-ref" href="#fn:p171-1">8</a></sup> She had perceived the wicked motive of Bhola. So when at such an hour of night she saw him standing near her, she was greatly frightened. She felt what the deer feels when caught by a tiger.</p>
+<p>Bhola.</p>
+<p>‘* Comply with my wishes, my love. Look but once at me with a smile and yield yourself to my loving embrace and I pray this to you on bended knees. Why should you be constantly under the shadow of a grief? Be rightly counselled and fulfil the earnest desire of my mind.’</p>
+<p>Saying this at the impulse of a passion that surged in his soul, he advanced towards.Bhelua and tried to catch her by force. She retreated a little and tried to lull the wicked one into patience and hope by a device.</p>
+<p>“T will now open iny mind to you and tell you the truth if you will wait a little while.’’</p>
+<p>Bhola.</p>
+<p>‘&lt;Tell it, oh love, tell me what itis. [Iam dying with inipatience. When will the golden hour of luck come to me and the moon of heaven be in my possession? ”’</p>
+<p>“Wow can I tell you now? You must first of all take a vow in the name of God turning to the West like a true Moslem that you will act as I will ask you. Thenonly can I frankly tell you all that is in my mind.’’</p>
+<p>Bhola.</p>
+<p>‘* Yes, I do hereby take the vow. Know me as your slave. I will carry out your command at all costs.’</p>
+<p>He took the holy name of God and looked expectantly at the damsel for her favour. Bhola was verily like a bull drawn with a rope in the nose by its master. Slowly she said now, ‘‘ For six months you must not come to me. Tf you violate my wishes, know that I will commit suicide by drinking poison. There is no doubt of this. I will die if you apply force. During these months I will fulfil the vow of abstinence (Iddat) which it is incumbent on every Mohammedan girl to do on the death of her husband.”’</p>
+<p>Like a snake under the touch of a charmer’s wand, Bhola bent his head low, left the place, yielding to a wild train of thoughts. (LI. 1-186.)</p>
+<p>XUTI. An Account or AMIR.</p>
+<p>In due course the merchant Amir came to the city of Ujjain und reaped large profits by his trade. In fact, he became master of lakhs. Fortune favoured him and by her simile the outlook of his trade took a glorious turn, so that if he touched a handful of ashes, it readily changed into gold.</p>
+<p>The more he got, the more he coveted and in the course of his trade, visited Masli Bandar. Immense were his earnings and he made many valuable ornaments for Bhelua. His heart leaped in joy on account of his wonderful success in trade and he forgot for a time the sweet attractions of home.</p>
+<p>Some months passedin this way. One night he dreamt a bad dream. His heart beat quick and he found no rest. He called Captain Goural Dhar to his presence and said ‘* Be prepared at once; take what money will be wanted for preparations and start at once for Safla.’’</p>
+<p>The ship was anchored off the shores of home. Slowly did the young merchant approach the house. Entering home, he saluted his parents. They did not say a word but their silent tears indicated some evil that had happened. At this moment came Bivala who said, you have returned now after full one year. The wicked Bhelua is no longer in our home. Marry a beautiful girl and be happy. Had Bhelua lived now, a great disaster it would have been to the family.’</p>
+<p>He could not understand anything, from this report and said, ‘‘ Where is my beautifu) Bhelua gone ?’’ ‘‘ Be cool-headed,’’ answered Bivala, ‘‘it is only three days that she died.”’</p>
+<p>Amir was, as it were, struck by thunder at the fell news. He trembled and-was about to fall down.</p>
+<p>Chorus.—Ob what anevil luck!</p>
+<p>Amir.</p>
+<p>‘“‘ What shall I do with my riches ? My trade and its success have no meaning for me now. Alas! where is my beautiful Bhelua gone? Wretch that I am, my eyes are still insatiate. I could not satisfy my thirsty eyes by feasting them on her to my heart’s content. I cannot bear to live without her.”’</p>
+<p>Lamenting in this way he made enquiries of Bivala, ‘“ Where is the grave of Bhelua?’”’</p>
+<p>Bivala.</p>
+<p>** On the seashore has she been buried.’’</p>
+<p>He hastened to the spot and saw a new grave. There he rolled in the dust and began to weep bitterly.</p>
+<p>‘“Oh my Bhelua,’”’ cried he, “‘ come to my breast. Is the cold earth sweeter than my bosom. By my life, arise from this lowly bed, my beloved. If you will not, take me to you.”</p>
+<p>Lamenting in this way for a while, he began to dig the grave and to his great wonder he discovered the dead body of a black dog in it. (Ll. 1-54.)</p>
+<p>XIV</p>
+<p>He left his home, his riches and all, and turned a Fakir for love. His gold-embroidered cap with the setting of jewels in it, his silken robes, the lungi, his palatial houseall, all he abandoned and turned an ascetic. He wore a very ordinary coarse cloth. From his shoulders hung the beggar’s wallet, and a torn cap he placed on his head. The mad Fakir wandered in..unknown paths, lamenting bitterly.</p>
+<p>Canals and rivers he crossed and came to a place called Chakria, There were many forests and small hills in that place. From there he travelled farther east and crossed the Sankha. Thence he came to the bank of the Kancha. ‘Oh my pet bird, where hast thou flown away,’’ cried he again and again, and like one whose wits had completely run out, wandered through many unknown regions till he reached the river Kancha. There were no more any tears in his eyes. His head was unsteady. On a sudden impulse he leapt into the cana], It was the third day of the waxing moon and a high and strong current was running on account of the flow-tide. The mad man was carried headlong to the north. He crossed with great difficulty the whirlpools of the Karnaphully and reached the mouth of the Issamuti. He was pinched with severe cold and began to shiver. But his destiny would not allow him to stop. He marched towards a place called Rajanya. In the district of Rajanya there was the village Syed Nagar and in that place lived a musician named Tara Barui.</p>
+<p>Tara Barui’s power was wonderful. If he played on his violin, the river ran against the current, changing her course to listen to the sweet music. The wild tiger became tame, the deer forgot all about the trap laid for it, and the venomous snake bent low its uplifted hood at the sound.</p>
+<p>Our young Fakir came to him and applied for being admitted as his pupil. He gave him an account of his distress and all that he had suffered.</p>
+<p>Tara Baru,</p>
+<p>‘You have come to the right place. Music will afford you a solace which you will vainly.seek elsewhere.’’</p>
+<p>Tara Barui made a violin for his love-lorn pupil. The body of the instrument was made of Bailan wood. Its ears were made of fine Manpaban and the strings were prepared with the veins of Daras snake. The bow was rade of the wood of Narsha. The violin thus prepared was wonderful to look at.. The accomplished artist’s hand was so gifted that as soon asthe bow was applied to the strings of the instrument; it gave out a sweet cry calling ‘ Bhelua,’ ‘ Bhelua.’</p>
+<p>Unmindful of hunger and thirst, and heedless of physical pain, from door to door the young Fakir wandered playing on his violin and as he did so, tears came forth unceasingly from his eyes. In storm and rain he wandered, his body all wet with showers. In the scorching rays of the sun, he wandered about, exposing himself to burning heat and in severe cold he walked with his body trembling like a banana-leaf. Thus travelling from place to place towards the west our Fakir came to a city called Faitabag. At the foot of the hills there was the pass called Khoolishir Dhala. On the west of this pass lay the beautiful city of Kattani adorned with many fine buildings and palaces,. (LI. 1-48.)</p>
+<p>XV. In tur House or Buona.</p>
+<p>The sun’s rays sparkled on the crests of trees and the day was drawing to a close. At that hour of the day, Bhola who was profligacy incarnate came to the room of Bhelua. He had a sweet betel in his mouth and his heard was scented with attar. Slowly he entered the room and said, ‘* Now your term is over. Six months have passed and you must remember your promise now.”’</p>
+<p>Bheiua.</p>
+<p>‘‘T have known no peace of mind. You must excuse me, good merchant.”’</p>
+<p>Bhola.</p>
+<p>It is not for you to seek pardon, I beg it at your hands. What good, my love, will you reap by playing deceit on me in this way ?”’</p>
+<p>Just at this moment, the young Fakir wearing a torn rag stood at the door outside»and played on his violin which cried ‘ Bhelua,’ ‘ Bhelua.’</p>
+<p>The beautiful one was startled at the sound and Bhola said smiling, ‘‘I beg of you a humble boon. Make yourself merry. I have settled the date of marriage, it is to take place to-morrow by your kind consent.”’ Just then was heard again the sweet sound ‘‘ Bhelua”’ from the violiv. The sound filled Bhelua’s mind with a strange emotion, and she could find no rest.</p>
+<p>Bhola.</p>
+<p>‘‘Now tell me, dear, if you agree. To-morrow you must recite the sacred word of scripture. The Kazi wil! be called in to minister to the function.’’</p>
+<p>SSEENee<sup id="fnref:p178-1"><a class="footnote-ref" href="#fn:p178-1">9</a></sup><sup id="fnref:p178-2"><a class="footnote-ref" href="#fn:p178-2">10</a></sup> The mad Fakir was playing on his violin again and again. It seemed that some one was sweetly crying calling Bhelua by her name. She came out of the house and ascending the roof cast her glance on all sides.</p>
+<p>A torn rag he wore and moving to and fro, played on his violin, His hair was brownish and his beard had grown Jong. He played on his violin, and as he played, he shed incessant tears.</p>
+<p>Bhola stood behind Bhelua and said, ‘‘Now I wait for your answer. (five me the pleasing word of consent.”’ Bhelua was listening to the music of violin, unmindful of everything else. The word that came unconsciously from her lips was ‘‘ Wait.’? She was closely observing the Fakir and now she knew that it was none other than he. Her eyes were glistening with tears.</p>
+<p>At the request of Bhelua, Bhola granted permission to the Fakir to occupy a room in the house. (ul, 1 36.)</p>
+<p>XVI</p>
+<p>The Fakir took his meals and retired. He had no sleep in his eyes and no rest in his mind. At a deep hour of night, Bhelua mildly knocked at his door. There was no response. She thought that the Fakir had fallen asleep. She again gave a gentle stroke at the door and said in a whispering tone, ‘‘ Open the door, my lord.’’ The mad Fakir hurried to the door and they met. ‘‘ Oh my merchant’’ cried Bhelua and bound him in her arms. Tears fell incessantly from both her eyes. Like pigeons they clung to each other locked in close embrace. Not a word escaped their mouths but their eyes shed copious tears. She was overpowered with an emotion inspired by extreme happiness and extreme sorrow, and with outstretched eyes lay gazing at the face of her husband.</p>
+<p>A little abashed, Bhelua fell at his feet and saiuted him. She gave a full account of herself, of all that she had suffered.</p>
+<p>‘*Tn the depth of night you paid me a visit and left the doors of my room open without telling me anything. Your sister Bivala saw the doors of my bed-room open and spread a scandal which caused me great woes. Your mother and sister counselled by the neighbours had at first driven me from the house and on a second thought gave me a place there as a maid-servant. I cannot describe the oppressions to which I was subjected. I was sent to the river ghat to bring water all alone, and when returning home with my pitcher full, L,was forcibly carried off by Bhola’s men. I have been living, at this wicked man’s house, and all the time I have avoided him on: one pretext or other. But it breaks my heart to tell you of my present situation. Friday next is the date fixed by Bhola for our marriage under the Nika system,”’</p>
+<p>Amir.</p>
+<p>‘“My mother and sister told me that you were dead. I dug the spot which they pointed out to me as your grave and found the corpse of a black dog init. The world has since seemed to me as hell and hence I took the garb of a Fakir and have been wandering aimlessly throughout the country.”</p>
+<p>Bound in close embrace they passed the night in conversation, weeping as they talked. Bhelua said, ‘‘ The night will be soon over. Let us fly away from this place at once.’’</p>
+<p>Amir. » TT am the son of an honest man and not of a thief. T cannot agree to go away like a thief, stealing you as Bhola did.”’ od © yBUN]L Ry</p>
+<p>The crows were crowing and the gay note of the cuckoo wag heard. Bhelua did not contradict her husband and went away in a pensive mood.</p>
+<p>XVIT</p>
+<p>The Kazi (Magistrate) of that town was an old man named Munaf. In the morning of the next day the Fakir filed a petition in his court.</p>
+<p>He was seated on his gadi, leisurely smoking his winding pipe, and his constables and peons were assembled there, awaiting his orders...The Fakir salaamed him and stated his case as to how Bhola, the, merchant, had forcibly carried his wife away. On reading the petition Kazi Munaf got angry and instantly issued a warrant for the arrest of Bhola.</p>
+<p>The peons and constables) carried out his orders and brought Bhola to the court. The Kazi threw a curl of smoke from his mouth at-his face and said, ‘‘Is it a fact that you have forcibly brought the wife of this Fakir and are going to marry her to-day?”</p>
+<p>Bhola,</p>
+<p>“It isafalse charge. This Fakir is a mad fellow. What do I know about his wife? He is a very wicked man. On the plea of playing on the fiddle he visits the houses of people and seduces their wives if they are beautiful.”</p>
+<p>The Kazi was ninety years old and had only ten years to complete his centenary. He had nota single tooth in his gum, but still did not lack in sweet words to captivate a woman’s heart. In his youth he was notorious for his licentiousness. He had outraged the honour of hundreds of women. Now his bed lay, so to say, ready in the grave ; yet his nature had not improved a bit.</p>
+<p>‘“* Now I have secured a flower in full bloom and full of honey,’’ thought the Wazi and then spoke out, ‘“‘T order you, merchant Bhola, to bring the woman here at once. If you can prove that she is your wife, you will undoubtedly have her back and I will send the Fakir to prison for seven years.”</p>
+<p>Bhola went home, and instructed Bhelua as to what she should say; then she was carried to the court ina palanquin. When she came out, people were dazzled by her beauty. She looked like a flash of lightning, fallen on the earth. As be cast his glance at. her, the Kazi’s head was turned. He said, ‘Tell me, dear lady, without fear or shame, which of the two men that claim you is really your husband.’’ Bhelua replied, “* Pray, hear me, noble Kazi. This mad Fakir is the lord of my heart.’’</p>
+<p>The Kazi got very angry with, Bhola and drove him away from his presence. Then he called the Fakir and beg to argue with him in this way: ‘You are not the fit man for this lady. This yonymust)admit for the sake of truth. A dog cannot expect to be served with clarified butter. Now listen to me, you Fakir, that play on the violin. It is the bee that drinks honey from the flower. The worm lives on grass or leaf. So you too must look for what is suitable for you. You are not the proper person for Bhelua. If you take her to you, some one else will carry her off and you will come to vex me again. In_ this court there is a heavy pressure of work and I cannot attend to your complaints every day. Leave Bhelua with me. She will be happy here. I will give her a golden couch to sleep on and she will have proper meals and raiments.”’</p>
+<p>The Fakir beat his breast in despair. Alas, the heart of Munaf Kazi was hard as stone At a hint from the Kazi his constables and people forcibly drove the Fakir away. Alas who can fight with luck ? Bhelua spent her time weeping at the house of the old Kazi. Shedid not take a morsel of food nor a drop of water at that house. She fell very ill and was confined to bed.</p>
+<p>Meanwhile Amir arrived at the port of Safla and told his father his sad story with tearful eyes. The mother too heard everything and her heart was about to break in sorrow.</p>
+<p>Manik, the merchant, ordered Captain Goural Dhar to prepare a navy of fourteen ships at once, saying, ‘*My soldiers and lathials must go all and they must drown that small town of Kattani in the depth of the sea.”’</p>
+<p>In the port the cry ran, ‘“Get-ready.’’ The general of the army hurriedly prepared. bhinself for the encounter. Some of the soldiers ran forward with long spears in their hands. The North-Western sepoys were conspicuous by their long moustaches. A partof the army had guns on their shoulders. From their waist-belts hang sharp swords covered under sheaths. The lathials were there with their long bamboo poles and luthies. Some took clubs huge as posts in their hands. There was'no end of foot-soldiers. Tu all ten thousand sepoys marched to the field. Fourteen of the ships were ready on the shores at the command of Captain Goural Dhar.</p>
+<p>The ship named Forkan went ahead; it- had in it a library of the Quoran and its commentaries. Next went the ship on board of which was the merchant himself. The third ship, the Kalyan, carried guns and cannon and the fourth, the Kanchanmala, had a store of ammunition of gunpowder and bullets. Then came the ship Guadkar on board of which were the splendid retinue and soldiers of Amir. The sixth ship Hansanad contained men armed with lathies. The North-Western sepoys were on board the ship Syamal Sundar. The ship Hungar (lit. the Shark) carried the instruments of war-music, the horns, the big drums and tabors. The ninth ship called the Khatapatt was filled with lathies made of bamboos called Keta Bairsha. The next ship Rangmala had in it big targets, swords and daggers. ‘The ship Hakchor contained a store of food that would last for six months. The next one the Aul Baul carried many tons of very fine rice and the Hurmur was filled with tanks containing drinkable water. The last of all Lakshi Dhar (lit. the abode of the goddess of fortune) was manned by Captain Goural Dhar himself. The fourteen ships marched with great uproar, and the drums and horns sounded a note of war which deafened the ear.</p>
+<p>The soldiers raised the cry ‘‘ Badar.’’ The sea-fish and the shark fled away fromthe course followed by the ships. The winds blew and the sails, fully swollen, made a cracking sound. In three days they reached the port known as Kattani. On reaching the shores, they fired a cannon. It sounded like the thunder that comes out breaking the very bosom of the sky, (LI. 1-114.)</p>
+<p>XVIII. THR Ewnp.</p>
+<p>The Kazi Munaf was frightened at the report he received and called at the house of Bhola. He said, ‘‘T have beer put to great trouble on account of Bhelua. She is the very nymph of heaven and is in the bloom of youth. Old as Tam, she has rejected all my overtures. She is in love with you. Ishould like to send her to you. Be happy with her.’’</p>
+<p>Right glad was Bhola at these words of the Kazi. He thought that after all the girl had come round and been favourably inclined towards him. The Kazi said again,<sup id="fnref:p185-1"><a class="footnote-ref" href="#fn:p185-1">11</a></sup> ‘« It is to be called after my wife’s name-—Bhelua’s pond.’*? P. 105. was heard the thundering roar of the cannon from the seashore. The drums and the tabors raised a wildly confused sound,</p>
+<p>The Kazi resumed the conversation: ‘‘T hear that Amir, the merchant, is coming to take Bhelua.’’ At this report, Bhola wavered for a short time and then ordered his lathials and soldiers to be ready with arms. The constables and the peons of the Kazi also became prepared to face the situation. ‘‘ Be ready to meet the enemy ’’ was the cry that was heard throughout the town. The generals with daggers hanging from their waist-belts and targets in their hands assembled to defend the town of Kattan.</p>
+<p>Thousands of soldiers now came to the battle-field and a hard contest set in. They struck the drums and tabors with long sticks, and the confused uproar of the soldiers engaged in the fight made even the earth tremble. The army of Amir came up with a dash and from their guns issued a volley of smoke, covering the whole sky with darkness.</p>
+<p>The big cannon of Amir was fired and the bullets ran devastating the land. Sodarkit crew that one could not say if it was night or day. Many men of the city fell in the war and loud laments were heard from the cottages of the poor and the lowly. Some lost their hands, others their legs. Some again feigned to be dead and hid themselves amongst the slain. The sea itself began to tremble in great commotion. It looked as if the fair regions of God were all going to be drowned. Forscven days the battle raged with great fury and on the eighth the combined armies of the Kazi and the merchant Bhola were completely defeated and they made a precipitous retreat.</p>
+<p>A vigorous search was made for Bhola who was caught after some time. Amir passed the sentence of death on him. Goural Dhar slapped the Kazi onthe cheeks. Already his life was almost extinct with fear and age. He rolled on the ground in an unconscious state and then lay like one dead without sense or breath.</p>
+<p>The young merchant called his soldiers and said, ‘‘ You have now one thing todo. This wicked Bhola was my enemy ; though I have taken away his life, my thirst for vengeance is not yet appeased. T want to set up a memorial of Bhelua on the site of his home. Do you destroy his house, wiping away every sign of it and there on that unholy ground dig a big pond. It is to be called after my wife’s name ‘‘ Bhelua’s pond.”’</p>
+<p>After this, Amir went to the house of the Kazi to see Bhelua. (LI, 1-56.)</p>
+<p>XIX</p>
+<p>Bhelua, we have already stated, had fallen ill at the house of the Kazi. She had been reduced to a skeleton and that bright complexion of her’s had faded and become blackish. In deep dejection she had given up taking her meals and her head had-gone wrong. At times she cried like a child and at others burst out into an unmeaning laughter. Often did she babble out an unconnected tale or sang a baramashi song. When Amir saw her, she had become stark mad.</p>
+<p>In this condition she was brought on board the ship. Amir said, ‘‘ Alas! for whom have I fought this hard battle? The bud has faded before it bloomed. Scarcely was the roof of the house completed when Providence has destroyed it by fire. Before water has sprung out, the pond dug by me has turned into adesert.”’ He clasped the hands of Bhelua in deep affection, and tears flowed from his eyes, but {Bhelua did not say a word. She only stared with an unmeaning gaze fixed on him.</p>
+<p>The merchant returned to port Safla, having achieved victory in the war, There was a general illumination<sup id="fnref:p189-1"><a class="footnote-ref" href="#fn:p189-1">12</a></sup> in the town by the order of Ins parents and a warm reception was accorded him by the citizens. Ladies of all descriptions, housewives, widows and neighbours came to the merchant’s house ; some sang festive songs and others cried ‘‘ Victory.”” The nahabat orchestra was played at the Janding ghat and the whole place echoed to the sound of drums. People crowded at the landing step. The fourteen ships had returned, and one of them carried the dead body of Bhelua. On the sea shore a grave was dug out and Amir was seen wandering night and day near that spot. He had lost all appetite. Not a word did he utter to convey his mental anguish. Every drop of blood seemed to have flowed away from his heart and his eyes showed no sign of tears.</p>
+<p>On the night of her burial, Amir saw seven fairies descending from heaven. They called aloud for Bhelua and he saw her rising from the grave and flying up to heaven in their company. (ii). 1-80.)</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0131.jpg" alt="Page 131 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 131.</strong> Page 131 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0132.jpg" alt="Page 132 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 132.</strong> Page 132 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0178.jpg" alt="Page 178 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 178.</strong> Page 178 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0181.jpg" alt="Page 181 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 181.</strong> Page 181 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0186.jpg" alt="Page 186 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 186.</strong> Page 186 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0189.jpg" alt="Page 189 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 189.</strong> Page 189 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 131–190 of the <a href="https://www.indianculture.gov.in/rare-books/title=Eastern_Bengal_Ballads_Vol._III_:_Part_I/nid=240078">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p140-1">
+<p>traditions about this ill-fated pair. Facts are often found mixed with fancy in these traditions but they all attest to&#160;<a class="footnote-backref" href="#fnref:p140-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>cow-dung,' for it will soil her clothes. Do not allow her to&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-2">
+<p>Every Bengali woman, high or low, has to handle the dung-pastes, They serve the purpose of soups in washing the floors and compounds of houses, and are believed to be disinfectants. This custom iy being given up in towns, but the dung is still considered indispensable in regard to kancha houses, hundred faults and the father spoiled her by indulgence.&#160;<a class="footnote-backref" href="#fnref:p155-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p156-1">
+<p>Gentiana cherayta.&#160;<a class="footnote-backref" href="#fnref:p156-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p158-1">
+<p>Tear me, my own Goural Dhar. We must immediately start from here and go to the city of Ujjain for trade.&#160;<a class="footnote-backref" href="#fnref:p158-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p160-1">
+<p>Badar is a corruption of the word Bajra. In Bikrampur, the village Baira Yogini is called Badar Yogini by the people. We have many instances of the kind. The word Bajra was used to indicate the Buddha, the Bajrashan having been one of his favourite seats of Yoga. In Java we have the Bara Bahadur temple, evidently a corruption of the word Bara Bajra or the great Buddha. In later times, the Mahomedans associated ‘‘Badar’’ with the name of a Pir.&#160;<a class="footnote-backref" href="#fnref:p160-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>Mention of Sapteshwari har we find in Kayi-wankan,&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p171-1">
+<p>criminals experience before doing a foul deed. The girl was indulging in wild thoughts; there was no sleep in her eyes.&#160;<a class="footnote-backref" href="#fnref:p171-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-1">
+<p>Bhelua w</p>
+<p>tening to the mus</p>
+<p>e of violin.&#160;<a class="footnote-backref" href="#fnref:p178-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p178-2">
+<p>98.&#160;<a class="footnote-backref" href="#fnref:p178-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p185-1">
+<p>She is very ill. During her illness, she speaks of nothing except you and wants to see you again and again.”’ Just them&#160;<a class="footnote-backref" href="#fnref:p185-1" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p189-1">
+<p>On the night of her burial. Amir saw seven fairies descending</p>
+<p>from heaven.”’ P, 106-&#160;<a class="footnote-backref" href="#fnref:p189-1" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="coffin-stealer.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. Coffin-stealer">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. Coffin-stealer
+</div>
+</div>
+</a>
+<a href="the-ballad-of-hatti-kheda-or-elephant-capture.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. The Ballad of Hatti Kheda / Or Elephant Capture">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. The Ballad of Hatti Kheda / Or Elephant Capture
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

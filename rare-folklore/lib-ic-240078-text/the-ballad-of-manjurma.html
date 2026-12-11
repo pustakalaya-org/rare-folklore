@@ -1,0 +1,591 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-240078-text/the-ballad-of-manjurma.html">
+<link rel="prev" href="general-introduction.html">
+<link rel="next" href="coffin-stealer.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>1. The Ballad of Manjurma - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#11-the-ballad-of-manjurma" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+1. The Ballad of Manjurma
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Eastern Bengal Ballads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eastern-bengal-ballads.html" class="md-nav__link">
+<span class="md-ellipsis">
+Eastern Bengal Ballads
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+General Introduction
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+1. The Ballad of Manjurma
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-ballad-of-manjurma.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+1. The Ballad of Manjurma
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-ballad-of-manjurma" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 The Ballad of Manjurma
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="coffin-stealer.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. Coffin-stealer
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-bhelua.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. The Ballad of Bhelua
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-hatti-kheda-or-elephant-capture.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. The Ballad of Hatti Kheda / Or Elephant Capture
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ayana-bibi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. Ayana Bibi
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-kamal-the-merchant.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. The Ballad of Kamal the Merchant
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="shyam-ray.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. Shyam Ray
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chaudhuris-larai.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. Chaudhuri’s Larai
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="gopini-kirttan.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. Gopini Kirttan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lament-of-the-daughter-of-shah-shuja.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. Lament of the Daughter of Shah Shuja
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-lay-of-the-twelve-shrines.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. The Lay of the Twelve Shrines
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-fight-at-manipur.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. The Fight at Manipur
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+Appendix
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#11-the-ballad-of-manjurma" class="md-nav__link">
+<span class="md-ellipsis">
+1.1 The Ballad of Manjurma
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-1-the-ballad-of-manjurma">Chapter 1: The Ballad of Manjurma<a class="headerlink" href="#chapter-1-the-ballad-of-manjurma" title="Permanent link">&para;</a></h1>
+<h2 id="11-the-ballad-of-manjurma">1.1 The Ballad of Manjurma<a class="headerlink" href="#11-the-ballad-of-manjurma" title="Permanent link">&para;</a></h2>
+<p>THE BALLAD OF MANJURMA</p>
+<p>The ballad of Manjurma is evidently written by a Mahomedan, though I do not find the name of the poet anywhere: in the colophon. The characters are all Mahomedan, but the whole poem is closely permeated by Hindu thought, showing beyond doubt that a catholic spirit of assimilation of mutual ideas and a warm sympathy subsisted between the Hindus and the Moslems when this ballad was composed. The poet refers to the holiness of the Ganges (Canto VI, J. 82) though he is not the only Mahomedan to do so. The Sanskrit hymns composed by Daraf Khan in honour of the Ganges are well known in the country. The poet of the present ballad not only speaks of the holy river-am-terms of respect, but also “refers to the sanctity of) the dlast leaves (Canto VI, 1. 36). Kanai, our beloved cow-herd, was the symbol of love even with the Mahomedans, as we find it in old Bengali literature. Numerous Moslem poets wrote about Radha-Krishna love in the sixteenth and the seventeenth centuries, such as Nasir Mahomed, Syed Martuza, Fakir Habib, Shal Beg, Kabir, Sheik Lal, Sheik Faten, Sheik Bhikan, Akbar Saha, Syed Alwal, etc. And we are not, therefore, surprised by the respectful reference made in this poem to our pastoral god of Love. But is it not rather strange that the Moslem poet should pay his respectful compliments to Durga Dasabhuju ? (Canto VI, 1. 34.) In the country-side, however, there are many Mahomedans who still sing songsin honour of Kali. AndI knew a minstrel, named G6! Mabmud, who had organised a band of singers in the district of Tipperah and made it his avocation of life to sing songs of his own composition in praise of Kali, The exquisite song composed by him, beginning with the line ‘* Gaye fennel 4 aafl sya” still rings in my ears, though I heard it more than forty years ago. I have got with me some old Bengali manuscripts of the poems of the Manasacult in the hand-writing of Mahomedan copyists. In Hastern Bengal, there are professional Moslem singers who sing songs of Manasa Devi.</p>
+<p>The two great communities of Bengal—the Hindus and the Moslems—once thus joined their hands with each other in their festive ceremonies, apparently participating in their mutual beliefs without losing regard for their respective creeds. At Chhatarpur in Central India, I found Hindus organising regular bands to take part in the Mohurrum ceremony. Many Mahomedan Mosques were there founded and are’ stil] maintained by Hindu Rajas. Our Bengali literature is full of references to this happy state of fusion of ideas and of mutual participation in the festive joys of one another.</p>
+<p>In the face of all these evidences what should I say of the present bitter feelings that are rending the very heart of India ? We have already fallen low in the scale of national progress and if the two sections do not unite, the extirpation of the rank and file of Indians will be the inevitable result in no distant future. The glorious people who had fought on the plains of Kurukshetra, the invincible Jadus who had assembled in the shrine of Pravash were exterminated by communal and familydissensions in pre-historic days, and the same scene will be enacted in this Gangetic valley of ours—our ruin would be far more accentuated now by the circumstance that we have been enfeebled and have degenerated a hundred times more than in those days of India’s glory.</p>
+<p>The happy age when peace in communal matters was gaining ground in the past is infallibly reflected in these ballads which form a valuable record, not only illuminating pages of our obscure social history but</p>
+<p>PREFACE TO MANJURMA 5 also indicating the lines to be pursued by us for bringing about union and peace again in this vast country inhabited by people professing diverse religions.</p>
+<p>This ballad, though short, is full of unique interest. It obviously presents some points of difference from those composed by the Hindus. Though no one would believe that every woman is chaste and blameless im Hindu homes, yet the Hindu conception of feminine ideal is very guarded and scarcely allows of the portraiture of a lawful wife im love withanother man. The Vaisnava songs have a special sanctity attached to them by the allegory of spiritual love, and hence they should not be brought to bear on our present topic. But rarely in our vast secular literature of the past is there an instance of a woman bound in lawful wedlock, running astray. The Hindu poets did not like to depict what seemed abhorrent to them from their own ethical point of view. The air of our literature is assuredly stiff and puritanic on this point.</p>
+<p>But nevertheless we cannot blame the moral standard of other peoples who view matters from a different standpoint. The Mahomedan community—its literature and ethics—are permeated by a spirit of far greater freedom. They have been exponents of liberty, and from the very outset have warred against traditional customs and orthodoxy. We find this ballad composed by a Mahomedan, made pleasing to us by a rush of fresh air, breathing freedom from orthodox notions of sexual love. A Hindu writer of those days could never have portrayed Manjurma, doing full justice to her as the Moslem poet has done. The former would have sulked in anger at the thought of a wife running away from the lawful custody of her husband He would have poured forth volleys of anger at her conduct, condemned her by quoting verses from holy scriptures and by bringing im an array of typical ideals of Hindu women like Sita and Savitri by way of contrast. Theology and traditional faith would blind him to the glaring fact that she was a mere child and that the marriage was inhuman to the extreme from a commonsense view of matters. He would completely ignore another fact which would appeal to all people except the Hindus of the old school that in matrimony woman had the power of choice equally with man, and no one, however strongly equipped with the sanction of social authority, had the right to wreck another’s life.</p>
+<p>The chief merit of the short ballad consists in the author’s doing evenhanded justice to all parties. He creates a pathetic interest for the girl by describing her sorrows with which every right-minded man should have sympathy. He condemns the snake-charmer for marrying this pretty girl, laying stress on the incongruity of the situation in the most striking manner. But nevertheless he makes our heart beat in sympathy for poor Manir’s sorrows, so pathetically described in the last part of the ballad. Though we condemn him for the wrong course he adopted, yet he is not altogether shut out from our compassion. A wild man was he—this snake-charmer. He had all along shunned women as he held the sex to be treacherous. Yet at last he fell into the trap and was wrecked by the snares of a woman whom he had loved so dearly. Providence had thrown her in his way—-anyhow she was not there by his own seeking. It was a saintly feeling of compassion that had made him take her charge, fallen as she was in an utterly destitute condition. His subsequent career was chalked out for him by Fate, and while charging him with indiscretion in not thinking about the girl from the point of view of her natural feelings, we cannot charge the man with cruelty oras doing anything from anevil motive. The poet has compared him to a devil—to loathsome dung-—but nevertheless has given such fine touches to his aesthetic feelings that towards the end we feel our heart moved to extreme pity for him. This shows the great power of the poet as an artist. Grimly pessimistic, the snake-charmer has a lovely feature in his character—his childlike faith in the innocence and purity, verging on worship, of Manjurma. She was practising all along the characteristic tricks and cunning of her sex on her doting husband. But his romantic love founded on implicit trust in her character raises him far above the level of weak and sordid attach ment of alhenpecked husband so strongly condemned by ‘Tennyson in Guinevere :—</p>
+<p>«¢ T hold that man the worst of public foes</p>
+<p>Who either for -his own or-children's sake</p>
+<p>To save his blood from scandal lets the wife</p>
+<p>Whom he knows false abide and rule the house.”</p>
+<p>Bold and free is the utterance of the poet when he says that one who has Joved has really lived. A life not ennobled by love is stale and flat (Canto V, Il. 34-36).</p>
+<p>This compliment to love he pays in the case of a wile who has been untrue. It shows that he has transcended the limits of social tradition and seen matters jfrom a higher standpoint. At the same time, while calling Manir a devil (Canto ITI, |. 82) the poet does not condemn him to a place in hell where a devil should go, but in the last line of his poem, he has confidently stated thatthe miserable man, the inhuman monster, who, tottering and trembling in his path to the grave, wrecked the life of an innocent girl for seeking his own. comforts, is nevertheless entitled to a place in heaven because of his great love.</p>
+<p>There is no verbosity in the tale and the poet draws freely from the atmosphere of Vaisnava phraseology with which the very air of Bengal was charged in his time. But this point I reserve for fuller treatment in my General Introduction.</p>
+<p>The language, though occasionally coarse, is fully expressive, and brevity gives the ballad a unique interest. There is no theology, no propagandism in it. The poet like a true child of nature has warbled sweetly this song of love. I am sure J have marred the original beauty of the poem in my translation. But no apology, I trust, is needed from a foreigner writing in English, if he fails to reproduce the original charm of a Bengali song.</p>
+<p>From the language of the poem, it seems to be a production of the sixteenth century. Mr. Nagendra Chandra De, who supplied it, refers to the local tradition that the story was founded on fact. This song was at one time very popular in Mymensingh. Jt was latterly given up obviously because of the opposition of the purists who considered its tone to be unhealthy, and for a long time he could not secure more than a few scraps of this beautiful ballad. A persistent and dogged search has, however, ultimately succeeded in recovering it.</p>
+<p>A wonderfully clever man was this Manir—the snake-charmer who lived in the village of Kanir Bari.</p>
+<p>Cases of snake-bite, given up as hopeless by doctors, he cured by exorcisings, incantations and by the power of his mystic touch.</p>
+<p>Adept was he in Gadura lore and when he sprinkled holy water from his magic basket pala on the body of his patient, reciting mystic words, the man long given up for dead, would stand up and walk. And his fame went on increasing all the more as he charged no fee but offered his gratuitous service to all.</p>
+<p>Should any one out of.gratitude, offer him a meal or good drink, he would not touch it; nor would he accept even a betel or betelnut from any of his patients. Saintlike he did his benefaction, free of charge, not accepting a cowrie in return.</p>
+<p>Cases came to him of snake-bite where poison had vitiated a patient’s system for many long months; but such was the power of the healer that he who had come to him, borne in a litter, went away;on foot, a full and healthy man.</p>
+<p>Even when he failed to cure a man, Manir would make his power felt some way or other: for the patient, totally benumbed, would at Jeast utter a few words before he expired.</p>
+<p>Infallible were his charms and to this every patient bore testimony. In this world, canopied by a sky of limitless expanse, many charmers lived, but none dared match his lance with Manir of Kanir Bari.</p>
+<p>A celibate was he and lived alone, having no wife o¢ children. So deep-rocied was his prejudice agains women that not one of them he believed to be tene. He abborred even to look at one of the fair sex, ° (Li. 1-18.)</p>
+<p>One Jamiladdi, a Fakir, poor, decrepit and homeless, lived on the sea-coast| in a miserable cot with a little daughter—left by his dead wife as her last token on earth. Unlucky was the baby in. losing her mother in infancy. But the bereaved Fakir stayed im the cot day and night with the child, shedding tears and nursing her with care One day, the Fakir, while strolling by the bank of the Ganges, was bitten by a venomous snake. Quick like lightning, the venom spread from foot to brain and the Fakir, though a strong man, fell down on the ground senseless. Kith and kin he had none to share his misfortune. So for a time he lay alone on the bank of the Ganges.</p>
+<p>Some friends came up at last and carried him to his house. Hundreds of snake-charmers and healers of the country-side flocked to the spot at the report; they applied all their charms and skill to bring him round.</p>
+<p>A long application of their healing art—the rubbing of the body and the blowing over it with their breath,—the uttering of incantations and mantrus—all failed, till the healers sat down exhausted hanging down their head in shame.</p>
+<p>At this crisis they remembered Manir, the most famous of them all, and five of them forthwith went to his house and brought him thither in haste.</p>
+<p>First of all did Manir try to exorcise the evil spirit by means of a sieve sanctificd by mantras. Then did he try his magic basket and many incantations and charms acquired from the Gudura lore. Closely attending his patient he sat for hours together and applied all his charms, till he exhausted all his skill.</p>
+<p>How strange it was—the man who had never failed before could not show any success in this case. The Fakir was doomed to die and who could.stand against the decree of Fate? The venom of the reptile slowly spread over the system and eventually the Fakir succumbed to it.</p>
+<p>He is dead—he is relieved, but woe to the little child, forlorn and helpless! The Fakir’s death was a death-blow to her as well. Who would now save the orphan from the dangers that lay ahead? There she lay a helpless orphan, crying, beautiful as the fn} moon fallen on the earth. And though spectators there were in plunty tocry ‘‘alas! alas! ” none came forward to feed or nurse her.</p>
+<p>Alas! Tow many are there in this world to show active sympathy to one fallen in distress! The world is self-seeking. Oh my friends, none cures for the sorrows of others !</p>
+<p>For a time they pitied her all, but it was mere sipsympathy. Not one stayed but all went their way at last, and the fairy-like little thing lay weeping alone.</p>
+<p>All went away, but not Manir. He could not bear the sight of the little thing in distress. lt was still a baby, subsisting on milk. Manir thought for a moment and speedily decided his course. He took up the girl in his arms and came straight to his home.</p>
+<p>A rare man with a heart full of love for all was Manir,— the snake-charmer. As he had none in his home, neither wife nor child, this girl became his only care and he doted on her in his lonely home. A sympathetic and kind soul like Manir is rare on earth. He nursed her with affectionate care.</p>
+<p>As we said before, he had no trust in womankind. ‘“ Treacherous are they all, ’’ he thought. Hence he lived a bachelor, not wishing to bring one from the wicked sex to rule his house. Pessimistic and full of bitterness, he did not even cast his glance at any woman. He had a mosque at his house where he allowed no woman to come. If ever a woman crossed his path, he returned home, stopping his intended trip, for the sight of a woman he took as auguring ill for his purpose. (LI. 1-48.)</p>
+<p>Youth has dawned on her and often did she look askance at the way-side impelled by desire for a companion, natural to her age.</p>
+<p>Neatly did she perform her household duties, cooking meals for Manir and doing everything that he needed. He now enjoyed the comforts of home to which he had been heretofore a stranger, and in his lonely house he thus thought of the girl and of himself.</p>
+<p>‘‘Three-fourths of life have I passed, and the heat and passion of youth are gone. I never married all this time. No child have [ got to adorn my home. Declined as I am in the vale of years, there is none to do the nursings and the services that age requires. None will there be to look after me and cook my meals when IT shall be disabled from doing so.</p>
+<p>‘*T have always hated women, believing them to be wicked as a class. But my Manjurma seems to be an exception. I have reared her up from infancy with affection and care. Night and day have I kept a close watch over her and observed her movements. She is chaste and pure, and to this I can swear.</p>
+<p>‘* She has now attained her marriageable age. But how can I think of living at this lonely home, sending her away from here! Woe to me that I brought another man’s daughter to my home and contracted affection for one who is nobody to me. But my affection has grown and_ there is no doubt of it. I have built the image of a god with my own hands, and is it all for throwing it away with my own hands ?</p>
+<p>*¢ Womankind is untrustworthy and treacherous, save this Manjurma of mine. The plant was nursed by me till it has grown into a blossoming and fruitful tree, and are the fruits to be given away to others?</p>
+<p>‘* T do here resolve that to no other man shall I give my own Manjurma. The bamboo plant that has sprouted forth of itself in my house will be employed for the purpose of the house. From infancy onwards I have brought her up and I will not give her now to another man. I will marry her myself and keep her in my home.’’</p>
+<p>On one Friday of the waxing moon when the time was auspicious for marriage, Manir had his hands joined with hers, and the ceremony was gone through with due rites as laid down in the scriptures.</p>
+<p>He had grown so old that he trembled while walking, but she, in the full bloom of youth, looked healthy and beautiful.</p>
+<p>It was as though a charming fairy was by chance united with a devil, or a bud of lotus, glorious and bright thrown into a heap of dung.</p>
+<p>She wept and thought, ‘‘ How could I know that such a cruel thing was written on my luck? ike a tradesman’s ship laden with cargo, sinking inthe midstream am I lost inthe depthof sorrow. Oh! this great calamity was hurled by Fate, all unsuspected, and sudden has been the blow.”’</p>
+<p>The beautiful one thus cried incessantly, thinking of her condition. (Ll. 1-36.)</p>
+<p>Hasan was a young mam, handsome and accomplisheda fellow of decent taste who always cared for fashionable habits and attire. The youth passionately loved Manjurma from his young days.</p>
+<p>They were in love with each other, and being close neighbours, they often met in the village. Manjurma thought the day lost if she did not see the youth, and the same was the case with her lover who pined away the livelong day, if he caught no glimpse of the young woman’s face. Play-fellows they were even as children and kept company with each other in every little act they did.</p>
+<p>When youth came, the feeling deepened, and privately they met, expressing their passion to each other, and no one knew of their secret love. Manjurmé had cherished the hope that she would have Hasau for her husband and a similar hope had lurked in the mind of Hasan too. They had often met in secret when there was none at home, and the girl and her lover spoke out their hopes and fears freely. No obstruction seemed to thwart them. So they had passed all their early life in adreamy joy all undisturbed. It was strange-~passing strange—that the old snake-charmer should at such a time take a fancy to marry her. Three-fourths of his life were gone and only one-fourth remained. And yet the Fates had kept in store this great blow for her, smothering all her happiness. Manjurma cried night and day, as she pondered over her miserable lot.</p>
+<p>She cried and said, ‘None, alas, is there to extinguish the fire of my grief. How can I bear my lot. The fire smoulders and burns my body and mind. This human life is a rare blessing, but to me it has grown to be such an evil that the sooner I die, the better for me. My hopes are now all lost, and what good is there in dragging on this miserable existence? Often do I feel inclined to tie a pitcher round my neck and drown myself in yonder river,..lJow often also do I wish to end my life with poison. The sight of a forest draws me and I wish to throw myself into the mouths of tigers and bears. And when I see the birds flying above, happy and free, fain would T wander with them in the sky, free from miseries of the earth.</p>
+<p>‘* Unfortunate am I. from my birth. I cannot open to others the secret pain of my heart. For him who is my dearest would I turm mad. None knows how deeply I feel for him. For his sake, [am ready at this moment to give my life up. My heart is ladem with unsupportable grief when I see my beloved playing on his flute to beckon me, or sitting on the bathing-ghat to have a glimpse of my face. Oh, how tenderly does the sound of the flute appeal to my heart. Whata heart-rending tale of grief is unfolded to me by the pathos of that music. As I hear his songs, my eyes glisten with tears. Dear is he to me as Kanu was to Radha. How cruel is Providence who has separated us in this way and brought about this dire sorrow.</p>
+<p>‘* Nights pass as usual and spend them weeping ; days pass as usual and I spend them sighing.</p>
+<p>“My mind is no more in the work of this home of ours. My whole soul yearns for a sight of him, Sher Nl CASS tens GSS oat</p>
+<p>Mera)<sup id="fnref:p95-1"><a class="footnote-ref" href="#fn:p95-1">1</a></sup> and my eyes are ever strained to see his face to my heart’s content.</p>
+<p>‘* T sleep, hoping to dream of him. But alas! he does not appear even once in my dreams. It is the fear of scandal that is like a thorn in the path of my happiness.</p>
+<p>‘* From my house I see him seated on the landing-ghat, shedding incessant tears. The grief of this I cannot bear. Like silent fire, it comsumes my heart.</p>
+<p>‘* Should any one ask the real wish of my mind, frankly T would tell him that I would like to leave this land for ever and live with him in the depths of jungles, giving up the society of men and all that is honourable in their eyes.”” (Ll. 1-50.)</p>
+<p>One day Manir was called to attend a case of snake-bite far away. It was a journey of three days from his home. This was a good opportunity and Manjurma went to the landing-ghat to let know her lover by signs her heart’s secret wish.</p>
+<p>That evening he had resolved to put an end to his life, if he could not have a sight of Manjurma. His eyes were swollen with tears.</p>
+<p>He had come as usual and looked around with thirsty eyes. He saw everything there as before save the lovely face for a sight of which his eager eyes roamed on all sides.</p>
+<p>He became hopeless and desperate, not secing her come and jumped into the river to drown himself.</p>
+<p>Just at that moment did the fair damsel arrive at the spot and dragging him by her tender arms brought him to the bank. His life was thus saved. Clasping each other by their arms they returned home, happy beyond measure.</p>
+<p>Evening had passed away and Manjurma brought her lover to her home. With soft care and a hundred ways of love she made him sit oma cushion. She offered him fine chira, sweet cakes, and cooked curries of different sorts, sparing no pains to make them of good flavour and taste. Ib was, as it were, with the blood of her heart that she made these preparations and offered them to her lover. She completely captured bis mind by a thousand ways in which women are adept.</p>
+<p>They spent the night in pleasant conversation, and the night seemed to them to be fullof the joys of paradise. Three days and nights they spent merrily and on the fourth they met again’ and discussed their points at full length. They finally resolved thus, “‘ No more shall we live in this cursed land. Let us go to a distant, far distant place.’’ In the deep hours of night, the lovers set out for countries unknown and strange. Their path lay through jungles and forests. Like birds they flew into regions not known to them,-~as if a pair of parrots bad cut off with their beaks the chain that had bound them to a cage. Rivers and canals offered no obstruction to them, determined as they were to go. They fled away with the swiftness of an arrow flung from the string of a bow.</p>
+<p>Thirteen rivers they had crossed and seven seas, till they went far, far away. Her country she had abandoned for ever for the sake of one whom she loved above everything in the world.</p>
+<p>Love, my friend, is better than gold. It should be the only object of care in the world. Love is dear as the necklace of one’s breast. Jiven if one dies for the sake of love, that death should be more coveted than a dry and stale life. (Ll, 1-86.)</p>
+<p>Manir had now returned home and he called aloud for his wife. Alas! where was Manjurms then and who would give response to his call ?</p>
+<p>He tried to open the door which was closed. Through the crevices in the mud walls he peeped but the house looked empty like a desolate plot of land. He neither saw her nor heard her voice. He forcibly opened the door and cried aloud at the top of his yoice. When all search proved fruitless, he sat down and wept.</p>
+<p>‘* Alas,’’ said he, ““ where lay my enemy hidden all this time who has carried my Manjurma away, attracted by her beauty and youth ?- Alone I had left her in the house, quite unguarded. The wicked man found an opportunity to take her off. She was chaste and good and to this I can swear. ~ With tender care I had brought her up. Never did I allow her to go to the public road, to the landing ghat or even to the house of my neighbours alone. With my eyes fixed on my idol did I help her to grow to womanhood. Oh the misfortune ! when did the wild tiger enter into my lone!y house to carry her away ?</p>
+<p>‘* Unhesitatingly can I assure all who would want to know that she is blameless, chaste and of a pure and sineere mind. The wicked man is to blame, who forcibly carried her off.</p>
+<p>‘* Manjurm&amp; was to me like the bright stars of my eyes—the crown and perfection of womankind. Dear as my lifeblood and the very soul of candour and fidelity was she,</p>
+<p>‘Tf it is ordained by Fate that I shall no more see ler, this life of mine will not be worth living at all. Where is the jungle, where is that wild forest, into the recesses of which I shall enter seeking her ?”’</p>
+<p>Mad he turned in despair. And seeking ber whom he Joved with all his might he wandered about in forests and dales, towns and villages, asking those whom he met on the way: ‘‘Did any one of you see my</p>
+<p>Tn the forests he asked of wild beasts and of the birds that sat on lofty trees, ‘‘ Did any of you see her going by this path?’’</p>
+<p>He looked up and saiy.the sun blazing in the day and the moon spreading-her beams in the night. To them he said, ‘‘Ye are the angels in charge of day and night. Have ye seen Manjurma ond can you point me out the path ?”</p>
+<p>‘“‘ Manjurma, beloved as the dark paint Najjalof my eyes —Manjurma, holy as the stream of the Ganyes—Manjumna, dear as the ribs of my breast—Manjurma, worshipped as the goddess Durga—sacred as the shrine of Kasi—pure as the Tulasi leaf dedicated to gods—Manjurma to me was a coveted thing like the moon of the sky, and precious as the flag of victory carried by the gods.</p>
+<p>‘Be she in heaven, in this earth or in the nether worlds—be she in the abode of the gods or shades of giants, I shall seek her out at any cost, any sacrifice,</p>
+<p>“T have sought for her in the depths of the forest, up the recesses of hills and mounts. Now shall IT plunge into -the depths of rivers and seas, to see if she is there.</p>
+<p>Uttering these words, Manir the healer, ran fast to the bank of the neighbouring river and jumped headlong into the midstream.</p>
+<p>He did not rise from his watery bed that day and indeed, never again. He had loved the girl and for her sake died, and it is sure that he found a place in heaven, because he had loved the lost one with all his soul.</p>
+<p>(LI. 1-48.)</p>
+<p>PREFACE TO COFFIN-STEALER</p>
+<p>This is a ballad, which we have got from the illiterate peasantry of Chittagong in the primitive dialect of the district, breathing rural simplicity unadorned by any poetic tradition or art. The dialect is a form of old Prakrit and though the characters are all Mahomedan and the author himself and the minstrels who sing this song evidently belong to that community, there is no preponderance of Urdn words in it. The sprinkling of a few words of Arabic and Persian origin presents no difficulty whatever to the Hindu readers, as most of them have been assimilated into the Bengali language,—specially into the dialects of Eastern Bengal. The spirit of rural life that pervades the poem and the archaic Prakrit words in which the ballad is composed give to it a unique interest,—not only to the philologist but to those who have a literary turn of mind. Terse and brief are the descriptions, and the author's style is free from all attempts at ornamentation. The sketches are vivid and lifelike. Unhke the ballad of Nizam dacoit, to which the present poem bears a striking analogy in its subject-matter, there is much poetry in this ballad, and its naive simplicity.is mot marred by fantastic legends which we find in profusion in the other ballad. Like the ballad of Kenaram, it is enlivened by a_ touch of life. Kenaram, Nizam and Monshoor,—the chief characters of three of our ballads have certain undoubted points of affinity. Nizam’s life, however, is pervaded by supernatural clements which keep it above human = sympathy. Like the queen Maynamati and the Harisiddha, Nizam is a theological conception, a product of wild ultra-natural legend, which overpowers the masses with a mystical awe but never wins their reverence which a true saint claims from the simple peasantry. Nizam is reformed by a miracle, but not so Kenaram and Monshoor. Of course, Monshoor dreamt a dream, by reason of which there came a change over the spirit of his life. But the dream is certainly not anything miraculons. Kenaram and Monshoor were saved by the power of faith and real repentance for their sins. The account of their reformation shows the saving graces of trust in Divinity, and is full of a simple appeal that needs no theological comment to explain the extraordinary turn which their life latterly took.</p>
+<p>In the life of Monshoor, reformation came all on a sudden, and in such a strange manner that the dramatic effect of the tale becomes..almost.-overwhelming. He had already dug a hole intoa rich man’s) mansion, opened a chest full of valuable articles, and was about to fly away with the booty,—when strangely came the falcon’s cry indicative of the approach of the dawn, The morning prayer, the first namaz,.must be. offered. Whether he stole or committed robbery for earning his — living, it mattered not, but he had taken the solemn vow of offering his namaz five times a dayy This he could not avoid and he was practising it ever since he haddreamt the dream. The valuable booty was near him, but he forgot it altogether, — nay, forgot himself. The purple in the horizon, seen through the window, gave him the unfailing notice of the dawn, and the voices of the mollas were heard by the Dacoit from a neighbouring masjid, and to these, unconsciously and in automatic response, he Joined his cry with allthe force of his voice, ‘‘ a Klaha [lallaha.’’ The sudden ery made the landlord awake and the men of the Dacoit’s party took to their heels. But he, roused to the sense of preserving his unalterable vow, heedless of the danger that lay before him, and of the dire loss of the riches that had almost come to his hands,—loudly uttered the holy name of Allah and said bis namaz, The scene is supremely dramatic, The last scene in which the Fakir comes to visit the grave of Ayera Bibi and disappears like a phantom after haying paid his respects to it, accentuates the great effect of his noble renunciation.</p>
+<p>The ballad has a good many passages of great poetic beauty. he march of the palanquin carrying the bride through a moon-lit night where the moonbeams looked hke handfuls of white buds of bela thrown by some one from above on the earth, is described in a charming and picturesque language. The verses run in limpid course describing the graceful motion of the palanquin and_ the sorrows of the girl-wife just parted from her parents. (Canto LIT, Li, 1-10.)</p>
+<p>Monshoor was not altogether--without some noble instincts in him. If he had inherited the wicked elements of one who had fathered him,—the terrible physical features of Ludhagazi and the grim factors of his wicked character,— there certainly ran in his veins the blood of a virtuous maiden,—the victim of a-demon’s lust. The quiet grace of his mother who died a tragic death hke a martyr must have lain deep in his nature as a latent force, helping the development of his spivitnal nature at an opportune moment in such a strange manner, Something of a martyr’s patience in his nature is displayed by the manner in which he bore the assaults of the people on his person without uttering a word, [s it not strange that in spite of his great physical strength, our hero of a hundred fights did not show the least inclination to retaliate, nor even to make an attempt to escape from his critical position 2) From that time forward hig virtuous nature was showing signs of budding forth and his great patience in suffering was an index to his coming transformation. (Canto VI, Ll 86-96.)</p>
+<p>With elegant poetical passages interspersed in his narration,--pregnant with a deep religious men petnthe history of a sinner’s psychological evolution has been told by the rustic poet ina masterly way. The descriptions of the hills and the forest-shades—of the adventurous life of the traders, and the hilly people—possess a great interest.</p>
+<p>Babu Asutosh Choudhury, our Ballad-collector, got this ballad from three men :—</p>
+<p>(1) Shekandar Gaven of the village Haidgaon ; Police- Station Patiah.</p>
+<p>(2) Alwar Rahim, popularly known as Allia Andha, of the village Dhora], Policc-Station Boalkhah,</p>
+<p>(8) Tazu Pagla—Char-chaktail Police-Station, Kotowall.</p>
+<p>Asu Babu obtained only a few parts of this poem from Nos. 2and 3, By far the most important portion of the ballad was secured by him from Shekandar Gayen. Shekandar is a professional rhapsodist. He was once in jail, being convicted of theft. But his present career is marked by marvellous spiritual zeal. When he explains a religious subject, the masses listen to him. with rapt attention and take him very nearly for a saint. When Asu Babu sought his help in the field of ballad, he was taken by Shekandar for aspy from the Excise Department. But gradually his fears were dispelled and Asu Babu’s real mission was latterly made clear to him. At this stage, Shekandar - opened to him his whole heart and rendered to him a cordial help. He has composed some songs describing his sufferings in the jail. One of which runs thus :—</p>
+<p>‘Woe tome! imy gracious God has become ungracious. The sufferings of prison-life are hard to bear. Immat Ali and Golab Habi are my bitter enenies. Owing to their intrigue, my innocent hands are bound in chain.’”</p>
+<p>When Asu Babu had the present ballad recited by Shekandar Gayen, he perceived that ‘the stealer of coffin’ had some elements in his nature which appealed to this minstrel most, He sang it with his whole heart and in</p>
+<p>PREFACE TO COFFIN-STEALER a7 a manner which stirred up strange emotions in the hearts of his audience. Much stress has been laid in the ballad on the earnestness with which Monshoor said his namaz. Shekandar daily says it as many times, as the hero of his tale, if not more. As he recites the holy formule he strikes his head against the ground out of a feeling of profound devotion, so forcibly that a portion of his forelocks has formed into a knot.</p>
+<p>Babu Asutosh Choudhury gives the following further account of Shekandar,—‘‘ At the house of one Nibaran Chandra Sutradhar in the village Parigram under the Police-station of Patia, T heard Shekandar sing this remarkable ballad continuously. for eight hours in the night. About four hundred men of the peasant-class had assembled there. The performance was held in a square plot of land having four bamboo-poles on its sides. At the tops of the poles, four kerosene lumps were burning lke torches. The whole atmosphere. was covered with a dense smoke isstimg from these lamps. In the lurid light of these kerosene lamps, the minstrel’s. figure appeared half-hid in smoke. He had a striped turban on his head. A sort of toga hang from his shoulder down to his feet, with the badge of « crescent moon fixedin one of its sides. In one hand he held a‘ chamara’ to drive away the flies and insects drawn by the lamps, and in another hand he had a_ pair of cymbals which he played, producing a jingling suund. A drummer sat behind Lim and a few singers sang the chorus. The voice of Shekandar rose far above that of others and the audience listened to him with rapt attention. Towards the north of this court, an iron post, with an iron ring of the shape of the crescent moon over it, was planted making a picturesqueshow. The stick was called the ‘ Asha.’ *<sup id="fnref:p107-1"><a class="footnote-ref" href="#fn:p107-1">2</a></sup> Beneath the ring a few garlands of flowers hangin several folds. When Shekandar was singing, at times he touched the ‘ Asha’ with his head as a mark of respect. On the ground lay a cau filled with rice and other things. These were meant as ‘ Shinni’ or offerings to the Gazi. Hindus and Mahomedans still offer the ‘Shinni’ in honour of the Gazi. But the time has changed. The Mollas have issued a ‘ Fatwa’ branding all classes of songs as ‘ JZaram,’ with quotations from religious texts. So itis certain that this class of songs will no more be sung in the country-side.”’</p>
+<p>It should be stated here that the Mahomedans used to sing the song of Gazi all over Bengal, specially in the localities near the Sundarbans, The fight of the Gazi with Dakshin Roy, the god of the tigers, forms the subject of this Gazi-song. Many Hindu writers composed the song of Dakshin Roy and amongst these the Rai-mangal of Krishnaram, an inhabitant of the village Nimta, should be prominently noticed. The Mahomedan writers have called it ‘‘ the Gazir gin ’’ and in their versions the Gazi gets victory over Dakshin Roy. Some of these songs have been published by the peasantry composed in the rural dialects of Eastern Bengal. Truth and legend have mixed fantastically in this curious song of the Gazi, but we are not at present concerned with it. The Gazi-song became so popular that many ballads sung by the Mahomedan ninstrels, though their subject-matter is altogether different, are included within the Gazi-songs. The reason is that the minstrels whose chief subject was this fight of the Gazi became so closely associated with this song that latterly whatever they sang fell under tite category of the main subject and were denominated as Gazi-song. I[t is not therefore strange that this ballad of Monshoor, the dacoit, is called as such by the villagepeasantry.</p>
+<p>PREFACE TO COFFIN-STEALER 29</p>
+<p>Of the two other singers who helped Asu Babu, Alwar Rahim’s version is very imperfect. He recites only a small portion of the metrical verses of this song, giving the gist of the major part of the ballad in prose, as his memory frequently fails hin.</p>
+<p>Tazu Pagla, as his name indicates, is a crazy fellow, who sings this ballad quite well! in the lucid intervals of his disease, but when he gets a relapse while reciting the song, as he sometimes does, his song becomes an incoherent tale ‘full of sound and fury, signifying nothing.”’</p>
+<p>The scene of Monshoor’s activities lay in the hilly tracts of Chittagong. Chintapur of the ballad is situated on the banks of the Nurmai arvhich is a branch of the Karnafulli. The village is witbim the jurisdiction of the Police-station Rangunia, The name of Chintapur has now slightly been altered. tis now called ‘‘ Dakshin Nichintapur.’ The native village of Tuidha, father of Monshoor, is Gazaligram, now known as Gazalia, which is not far off from Chintapur. Asa Babu in course of his trip to recover the ballad paid a visit to all these places. The river ‘Thega ’ mentioned in the ballad is another branch of the Karnafulli. The paddy fields on the bank of the Thega in a locality named Dum-dummia-para (Canto I, Ll. 24-28) are still famous for their bumper crops ; and the forest near this river is a reserved tract of the Government.</p>
+<p>Chittagong was formerly named as “* Harmad’s Mulluck.’’ The Harmads or the Portuguese (from Armada) once played an important part in this hilly district. In the 16th century Mukundaram referred to the great dread in which these Harmads, the Portuguese pirates, were held by enterprising traders who made sea-voyayes in the Bay of Bengal. On the west of the district, the pirates, principally the Portuguese, were greatly feared, and the dense forests inhabited by the Kukis, the Murangs and the hilly tribes were no less dreaded. With a view to save the country from the capricious attacks of these wild hill-tribes, the Hindu kings of Gour had at one time had recourse to sending the Hazarisof the Punjab to go to these mountainous regions and settle there. Large endowments of land were made to them for keeping in control the non-Aryan tribes. These Hazaris who came principally from the Punjab and partly from Allahabad still dwell in large numbers in Chittagong and are popularly called ** Hazari- Khottas.’’ Hazari means leader of a thousand soldiers. They now own extensive lands in Chittagong. During the decadence of the power of the Mahomedan Nawabs of Murshidabad, the Hazaris revolted, trying to throw off the yoke of dependence. The Nawab found it necessary to send alarge troop under Mahasingha to quell this rebellion. He brought to Murshidabad eight chiefs of the Hazaris bound in chain and they were all thrown into the Bhagirathi to meet a watery grave. It is probable that during the latter part of Moslem, administration, when a_ sort of anarchy prevailed in the district, the notorious dacoit Monshoor with his band of robberz ¢arried on his depredations throughout the country. The ballad in its original shape must have been composed in that case about the<sup id="fnref:p110-1"><a class="footnote-ref" href="#fn:p110-1">3</a></sup><sup id="fnref:p110-2"><a class="footnote-ref" href="#fn:p110-2">4</a></sup> PRELIMINARY Hymns</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0080.jpg" alt="Page 80 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 80.</strong> Page 80 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0081.jpg" alt="Page 81 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 81.</strong> Page 81 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0095.jpg" alt="Page 95 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 95.</strong> Page 95 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0101.jpg" alt="Page 101 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 101.</strong> Page 101 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0102.jpg" alt="Page 102 of the scan: a picture, a plate or a page with little text." loading="lazy" width="688" height="990">
+<figcaption><strong>Scan page 102.</strong> Page 102 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 80–110 of the <a href="https://www.indianculture.gov.in/rare-books/title=Eastern_Bengal_Ballads_Vol._III_:_Part_I/nid=240078">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p95-1">
+<p>Drageing him by her tender arms, brought him to the bank.’* P, 16.&#160;<a class="footnote-backref" href="#fnref:p95-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p107-1">
+<p>Some Mahomedans contend that the word ‘Asha’ implying a Pakir’s staff is derived from an Arabic word. But we have got the word Ashara jasthi” in Kadawburt, denoting an ascetic’s staff,-Ed,&#160;<a class="footnote-backref" href="#fnref:p107-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-1">
+<p>middle of the 18th century.’</p>
+<p>DinesH CHANDRA SEN&#160;<a class="footnote-backref" href="#fnref:p110-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p110-2">
+<p>Babu Asutosh Choudhary supplied ine with some of the materials of this preface,—Jid.&#160;<a class="footnote-backref" href="#fnref:p110-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="general-introduction.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: General Introduction">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+General Introduction
+</div>
+</div>
+</a>
+<a href="coffin-stealer.html" class="md-footer__link md-footer__link--next" aria-label="Next: 2. Coffin-stealer">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+2. Coffin-stealer
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

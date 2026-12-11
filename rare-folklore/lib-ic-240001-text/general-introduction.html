@@ -1,0 +1,571 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-240001-text/general-introduction.html">
+<link rel="prev" href="eastern-bengal-ballads.html">
+<link rel="next" href="the-love-of-the-washer-maiden.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>GENERAL INTRODUCTION - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#general-introduction_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Eastern Bengal Ballads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eastern-bengal-ballads.html" class="md-nav__link">
+<span class="md-ellipsis">
+EASTERN BENGAL BALLADS
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="general-introduction.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="the-love-of-the-washer-maiden.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE LOVE OF THE WASHER-MAIDEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-young-herdsman.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE YOUNG HERDSMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="kanchanmala.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. KANCHANMALA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="santi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SANTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tale-of-bhelua-the-beautiful-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE TALE OF BHELUA, THE BEAUTIFUL ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-rani-kamala-devi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE BALLAD OF RANI KAMALA DEVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adventurous-career-of-a-young-dacoit.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE ADVENTUROUS CAREER OF A YOUNG DACOIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-on-the-santhal-insurrection.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Ballad on the Santhal Insurrection
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-nizam-dacoit.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE BALLAD OF NIZAM DACOIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="isha-khan-mashnadali-of-jangal-bari.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ISHA KHAN MASHNADALI OF JANGAL BARI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-comparative-review-of-the-genealogical-records-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. A Comparative Review of the Genealogical Records of the Dewan Family
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancther-short-history-of-isha-khan.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Ancther Short History of Isha Khan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="surat-jamal-and-adhua.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SURAT JAMAL AND ADHUA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-dewan-firoj-khan.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO DEWAN FIROJ KHAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="firoj-khan-dewan.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Firoj Khan Dewan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#general-introduction_1" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="general-introduction">GENERAL INTRODUCTION<a class="headerlink" href="#general-introduction" title="Permanent link">&para;</a></h1>
+<h2 id="general-introduction_1">GENERAL INTRODUCTION<a class="headerlink" href="#general-introduction_1" title="Permanent link">&para;</a></h2>
+<p>1. The Value of the Bengali Ballads.</p>
+<p>Since the publication of the first volume of Eastern Bengal Ballads, we have been able to secure many more of them, full of literary and historical interest. They are as plenty as are the field-flowers and lie strewn all over the country. The Eastern part of the district of Mymensingh. however, owing to its political isolation from the rest of Bengal during the centuries immediately preceding the Muhammadan conquest, and its cultural freedom, untrammelled by the canons of Brahminic renaissance, has preserved the best of these ballads,—a fact which will be evidenced by the love-episodes, contained in the two volumes of ballads, already published by the University. J haye described the causes leading to the peculiar advantage of Mymensingh over other districts of Bengal in this respect in my Introduction to the first volume.</p>
+<p>The first volume of the ballads was very well received by scholars and orientalists in Hurope and India. Lord Ronaldshay, who is as great ascholar as he is an administrator, not only wrote a Foreword to the same but drew the attention of the literary public to these rural songs, by making extracts from them in a learned and interesting article, published in “the Nineteenth Century and After” and in his recent work, “ The Heart of Aryyavarta.” Scholars like Romain Roland, Sylvain Levi, Grierson and Pargiter have warmly applauded them and the long review published in the Times Literary Supplement has established the claims of Bengali ballads to a lasting and solid literary fame. Lord Lytton, the worthy scion of an illustrious family of worldwide renown in the domain of Art and Literature, has shown his appreciation of this literary treasure of the province that he has been called upon to rule, by granting a pecuniary aid towards its collection. Mr. E. F. Oaten, the Director of Public Instruction, Bengal, has, ever sincethe publication of the first volume of ballads, taken a keen interest in this popular literature of Bengal and publicly expressed his high estimate of its merits.</p>
+<p>With the help granted by..the Government and the University of Calcutta, we have. been able to get on our staff four ballad+collectors, at the head of whom stands Babu Chandra Kumar De, whose love for the rural literature of his country is boundless and beyond all praise. His example has inspired the other three men, and a lively spirit has been roused in the countryside for the preservation of these gems of Bengali literature.</p>
+<p>2 Ballad of Manwoor Khan.</p>
+<p>We have now secured a good many historical ballads, only three or four of which could be published in the present volume. Owing to want of space and urgency for bringing out a second volume, we could not insert in it all of the numerous ballads we have got about Isha Khan, one of the most sturdy champions of liberty in this side of India in the 16th century. The ballad of Manwoor Khan, a great-grandson of isha Khan that we have secured, is another valuable historical record, which throws much sidelight on the political condition of the country during the latter part of Shah Jehan’s rule, unfolding many incidents in the life of Shah Shuja, the unfortunate son of that monarch. These facts are</p>
+<p>GENERAL INTRODUCTION xi mostly unknown to historians and though the ballad ofter. ‘becomes legendary in character, mixed up with popular fancy, it must be regarded as actually true in its historical aspects, so far as the main points of its description are concerned. Eastern Bengal is still full of traditions about Shah Shuja. A mosque in Tipperah was built by Govinda Manikya, Raja of Tipperah, and a personal friend of the prince, the cost being borne by the sale of a valuable diamond-ring, which the latter had presented to the Tipperah-Raja. The cost of maintenance of this mosque is met from the endowment of a village, called ‘Shuja-Nagar’ in Tipperah, named after him,—a gift of Govinda Manikya for the purpose. Prince Shuja was one of the most conspicuous figures at Dacca towards the end of the seventeenth century, where his vicissitudes of fortune and incidents of life have left a lasting impression on the popular mind.</p>
+<p>It appears that Shah Shuja, while staying at Dacca in the garden-house of Lall Bagh, was enamoured of a princess, named Sunai, a daughter of Nawab Amir Aly. He proposed to marry her, offering her a dowry of two lakhs of rupees with other presents. But as he was stout and of unwieldy features, his limbs lacking the nimble manly grace of a gallant—worthy of a fashionable lady’s love, he could not win the heart of the handsome maiden of Dacca. Her mother, however, favoured the proposal owing to the high status, which such a connection would give her daughter, and marriage-negotiations had considerably advanced. But she absconded in the meantime with Manwoor Khan, who was accomplished and handsome, though his position as Dewan of Jangalbari was certainly far inferior to that of the prince.</p>
+<p>Shah Shuja’s dogged pursuit of Manwoor Khan, described in this ballad, bristles with interest. With xi EASTERN BENGAL BALLADS his own army which was considerable, reinforced by recruits from Murshidabad, he pursued Manwoor Bhan, who had been making a precipitous retreat, pursuing a tortuous river-course to avoid Shah Shuja. In a boat, rowed by thirty-two oarsmen, Manwoor Khan passed through the canal of Demra and_ reached _ the great expanse of Sitalakha. Having crossed the latter, he came to the Kyatara from where he sent pritcess Sunai to Jangal Bari, his capital. He next turned his course and arrived at Naraingunj. As soon as Shah Shuja got a report of this, he came with forty armed boats in pursuit of Manwoor Khan who now fled to Barisal. But before Shah Shuja-could reach the latter place, Manwoor had fled to Jhalakathi. From Jhalakathi to Khulna and thence to Keshabpur, the pursuer chased the pursued and to very many other places till a full year rolled by. Shah Shuja was wearied of his adventurous pursuit, involving a heavy cost for the maintenance of the army. Food was not always available for them in the out-of-the-way places, visited during the fruitless search, and he was obliged to dismiss them, retaining only fifty picked warriors. But so great had been his rage at his disappointment in love that he did not give up his pursuit inspite of all hardships. Manwoor Khan, in the meantime, had reached the small island of Sandwip in the Bay of Bengal. Shah Shuja all unexpectedly arrived there so that his enemy was taken by absolute surprise. The latter entered a Musjid there, of which the sacred walls offered him shelter—where he could not be molested by his enemy. ‘he prince did not violate the rules of the sanctuary but surrounded it with his fifty men, confident that Manwoor Khan would find no way of escape and would eventually be starved to death. Full twenty-one days passed and there was</p>
+<p>GENERAL INTRODUCTION xiii no sign of any living being in the mosque. Shah Shuja, at this stage, ordered its doors to be opened by force, being certain that Manwoor Khan, the young Dewan of Jangal Bari, had died.</p>
+<p>But when the door was broken open, the commanding figure of the Dewan, though reduced by hunger, was observed at the gateway, wielding his sword with a dexterity which baffled the attempts of many of the prince’s soldiers to get hold of his person. Wonder-struck at this valorous conduct of his famished foe, Shah Shuja gazed with surprise and admiration at the handsome and majestic: appearance of the Dewan. He ordered his men to withdraw and graciously pardoned the Jangal Bari-chief. They now became fast friends and conceived the plan of jointly attacking the Burmese king of Chittagong, which was not very far from Sandwip.</p>
+<p>Shah Shuja gained a victory here, mainly owing to a stratagem, by which Manwoor Khan had killed the Burmese king Rahangam and succeeded in spreading a consternation in his army.</p>
+<p>The prince and Manwoor Khan looted the palace, which yielded valuable treasure, a part of which was given to the Dewan. ‘Two boats, full of valuables, were sent to Jangalbari.</p>
+<p>The Burmese citizens were mostly driven away from Chittagong by the heroes. Those amongst them, who embraced Islam, were allowed to live there. Many good Muhammadans were brought from the neighbouring countries and made to settle at Chittagong under Shah Shuja’s orders. They obtained Lakhraj (rent-free) lands as gifts from the prince, ‘“ Even now,” Says the ballad-maker, “these lands stand as lakhrajproperties of their owners,—-at one time granted by Shah Shuja.” The town was given the name of Islamabad, after Islam had thus obtained a firm faoting there. Many towns and markets were established in the district by the two glorious heroes, and these have since flourished.</p>
+<p>After this adventure, the prince and the Dewan came back to Naraingunj where they parted—Manwoor going to his own town of Jangalbari and the prince to Rajmahal. “ At this time,’’ Says the ballad-maker in asad tone, “Shah Shuja was destined to meet his tragic end, well known in the pages of history.”</p>
+<p>From a poem by Syed Alwal, we come to know of the developments that took place at Arakan, where prince Shay Shuja had fled after his defeat at the hands of Aurangzeb. But this is no episode of our ballad-literature. So we refrain from noticing it here. We have, however, come across some lines of an old»ballad, in which there is a humorous reference to a daughter of Shah Shuja falling in love with a Burmese Prince during his stay in that country.</p>
+<p>We are sorry, for shortness of space we could not insert the ballad of Manwoor Khan in this volume.</p>
+<p>3. Struggle of the Bhuian Rajas for Independence.</p>
+<p>A spirit of revolt against the Delhi-suzerain seems to have been rampant in Bengal in the 16th and 17th centuries. The Bara Bhuians, or the twelve sub-lords of Bengal were practically independent and wielded a great power. Besides the Nawabs of Bengal themselves often tried to throw off the imperial yoke when an opportunity presented itself. Daud Khan and Katlu ishan had lost their lives in such attempts, but Sher Shah became successful.</p>
+<p>GENERAL INTRODUCTION xv</p>
+<p>Isha Khan, one of the Bhuian lords, had many a tougd fight with the Imperial army, led by Shahbaz Khan and Man Sinha. ‘The conciliatory spirit, that. characterised the administration of Akbar, eventually subdued the chief of Jangalbari by an offer of friendship. His great-grandson, Manwoor Khan, as is proved by the accounts given above, conducted his hostilities against Shah Shuja with courage and tact, having even dared to carry off a princess, who was practically betrothed to the latter. The ballad of Feroz Khan proves in an undoubted manner how acutely the yoke of Delhi oppressed the souls of these Baiswara Rajput chiefs, converted to Islam. It is said that. the young Dewan lost all taste for food and spent sleepless nights over the thought of his political thraldom, which obliged him to pay an annual revenue to the Delhi-Court. He decided to stop payment of the revenue and was on the eve of a revolt, convinced that such a course would, in all probability, involve his ruin. ‘The story of Chand Rai and that of bis brother Kedar Rai area record of incessant struggle to assert independence, and at least one of thera lost his life in an affray with the Imperial army under Man Sinha. But the figure of Pratap Aditya rises far above these glorious rebels in bravery and indomitable spirit of an unyielding patriotism. The words with which he answered the Delhi-ambassador when the latter handed him fetters and a sword as alternatives, wishing him to accept either at his choice—-the one indicating his submission to the throne of Delhi and the other his wish to meet the Imperial army in battle—are characteristically significant. Pratap Aditya said, “I return the fetters. With these bind the feet of your own master at Delhi. I accept the sword; after my victory, I will wash off its blood-stain in the waters of the Jumna,” xvi EASTERN BENGAL BALLADS The sub-lords of Bengal were verily like wild leopards and in their struggle for independence, they hardly showed a spirit of compromise. Pratap Aditya, after winning many victories in the field, was at last killed by Man Sinha. ‘The last of these champions of freedom was Raja Sitaram Rai, the relics of whose palace are still to be seen at Mahmudpur in the district of Jessore. But these are not all; we learn from Vaishnaba history that Raja Vira Hambir of Vaishnupur had attempted to lead an expedition against the Nawab of Murshidabad, and Raja Chand Rai of Gaur Dwar (not the hero of Sripur) was so powerful that the Pathan king Katlu Khan did not venture~to send~his revenue-collectors to his city for recovering his arrear-dues. The Rajmala records the victories that some of the old monarchs of Tipperah won over the kings of Gaur, helped by the Imperial force.</p>
+<p>During the 16th and 17th centuries Bengal was in a troubled state and the Hindu sub-lords had practically become independent, defying the powers of the Nawab of Gaur and sometimes aspiring to the still higher glory of throwing off the Delhi-yoke.</p>
+<p>Bengali women have often shown heroic and romantic traits of character in these ballads, but the character of Sakhina attains a towerig eminence not only by her devotion to husband, which was so great that she did not even shrink from fighting with her own father for its sake, but by the triumphant victory that she won over the Delhi army, disguised as # young soldier. All the while, however, the feminine grace of her character was in evidence, which reached its flowering point at her death, caused by a letter of divorce. The field of Kellatajpur in the sub-division of Kishoregunj (Mymensingh) still becrs the spot, where the heroic</p>
+<p>GENERAL INTRODUCTION xvil woman fought like a liunessand died of a broken heart like a fragile woman that she was. 4. Connection of the Ballads with old Bengali- Literature, especially with the Vaishnava Literature.</p>
+<p>These ballads have opened our eyes toan altogether new chapter in the history of Bengali literature. The rustic songs are permeated by deep poetry, presenting to us vividly the varying shades of popular mentality in Bengal. The poets of the Renaissance have written classical works, which are now recognised as land-marks in our literature. But however highly some.of them might have been admired when their authors lived, the true test ef their excellence and abiding interest lies in the relation which they bear to the ballads. However Sanskritised they may be in form, the more they approach the spirit and the language of the ballads, the greater is their appeal to the popular mind. Their gorgeous exterior dazzled the eyes ot their contemporaries at. one time, but their genuineness and claims to permanent poetic fame should be judged not by their rich loans from Sanskrit, but from the way in which they have been able to depict popular sentiments of which these ballads are the nurseries.</p>
+<p>Take for instance the Vaishnava literature of Bengal. A student unfamiliar with the ballads will hardly be able to trace the history of Bengal Vaishnavism. ‘The ballads show romantic love, kindred to that which the Sahajiyas have developed. Chandidas says, “ Hvery one of our time aspires to be a Sahajiya. But how many of us know the true significance of that creed?” ‘This statement of the great poet of the fourteenth century, proves that the Sahajiva creed was ir a flourishing condition in Bengal during this period. For illustration of this fact one should read the ballads of the young Herdsman, xvii (ASTERN BENGAL BALLADS the Washer-maiden, Kanchanmala and Lila, published in this volume. They show men and women, strikingly the latter, inspired by a spirit of romantic love. They are beautiful poems, having a natural flavour of their own, and belonging as they do to the secular plane, they do not seem to owe anything directly to the Sahajiya propaganda which bears the hall-mark of the spiritual. But all the same, they evince a kindred spirit and prove beyond doabt that the atmosphere of Bengal of that age was permeated by a spirit of freedom in sexual relation, which though it reached the highest and the best conceivable perfection, was not yet reckoned as a spiritual force. The whole province of Bengal day under the spell of this romantic love, showing a higher sacrifice for the beloved than is to be found even in medieval knight-errantry. It gives rise to stormy emotions of the soul and is assuredly a result of dapasya for which I do not find an adequate expression in English.</p>
+<p>The ballads show that. Bengal was slowly preparing itself for the message of Chaitanya Deva—the message of divine love. Great hardship and self-sacrifice, verging on martyrdom are in evidence everywhere, this being a dominant feature especially in the characters of the heroines. This form of secular but highly romantic love was idealised by Chandidas till Chaitanya came forward to give it a spiritual interpretation and elevate it toa superior plane. He said, “ Yes, Radha loved Krishna and abandoned all for her beloved cowherd. But Radha is the human soul and Krishna is none other than the Great One, who wants all men to love Him with all their might.” The ballads bear no trace of Vaishnava influence whatever. In their crude language and complete independence of all religious ideas and propagandism, they stand alone as theoffspring of a school a different from all others. Though romantic, they seldom rise above the earth, and one familiar with</p>
+<p>GENERAL INTRODUCTION xix Vaishnava poetry will tind them in no sign of any connectiow with the ballads. Chronologically speaking, some of the ballads might be anterior to Chandidas, but most of them are of a later period. No wave of Vaishnava thought seems to have reached the rustic huts, where the ballads were sung. How are we then to account for the fact that occasionally we find the very lines of Chandidas and other Vaishnava poets occurring inthem? The situation and environment of lovers described in these ballads occasionally show a striking similarity with the incidents of Radha- Krishna love. The ballads are evidently, as I have stated, a quite independent literature. How are we to account for the unmistakably striking agreement between the two in verbal forms ?</p>
+<p>Now we are going to illustrate our remark by some specific cases, which show this concurrence most prominently. It is well known that of all Vaishnava poets, Chandidas uses the archaic language of the country-folk with the most happy effect. Though a great Sanskrit scholar himself, his poems seldom indulge in classical display, but they throb with the life and-sentiments of the people; and his finest lyrics are those wherein he depicts the joys, sorrows and felicitous emotions of his race an cares not for displaying a mastery over Sanskritic style or the canons of Sanskrit poetics, as he does in the first offspring of his poesy—the Krishna Kirtan. This rural element in his thought and language constitutes the strength and special feature of his poetry. Here in this literature of ballads, we find many sentences and phrases, which will at once recall the poetry of Chandidas. I will mention some striking cases of these. In the song of the Washer-maiden (12-30), we have the line “ fezata ace Wiewa fats, ara Sains ate” (It is like the friendship between the teeth and the tongue, the former do not fail to bite the latter on some pretext or other). We have a similar line in Chandidas almost in the very words of the ballad-maker, * fezata wcacs wicea ANfafe, ana feet stb.” In the same ballad, the line “cotata bart Siata Cee HATH” (Canto 24) will remind one of the famous song of Chandidas, “COrata bald Ay ACSS atta cetera oars fy fare alata ata fafacs wate ate aten afw via atioce ferfaat ara, baa fire ory.” One of the most popular songs of Chandidas begins with the lines, “geva atfaa « aa atfeg Baca afoRi CHa, = afla-atica faata sface Hef TAA cea.” The whole idea contained in the above is breathed in the following lines of the ballad of Bhelua;—the imagery is not the same, but the idea is strikingly similar, whereas the language of the ballads is simpler, more direct and homely, “tea Salty stsats otal weatq Atle AB COSA cA ate mi Sew” “Mace aitfeata “al fagta stata) = aE aca Alfie ated site fara.” The ballad of the Washer-maiden describes a situation where the princely youth, her lover, cxposes himself to rain, and she, while feeling extreme pain at the suffering of her lover for her sake, cannot come out to meet him, as the elders of the house have not yet gone to sleep, and she deplores her lot in a_ soliloquy (2, 6-10). A situation like this gives the occasion for Chandidas’s popular song, “4 (ard away CATIA ABI, CHATA HBA acd wifrata aca, equi fefsce, cad ca asta Ftd.” The one seems evidently like the counter-part of the other. The lines “#tSs cUCR FIA CHT Dione Gea! ae ACA cars coca gaara Sty” (Washer-maiden, 2-18) will remind one of Chandidas’s “#fee 4q¢q ne tae dqca 1 rae facatel 2a ain spytau” The many exquisite lines addressed to the flute and the effect of its sound, that we find in the Herdsman-lover (4, 47-62) are just like those which we so often meet with in Chandidas’s lyrics,,-—the swectest</p>
+<p>GENERAL INTRODUCTION xxl one being the song in the Krishna Kirtan, which begins with “ce a att ato, aati ayaa Fea.”</p>
+<p>Not only Chandidas, but many other Vaishnava poets have written in a style in which the phraseology of our ballad-poetry occurs again and again. The unmatched beauty of Jnana Das’s famous line, “oa GA Stl Bra ataqy saat afacy ata” has many a parallel in the ballad-literature. For instance, “aca ata citatta ateal ace gra” (Dewan Bhabana, 2-12), “Sore Stirs cw sera ata” (Bhelua, 2, 23) and “stfice attics wicr aera atacih” (Isha Khan, 2,17). The line “sta faa pal Cr tla ea ata” (Washer-maiden, 9-42), sounds like an echo of Vidyapati’s “ata may 34 Ca cea awe "Bs Haw Fe ee cq nia aifa eae i? Lochan, Das’s song “aH ay aq aa,” etc., popularised by Bankim Chandra in his * Kamala Kanter Daptar”” has the line, “ge ae cq cate efa ca.” This idea we find again and again in the ballad-literature, for example, in “¢a aff seetca ay RAT ase OTN] CHUNCS Seal altel, Aas atert cay u” (Mahua 8-22), in “77 2’ce lied Aq cateita aestN cotcs ” (Dewan Bhabana, 4-26) and in “94&gt; 2’¢a qAUCA HAN AAawysy ata” (Kamala p. 162). Gopal Uré, whose Yatri-songs enjoyed a great popularity among the Bengalis in the early part of the nineteenth century, has some beautiful lines, the original of which comes to us as a surprise from the ballads. “cstaa sie oft Caen cutafaal” occurs in the Washer-maiden’s song (5-19), composed about the 14th century, and the corresponding line in the very language of the ballad-poetry, we find in “cataal catet aBa afafer viva” of Gopal Uré.</p>
+<p>We believe that the ballad-poetry did not supply the Vaishnava poets with these fine ideas. Nor did the ballad-makers copy from Vaishnava-poetry. Both got the ideas and the beautiful language in which we find xxii EASTERN BENGAL BALLADS them couched, from the rich phraseology of emotional poetry with which Bengal in those days abousdeda sequel to the romantic love with which the very atmosphere of this country was charged, due partly to the culture spread by the Sahajiyas. The ballad-makers and the Vaishnava-poets attacked a common source, the rural poetical phraseology current in the air of Bengal; so that every poet who studied life, and not the Sanskrit classics alone, got the vivid images and _ this finished poetical language first-hand from his own hearth and home. The material was before the poets, if they only cared to utilise and not contemptuously reject it as a rustic thing beneath notice.</p>
+<p>The ballad-literature shows us how deep-rooted in the soil is the Vaishnava-religion, founded by Chaitanya. It took centuries for the Bengali-people to fit them by emotional culture for receiving the love-messages of the apostle of Nadia. The higher emotion developed by the Bengali race, leading to noble sacrifices and martyrdoms, as we find in the ballads, was not ‘a rosy path of dalliance”with them. I[t was not a mere fashion of the age favoured by the dandies of society. It was a fapasya, a spiritual training under the garb of sexual romance, making the youth of both the sexes undergo all sacrifices and renunciations in the spirit of saints. Sexual love was thus gradually idealised, and when Chaitanva came forward todeclare that it had no saving power except as an allegory of Divine Love, the people found no difficulty in receiving his interpretation, as the soil was already prepared for it.</p>
+<p>Vaishnavism of Bengal, therefore, did not come from the south,—the home of Ramanuja; neither did it come from Madhyacharya, a/ias Ananda tirtha, born in 1191 A.D, though it is popularly ascribed to</p>
+<p>GENERAL INTKODUCTION Xxiil him. It was a product of the soil, over which the very life-blood of men and women was shed for centuries and which was fertilised by tears—the offspring of self-less action. The ballad-literature of Bengal mirrors the ¢apasya of the people in the domain of emotion. And it was for this reason that Chaitanya’s religion found a ready response in the country, and the lyrics of Vaishnava-masters had such a powerful appeal for the people. This Vaishnava-religion of Bengal arose out of the ashes of the martyrs of both sexes in the cause of love—Chaitanya turning the angle of vision from earth to a higher world.</p>
+<p>But the connection. of the ballads with our old literature does not cease here. Jf we scrutinise these popular songs, we will find in them the ground-work of the whole fabric of our past literature. We find lines and passages in them, which correspond to the texts of the aphorisms of Dak and Khana, the Mainamati songs, the Bengali Ramayanas, the Kabikankan Chandi, in fact, of all the best works of the old school. This establishes the indigenous character and homogeneity of our old literature. It seems that the common stock of the felicitous language of emotion, perfected in the countryside, did not supply the ballad-maker and the Vaishnava: poet alone with rich material, but also all other poets of the old school in every sphere of our literature. The ballads prove the existence of a common source, which offered to the old Bengaliwriters ideas and also the suitable language to convey them, We will illustrate our remark by references. In the Herdsman-lover (11-12), we find the lines, “of tata Ga wit cefan Gara Ue ay Sal ea asai.” The parallel will be found in the line of the aphorisms of Dak “fa cefa atface ata” (Typical Selections, Vol. I, p. 8). The xxiv FASTERN BENGAL BALLADS lines, “Qf Se sata ay ofH O38 Ae) CABG! atl Yoia as BS ater catat” (Kauka-o-Lila, p. 250) agrees almost verbatim with the appeal of Aduna to Gopichandra in the Mainamati-Songs:—“ gf aq abgr otf cetata ost atel bs cafyal aq stfea asa cate.” ‘The lines “ ¥f8cs ait alata foe state’? (Kanka-o-Lila, Canto V) and “39S afacs sitfa afbaifa wae” (Kamala, 3-7) have their parallel in “afgce «face aifa Ayeta Stetfa” (Krttivasa) and the lines “ata faq are ag woes saa 1 cequra faecb cata faata atfaa a’ (Bhelua, p. 50) will remind one of “sca faq ace sg fren Fea Pe! Gael Wa cove TAA gain” of Kabikankan. We have quoted only stray passages to prove our point, Sone. of the finest passages of many a Cistinguished Bengali poet of the old school will be accounted foc and traced in the current phraseology of popular literature, composed by illiterate rusties. The spring of poetry was in the heart of the masses—in the artless souls of the rial people. From this source flowed the current of Vaishnava-thought. purified by philosophy and science on the one hand, and some of the exquisite ideas of our Renaissance-literature enlivened by words of Sanskritic importation on the cther. The ballads open the portals of the history of our cultural development in various spheres of literary activities and possess more than their poetic value, unfolding the latent torces that created and developed our literature.</p>
+<p>The few historical ballads, given in this volume, may be found lacking in poetical interest. But they are valuable as illuminating some of the obscure corners of the history of Bengal. We have reserved a number of ballads of this kind for insertion in the third volume.</p>
+<p>The sony of the Washer-maiden, that of Kanchanmala, of Lila and the incomplete ballad of the Herdsman-lover are, however, the tincst examples of lyrical poetry</p>
+<p>GENERAT INTRODUCTION XXV in the field of ballads, occasionally rising to 4 sublime epic-height by the grandew: of the character of the heroines.</p>
+<p>An instance of glorious poetry occurs in the ballad of Rani Kamala, which we have found in an incomplete shape based on an_ historical incident, mixed up with a mystic Jegend-lore. ‘Lhe ovation it gives to the Dawn (Rani Kamala, 10, 1-11), when the Sun-God descends from his golden chariot and, taking his bath in the sea, svatters the golden particles from its wheels as he commences his journey of the day, is glowing in its primitive simplicity and is as grandas the Riks, addressed to the Goddess Ush&amp; in the» Vedas» It shows the noble conception of a poetic soul face to face with Nature, and is entirely free from the trammels of rhetorical convention.</p>
+<p>Munshi Jasimuddin has, sent me another version of the ballad of Rani Kamala, which gives a different account of the preliminary portion of this story.</p>
+<p>In the version published herein the queen requests the Raja to excavate a pond, as a token of his love for her, which would be of the size of the whole length of a takua of thread to be spun by her in seven days.</p>
+<p>In the version supplied by Jasimuddin we find the Raja and the Rani engaged in playing dice—the condition being that should the Raja win, the Rani must induce her parents to give her sister in marriage to the Raja. As polygamy was the fashion of the day, and marrying a sister-in-law, unlike the custom in some western countries, is sanctioned by society in India, there was nothing unusual or unfair in this condition. On the other side, if the Rani would win, the Raja was to excavate a pond in her name. Its size was to be determined by the range of the sound of a drum to be beaten by the drummer attached to the palace with his utmost strength.</p>
+<p>The Rani won the play. At that particular moment the accumulated revenue of the Raj due to the Imperial treasury of Delhi was outstanding for some years, and it had to be paid without delay. The sound of the drum, if the drummer would beat with his utmost power, might be heard froma distance of two miles. To excavate a pond of such a vast dimension would involve an expenditure that could not be met from the funds at the Raja’s disposal at that hour of financial stress. So he privately ordered the drummer to beat his drum low, so that the sound might-not go very far.</p>
+<p>Another point of difference between the two versions is that instead of the Raja dreaming the dream which made his consort to sacrifice her life, the dream was dreamt by the Rani herself in the unpublished ballad. This takes away the stigma of cruelty that might be attributed to the Raja for unfolding his dream to the Rani,</p>
+<p>The version secured by Jasimuddin thus gives a more rational account of the story. “But the present version is more poetical and possesses a higher literary value. The historian may give credit to Jasimuddin’s version, but the literary public will enjoy the one that is published here much better.</p>
+<p>I must, however, speak apologetically of the poor quality of my translation. The — refined emotional language of the Bengali peuple, in its niceties of expression, is hardly capable of felicitous translation into a language which, inspite of its unmatched richness, does not seem to me co be equally tender. Besides this, the translator is keenly aware of his limitations in regard to English language. ‘The short ballad of Lila is full of niceties of tender expression, and adequate</p>
+<p>GENERAL INPRODUCTION XXVH language could not be found for preserving the beauty of the original. The Jong poem of Bhelua is comparatively dull, but occasionally rises to a lyrical excellence by dint of the country-dialect, which, divested of its original garb, has become poor in my translation.</p>
+<p>Great difficulties have been experienced by me in translating the emotional poetry of Bengal and I may be permitted to refer to some of them here. There is no equivalent word in English for the Bengali word afa. The indescribable sweetness attached to the Bengali word, which under the thin veneer of anger tries to attvact rather than repel, is not conveyed by any word that I know of even inthe other Tndian Vernaculars, not to speak of English. ‘Phe words af and aryatfay lose all their sweetness in translation. It is vain to expect an equivalent for the extremely tender Bengali word catata. Climatic conditions of Bengal give a peculiar charm to some words here which is missed in translation. Jor instance the word #94 bears more than its face-value and implies the tenderness of a healing balm in this tropical climate of ours.” Now can the extreme tenderness of the word in such lines as “sa oy oF nae BERATATH ” (Jnan Das) and “ «7 caaafa, satis oer Awa 58)” (Krishna Kamal) be conveyed in English. The English word ‘ecoling’ hardly gives an adequate idea. ‘The word ‘ BTR’ is another such word. Then in a tropical country mere names of the months ‘ S{7q’ and ‘ #}qe4’ recall to the mind picturesque landscape-scenes with the vividness of a kaleidoscopic show and this can be ill brought out by such words as September and October. The word a] in “apr ot gettfa,” conveying to the Bengali mind the associations of the red dye es} or the colour of the lotus with which the feet are generally compared, loses all its sweetness, hay verges on the grotesque if we translate it by &amp;xvili EASTERN BENGAL BALLADS the English word “red.” There are hundreds of such words in the field of emotional poetry over whach the translators will halt. They will vainly strive to find suitable equivalents for these in English. And added to this is my own imperfect knowledge of English which has, as I have already said, been a great hindrance.</p>
+<p>There are four kinds of ballads that we could lay our hands upon from the countryside.</p>
+<p>The first kind of these is of the nature of Mainaimati songs. Superstitious beliefs in miracles, rustic and crude conventions, grotesque scenes and incongruities and faith in the Siddhas, who, like the Druids, could accomplish extraordinary feats of jugglery, form the essential features of this school of ballads. Tantrikism is the underlying principle of these. And the Buddhist Tantriks, when accepting Islam, could not shake off their belief in the miraculous power of 'Tantrik action. We have got many Tantrik-works written by Muhammadans in Bengali from Chittagong. This kind of ballads may be compared to the Gaelic songs. An element of intense poetry is not, however, altogether: lacking in this class of popular songs, though such instances are few and far between. In the present volume, the ballad of Nizam Dacoit belongs to this school. 1 have found a long printed poem on the dacoit who latterly turned a saint, composed by a rustic po't anxious to display his pedantry. This poem lacks the beauty of simple and direct expression, which forms the forte of all genuine Bengali ballads. The present one is fresh from countryside and though comparatively dull, it has not been spoiled or distorted by unskilled hands, trying to improve the diction. Though written by a Muhammadan it has all the characteristics of the ballads of this kind composed by the Hindus about their own</p>
+<p>GENERAL INTRODUCTION Xxix saints. ‘There is, however, one thing in it, which shows its difference of conception from the Hindu standpoint. The dacoit is said to have shortened the period of his trial by two murders. ‘Though the Giti would support such an idea, the Hindus of rural Bengal would never extol a murder, however laudable the purpose may be. I do not say that the Moslem ethical point of view is wrong or that the teachings of the Gita should be discarded, as regards the merits of a martial deed in a noble cause. But my belief is that an unprejudiced Hindu writer of Bengal during the last five or six centuries of the growth and development of Vaisnava ideas in the country, would never advocate .assassination even for the best of purposes. The ballad of Nizam Dacoit shows indifferent poetry, though it is extensively popular among the Muhammadans in some parts of Bengal.</p>
+<p>The ballads of the second class are historical. I have given three of them in this volume and the small ballad on Santal insurrection may also be classed under this head. It records an event which caused considerable local consternation in othe western frontier of Bengal more than half a century ago. It is not, however, a very important ballad. I must say here that through inadvertence this little poem, though belonging to western Bengal, has found a place in this volume which bears the name of “Hastern Bengal Ballads.”</p>
+<p>The third class, which is by far the best of all, is represented by the love-ballads of the romantic school, of which we have spoken at some length. Though I have found scraps of versesfrom this kind of balladssometimes ovly a ‘few lines of them—from other districts of Bengal, the best and the most complete ones are to be found in Hastern Mymensingh alone. Brahminic Renaissance drove away these gems of rustic literature from all other parts of Bengal, because the spirit of romantic love propagated in them ran counter to the strict conservatism of the later school of Hinduism, which totally curbed the liberty of women. These songs were allowed to linger in: Eastern Mymensingh, where Brahminic Renaissance could not assert itself for some centuries. In other parts of Bengal, ballads like those of Mahua, Malud and Washer-maiden lost favour and were suppressed, and in their ¢laces, the stories of Sita and Savitri, of Prahlad and Dhruva, of Nala and Damayanti and the heroic Pandavas, claimed high favour in popular estimation, due to the stress, pub upon ‘ Bhakle’ or devotion in later times, and to the dissemination of orthodox Brahminie ideas, curbing the liberty of the fair sex. But as we have found mere unconnected, scraps of romantic love-songs, (now lost) belonging fo a preceding age, still lingering in the memory of the rusties of all districts of Bengal, we are convinced that they had once flourished throughout the province, previous to Brahminic renaissance. The most striking of the ballads of this school in some points, though decidedly not one of the very best of them, is the ballad “The Adventurous career of a young Dacoit.” It gives a fresh account of country-life on the banks of the great rivers of Eastern Bengal, of a love-romance, full of the freedom and flavour of rural scenes—with much quaint humour and varied scenes of action, giving us glimpses into the social history and family-life of the cottagers of Bengal, as was to be found two centuries ago. Though it does not possess that appeal to higher emotions, which the best ones of this kind of ballads do, it possesses a singular charm for the variety of scenes of thrilling interest introduced, and the valorous, resourceful character of the heroine, unfortunately stranded midway,</p>
+<p>GENERAL INTRODUCTION XXxl as a complete version of this remarkable ballad has not been found. Its archaic language will be of great interest to the students of philology.</p>
+<p>The fourth kind of ballads is to be found in the numerous printed hooks, which form the bulk of Moslem rustic literature. These publications are generally found to give distorted versions of popular ballads, ‘Lhe writers, anxious to make a show of their little learning, change the simple words of original ballads and thus spoil their pristine grace and beauty. They introduce moreover absurd pedantries and erotic descriptions,—-the characteristics of eighteenth century Bengali literature,—converting the simple narrations of unassuming rural poets into absurd artificialities and conventional forms of a school of poetry that has justly lost all favour with our people, and is now quite out of fashion.</p>
+<p>5. A description of the ships referred to in the ballads— Pictures and illustrations.’</p>
+<p>In the literature of the ballads there are good many references to country boats and ships on board of which the enterprising people of the district of Chittagong make sea-voyages for trading purposes. Ship-building in Chittagong is an art of great antiquity. Bangsidas, the celebrated poet of the Manasa cult, who wrote his poem in 1575 A.D., gives a graphic description as to how the great sea-going vessels were constructed in Bengal in olden times. The poet was a native of Mymemsingh,<sup id="fnref:p33-1"><a class="footnote-ref" href="#fn:p33-1">1</a></sup> xxxil EASTERN BENGAL BALLADS the land of great rivers like the Brahmaputra, the Kangsa, the Dhanu, and the Bhairab. The old ships of Chittagong once carried the wealthy merchants of Bengal to China, Ceylon, Maladives, Lacadives, Java, Balli, Cochin and to the coasts of the Arabian Sea. There were many architects and sculptors of Bengal who co-operated with the Kalingas in carrying out the artistic designs of the great Buddhist sanctuary known as the Barabodar Temple of Java and of the sublime Hindu figures in the Prahmvabanam in the Island of Balli. Earliest of these works carry us to the 8rd and 4th centuries A.D. These travellers’ of the high seas assuredly marched on board the ships constructed by the Balamis on the banks of the Karnafuli in Chittagong. ‘The descendants of these Hindu architects still follow the avocation of ship-building, though the glorious achievements of their fore-fathers are now reduced to mere day-dreams;—the humble avocation of the present-day Balamis is to build large and small country boats and ships of ordinary dimensions and workmanship which still carry the merchants of Bengal to the small Islands of the Bay for trading purposes. At one time the Sultan of Turkey, dissatisfied with the method of ship-building in Alexandrian dockyards, used to give order for ships to the builders of Chittagong. This we learn on the authority of the Chinese traveller Mahunda. The celebrated Arabian writer Edris who flourished in the twelfth century called Chittagong by the name of ‘Karnabul.’ This word is no doubt a corruption of the Karnafuli on the banks of which the Balamis constructed ships and so popularised the name of their river among foreigners as to make them call the whole district after it. De Burrarghs, the celebrated Portuguese writer alludes to the commercial transactions carried on between Chittagong and Arabia in ancient</p>
+<p>GENERAL INTRODUCTION XXX1Hi times. Many Arabian Dervishes and Pirs came to Chittagong on board the vessels built in that country. In 1405 Cheng Ho, the Chinese minister, was sent to the port of Chittagong by his king for the settlement of some commercial disputes, and in 1443 the Arabian traveller Ebn Batatu came to Chittagong and travelled on board one of her ships to Java and thence to China. {fn 1553 Nanu de Chona, the Governor of Coa, sent one of his generals, De Manna, at. the head of two hundred men and five ships for establishing a trading centre at Chittagong. Ship-building in Chittagong has had thus a glorious record since a remote point of antiquity till only recent times. Hunter says that the great artiof the country was ousted, failing in competition with European vessels conducted by steam-engine on scientific methods, from after 1875,</p>
+<p>The tradition of some of the wealthy and enterprising merchants of Chittagong, who flourished during the declining days of Moslem supremacy, has been preserved in the country. We have heard of the famous merchants Rangya Basir, Gumani Malum, Madan Kerani, Dataram Chaudhuri and others who lived in that period,—some of them owning a hundred ships. When the Portuguese pirates carried on marauding expeditions in Chittagong, the merchants of the place created a defence force by means of their sloops which heroically resisted the attack of the pirates. his united body of sloops went by the name of ‘Sloop Bahar’ and a port of that name still exists near the town of Chittagong. The hero who distinguished himself in this defence was called the ‘Bahardar.’ In the early part of the 19th century many merchants owned a good number of ships in Chittagong. Piru Saudagar, Nasu Malum and Ram Mohun Daroga were the most eminent of these. One of the ships of the last named person once went for trade up to the port of the Tweed in Scotland.</p>
+<p>I have already stated that the ballads are full of references about these ships and country-boats of Chittagong. In the ballad of the Washer maiden, there is an interesting description of the ships of Tamas&amp; Gazi, carrying an extensive trade in rice. The ballad of Bhelua literally bristles with accounts of ships. Among the many interesting things described in it are to be found accounts of a peculiar custom among a section of local merchantsof the bride and bridegroom elect being married on board the great merchant-vessels in the high seas. The ballad of the Herdsman Lover refers to the voyages of Meghua, the wicked merchant of Chittagong. We have had accounts of the unfortunate prince Shah Suja in the ballad of Mannoor Khan. Shah Suja, it is well-known in Burma, fled from Araccan on board a Balam ship of Chittagong. In the small ballad of (calanfa atfaa wtata) (the voyages of Gourmani, the boatman), there is a description of a fishing excursion in the Bay of Bengal on a Godhu boat, and in the ballad of way cecaa ataatny! (Accounts of twelve months on the sea of Svarup, the fisherman) there is a similar description.</p>
+<p>As, therefore, in the ballad literature—nay in the whole of the old Bengali literature—there are numerous references to sea-voyages, and as the Chittagong ships and country boats were pre-eminently the best of the lot and have up to now preserved the old tradition, though in an humble scale, I take the liberty of giving a detailed account of these ships and country boats with illustrations.</p>
+<p>1. The Balam and the Godhw boats are by far the most common in Chittagong in the present day. ‘Their pattern has remained unaltered from a great antiquity and though they are mere boats of an humble size, not<sup id="fnref:p36-1"><a class="footnote-ref" href="#fn:p36-1">2</a></sup></p>
+<p>GENERAL INTRODUCTION XXXV furnished with any modern scientific equipments, they are not wfraid of running abreast the high seas sometimes for five or six months together. The Balam boats are built by Balamis who have also lent their name to a particular kind of rice in which they traded. These boats even now go to Araccan, Kaikfu and other ports of Burma, their principal article being rice (see Fig. XI). The biggest of the Balam boats of the present day have the capacity to carry 200-250 tons of goods. They are, however, granted license for only 50 tons of goods when journeying in the Bay. In olden times their capacity and size were of course immensely greater. The Balam has sixteen oars attached.it, but it chiefly depends on the sail.</p>
+<p>2. The Godhu boats.'—these also like the Balams ure very ancient. A full-shaped Godhu complete in all its parts, is to be found in the Bay up to March and April of the year. The parts of the boat are disjointed after Aptil, when the keels are separated from the upper parts and kept safe in the dock. The parts are jointed again in October when the boats are floated once more in water The fishing excursions referred to in the ballads are carried on in the Godhu boats. The Godhu generally speaking carries 25-30 men and goes for fishing to various Islands in the Bay such as cayai feat (he Golden Island), ata fea (The Red Island), ay ata} (Red Sands) and other small Islands which are completely submerged under saline water when the flood comes. Hence the soil is not fit for purposes of cultivation but becomes a resort of a rich variety of fish. ‘The dried fish which are carried on «a Godhu, go by various names such as ‘Padarer Chhuri, Ghoanra, Phaisa, Laitta, Rishya, Palka, Chugaichha, etc.,<sup id="fnref:p37-1"><a class="footnote-ref" href="#fn:p37-1">3</a></sup> In April and March a large number of Godhus return to the Karnaphuli with their rich cargo of drie@ fish, and then it presents a spectacle which is never to be forgotten by the observer. The friends and relations of these fishermen who come back on their Godhus with the goods offer them a hearty reception, beating drums and tabors and playing on the shrill pipe, called the Sanae and the Karnaphuli becomes stirred all on a sudden with a dense concourse of people on her banks and with bristling activities of hundreds of Godhus, receiving a noisy ovation from the kith and kin of the enterprising fishermen, After the business-season of the Godhus is over, the parts are ‘disjointed and kept in safe custody.</p>
+<p>The construction of the Godhu is very simple. ‘The keel is carved out of a long huge tree in the form of the crescent moon. Its breadth is very small. With this keel are jointed what the local people call chaps,—being pieces of timber not exactly like planks but concaveshaped thin wooden pieces, twenty to twenty five feet long, two or two anda half inches in thickness, and eighteen inches in breadth, which exactly fit in with the keel and with one and another. Nails are not used in joining the wooden pieces. Small holes called “ shama’? are made both ways and a strong kind of cane locally called “gallak” is used for the purpose. ‘The little space between two chaps are filled with straws of wi species twisted like cords, ‘hey become so tight that not a particle of water can enter the boat though it is dashed by strong current. The shamas or the holes, after the cane has been made to enter through them, are filled up with jute, cotton and resin. The roofs of the Balam as well as the Godhu are called pong. The prow of the Godhu of old type was made</p>
+<p>GENERAL INTRODUCTION XXXVH to look like the head of a crocodile. The boatmen used to adern it with vermilion and floral wreaths.</p>
+<p>3. The “Sloop” is like the Balam in many respects, changed into its present form by the influence of the Portuguese (Vigs. TILT, IV, V, VI).</p>
+<p>4. The Sarenga.—This kind of boat has lent its name to the Captain of a ship; a“ sureny” means a Captain in the Bengali dialect. It is like a canoe, being carved out from a long tree, and there is no joining or patchwork in it. It seldom ventures on a sea-journey. Its scope of movement is limited to rivers.</p>
+<p>3. The Shampan.—The shape of this class of boats is like that of a swan. It-is a Chinese type with a slight variation, due to Burmese influence.</p>
+<p>6. The Kondha.—It is made by carving out a huge tree of the Chittagong hills. Tf is carried with the help of bamboo-poles called the ‘agi’ and never travels in the sea. It hardly dares to face the turbulent waves of a river, having no sail or oar,</p>
+<p>A new activity has been in evidence since 1916. Many ships have since been constructed in Chittagong in European style. The great war gave a stimulus to the activities of the Chittagong dockyards, and from the official reports of the ports we find that no Jess than forty ships were built by the Balamis during the period 1916-21. Mr. Williams and Lt. Wilson took great. pains in teaching the Balamis to construct ships in approved scientific methods of the west. Inspite of the defects of the old style, Lt. Wilson was struck with the remarkable skill of the Balamis in ship-building. heir trained hands could build the whole and its parts, joining pieces of timber and going through other details with almost scientific precision, without making any plan or design beforehand. The Balamis belong to the Jogi caste and are called Baherias, a local name indicating that the water touched by them may not be drunk by higher castes. This proves that they were probably Buddhists and did not believe in the restrictions imposed on us by later Hindu jurisprudence as regards sea-voyage. In olden times there were docks in Halisahar, Patenga, Doble Mobing and various other places on the Karnafuli. Fig. If shows the congestion of a great number of smaller boats at the Chaktai ghat of Chittagong port.</p>
+<p>At the present day Madhab, Kalikumar and Dwarika Nath have achieved distinction as ship-builders. Dwarika Nath is by far the best.of..the three men. Madhab is now engaged in building a steam-launch. He has nearly completed the wooden structure by timbers of the Chittagong Hill-tracts. The engine will be placed in due course. Most of the sloops and ships of which pictures are given in this book were constructed by Kali Kumar, and Dwarika Nath is now engaged in executing some orders for ships at Rangoon.</p>
+<p>It may be interesting to note here the local names given to parts of a ship in the Chittagong dialect. They call the ship’s ‘ Rib’—dak, its Floor—Kuhana; Keel—erak, Keelson——Shukankila, Stern-post —Gudasta, Stem—Rad, Mast—Hastul, Rake of the mast-—Mastuler chaluta and Batten—Ishka.</p>
+<p>The famous ‘Kosha’ boats used to be made in the district of Dacca. We have got an exaggerated description of Kosha in the ballad of Isha Khan.</p>
+<p>In conclusion I beg to offer my thanks to Mr. Jogesh Chandra Chakravartty, M.A., Assistant Registrar, Caleutta University, for making arrangements for the speedy publication of this volume. Dr. John Van Manen of the Asiatic Society of Bengal was kind enough to lend me two blocks containing pictures of cannon of Isha</p>
+<p>GENERAL INPFRODUCTION XXKIX Khan and Sher Shaha published in the Journal of that Society for 1910. He has also kindly given me permission to reprint the picture of a cannon of the illustrious Moslem Chief of Jangalbari with a Bengali inscription also published in the Journal of the Society for 1910.</p>
+<p>My thanks are due to Babu Biswapati Chaudhury, M.A.—the well-known Bengali writer and artist for the excellent pen and ink sketches that he has drawn of some of the characters described in the ballads of this volume. He did the work with the utmost quickness, though he was suffering at the time from ophthalmia—I am pleased with his work, though IT am. sorry he disregarded his health in his eagerness to finish the work in the shortest time.</p>
+<p>My young friend, Mr. Janardan Chakrabartty, M.A, appointed by the Calcutta University to help me in the compilation of the ballads, rendered me some service in March last when owing to my hard and unsparing labour in connection with the ballads 1 fell seriously ill. Mr. Chakrabartty translated small portions of the Bengali texts into English for me in that month.</p>
+<p>My friend Miss Rowlands, B.A., Lady Principal of the Darjeeling Missionary College, was kind enough to revise a portion of my translations.</p>
+<p>Munshi Jasimuddin, one of our ballad collectors, has supplied photographs of the old capital of Laksman Hazra, now reduced to a swamp and of the ruins of the palace and the mosque built by the immediate descendants of Isha Khan.</p>
+<p>Inspite of my great Jabour in connection with the ballads I am sorry to say that there are many errors in the book. I do not blame anybody but myself for this fault. I am not at all a good proof-reader, And though I have been writing books for these forty years, I have not at all improved in this direction. This makes me believe in the saying that a proof-reader is born and not made. 7, BrswaxosH Lane, BaopBazan. Catcurra: § DINESH CHANDRA SEN, The 15th July, 1926.</p>
+<p><em>Scan pages 11–42 of the <a href="https://www.indianculture.gov.in/rare-books/title=Eastern_Bengal_Ballads_Vol._II_-_Part_I/nid=240001">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p33-1">
+<p>Babu Asutosh Chondhury, one of our ballad-collectors has supplied me with elaborate notes on the ships and country-boats of Chittagong, which have materially helped me in writing this account. The photographs of sloops and ships given here have been supplied by him,&#160;<a class="footnote-backref" href="#fnref:p33-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p36-1">
+<p>These two ballads have not yet been published.&#160;<a class="footnote-backref" href="#fnref:p36-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p37-1">
+<p>They are called ** Buri beats? in Maldwip and ‘ Fatemari bouts” in some places.&#160;<a class="footnote-backref" href="#fnref:p37-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="eastern-bengal-ballads.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: EASTERN BENGAL BALLADS">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+EASTERN BENGAL BALLADS
+</div>
+</div>
+</a>
+<a href="the-love-of-the-washer-maiden.html" class="md-footer__link md-footer__link--next" aria-label="Next: 1. THE LOVE OF THE WASHER-MAIDEN">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+1. THE LOVE OF THE WASHER-MAIDEN
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

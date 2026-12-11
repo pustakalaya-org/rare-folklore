@@ -1,0 +1,716 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-240001-text/kanchanmala.html">
+<link rel="prev" href="the-young-herdsman.html">
+<link rel="next" href="santi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>3. KANCHANMALA - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#31-kanchanmala" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+3. KANCHANMALA
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Eastern Bengal Ballads (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="eastern-bengal-ballads.html" class="md-nav__link">
+<span class="md-ellipsis">
+EASTERN BENGAL BALLADS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="general-introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+GENERAL INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-love-of-the-washer-maiden.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE LOVE OF THE WASHER-MAIDEN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-young-herdsman.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE YOUNG HERDSMAN
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+3. KANCHANMALA
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="kanchanmala.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+3. KANCHANMALA
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-kanchanmala" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 KANCHANMALA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="santi.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. SANTI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-tale-of-bhelua-the-beautiful-one.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE TALE OF BHELUA, THE BEAUTIFUL ONE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. PART III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-rani-kamala-devi.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. THE BALLAD OF RANI KAMALA DEVI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-adventurous-career-of-a-young-dacoit.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. THE ADVENTUROUS CAREER OF A YOUNG DACOIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-on-the-santhal-insurrection.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. The Ballad on the Santhal Insurrection
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ballad-of-nizam-dacoit.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. THE BALLAD OF NIZAM DACOIT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="isha-khan-mashnadali-of-jangal-bari.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. ISHA KHAN MASHNADALI OF JANGAL BARI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-comparative-review-of-the-genealogical-records-of-the.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. A Comparative Review of the Genealogical Records of the Dewan Family
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ancther-short-history-of-isha-khan.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. Ancther Short History of Isha Khan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="surat-jamal-and-adhua.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. SURAT JAMAL AND ADHUA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface-to-dewan-firoj-khan.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE TO DEWAN FIROJ KHAN
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="firoj-khan-dewan.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. Firoj Khan Dewan
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#31-kanchanmala" class="md-nav__link">
+<span class="md-ellipsis">
+3.1 KANCHANMALA
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-3-kanchanmala">Chapter 3: KANCHANMALA<a class="headerlink" href="#chapter-3-kanchanmala" title="Permanent link">&para;</a></h1>
+<h2 id="31-kanchanmala">3.1 KANCHANMALA<a class="headerlink" href="#31-kanchanmala" title="Permanent link">&para;</a></h2>
+<p>KANCHANMALA</p>
+<p>The song of Kanchanmala, or the bride of a blind baby, is a Gitikatha.</p>
+<p>The Gitikathis, as Ihave defined them in my ‘ Folk Literature of Bengal,’ are tales, narrated in prose, interspersed with songs. The prose-portions are sometimes less genuine, as the singers have simplified the archaic forms of the language in course of reciting them through generations. Tie chief interest of this class of tales lies in the poetical portiens, which are full of the unadorned simplicity of rustic life, though the language is oftentimes crude.</p>
+<p>The tale of Kanchanmala was collected by Babu Chandra Kumar from two men chiefly. The major portion he secured from one Hara Chandra Barma of Mavichali (P. O. Dauhakhola) and the remaining part he got from Ramkumar Mistri of Aithor (P. O. Kendua). The two versions do not seem exactly to fit each other. Tn the first version, it is indicated that Kanchanmala left her father’s palace with ber blind husband, disgusted with her father’s capricious conduct. While, in the conclading portion of a.second, version that we have secured, it is distinctly stated that she was banished to the forest, owing to the wily contrivance of her step-mother. There is, however, no mention of a step-mother of the unfortunate girl in the first version of the tale.</p>
+<p>It seems that many of these Gitikathas had several versions, which, though agreeing in the main with one another, differred in minor details.</p>
+<p>Tam sorry to find that the Gitikatha, as given in the following pages, does not appear to have retained its genuineness in all parts. We have always found, in these ballads and songs, instances of spirited women, whose minds are untrammelled by tradition or conventional ideas. The heroine has suffered all that a human being can endure for the sake of love; but we scarcely find in these tales a trumpeting of Brahminical canons in regard to wifely duties and devotion. Here, however (LC 31-44, Canto 10) there is that distinct ring of propagandic ideas of the later artificial school. The stereotyped phrases of Brahminic wisdom, such as “@ANita aIe cay aiaeiera aS 1 cre aw AHA ACM AST AAA fe? (LC 39-40, Canto 10) “ mela al sits cama attra atetta af” (LC 31, Canto 10) are here and there preached in long speeches, sounding a discordant note in a field, which is full of the warblings of Nature’s glee birds. These sentiments seem particularly sickening and irrelevant, when a girl of fourteen is found to lament in that style over the loss of her husband, only six years old. The minstrel, who sang this song before an assembly of men, imbued with the new ideas of the Brahminic school, must have tried to introduce some wise sayings, current in the air at his time, however ill-suited they might be to the occasion, in order to humour his audience.</p>
+<p>at though the minstrel’s interpolations contain some. burlesque elements, marring the naive simplicity of the song, it is only occasionally that we find this to be the case ; the general spirit of the whcle has remained true to the characteristic charm of rural life. It is interest ing to notice the vivid accounts of the forests of Mymensingh—full of ‘ Daruk ’-trees and the swamps, abounding with lotuses. Graphic are the descriptions of the wanderings of Kanchan, parted from her husband, through countries full of sundhé methi—sweet-smelling shrubs, whose leaves yield the red dye for decorating a woman’s feet,—through wild tracts, with scarce human habitations, where men live in the company of serpents, bears and tigers, often dying in the hands of these enemies in the forest,—and through the chilly regions of the north, where the Kookis, the Garos and other hill-tribes live in a state of perfect nudity and eat human flesh. The simple portraiture of his native land by the peasant-poet is really charming; it is so life-like that the reader occasionally hears, as it were, the roarings of clouds, and sees the landscape, lit up by lightningvividly, brought before the eye, by a poet, in whose simple soul Nature seems to be mirrored in her true colours.</p>
+<p>The account of the forest-life and of the joyful days that the Prince spent with Kanchan, given by him in a somewhat veiled language, lest it should murt his wife’s feelings, and the clever manner in which Kunjalataé drew from him, unawares, the story of his childhood, bring out, by contrast, the psychological phenomenon of two struggling hearts, not actuated by candour but by a motive to suppress facts from each other. The subsequent events, happening by, the agency of the green-eyed monster jealousy, are drawn with exceedingly subtle hands, showing that our unlettered poet was no mean artist but an adept in all matters relating to the tender susceptibilities of the human heart. When Kanchan slept, stealthily did the prince stand by her, and looking on all sides with watchful eyes, lest he should be discovered, would gently fan her. But he could not hide his action from the ever-wakeful and vigilant eyes of the princess. At times the princess perceived that through the apertures of doors, he was intensely gazing at the sweet face of Kanchan. It was the cruellest cut of all, however, when the Prince, while going on a hunting excursion, one day, took leave of Kanchan but forgot to say a parting word to his wife. Such omissions, however regrettable, are but natural, when the mind yields to a new fascination. (Canto 15, Prose, Line 7.)</p>
+<p>During the absence of the Priace from home, at a deep hour of night when the inmates of the palace were all asleep, and the clouds were roaring and the rain falling in incessant streams, Kanchan, requested by the princess Kunjalata, with her voice choked with tears, told her the story of her forest-life,—how in the huts of reeds, covered with creepers and flowers, she lived with the old man and his wife,—how her boy-husband blossomed like a wild flower in the fresh air and light of the solitude and she delighted in him.as the greatest treasure of hey heart, till at last he was carried away forcibly by the King (Canto 17, Lines 15-38), Tn all this simple narration there is an appreciation of rural life with its simple pathos which we miss in eur modern artificial poetry,</p>
+<p>The most elevating portion of the tale is that in which the great renunciation of Kanchan is described. She wanted that her husband should be cured of his blindness, She offered the Sanyasi all that he’ might demand of her, for this great favour. She was ready to give up her kingdom and riches and would fain wander with her lord in the forest, as she once did, living upon fruits and vegetable roots. ‘ Cure him of his blindness at any cost, and if all that I have offered is not enough, take out my eyes. I will prefer to remain blind all my days but let my husband have his eyes restored.” (Canto 24, Lines 18-16.)</p>
+<p>She was turned out from the palace by the plottings of her co-wife Kunjalata. This had no doubt sharpened her bitter feelings towards ber. The Sannyasi knew it and hit at her weak point. He said, “All right. Here is a fruit, give it to your co-wife and with it, give your husbamd and your kingdom to her. You will never be permitted to see your husband any more. He will be hers for ever.”</p>
+<p>“There is another condition besides: when offering the fruit and, with it, your husband and kingdom to the co-wife, you are not to feel any pang in your heart. You will neither sigh nor sob, nor drop a tear. If you can pass through this ordeal with a tranquil mind, eyesight will be restored to your husband. Butifyou feel the least tremor in your heart he will remain stone-blind as he is.”</p>
+<p>What a trial! Here see the Hindu woman in all her towering strength and Jirmuess, evoked by love. Turn over the pages of these ballads and songs and again and again behold the superb spectacle of renunciation and sacrifice, which are only possible by means of superhuman love—a patience, which only astatue may show, but not a creature of flesh and blood.</p>
+<p>Tn a moment she collected herself, like the great prince Rama, on the eve of giving up his kingdom,-—“ aqaq TAAL Gee SeuTth faa 6.” For a moment she felt herself to be dedicated at the altar of love. She had no rizht to weep, no right to sigh,—lest her husband should lose this great chance. She rendered herself into a stone, nay more, she even felt elated at the thought that by her supreme sacrifice, her husband would be saved. Inwardly feeling a contentment that her husband would again see the smiling face of Nature, she turned herself away and never looked again at him, surrendering a privilege, which was prized by her more than paradise. Is this not a sight for gods to see ?</p>
+<p>How could these peasants conceive such a noble ideal of love? Is it not really wonderful that crude minds without any culture, driving the plough through fields and tending the cattle all their life, could conceive and appreciate these wonderful virtues in womankind ?</p>
+<p>It appears that the Buddhist ideal of noble self-abnegation and suppression of animal-passions gradually filtered down to the lowest stratum of our society and rendered this world of ours into a paradise of the highest virtues of the soul.</p>
+<p>In the following epoch of our history, when the Buddhist ideas passed away and stress was laid upon Bhakti or devotion, we begin to see another side of the picture. The tendencies of the age favoured abstract virtues, soaring above the secular) plain. Prayers, fasts, vigils, ecstasies and esoteric joys became the craze of the spiritually-awakened soul. And in the place of a Malua, a Lila, a Medina and a Kanchanmala, we have had other types, sach as Dhruba, Prahlad, and many other heroes of faith, described in the Puranas. With the age of the ballads and songs, we have lost the period of the secular school, elevated by its romantic ideas of love, and gained access to a new world, of which the characteristics are spiritual bliss and abstract devotion.</p>
+<p>KANCHANMALA</p>
+<p>Tus Brrps or a Brirnp Baby.</p>
+<p>Prologue.</p>
+<p>O my audience, pray accept my salutes. Be kind to hear this account of Kainchanmala with patience.</p>
+<p>{ have no knowledge of the science of music and may not always keep time with the instruments. My only hope is that my master, who taught me the art of singing, has blessed me. His blessings, hope, will carry me safe through all trials.</p>
+<p>The sky is square-shaped and is lighted by stars. There the spirits and fairies wander in the air. Their palaces are made of clouds, shining like mica. Without any lamp there is light there; On the walls of their mansions illuminations ave fixed. The doors are all made of gold, and bolts are of the same metal. On all sides, gold glitters and illuminates the background of deep purple. In such palaces live the spirits and fairies, On bedsteads, made of mica, they enjoy sound sleep.</p>
+<p>I shall relate to you incidents of one particular day.</p>
+<p>Kanchanmila is daneing before an assembly of spirits and fairies. The cymbals are being played by a musician, who sits close by her.</p>
+<p>The spectators are beholding the sight with breathless interest. She is dancing, standing on and lightly touching a clay vessel.. t The Indian dancing girl of yore used to dance, lightly touching a clay vessel with her toes. This unburnt vessel was naturally so brittle, that a slight pressure wag enough to break it, Vhe girl rested her whole weight on the atr barely touching the vessel with her feet by a peculiar occult training, If the vessel broke nuder the pressure of the feet, she was branded as unsuccessful,</p>
+<p>Small bells are ringing from her waist-belt and the anklets are jingling, keeping time with the music. Her toes scarcely touch the clay-vessel; so agile is her motion that she seems to rest her whole weight on the air,</p>
+<p>She was playing her part excellently well. But evil was in her luck. Suddenly, the clay-vessel broke, touched by her feet.</p>
+<p>The king of the fairy-land was angry at this and cursed Kanchanmala. His first word of curse made her braids all loose. The second word made her ornaments drop from her tender body; but there it did not end. As he pronounced the third, word, a death-like pallor spread on her face and her eyes lost the power of sight.</p>
+<p>King.</p>
+<p>“Though you are a free spirit—a fairy, be thou born in the mortal land—in the house of mortals, For twenty years thou shalt remain a mortal and, on the expiry of that time, return to our fairy land.”</p>
+<p>Now let us leave these topics of spirits and fairies and begin a tale of the sublunary stage---this world of ours. (LI. 1-40.)</p>
+<p>In a city called Bharai, there lived a merchant, who owned fourteen splendid ships. With these he traded over seas and became a master of immense wealth. He made a house with profuse decorations of gold, but lived there with a sad heart, as he had no child. The house glittered like « show-thing, but the mind of its owner<sup id="fnref:p132-1"><a class="footnote-ref" href="#fn:p132-1">1</a></sup></p>
+<p>“Providence is against me,” he thought, “ what is the good of being near a dry canal having not a drop of water to quench one’s thirst? What is the good of having a house which has no light and is covered with perpetual darkness? Even a monkey will not care to climb a tree that bears no fruit. The flower which has no honey, does not attract the bees. This my house without an heir, is joyless to me.”</p>
+<p>Thinking sadly in this strain, he came out one day for a walk in the public streets and saw a sédhu, going by the way. With his heart charged with sorrow, he prostrated himself at the feet of tie holy man and said with tears in his eyes, ‘Tam a miserable wretch, O master, without a child. People hate ine because Tamso. They turn their face to avoid looking at me,.' Often do I wish to drown myself. [6 imay be that this my meeting with a saint like you is due to God’s grace. Can you, revered Sir, help me in my distress?” (Ll. 1-20.)</p>
+<p>The heart of the holy man melted with compassion at the appeal of the merchant. He gave him a fruit and said, “Go home with this fruit. Let your wife eat it on a Tuesday or a Saturday. She will bear you a child,—a girl—of such exquisite beauty that the whole palace will be lighted by her presence. Through her you -will have all joy and your sorrow will come to an end. But take care of one point. You must give her in marriage in her ninth year. If you foolishly allow this period to pass even by a moment, all your fourteen ships will be wrecked, your city will be destroyed by fire and the<sup id="fnref:p133-1"><a class="footnote-ref" href="#fn:p133-1">2</a></sup> planet, Saturn,- will be annoyed and burn your riches with his angry look.” (Tl, 1-12.)</p>
+<p>The merchant returned home with the fruit in his hand. ‘The first two hours of Saturday, held inauspicious, passed away. During this time the merchant took care to wash the fruit. A quarter of an hour later, he entered the inner apartment and after another hour, he interviewed his wife. When it was about ten ‘dandas’ (about 9 a.m.), he placed the fruit in her hand anda quarter of an hour later, she ate the fruit, after having offered her prayers to the goddess. Nava- Durga.’</p>
+<p>A month passed and the lady spent the time thinking all the while if really something would come out of this. The second month she felt weak and lay mostly on her bed. In the third month, she knew that she was enciente. In the fifth month, the ceremony of Panchamrita was held in the palace. In the seventh month, her relations and kinsmen gave her feasts and clothes, by a ceremony called the sadz. In the eighth, she felt very uneasy in her mind and in the ninth, she was so unwell that sne could not move. On the expiry of ten months and ten days, a beautiful girl was born of her. So resplendently handsome was the baby that the whole palace seemed to be lighted by her smile. (LI. 1-20.)</p>
+<p>Time rolled on. The baby grew to be a girl of nine years. Only three quarters of an hour remained to complete her ninth year.<sup id="fnref:p134-1"><a class="footnote-ref" href="#fn:p134-1">3</a></sup></p>
+<p>Her hair was flowing and long, it aspired to touch her feet and was so profuse that she seemed to feel its weight, when she walked. Her eyes were like two stars on the blue azure. Her lips were deep purple and looked as if perpetually dyed with ared paint. Her appearance looked bright like a figure of molten gold. On her breast, hang a string of pearls of rare worth and beauty.</p>
+<p>The merchant was suddenly reminded of the words of the Sadhu. Only three quarters of an hour remained to complete her ninth year.</p>
+<p>It was all their destiny. Alas, what woe was reserved for the girl! She was like a star, born in the sky but by evil luck thrown into. the earth. The merciful God has no mercy for the unfortunate.</p>
+<p>Suddenly the merchant recollected the words of the Sadhu and he made up his mind. Perchance the curse of the holy man might really be fulfilled. Only three quarters of an hour remained.. She must either be married within this time, or his fourteen splendid ships would be all sunk in the sea and his palace destroyed by fire. As he thought over the matter, he grew firm in his resolve, “‘ Whomsoever I happen to meet first within this time, to him shall I offer my daughter.” This was his decision, What is written in one’s destiny must happen. No one can wipe out the decree of one’s fate, not even one’s parents. (LI. 1-24.)</p>
+<p>At this time a Brahmin-beggar came to the merchant’s door.</p>
+<p>He was worn out with care and bent under the weight of his years. He supported himself by a stick and carried a baby in his arms. The baby was six months old and blind. With this child the old man stood at the gate for a handful of alms, Shortly after the birth of this child, the Brahmin’s wife had died. Though blind, the baby was fair to see and looked bright as a flaming fire. The old man spent his days in utmost distress, continually thinking as to how he should prepare himself for the next world. After much distressing thoughts he had come to the merchant. He said, “Be pleased, Sir, to give shelter to this baby. I will leave it to you and being released of all anxieties, start for the holy shrines of Gaya and Benares. I have spent all my life, begging from door to door. What little time I may have before death, I want to devote to making myself prepared for it—living in one of the holy cities. ‘lo add to my innumerable miseries, as if they were not already enough, God has given me this blind baby. IfTI can trust it to your care, I shall feel myself quite free, having no attachment for this world.”</p>
+<p>The merchant thought over the matter for a while and then took the baby from the Brahmin and carried it to his daughter. Very, little.time now remained. The merchant stood before his daughter with the baby in his arms. ‘i'ears fell down from his eyes, as he stood silent fora time. (Ll. 1-18.)</p>
+<p>She was sorry to see the merchant in that condition. She addressed him with tearful eyes and said</p>
+<p>“Why is it, father, that you are weeping in this way ? What have Idone to wound your feelings thus? My mother died when I was born and you have nourished me all this time with the affection of both a father and mother, Like a cloud, pouring out rain and causing rivers and canals to overflow, your tears are flooding my mind with grief. Tell me whence you have obtained this bsind child, beautiful as flaming fire. Did its cruel mother leave it on the wayside, whence have you picked itup? Oh, what monsters must have been its parents, to leave it thus uncared for! The poor baby, alas, has no eyes to see the Sun and the Moon! How miserable is this child from birth! Its whole life will indeed be like one long night.” (LI. 1-20.)</p>
+<p>The merchant began to sob aloud as_ he heard his daughter’s words. It was not a thing to be spoken out. Yet it must be spoken. The merchant wept and thus related the whole story;</p>
+<p>“JT was childless and people called me names and hated me for being so. By chance I met a Sannyasi, who gave me a fruit. Your mother ate it and as a result, we have got you, darling, our best treasure. But woe to my luck! Well_it is that your mother is dead. Had she lived to-day, she would not be able to bear the insupportable grief of this hour. It was settled that at your ninth year, you must be given in marriage. If the ninth year was allowed to pass and you remained unmarried, evil luck would pursue me. My fourteen ships would be lost in the sea with their cargo and my palace destroyed. This was the oracle delivered by the Sannyasi. Think not that I have remained idle all these nine years. All along I have sought for a suitable bridegroom, but none could I find, to my choice.’ ‘There remain only a few minutes for<sup id="fnref:p137-1"><a class="footnote-ref" href="#fn:p137-1">4</a></sup></p>
+<p>Kanchanmala</p>
+<p>“Twill try to read your future to-morrow and offer you what help I can,” P. 93. you to complete the ninth year. How can I nowe keep you in this house as an unmarried girl? Strange to say, at this critical moment, a Brahmin beggar came to my house and leaving this blind child to my care, has gone to. visit the holy shrines of Gaya and Benares. Now take over the child to your custody. It was ordained by luck that you should have a blind baby for your husband. How could this be helped?” (Li. 1-24.)</p>
+<p>The roaring of the clouds filled the whole expanse of the sky. The deep sound was like the call of sympathy from heaven. On the-boughs -of trees sat the forestbirds and sang a note of wailing. She wept and reflected, ‘‘ Alas, my father has turned my enemy. God is against me. The path before me is dark, uot illumined by a single star or moonbeams, In this stream of life, I have not a ferry-boat to help me in crossing it. A brother's affection is a great treasure, I have unhappily no brother born here, Here in this very room, my mother used to comb my hair) Alas! This unfortunate one will never see her any more, nor feel that tender embrace. There is nothing so sweet as the morning-breeze, and one’s mother’s call of affection in childhood. Alas! that sweet voice will never cool my burning heart. Had she been living, surely she would not have given me this blind baby for a husband. How can I blame my father ? It is all the work of my evil luck. O Sun and Moon, bear witness; and you, little baby in my arms, bear witness, too. I elect you as my husband, as my father has wished. From to-day Kanchanmala is Jost to him and lost to all happiness,”</p>
+<p>For a long time she bewailed her lot and then when night drew her dark veil over the world, she left the palace and the city of her father—Bharainagar. As she wandered forth in the forest, she called its fierce dwellers-—the bears and tigers~-and asked them to eat her up, sparing her little husband. “It rent my heart,” she said, “in twain, to leave the city of Bharainagar and my father’s palace.” The strange and unknown path faded in the depth of darkness. The sun shone like a mark of the red paint, vermilion, on the brow of the firmament—so dense was the forest. The day gave a glamour, not brighter than the evening, so dense was the forest. The wilderness, dark as it was, grew terrible in the night—her only companion, a small blind child. There she came near a large and ancient fig-tree. It was there since the Age of Truth (Satya Yuga). She approached the tree with the prayer that it might afford her a shelter for the night. ‘* Lord of the forest art thou, O noble tree, save this little child. Be likea parent to this unfortunate one.” Praying in this manner, she gave three gentle strokes at the tree, which instantly opened itself and showed a cavity inside.</p>
+<p>(LI. 1-36.)</p>
+<p>From this bollow of the tree, came out a Sannyasi and asked Kanchanmala as to whence she came and whither she was going in that dark night, whereupon she related to him her whole story.</p>
+<p>The Sannyiisi.</p>
+<p>‘“‘T leave my seat in this cavity. Sleep here with the baby for this night. I will try to read your future to-morrow and offer you what help I can.”</p>
+<p>The clouds glistened in the eastern sky, which glowed with a yellowish light. The Sannyasi stood near Kanchanmala at the dawn of the day and said:</p>
+<p>“You were once in great happiness, being barn in the family of a rich man. But great sufferings await you. These are due to your evil luck and there is no remedy for them..</p>
+<p>“T give you this fruit. Let the babe eat it. He will gain his eyesight. As you will proceed on the way, you will meet with woodsmen. Follow them and live in their company. There your husband will grow into his youth. If you ever happen to fall into a danger, remember me, and I will try to help you.” — (Li. 1-18.)</p>
+<p>Kanchanmala gave the fruit to the child to eat. As soon as he had tasted of it, his eye-lids opened. He was a cripple from birth, but his body became straight and well-proportioned. It was as if a corpse came back to life, at the touch of a magician’s wand, so did the baby thrive, tasting of that divine fruit.</p>
+<p>Proceeding on his way, she espied the huts of woodsmen, as the Sannyasi had told her.</p>
+<p>An old woodman and his good wife had founded there a small colony of their kinsmen. The small huts were built with creepers and wild plants which looked fresh and beautiful. The woodsmen carried wood and fuel on their heads to market-places and sold them to customers and thus earned their living. The women had smiling faces, pleasant to look at, like the full moon. They lived there happily with their husbands and children. Their hair was curly and they wore bark-dresses. They all came to see Kanchanmala, as she approached their huts.</p>
+<p>“Where is your home, dear girl? What is the village called? Why have you come to this wilderness of ours? How cruel must be your parents to have the heart’ to send you thus away. Tell us all the facts, without hiding anything. Your villagemen must be hard-hearted people to send you to this wild land. You are so beautiful! You look like a fairy. And they had the heart to send one of your tender age all alone! If you have done any wrong, what could be the fault of this baby, bright as the moon. How could they bear to send the sweet child in this way? It seems, your parents are void of all tenderness and affection. How are they bearing their life without you ?”</p>
+<p>Kanchanmala.</p>
+<p>‘*No father, no mother have I. Like a weed, carried by the current, I wander about helplessly, driven by Fate. That I am here in this forest is neither the fault of my parents nor of the people of my village. It is all due to my ill-luck.”</p>
+<p>In that place, the old woodsman and his good wife had no children, They welcomed the girl and the baby in their house. Kanehanmala went with the woodswomen and cut trees. The «very path she trod became lit up with her graceful presence, so beautiful did she look. The woodsmen and their wives wondered as to who this little Queen of beauty was.</p>
+<p>Some said, she was a fairy, others held her to bea princess. One admirer said, she must be the spirit of the moon, dropped from the sky; and a fourth swore that she was Lakshmi herself, the Goddess of harvest. She had come thither to taste the joys of forest-life. But all agreed in believing that she was vouchsafed to that forest to remove the sorrows of poor woodsmen. They bowed their head down to her secretly, paying the whole-hearted and grateful respects of their soul,</p>
+<p>Four years passed in this way. The woodsmen, during all this time, sold their goods at fourfold their usual price. They were firmly convinced that they owned their extraordinary good luck to her grace and that she was a goddess in disguise.</p>
+<p>The little baby now grew to be a lad of six years.</p>
+<p>One day it so happened that the prince of a neighbouring country came to that forest-land for hunting. The women of the poor people took Kanchanmala there in their company, and while they themselves carried loads of wood, presented-fruits gathered there, to her, as a token of their love. She tied these in the flowing end of her savi and cheerfully walked about with them.</p>
+<p>The prince saw the lad Phulkumar, who was. hunting birds in the company of the children of woodsmen.</p>
+<p>He was barely six and strikingly handsome. The prince looked at him with eyes of curiosity. He was convinced that such a child could not bea woodsman’s son. He called the child to his presence and looked intently at him. He was surprised to mark, on the forehead of the boy, signs of noble birth. The unique sign of royalty--the raz tika shone from his brows. The prince was surprised and pleased and ordered his men to carry the child to his palace. “If he does not agree to go, of his own accord, bind him by force and carry him to my city.” This was his order.</p>
+<p>As soon as the order was passed, his soldiers laid siege to the whole tract, inhabited by the peaceful woodsmen and destroyed their huts, even as wicked boys break the nests of birds, built on tree-tops. The woodboysran away to their homes. All lamented the loss, done by the prince’s soldiers, Their small money was looted by these robbers. They sat in despair, reflecting sadly on their heavy loss. Some of them cried and sobbed aloud and others wept in silence.</p>
+<p>But poor Kanchanmala was maddened with grief, losing her little husband. Like the fabled jewel on the hood of a serpent, which if taken away, it dies, was the lad a dear treasure of the chaste wife’s heart. Parted, for a moment, from him, she felt her life unsupportable.</p>
+<p>Alas, the grief of a true wife! As a boat sinks in a muddy pool without a man to steer it, what woe befalls the lot of a wife, deserted by ber husband! What is left of a woman, whose husband has left her? She looks like a house, of which the lights have been put out. She may possess wealth, high rank and a retinue of servants and dependants. What will all these avail her P The stars cannot illuminate the sky, though they are many, if there is no moon, Like the sun in the sky and lamp in the house is the husband prized by a woman, who is chaste.</p>
+<p>This life, alas, is unbearable without a husband. A woman, deserted by her husband, becomes an object of ridicule by all. Some abuse, her openly, and others do so behind her back.</p>
+<p>Thus did Kanchanmala lament and her wild cries and piteous wail made even the beasts of the forest and the birds of the air cry in sympathy and grief. (LI. 1-46.)</p>
+<p>Kanchanmala wandered about like a mad woman, seeking her husband, in the company of the old woodsman, her foster-father.</p>
+<p>In the Sundha-methi-Valley, where men were like monsters and lived upon human flesh—in the far-off Jigd-hills, where men lived together with serpents, and where tigers and hears killed them every yeag by hundreds—in the Garo hills, where the Kookis and Garos lived, a set of wicked savages of the North, who had acquired great physical strength by eating human flesh and wandered about, in a state of complete nudity in the forests—Kanchanmiéila travelled like a mad_ soul, searching her little husband. She often slipped her foot on the stones of the hilly country and got severe hurt and she sobbed aloud in pain. No one came to solace her by sympathetic words. In the deserts, where the sands were so hot as if they were fried on fire, uncomplainingly did she go on foot, which burnt and became full of sores. But she heeded not all these sufferings. For six years, she searched her husband through hills and dales, through deserts and plains and at last reached a city, named Soomai. (hl. 1-20.)</p>
+<p>The name of the [aja there was Vidyadhara. He had a very handsome daughter, named Kunjalata. When Kanchanmala arrived at that city, she heard the drummers beating drums, with the proclamation that 2 maid-servant was required in the palace for the princess Knnjalata.</p>
+<p>When Kanchan heard this proclamation, she saw the woodman and his wife, who had all along travelled with her, and requested their permission to offer her services as maid-servant to the princess Kunjalata, saying, “O my mother of the woods, I am fatigued and can no longer travel. Your daughter bids you farewell. O my foster-father, you have been ever kind to this girl for all these years. Forgive and forget all the faults of this child. Do not, I pray you, be unhappy on my account, remembering the past and the sweet affection that has bound me to youall this time. I never remember to have seen my mother. But you have been tender to me in our forest-home and shown roe a_ truly paternal affection. To-day IL am going to start my life anew; my tale of sorrows, the thousand things of our forest life, will remain untold for ever. From to-day, think that your Kanchanmala is no more in this world, and no more feel any anxiety for my sake.”</p>
+<p>The woodman’s wife began to sob aload at this and said, “The pain, dear girl, [ feel at parting with you can not be expressed in words. We had no children, but got a child in you. You have been, to us, like a treasure, unexpectedly found by a poor man. The cool shade of our fig trees and the fresh water of the hill stream have, alas, no more any charm for you! If you would leave us in this way, why did you allow our affection to grow thus!”</p>
+<p>It was by a mere chance that they had become united in affection. The girl and her foster-mother embraced each other and wept. (Ul, 1-14.)</p>
+<p>Kanchanmala laid Ker hands on the drum of the public drummer. As soon as she did so, the soldiers of the Raja approached and looked up for the person, who was her guardian. She was selected and they found out the woodman and satisfied him by offering a lakh of rupees as the price of the girl.</p>
+<p>Then did the people of the Raja take Kanchanmala to his inner court.</p>
+<p>Now I am going to relate what happened next.</p>
+<p>The same Jad—once the baby husband of Kanchan,— had married the princess Wunjalata in due course. The young bridegroom and Kunja spent their life in great happiness in a lovely bower, attached to the palace, Like a peacock, with its mate in a rich man’s garden, did they happily reside in their apartments. Like the pigeon, which gently touches the beak of his mate with his, and sweetly spends the time, did the happy pair remain together without knowing any sorrow.</p>
+<p>One day Kunjalata asked her lord to relate to her in full the story of his forest-life.</p>
+<p>Kunjalata,</p>
+<p>“When a mere child, you were nursed in a woodland; how could you live in the forest, infested with tigers and bears? Who are your parents? What place was your native land? What made you come to the forest and live there? You are so handsome that kings take fancy for you. How is it that you were banished in the forest ? What makes you sad on occasions and sigh like cne, who hides a deep wound in his heart ? ”</p>
+<p>Phulkwnar.</p>
+<p>“No father, no mother, had I. Your father carried me away from the forest, taking pity on my forlorn condition.</p>
+<p>“Our forest-life, dear lady, was a very happy one,”</p>
+<p>Saying this, he seemed to hesitate and hide something. The princess, perceiving this, said with great eagerness.</p>
+<p>Kunjalata,</p>
+<p>“Tell me all facts of your forest-life. How do I wish to hear the account from your own lips? Do not hide anything from me. I am your wife—your beloved; why should you not open your mind freely to me?”</p>
+<p>Phulkumar.</p>
+<p>“In the depths of the forest did we live. Our days passed happily. A beautiful maiden looked after me. She was handsome beyond all description. I remember her fasntly and even now feel a great pain in my heart, when I think of her. She was my sole companion and friend in the forest. She was like a woodland goddessa mother, whom the forest gave me in the days of great sorrow. It was she, who nourished me from infancy up. I still remember her with the load of woods on her head,—the tropical sun burning overhead and making her perspire all the while. She would approach me with sweet forest-fruits and hand them to me with great affection. At times, she carried me in her arms and walked over the forest-path. If she would miss me for amoment, she would seareb, me madly, Your father carried me from the forest, separating me from her. I do not know how she ts bearing her life, parted from me.” (L.1 1-44.)</p>
+<p>(Lil)</p>
+<p>Kunjulata.</p>
+<p>“ What a tale of sorrow have you told me, dear lord! The maiden must have felt a great pain, parted from you. Wherefrom did the unfortunate girl come to live in that wild region? Was there nobody there, whom she could call her own ? Has she no parents, no brother, no kinsmen in that forest? She must be wonderfully beautiful, as you praise her so much. Iam eager to see a likeness of her handsome figure. Can you not draw her picture and give me an idea of her beautiful face p”</p>
+<p>The prince hesitated fora moment and then sat in that nuptial bower to draw the picture of the maiden of the forest. He drew her as he remembered—with her long flowing hair, touching her very anklets. Slowly did he draw her eyes and fine eye-brows, her fair limbs and slender waist, and her breasts soft as the buds of Kadamba flowers.</p>
+<p>When Kunjalata saw the picture of the handsome woman, she spoke thus to her lord, * * * (some lines not found here). (LI. 1-16.)</p>
+<p>Then did she see her father, the Raja and said to him, “ Here is the picture of a woman. I want a maid-servant, like her, so far as possible.”</p>
+<p>The Raja ordered it to be announced by a beat of drums.</p>
+<p>People said that the girl, whom the Raja had appointed as maid-servant for Kunjalata must be some princess in disguise, so beautiful she was. Some misfortune mast have reduced her to this plight, The princess found that the woman was the very forest-maid her husband had painted.</p>
+<p>Now her mind became disturbed by conflicting thoughts. “Ihave perchance brought a crocodile by digging a canal myself. I am to blame for it. She seems to be my natural enemy. Better it was that she lived in the forest. Why have I brought her to the palace P”</p>
+<p>T will tell vou the reason of her sorrow. She was at first moved by a spirit of compassion. But now she felt very differently. From the day of her marriage, she was happy with her husband. But now what a change! Phulkumar slept in the nuptial chamber that night and slowly Kunjalaté approached him. On other days, they talked and laughed together and felt like one soul, But to-day it seemed as if a cloud had covered the moonbeams. The prince looked at Kunja and yet did not glance in the same sweet way. His smiles on other days were always on his lips, but to-day they disappeared too quickly like a flower that bloomed only to fade away. Perceiving this change in him, the princess became sad in her heart and did not know what she should do.</p>
+<p>But Kanchanmalaé was happy beyond measure. It was like the acquisition of a great wealth by a poor man, or like the recovery, by a serpent, of the jewel, dropped from its hood! Such was the great joy of Kanchanmala on getting her husband back. They lived happily, satisfied with a sight of each other, like a pigeon and its mate, living in the same nest—like the cuckoo and _ its consort, singing the same song.of love. If they did not see each other for an hour, they felt pain. They felt this. strong bond of love secretly in their hearts.</p>
+<p>It so happened afterwards that the prince would not relish any food, unless it was served by Kanchan. He would not be lulled to sleep, if she would not be fanning him. She became indispensable to him in his daily life. The princess perceived that Kanchanmala had become her husband’s maid-seryant and not hers. She was at her wits’ end to find oufa remedy. More than this, she perceived that when Kanchan slept, the prince stealthily fanned her. Sometimes he secretly peeped through the doorway and intently gazed at her beauty. he princess’ heart burnt with anger and jealousy. Now, one day the prince was going on a hunting excursion. He took leave of Kanchanmala but forgot to say a word of farewell to the princess. (LL. 1-12.)</p>
+<p>Kunjalata called Kanchan privately and told her that as her husband had gone away for hunting, she would not like to sleep in her chamber alone but would<sup id="fnref:p151-1"><a class="footnote-ref" href="#fn:p151-1">5</a></sup> have her as companion in her room. “ We willspend the night happily in sweet conversation and sleep comfortably on our couches.”</p>
+<p>It was midnight and the stars shone on the sky brightly. Kunjalata at that still hour of night asked Kanchan to give an account of her past life.</p>
+<p>Kunzjalata.</p>
+<p>“Your life, dear girl, is shrouded ina mystery. You lived in the forest like a wood-nymph. Who were your parents? Have you no brother? It seems that you are the most unfortunate girl in the world. I feel a curiosity every day to.know your past life. But my husband would neither tell anything himself about you, nor allow me to ask of you. le is to-day absent from the house and this is an opportune moment. Please tell me all facts, relating to your birth and past life.”</p>
+<p>Kanchanmala was hitherto. known to be a_ prudent girl, But impradence prompted her to-day and she gave a full account of herself from the very beginning.</p>
+<p>She first related her life-atsBhardinagar. When she spoke of her parents, often did she wipe away her tears with the edge of her Sai. At this time the clouds roared in the sky and rain fell in heavy drops. The girl could not proceed owing to overwhelming emotions that made her voice choked with tears. Often did she lift her hands to wipe away the growing tears. Anyhow she managed to give an account of her mother and of the mysterious Sanyasi, who gave hera fruit toeat. Then she related the story of her marriage and how she became the wife of a blind boy at her father’s command. Then with tears, Which she could not check but fell incessantly like rain, she told what she had sufferred in the forest. She then referred to the kindness and hospitality with which the woodman and his wife had received her in their home. And last of all, she spoke of the misfortune that befell her. She had gone desp into the recesses of the forest for wood, but on her return did not find her husband at home. For six months had she travelled in quest of him but in vain. Then by the dispensation of Providence, she came to that city. Here she ended her story with a sigh. (LI. 1-38.)</p>
+<p>She spoke sincerely but her words produced an effect which poisoned her life.</p>
+<p>Kunjalata privately spoke to her mother thus, “O my mother, from you alone J ~ can expect sympathy. Hear what an woe Tam suffering from. I felt a great pain in my heart last night. Ifseems as if a sharp arrow pierced my breast right through.’ ‘Then, she related to her mother the whole story of Kanchanmila, and ended by saying “ A co-wife has come to our house to destroy all my happiness. It ais like living in the same house with a venomous snake. Was it ever heard that a woman, living with her es-wife could ever be happy? Even if she sleeps on a soft milkwhite bed a thorn seems to prick her body and though she lives in the midst of the greatest happiness in all other matters, she scarcely feels happy fora moment. Just as the house is burnt to ashes by fire, it is even so by a co-wife. She takes away all the good luck, which otherwise would be her partner’s.</p>
+<p>Then the mother and daughter laid their heads together to devise means to banish Kanchanmala to the forest.</p>
+<p>At this time, the Raja of that city, Kunjalata’s father, died. Within a few days, the royal elephant, the pride of the stall, also died suddenly. All this had happened before the prince Phulkumar returned from hunting. A report was somehow in the air befcre his arrival that a witch had come to that city and all this mischief was her doing.</p>
+<p>The prince came back but did not give credit to the rumour, Then the old queen secretly formed plans with her advisers and had the finest horse, belonging to the royal stable, killed one night and besmeared the bed and floor of Kanchanmala with the blood of the animal. This was shown to the prince as evidence.</p>
+<p>Then the report spread rapidly that the King had brought a witch to his palace, who was eating the elephants and horses of the stable. The people were frightened and resolved to leave the. city for fear of being devoured by the witch. Thus the prince was compelled to banish the unfortunate Kanehan from the palace.</p>
+<p>(LI. 1-16.)</p>
+<p>A moment’s happiness is followed by continued sorrow. This life of ours, alas, is a sad mixture of weal and woe. Now the bright moonbeams light up the sky, but a moment hence, it is darkened by clouds. Like the water-drop on a lotus-leaf, the fortune of a man is unsteady and fickle. For a moment, the drop seems to stand firm on the leaf, but a moment afterwards, it tremulously glides down. ‘To-day a prince, in the height of pomp and power—to-morrow a beggar of the street. To-day a millionaire, to-morrow a _ pauper. To-day the royal umbrella is spread overhead, to-morrow, a houseless vagabond, he seeks shelter for his head under the branches of a tree. To-day a father of seven children, to-morrow childless, he laments the death of his dear ones. A queen the day before, but an exile in forest to-day.</p>
+<p>Be not too proud of your good fortune. One’s luck shows the flow and ebb tides, like ariver, and constantly changes.</p>
+<p>Kanchanmiila.</p>
+<p>“Oh my luck, tell me which way I will follow in this forest. T[ll-starred am I from my birth. My father drove me away, when a mere child, taking me for an unlucky wretch,' and my God, who created me, joined my hands with those of a blind lad. My mother died untimely and I had no brother born. My Ict has ever been to wander in the forest,..qweeping, helpless. If one is doomed to sorrow by Providence, who will, alas, help that one? Queen Sita, when enceinte, had to spend her days in the forest, ba:ished from her palace. Ye tigers, that roam in the fores: seeking prey, eat me up and get strong by eating human flesh. Ye serpents, that wander in this wild region, relieve me from my misery, once for all, by biting me with your venomous teeth. Death is like life unto me and life, to me, is bitter as death.”</p>
+<p>So did the unfortunate damsel wander weeping and lamenting in the depths of the forest, but she did not seek out the woodman, ber foster-lather, lest it should cause him pain to see her condition. Like the river in August, impelled by a strong emotion, she wandered from forest to forest and knew not when the day dawned or when it closed. (LI, 1-34.)</p>
+<p>Wandering in this way for six months she suddenly recollected the Sanyasi, who had promised her help at the hour of danger.<sup id="fnref:p155-1"><a class="footnote-ref" href="#fn:p155-1">6</a></sup></p>
+<p>She sought the fig-tree for some days and then by chance found it out.</p>
+<p>She gently knocked thrice at the tree. The Sanyasi came out of its cavity.</p>
+<p>She was still beautiful and bright as a flame. The holy man instantly recognised her. Kanchan fell at his feet and related her whole story, as to how the mother and the daughter had conspired to banish her to the forest. It was all her own fault as she had sincerely confided the story of her life to her co-wife. That sincerity caused her ruin.</p>
+<p>The Sanyasi promised his help, but asked her to wait there for a few days.</p>
+<p>She lived in the hollow of the tree for three days. Once when the night was far advanced, she heard a sound like that of the strokes of hundreds of axes and felt as if many hands were employed) in. cutting down the woods of the forest. Hach night she heard the sound and once in the depth of night, she came out of the cavity and saw ploughs made of gold and of silver. Bears and tigers were yoked together fordriving the plough. Unnumbered labourers had assembled there and were constructing a city in the wood. A large number of palaces and houses were built there.</p>
+<p>Nine days and nine nights passed in this way, after which the Sanydsi called Kanchanmala to his presence and showed her the city that was built there. She was surprised to see the city, which not only surpassed, in grandeur, Bhardinagar, tae home of her father, bub the one that belonged to Kunjalata’s father. She had travelled through many places in search of her husband, but nowhere had she seen a city like that.</p>
+<p>The Sanyasi proclaimed, by beat of drum, that a new city was built, of which the mistress was beautiful as a goldey statue. “She will herself elect her husband at a public Durbar and desires princes to come and become suitors for her hand.” Through seven big cities, the proclamation was made by beat of drums. Seven young princes of the seven cities canie to sue her hand, with their retinue and attendants. But none cf them could satisfy her conditions and win her,</p>
+<p>The princess Kanehanmala, the mistress ef the city, ‘knew a song. Half of it she woald sine. The other half must be recited by the person, who wisiied her hand. This was her condition. Th» seven princes returned home disappointed. (Li. 1-20).</p>
+<p>Then came a blind beggar, Tic was so weak that he had to walk with the help of a stick. He stood at the gate of Kanchan’s new palace and begged abns, saying “Q princess of the new -city, I have heard a good deal about your wealth and liberality.” So saying, he stood ab the gate,</p>
+<p>The princess saw they beggar from her balcony, Though blind, the beauty of hix person was dazzling to the eyes. She filled a golden plate with abns and herself came there to offer it to the beggar. Te had long hair and his beard hal grown, as he had not shaved it for many days.</p>
+<p>“Where de you live, poor man, and where would you eo at the end of the day?” asked Kanchanmiala,</p>
+<p>The Reagar.</p>
+<p>*T have heard your proclamation. Lam not here for begging alms. That was a mere pretext for having an opportunity of talking with you. But, maiden, will you sing the song, of which the remaining portion you want your suitor to complete. And I ask you this question, if I can satisfy your condition, will you be ready to marry me?”</p>
+<p>Kanchan had to sing her song. She sang of her early life,—how she was born, and how she had to marry a blind boy, how, by the grace of a Sanyasi, the boy gained his sight and how she passed her life in the forest in the house of a wood-cutter—how that husband was earried away and how, after long wanderings, she at last found him and how the princess, with her mother, plotted against her and had her banished as a witch.</p>
+<p>Here she stopped and said that so far she knew the story. He who will be able to relate events that occurred after this, shall win her for a wife, according to her vow.</p>
+<p>The beggar said, “{ will, with your permission, sing the rest of the song.” (Ll. 1-34).</p>
+<p>“ Having banished his forest-queen, the prince became mad with grief. He had no desire for food or drink and one night left his palace...Me cared not for his kingdom-—nor for his throne. fe cared not for Kunjalata, his beloved wife, nor for the golden couch on which he slept. He left his army, retinues and escorts and wandered about in quest of Kanchanmala, like a mad man. He is still wandering and his eyes are now blind with constant weeping.” (Ll. 1-10.)</p>
+<p>The blind beggar was none other than Prinee Phulkumar himself. They recognised each other and Kanchan offered her whole-hearted services to her blind husband. She washed his feet and wiped them with her own dishevelled hair. ‘hus did she pass her days in great SOrrow.</p>
+<p>Six months passed and Kanchan had not seen the Sanyasi all this time. He returned after six months and Kanchan told him her sad tale. She said, “Once you helped me at a critical hour of my life. Now be pleased again to restore sight to my husband.” Saying this with a look of entreaty and appeal, did she clasp the feet of the Sanyasi.</p>
+<p>“Once you cured my husband’s blindness. I am grateful to you. You can sympathise with a wife’s grief. My happiness of life entirely depends on my husband. I do not care for my own self. I seek no other boon at your hands--than what will promote my husband’s happiness: Restore him his eyesight. I do not care for this kingdom, nor for wealth and pomp. Once I lived with my husband in the forest and I am prepared to do so again.”</p>
+<p>The Sanyasi said, “ I once cured your husband of his blindness. Why should you again and again trouble me in this way ?”</p>
+<p>The girl said weeping, “It is because you held out the promise that whenever I would be in distress, I should come to you for help. And what misfortune, revered Sir, can be greater than mine? Where is a woman whose sufferings are greater than mine? I do not crave wealth or kingdom. Take away my own eyes, if you will, I shall be glad to bear the life of the blind. But restore sight tomy husband.” (Ul. 1-16.)</p>
+<p>The Sanyasi.</p>
+<p>“Then accept my condition, and swear that you will act accordingly, whatever it may be.</p>
+<p>“You will have to leave this city this very night. You will have to leave your husband for ever. No more in life will you be permitted to see him. Then andethen only shall your husband be restored once more to his vision. You should not, moreover, leave him with a sigh. With a perfectly tranquil mind, you will have to make this renunciation. On this condition alone, I can cure your husband. But hear something more. ‘The princess Kunjalata is here. She is a wanderer in this forest in quest of her husband. Now make a gift of this lovely city and your husband to the co-wife, with a mind not at all disturbed.”</p>
+<p>When Kanchan heard this, she burst into loud sobs.</p>
+<p>It is the garden which adorns a house. The woman looks lovely when shedias a child in her arms. The lotus adorns a tank and the land is beautiful, when flowers bloom on it. The flourishing kingdom gladdens the heart of a king and the store, which is full of wealth, becomes a coveted treasure. It is the lamp that tluminates the dark spot and itis the crown that adorns the head of a prince. Like all these and even more, is the husband prized by a devoted and chaste wife. Jf a boat is left by the helmsman, if sinks into the whirlpool of a river. The parents do not care for the daughter after her marriage and if the man, with whose hands she joins hers, gives her up what would her beauty avail her ? Who will, alas, preserve the honour of a woman, deserted by her lord? ‘To her, death and life are the same.</p>
+<p>She lamented in this way and then wiped her tears away. ‘hen she said in a calm and firm tone, “ Yes, cure my husband’s blindness. I will go away from him and from this place for ever.” (LI, 1-34.)</p>
+<p>Then the Sanyasi asked Kanchan to follow him till she reached another fig-tree. He gave three strokes to the tree with his fingers and from the cavity of it, came out a woman. Kanchan saw that she was the princess Kunjalata, her co-wife. The Sanyasi gave a fruit to Kanchan, saying that her husband would be cured of his blindness on eating the fruit, but ordered her first to offer the fruit to the princess.</p>
+<p>The Sunyusi,</p>
+<p>“Though painful the condition, make yourself ready to fulfil it, without feeling any pain. With this fruit give your husband to Kunjalata. Make your mind firm, so that you may not feel any pain in this act of renunciation. If, however, you give this fruit, with the least sorrow in your heart, your husband will not be cured.”</p>
+<p>Then did Kianchanmila with a great effort rise above the level of ordinary human beings and forget all about her own happiness and .sorrow,...With the fruit in her hand, she stopped a moment to collect herself and then she gave it to her co-wife, together with her husband and kingdom. No one saw a tear in her eyes. Nor did her heart beat but once in sorrow. She left her husband with a tranquil mind. Lest her tears should, in the least, interfere with her husband’s cure, she gave up all sorrowful thoughts, and unmoved in her mind, she made the great gift.</p>
+<p>It is the hardest of all trials, from which she came out a victor. Though she was a feeble woman, she could doso. Even the strongest of men could hardly cope with a situation like this.* (LI. 1-18.)<sup id="fnref:p162-1"><a class="footnote-ref" href="#fn:p162-1">7</a></sup></p>
+<p>Another Version.</p>
+<p>When Kanchan was about to depart, the Sanyasi said, “Go to your father’s city. You were banished from Bharadinagar at the contrivance of your step-mother. She isa witch. Take this magic-rod with you. She has devoured many men and women of your father’s city. As soon as you will arrive at your father’s palace with this rod, she willfly away interror, and your father will be free from her charms.”</p>
+<p>Kanchan did as she was directed and released her father from the influence of the witch. Then the ministers and other officers of her father advised him to look after a suitable bridegroom for Kanchan.</p>
+<p>But there was a hindrance to this proposal. In the countryside they talked about Kanchan’s absence from the palace for a long time, How could it be known that she had led a chaste and virtuous life? The wise heads assembled in the palace and expressed an opinion that there should be an ordeal. to test her chastity.</p>
+<p>A long cobweb should be thrown up in the air and Kanchan must steadily hang in the sky, catching hold of it. If she succeeds, it will then be known that Kanchan is a chaste woman. The report of the coming ordeal was trumpeted out all over the country and princes and potentates from the neighbouring cities came there to behold it. In this assemblage of noble men was Phulkumar, her husband, who had come there’ with Kunjalata,</p>
+<p>Kanehanmala.</p>
+<p>“T bid adieu to you, my esteemed father. Your unfortunate girl would no more be a source of trouble to you; and O my father’s ministers and officers, to you, also, I bid a farewell. No more will you have to counsel my father as to the right path about his daughter. I call upon you to be witnesses, O sun and moon, night and day, as to what sort of woman I am. Ido not know what is right or wrong, what is vice and what is virtue.</p>
+<p>Now farewell, O Kunjalaté, my dear sister. I leave, in your custody, my own husband, far dearer than life.</p>
+<p>And you, my dear husband, the-true lord of my heart are you. I bid adieu te you. Return to your city with Kunjalata. Do not, I pray, feel any pain forme. A hundred times do J bow to you, before final separation. Try to forget me in your whole-hearted love for Kunjalata.</p>
+<p>O princes and kings, who have assembled here, I pay my respects to you, before I depart. The period of curse is‘over. I have passed my twentieth year.”</p>
+<p>So saying, she slowly caught hold of the fine thread of cobweb, which her father’s men had thrown up in the sky and began to climb up till she completely disappeared from the sight of all.</p>
+<p>Like a room, where the light is put out, the whole palace became dark for a time at her disappearance. The citizens of Bharadinagar lamented for one, who had been born of a heavenly spark and disappeared like a heavenly spark. (1. 1-32.)</p>
+<p>The ballad ‘Santi’ was collected by Munshi Jasimuddin in February, 1925, from an illiterate Mahomedan, named Esem Khan, aged 50, of Pearpur in the district of Faridpur (E. B. R.).</p>
+<p>It contains a hundred and fifty lines and the rules of rhyme are disregarded in many of them, though the metre of the ballad seems to approach the ‘Payar’—the familiar measure of versification, generally adopted by our country-bards.</p>
+<p>Though the song has been preserved by Muhammadan rhapsodists for some generations past. It is essentially a Hindu-tale, originally composed by a Hindu poet.</p>
+<p>The author’s name is Jaidhar Bania. We have found several versions of this ballad and in some of them the name of the poet is given in the colophon. In one version the name of the heroine is given as Lila, instead of Santi. But as there is a general agreement in the details of treatment, these various varsions seem to he the offshoots of the one and the same Ballad, changed in places by the village-singers,</p>
+<p>It isan exquisite ballad, inspite of its rugged and irregular rhyming. The old ballad-makers may be at times crude but never verbose. This ballad, in the form of a dialogue, is more suggestive than elaborate, and oftentimes leaves gaps which the reader must fill up by the suggestions of the stanzas, for appreciating the consistent beauty of the tale as a whole. He must, for instance, discover, closely reading between the lincs, that the ,usband of Santi, who makes bis appearance at the end of the ballad, is none other than the person who tried to entice her away during all the twelve months of the year by temptations and threats. If this is not understood, the interest and the beauty of the ballad will be considerably missed. I[t is clear from the dialogue that the husband of Santi married her years ago and went abroad for trading purposes. She was a mere child at the time of marriage. Her husband returned when she grew up and became a woman. Like most of the Hindoo wives, she instinctively felt the sacredness of marriagevow and knew that her life was dedicated to her husband, even before she could have any opportunity of forming an intimacy with him. The usual custom with a young married girl in this country is that after the night of marriage, she spends eight, or sometimes ten days, called Astamangal or Dasamangal, as the case may be, in her husband’s home and then returns to her father’s home, where she remains until she comes of age. The husband of Santi returned after many years. The girl had merely vague memories about the marriage and could not recognise her husband. He wanted to put her character to a test and, disguising himself as a stranger, tempted her during each of the twelve months of the year in various ways. She was modest and courteous, but strongly rejected his overtures. She did not strut and fret at the insult of this offer of love, as a loyal woman of a more violent temper would do. But her replies, couched in clever words, oftentimes bordering on pleasant humour, showed the unrelenting strength of her character that raised her far above the level of ordinary women. Though outwardly she showed a bit<sup id="fnref:p168-1"><a class="footnote-ref" href="#fn:p168-1">8</a></sup></p>
+<p>Then after the long and protracted trial of twelve months comes the stranger’s profession that he is no other than her husband. She is staggered at the report suspecting foul play again. She hangs down her head, not fully knowing what she should do. She puts to him question after question as she has no distinct memory about her husband and his parentage. But when, ona reference to her own parents she is fully satisfied, then does the glow return to her cheek, and she sits with her toilet-box, robing herself in the hest of her bridal attire to receive her husband.</p>
+<p>We have had many occasions to remark that each of the twelve months of Bengal has some distinctive feature, peculiar to its own. Some particular flower that blooms, some gay bird that sends its high notes to the skies, not to speak of the festivities hearing pleasant associations, mark out the passing away of a particular month and the advent of the next. These Baramasi songs are peculiarly Bengali, as the clearly defined climatic features of a particular season and its parts are scarcely found so distinctly anywhere in India outside Bengal. They lift up the veil from the face of Nature, showing her sometimes as smiling with sunshine or blooming flowers, and at others, casting her angry looks through her lightnings and clouds. The joyous flood, the shai rice, the boat-race, the bloom of Mallika and Keoa flowers, the Durga Puja, the Manasai Puja and other festivities, the gay note of the cuckoo and the shrill song of the Papia, the mists that shroud the early mornings or the genial sun-light that brightens them, are associated with particular months, and the Baramashis have an exclusive Bengali charm, which the country-poets are never weary of describing. This ballad will recall some of the passages of Shakespeare’s Venus and Adonis. It may be held in contrast</p>
+<p>ZEUS G it VA tay</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0123.jpg" alt="Page 123 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 123.</strong> Page 123 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0124.jpg" alt="Page 124 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 124.</strong> Page 124 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0138.jpg" alt="Page 138 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 138.</strong> Page 138 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0139.jpg" alt="Page 139 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 139.</strong> Page 139 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0165.jpg" alt="Page 165 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 165.</strong> Page 165 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0166.jpg" alt="Page 166 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 166.</strong> Page 166 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0170.jpg" alt="Page 170 of the scan: a picture, a plate or a page with little text." loading="lazy" width="660" height="990">
+<figcaption><strong>Scan page 170.</strong> Page 170 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 123–170 of the <a href="https://www.indianculture.gov.in/rare-books/title=Eastern_Bengal_Ballads_Vol._II_-_Part_I/nid=240001">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p132-1">
+<p>was ever-darkened with despair, for he considered all the wealth he had amassed to be of no purpose without an heir. His heart was sad and he bemoaned his lot in silence.&#160;<a class="footnote-backref" href="#fnref:p132-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p133-1">
+<p>The childless man used to be called au ‘atkuria’—a wretch, and people would not like to see his face in the morning lest his whole day would go joyless, for the sight of an “ atkuria” according to popular belief was inauspicious.&#160;<a class="footnote-backref" href="#fnref:p133-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p134-1">
+<p>‘hig dilatory procedure in handing over the fruit to the wife is probably due to waiting for the auspicious moment,&#160;<a class="footnote-backref" href="#fnref:p134-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p137-1">
+<p>11In Canto IV, itis stated that the merchant had forgotten all about the prophecy of the Saunyasi and was suddenly reminded of it in the eleventh hour. But here he gives a different story. These anomalies are due to the faulty narrations of the rustic folk who not infrequently miss the proper links in their narratives and give accounts of an inconsistent nature. It should be remembered that these ballads and songs were not written, and the errors and inconsistencies have occurred owing to faulty memory.&#160;<a class="footnote-backref" href="#fnref:p137-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p151-1">
+<p>Ibis a tradition in this country that if the serpent with the fabled jewel on its hood, loses it by some chance, it dies of grief.&#160;<a class="footnote-backref" href="#fnref:p151-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p155-1">
+<p>'Thig is another instanve of anvmalous siutements. in the beginning of the story jt is stated that she left her home of her own accord, disgusted with the flagrant injustice of her father,&#160;<a class="footnote-backref" href="#fnref:p155-1" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p162-1">
+<p>A friend is telling me that Ké&amp;nchan’s renunciation resambles that of Gilliatt in Victor Hugo’s ‘ Toilers of the Sea’ where the hero made a sacrifice worthy of the Bengali ballad’s heroine. But I cannot agree to this. With my great respect for the high character and devotion of Gilliatt, I should say that he did nothing wonderful by giving up his claims on Déruchette. She had no love for Gilliatt,—-not only so, Gilliatt found positive proof of her-great dislike forhim and actually saw her in the armas of Caudray whom she loved with her whole heart. What sane man would care to marry such a girl ? Here in the Bengali ballad love is mutual and genuine and this makes the renunciation glorious and real. Gilliatt certainly suffered greatly for love, but his renunciation was forced, and cannot therefore be compared to the sacrifice made by Kanchan who gave her husband to her co-wife, knowing that he was attached to her and not to her co-wife.. She thus performed an act of great sacrifice, simply wishing the good of her husband—a sacrifice which showed the greatness of her love, no less than the high ethical sense which inspired her action.&#160;<a class="footnote-backref" href="#fnref:p162-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p168-1">
+<p>of coquettishness, it only served to show the lovely spirit in her of being able to enjoy pleasantries, without affecting the dignity of her character in the least.&#160;<a class="footnote-backref" href="#fnref:p168-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="the-young-herdsman.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 2. THE YOUNG HERDSMAN">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+2. THE YOUNG HERDSMAN
+</div>
+</div>
+</a>
+<a href="santi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 4. SANTI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+4. SANTI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
