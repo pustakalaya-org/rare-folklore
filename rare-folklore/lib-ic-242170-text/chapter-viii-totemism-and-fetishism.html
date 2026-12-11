@@ -1,0 +1,606 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-242170-text/chapter-viii-totemism-and-fetishism.html">
+<link rel="prev" href="chapter-vii.html">
+<link rel="next" href="chapter-ix.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>8. CHAPTER VIII. TOTEMISM AND FETISHISM - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#81-chapter-viii-totemism-and-fetishism" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+8. CHAPTER VIII. TOTEMISM AND FETISHISM
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Folk Lore Notes (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folklore-of-the-konkan-chapter-i-nature-powers.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FOLKLORE OF THE KONKAN: CHAPTER I, NATURE POWERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-heroic-godlings.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. THE HEROIC GODLINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+8. CHAPTER VIII. TOTEMISM AND FETISHISM
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-viii-totemism-and-fetishism.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+8. CHAPTER VIII. TOTEMISM AND FETISHISM
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-chapter-viii-totemism-and-fetishism" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 CHAPTER VIII. TOTEMISM AND FETISHISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#81-chapter-viii-totemism-and-fetishism" class="md-nav__link">
+<span class="md-ellipsis">
+8.1 CHAPTER VIII. TOTEMISM AND FETISHISM
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-8-chapter-viii-totemism-and-fetishism">Chapter 8: CHAPTER VIII. TOTEMISM AND FETISHISM<a class="headerlink" href="#chapter-8-chapter-viii-totemism-and-fetishism" title="Permanent link">&para;</a></h1>
+<h2 id="81-chapter-viii-totemism-and-fetishism">8.1 CHAPTER VIII. TOTEMISM AND FETISHISM<a class="headerlink" href="#81-chapter-viii-totemism-and-fetishism" title="Permanent link">&para;</a></h2>
+<p>is taken by her. The father takes the ‘The worship of totems, or Devaks, prevails winnowing fan and the mother takes the: among Hindus in Western India. The term</p>
+<p>Kalasha, and they are carried from the mandap- Devak is applied to the deity or deities to the devak- consecrated im the house. A. worshipped at the beginning of a thread or lighted lamp is kept continually burning -near a marriage ceremony. The ceremony is as this devak till the completion of the ceremony. follows: A small quantity of rice is put into</p>
+<p>After confpletion of the thread or marriage a winnowing fan, and with it six small sticks ceremony the devak is again worshipped, and. of the Umbar tree, each covered with mango the ceremony comes to an end. The deity iw leaves and cotton thread. These are worshipped the devak is requested to depart on the second: ag deities. Near the winnowing fan is kept or the fourth day from the date of its con-- an earthen or copper vessel filled with tice, secration. No mourning is observed during ‘turmeric, red powder,” betelnuts, sweet balls the period the devak remains installed in the made of wheat flour, ghi and sugar ; and on house. the top of the vessel is a small sprig of mango</p>
+<p>Among Maréth4s and many of the lower and a cocoanut covered with cotton thread.</p>
+<p>classes im the Ratnagiri District the branch of This vessel is also worshipped as a deity, a Vad, Kadamba, mango, or an Apta tree is. and offerings of sweet eatables are made to it.</p>
+<p>worshipped as their devak or kul.1 After the worship of this vessel, the regular</p>
+<p>Some Mardthds have a sword or a dagger ceremony of Punyéhavachana is performed.</p>
+<p>as their devak, which is worshipped by them. ‘Twenty-seven Métrikds, or village and local before commencing the ritual of the marriage deities, represented by betelnuts are consecrated céremony.? in anew winnowing fan or a bamboo basket.</p>
+<p>The family known as Rane at Naringre in Seven Métrikds are made of mango leaves, six the Davagad taluka of the Ratnagiri District, of which contain durva grass, and the seventh and the families known as Gadakari and. darblia grass. Each of them is bound with</p>
+<p>Jédhava at Mélwan, consider the Vad or Banian a raw cotton thread separately. They are tree as their devak, and do not. make use of its worshipped along with a Kalasha or a copper leaves. In the same manner, some people con-. lota as mentioned above. This copper Jota sider the Bidamba iree sacred to their family.? is filled with rice, betelnuts, turmeric, etc., a</p>
+<p>There are some people among the Hindus ’ gprig of mango leaves ‘is placed ‘on the lota, in Western India whose surnames are derived. amd a cocoanut is put over it, The lota is from the names of animals and plants, such as. also bound with a cotton thread. Sandalpaste,</p>
+<p>Boke, Landage, Wagh, Dukre, Kadwale, Garud rice, flowers, and durva grass ‘are required for</p>
+<p>More, Mhase, Rede, Keer, Popat, Ghode,. its-worship. An oil lamp called 4rati is waved</p>
+<p>Shelér, Gayatonde, Waghmdre, Shdlunke,. round the devak, the parents, and the boy or</p>
+<p>Bhende, Padwal, Walke, Apte, Ambekar, the girl whose thread or marriage ceremony is to</p>
+<p>Pimpalkhare, Kelkar and Kalke. be performed. A Sudsini is called and</p>
+<p>The Hindus believe that a cow, a horse, and requested to wave this Arati, and the silver an elephant are sacred animals. The cow is coin which is put into the Arati by the parents treated with special respect by the Hiudus.<sup id="fnref:p82-1"><a class="footnote-ref" href="#fn:p82-1">1</a></sup><sup id="fnref:p82-2"><a class="footnote-ref" href="#fn:p82-2">2</a></sup><sup id="fnref:p82-3"><a class="footnote-ref" href="#fn:p82-3">3</a></sup></p>
+<p>the stones with red lead and oil, and worship in general, and the bull by the Lingéyats and them along with a she goat in the manner ir oilmen. The milk, the urine, and the dung of a cow are used as medicines, and they are also which the vow was promised to be fulfilled,® given as offerings to the god in sacrifices.</p>
+<p>The horse is connected with the worship of The Sheldr family considers the sheep as the god Khandoba because this animal is: their devak, and they do not eat the flesh of a sacred to that deity, being his favourite sheep. The Shalunke family respects the vehicle. For this reason all the devotees or Shdlunki or sparrow. People belonging to the</p>
+<p>Bhaktas of Khandoba take care to worship the More family do not eat the flesh of a peacock horse in order that its master, the god Khanas they consider it to be their devak 1 doba, may be pleased with them. The Bhanddris whose surname is Padwal</p>
+<p>It is well known that the cow is considered. do not eat the vegetable of a snake-gourd or ag most sacred of all the animals by the Padwal.2</p>
+<p>Hindus, and the reason assigned for this Hindus do not eat the flesh of the animal special veneration is that all the deities dwell respected by them, and those who offer any in the cow. fruit to their guru asa token of respect do</p>
+<p>The Nandi, or a bullock made of stone, not eat that fruit in future. Some Hindus do consecrated in front of the temple of Shiva, not eat onions, garlic and the fruit of a palm the Vagh or a tiger at the temple of a goddess. tree. The fruit of a tree believed to be the and cows and dogs in the temple of Dattatraya. devak of a family is not eaten by the members _ are worshipped by the Hindus, of that family. The families of Raya and Rane do not take</p>
+<p>The mouse, being the vehicle of Ganpati the:</p>
+<p>god of wisdom, is worshipped by the people: their food on the leaf of a Vad or Banian along with that god. tree as they consider it to be their devak.?</p>
+<p>In the Konkan cattle are. worshipped by the There are some Hindu families in the</p>
+<p>Hindus on the first day of Kértika, and they Koldba District who believe that their kul or are made to pass over fire. totem consists of the tortoise and the goat, and</p>
+<p>The mountains having caves and temples of they do not cat the flesh of such animals. A deities are generally worshipped by the certain community of the Vaishyas or traders</p>
+<p>Hindus. The Abucha Pahdd, the Girndr, the known as Swar believe that a jack tree or Phanas is their kul, and they do not use the</p>
+<p>Panchmadhi, the Brahmagiri, the SahyAdri, the Tungér, the Jivadancha dongar, the Munja leaves of that tree.</p>
+<p>dongar at Junnar, the Tugébdicha dongar, the: It is believed among the Hindus that the</p>
+<p>Ganesh Lene, and the Shivabai are the princideity Satwdi protects children for the first pal holy mountains in the Bombay Présidency. three months from their birth. The deity is</p>
+<p>Mount Abu, known as the Abucha Pahéd, is worshipped on the fifth day from the birth of believed to be very sacred, and. many Hindus a child, and if there occurs any omission or go on 4 pilgrimage to that mountain. error in the worship of that deity, the child</p>
+<p>Hills are worshipped at Ganpati Pule begins to cry, or does not keep good health, and Chaul. At Pule there is a temple of the On such occasions the parents of the child god Ganpati, the son of Shiva, and at Chaul in make certain vows to the deity, and if the the Kolaba District there is a temple. of the child recovers, the parents go to a jungle, and collect seven small stones. They then besmear god Dattatraya.<sup id="fnref:p83-1"><a class="footnote-ref" href="#fn:p83-1">4</a></sup><sup id="fnref:p83-2"><a class="footnote-ref" href="#fn:p83-2">5</a></sup><sup id="fnref:p83-3"><a class="footnote-ref" href="#fn:p83-3">6</a></sup><sup id="fnref:p83-4"><a class="footnote-ref" href="#fn:p83-4">7</a></sup></p>
+<p>called Mora Dhonda lying -by the seashore at The place which produces sownd when water</p>
+<p>Mélwan in the Ratnagiri. District. It is .is poured over it is considered to be holy, and supposed to be haunted by Devachér, is worshipped by the people. In the Deccan, hills are worshipped by the</p>
+<p>The stones which are once consecrated and people on the Narak. chaturdashi day in worshipped as deities have to be continually Dipawili, 14th day of the dark half of Ashwin worshipped, evem when perforated. The small, (October), The legend of this worship. is round, white stone slab known as Visknu pada, that the god Shri Krishna lifted the Govardhan which is naturally perforated, is considered ‘to mountain on this day, and protected the people be holy, and is worshipped daily by the Hindus of this world.</p>
+<p>A hill made of cowdung is along with the other images of gods, The house on the Narak worshipped at every holes in this slab do not extend right through." chaturdashi day +</p>
+<p>It is considered inauspicious to worship the Stones of certain kinds are first: considered fractured images of gods, but the perforated -ag one of the deities, or as one of the chief black stone called S héligrdm, taken from the heroes in the family, and then worshipped by</p>
+<p>Gandaki river,. is considered very holy, and the people. Many such stones are found worshipped by the people.. For it is believed worshipped in the vicinity of any temple.</p>
+<p>to be perforated from its very beginning. A. stone coming out of the earth with a</p>
+<p>Every Shdligrim has a hole in it, even when it phallus or lingam of Shiva is worshipped by is in the river,?. the Hindus. If such a lingam lies in a deep</p>
+<p>Broken stones are not worshipped by the _jungle, it is worshipped by them at least once people, ‘But the household gods of the .a year, and daily, if practicable, im the month</p>
+<p>Brahmans and other higher classes which are ot ddhikamds, an intercalary month which called the Panchéyatan—a collection of five -comes every third year.?</p>
+<p>gods—generally consist of five stones with holes The red stones found in the Narmada river in them,8 represent the god Ganpati, and are worshipped</p>
+<p>No instances of human sacrifices occur in by the people,</p>
+<p>India. im these days, but there are many A big stone at Phutaka Tembha near Murud practices and customs which appear to be ‘the in the Ratnagiri District is worshipped by the survivals of human sacrifices. These survivals people, who believe it to be the monkey god are visible in the offerings of fowls, goats, Hanuman or Maruti. All the stone images of buffaloes, and fruits like cocoanuts, brinjals, gods that are called Swayambhu or self-the Kohdle or pumpkion gourd and others. existent are nothing but rough stones of</p>
+<p>Human sacrifices are not practised in these peculiar shapes. There are such swayambhudays, but. among the Karhada Bréhmans there ‘natural-images—at Kelshi and Kolthare in the is a practice of giving poison to animals in Ratnagiri District.?</p>
+<p>order to satisfy their family deity. It is said There is a big stone at Palshet in the that they used to kill a Brahman by giving Ratnagiri District which is worshipped « as him poisoned. food.;</p>
+<p>It is believed that the people belonging to Kélikgdevi.4 Stones are sometimes worshipped by the the caste of Karhdda Brdéhmans used to offer ‘people im the belief that they aré haunted by human sacrifices to their deity, and therefore</p>
+<p>We have for example a stoen. evil spirits, nobody relies on a Karhdde Bréhman in these<sup id="fnref:p84-1"><a class="footnote-ref" href="#fn:p84-1">8</a></sup><sup id="fnref:p84-2"><a class="footnote-ref" href="#fn:p84-2">9</a></sup><sup id="fnref:p84-3"><a class="footnote-ref" href="#fn:p84-3">10</a></sup><sup id="fnref:p84-4"><a class="footnote-ref" href="#fn:p84-4">11</a></sup><sup id="fnref:p84-5"><a class="footnote-ref" href="#fn:p84-5">12</a></sup><sup id="fnref:p84-6"><a class="footnote-ref" href="#fn:p84-6">13</a></sup><sup id="fnref:p84-7"><a class="footnote-ref" href="#fn:p84-7">14</a></sup><sup id="fnref:p84-8"><a class="footnote-ref" href="#fn:p84-8">15</a></sup></p>
+<p>FOLKLORE OF THE KONKAN er</p>
+<p>. At Achare, in the’ Mélwan taluka of. the ' days. There is a proverb in Marathi which</p>
+<p>Ratnagiri District, the round stones known as ‘means that a man can ‘trust’ éven a -Kasdi</p>
+<p>Kshetrapdl are supposed to possess the’ power or a. butcher but not 2 Karhdda.</p>
+<p>of curing diseases, and are also believed to be As they’ cannot offer human sacrifices ~ in these days, it is said that during the Navardira the abode of spirits.*+ '</p>
+<p>At Adivare, in the Ratndgiri District, there holidays, i, ¢., the first nine days of the bright half of Ashwin (October), they offer is a stone: named Mahér Purukha which i is worshipped by the people when cattle: disease poisoned food to crows, dogs and other prevails, especially the disease of a large tick animals. At - Kalshe ‘in the Mélwan taluka -of the.</p>
+<p>or the cattle or dog louse,®</p>
+<p>At - Ubhddanda, in the Ratndgiri District, Raindgiri District, the servants of gods, ‘i.e., the mitistrants: or the Bhopis of the temple there are some stones which are believed to prick their breast with a knife on the Dasara be haunted by Vetdl, Bhufnéth, Rawalndth day, and: cry ‘out loudly the words ‘Koya’</p>
+<p>and such other servants of the god Shiva, and it is supposed that they have the power of</p>
+<p>No blood comes from the breast as “Koya ’.-</p>
+<p>This appears to be a curing epidemic diseases, People make vows the wound is slight. survival of human sacrifice.”</p>
+<p>to these stones whem any disease prevails in the locality.® In the Bombay Presidency, and more</p>
+<p>The Hindus generally consider as sacred ‘alt especially in the Konkan districts, fetish objects that are the means of their’ livelihood, stones are generally worshipped for the purpose of averting evil and curing diseases.</p>
+<p>and, for this reason, the oilmen worship their oil-mill, the Bréhmans ‘hold in ‘veneration the In every village stones are foun1 sacred to thread—Yadnopavit,—and__ religious spirit deities like Bahiroba, Chedoba, Khan-</p>
+<p>- sacred doba, Mthasoba, Zoting, Vetal, Jakhai, Kokai, books, the goldsmiths consider their firepots Kalkéi and others. The low class people such as sacred, and do not touch them with their feet, In case any one accidently happens to as Mahdrs, Miéngs, etc., apply red lead-and touch them with his foot, he apologises and oil to stones, and call them by one of the above names, and ignorant’ peoplé are very much bows to them. afraid of such deities: They believe that such</p>
+<p>It is believed by the Hindus that the broom, deities have control over all the evil spirits or the winnowing fan, the péyali—a measure of ghosts. It is said that the spirit Vetal starts four shers, the Samai or sweet-oil lamp, 4 to take a round in a village on the night of the nietal vessel, fire and Sahdm or the levigating slab should not be touched with foot, nomoon day of every month, accompanied by.</p>
+<p>The metals gold, silver,-and copper, . the all the ghosts. When any epidemic prevails in a village, people offer to these fetish stones</p>
+<p>King’s - coins, jewels and pearls, corns, the offerings “of eatables, cocoanuts, fowls an!</p>
+<p>Shéligrém stone, the Ganpati stone. from the goats, oe :;</p>
+<p>Narmada . river, conch-shell, ~ sacred ashes,.</p>
+<p>elephant tusks, the horns of an-wild ox (Gava), deity named . Bhavai. There is a -stone tiger skin, deer skin, milk, curds; ghi, cow's at Kokisare im the Bavada- State, to whom urine, Bel, basil leaves or Tulsi, cocoamuts, ‘vows are made by the people to cure diseases.</p>
+<p>betelnuts, and flowers are considered as sacred As the deity is im the burning ground, it is by.’ the Hindus, and no one will dare to touch naturally believed that this is the abode of them with his foot. spirits.©<sup id="fnref:p85-1"><a class="footnote-ref" href="#fn:p85-1">16</a></sup><sup id="fnref:p85-2"><a class="footnote-ref" href="#fn:p85-2">17</a></sup><sup id="fnref:p85-3"><a class="footnote-ref" href="#fn:p85-3">18</a></sup><sup id="fnref:p85-4"><a class="footnote-ref" href="#fn:p85-4">19</a></sup><sup id="fnref:p85-5"><a class="footnote-ref" href="#fn:p85-5">20</a></sup> Hindus worship annually on the Dasara day to worship the fire every day in connection with the ceremony Vaishnadeva—oblations of boiled the arms and all the instruments or implements by which they carn their livelihood, The corn rice and ghi given to the fire,</p>
+<p>It is also sieve, the winnowing basket, the broom, the worshipped by the Hindus on special religious rice-pounder, the plough, the Amwuta or wood occasions, bill, and other such implements are worshipped</p>
+<p>Fire is worshipped at the time of Yadnase or on this day, The agriculturists respect their</p>
+<p>Sacrifices, Sacrifices are of five kinds, They winnowing fans and corn sieves, and do not are—</p>
+<p>Devayadna, Bhutayadna or Brahmayadna, touch them with their feet. In the Kolhapur District all the instruments</p>
+<p>Rishiyadna or Atithiyadna, Pitruyadna and and implements are worshipped by the people</p>
+<p>Manushyayadna. The offerings of rice, ghi, one day previous to the Dasara holiday. This firewood, Til or sesamum, Java or barley, etc., worship is called Khdndepujan, They also are made in these yadnas, It is also worworship all agricultural instruments, and tie to shipped at the time of Shravani or Upskarmathem leaves ef Pipal and mango trees, the ceremony of renewing the sacred thread - A vew winnowing fan is considered to be annually in the month of Shrdvan® - holy by the Hindus, It is filled with rice,</p>
+<p>Among the lower classes fire is worshipped fruits, cocoanuts and betelnuts, and a Khana—a onthe Mahdlaya or Shrdéddha day. They piece of bodicecloth—is spread over it, It is throw oblations of food into the fire on that then worshipped and given to a Brahman lady day,</p>
+<p>The fire produced by rubbing sticks of the in fulfilment of certain vows, or om the occasion of the worship of .a Brdhman Dampatya or</p>
+<p>Pipal or Shevari tree is considered sacred, and married pair.</p>
+<p>it is essentially necessary that the sacred fire The broom is considered to be holy by the required for the Agnihotra rites should be Hindus. Red powder-—Kunku—is applied to produced in the manner described above, a new broom before it is taken into use, It</p>
+<p>Agnihotra is a perpetual sacred fire preser~ should not be touched with the feet.</p>
+<p>ved in Agnikunda, —a hole in the ground for receiving and preserving consecrated fire, A At Rewadanda, in the Kolaba District, some</p>
+<p>Brahman, who has to accept the Agnihotra, has people worship a wood-bill or Koyata on the to preserve in his house the sacred fire day and 6th day from the birth of a child. The ricenight after his thread ceremony, and to worship pounder, or Musal, is worshipped by them as a it three times a day after taking his bath. devak at the time of thread and marriage</p>
+<p>When an A gnihotri dies, his body is burnt by ceremonies.”</p>
+<p>the people who prepare fire by rubbing sticks Fire is considered to be holy among the high of Pipal wood together,* class Hindus. It is considered as an angel</p>
+<p>There are some Brahmans who keep the fire that conveys the sacrificial offerings from this continuously burning in their houses only for earth to the gods in heaven. It is considered</p>
+<p>Chdturmds or four months of the year, The agsone of the Hindu deities, and worshipped fire which is preserved and worshipped for daily by high class Hindus.</p>
+<p>A Brabman has four months is called “Smdrta Agni,’5<sup id="fnref:p86-1"><a class="footnote-ref" href="#fn:p86-1">21</a></sup><sup id="fnref:p86-2"><a class="footnote-ref" href="#fn:p86-2">22</a></sup><sup id="fnref:p86-3"><a class="footnote-ref" href="#fn:p86-3">23</a></sup><sup id="fnref:p86-4"><a class="footnote-ref" href="#fn:p86-4">24</a></sup><sup id="fnref:p86-5"><a class="footnote-ref" href="#fn:p86-5">25</a></sup></p>
+<p><em>Scan pages 82–86 of the <a href="https://www.indianculture.gov.in/rare-books/title=Folk_Lore_Notes_Vol._II:_Konkan/nid=242170">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p82-1">
+<p>School Master, Kélshe, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p82-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-2">
+<p>School Master, Adivare, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p82-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p82-3">
+<p>School Master, Achare, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p82-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-1">
+<p>School Master, Anjarle, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p83-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-2">
+<p>School Master, Achare, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p83-2" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-3">
+<p>School Master, Fonde, Ratndgiri.</p>
+<p># School Master, Chauk, Koldba.&#160;<a class="footnote-backref" href="#fnref:p83-3" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p83-4">
+<p>Rao Séheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p83-4" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-1">
+<p>Rado Sdheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p84-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-2">
+<p>School Master, Medhe, Koldba,&#160;<a class="footnote-backref" href="#fnref:p84-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-3">
+<p>School Master, Anjarle, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p84-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-4">
+<p>School Master, Palshet, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p84-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-5">
+<p>School Master, Kdlshe, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p84-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-6">
+<p>School Master, Mokhdde, Thana,&#160;<a class="footnote-backref" href="#fnref:p84-6" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-7">
+<p>Réo Saheb Shelke, Kolhdpur.&#160;<a class="footnote-backref" href="#fnref:p84-7" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p84-8">
+<p>School Master, Kdlshe, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p84-8" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-1">
+<p>School Master, Kalshe, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p85-1" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-2">
+<p>School Master, Chawk, Kolaba.&#160;<a class="footnote-backref" href="#fnref:p85-2" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-3">
+<p>School Master, Achare, Ratnggiri.&#160;<a class="footnote-backref" href="#fnref:p85-3" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-4">
+<p>School Master, Fonde, Ratnagiri.</p>
+<p>[Skt.] School Master, Ubhdddnda, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p85-4" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p85-5">
+<p>School Master, Naringre, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p85-5" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-1">
+<p>Rao Séheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p86-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-2">
+<p>School Master, Rewadanda, Koldba..&#160;<a class="footnote-backref" href="#fnref:p86-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-3">
+<p>School Master, Ibhrdmpur, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p86-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-4">
+<p>School Master, Adivare, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p86-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p86-5">
+<p>School Master, Anjur, Thana.&#160;<a class="footnote-backref" href="#fnref:p86-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-vii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 7. CHAPTER VII">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+7. CHAPTER VII
+</div>
+</div>
+</a>
+<a href="chapter-ix.html" class="md-footer__link md-footer__link--next" aria-label="Next: 9. CHAPTER IX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+9. CHAPTER IX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

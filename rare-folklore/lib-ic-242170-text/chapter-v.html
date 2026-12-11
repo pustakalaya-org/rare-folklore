@@ -1,0 +1,936 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-242170-text/chapter-v.html">
+<link rel="prev" href="chapter-iv.html">
+<link rel="next" href="chapter-vi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>5. CHAPTER V - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#51-chapter-v" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Folk Lore Notes (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folklore-of-the-konkan-chapter-i-nature-powers.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FOLKLORE OF THE KONKAN: CHAPTER I, NATURE POWERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-heroic-godlings.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. THE HEROIC GODLINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-v.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 CHAPTER V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-totemism-and-fetishism.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. TOTEMISM AND FETISHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#51-chapter-v" class="md-nav__link">
+<span class="md-ellipsis">
+5.1 CHAPTER V
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-5-chapter-v">Chapter 5: CHAPTER V<a class="headerlink" href="#chapter-5-chapter-v" title="Permanent link">&para;</a></h1>
+<h2 id="51-chapter-v">5.1 CHAPTER V<a class="headerlink" href="#51-chapter-v" title="Permanent link">&para;</a></h2>
+<p>THE WORSHIP. OF THE MALEVOLENT DEAD, black substances excepting a lotus, a horse, At Ubhddénda in the Ratnagiri District the an elephant, and a deity are considered following dreams are believed to be lucky and inauspicious,® propitious, To swim through the river or</p>
+<p>At Ibhrampur in the Chiplun taluka, horsea, to rise to the sky, to see the Sun, the rible dreams are good omens, while pleasing Moon and the other planets, to eat meat, to dreams indicate approaching calamities.* bathe in blood, and to eat rice and curds, It is also believed that the sight of white objects</p>
+<p>At Pendur in the Ratnagiri District it is believed that dreams foretell future events, in dreams foretells success in any work or</p>
+<p>It is believed that the dream will prove correct undertaking that may be in view, A deity, a Bréhman, a king, 2 married woman decked and effective if the person dreaming has asked three questions and received three answers with ornaments, a bullock, a mountain, trees in his dream, Those dreams which are caused full of fruits, climbing the Umber tree, a through cold are called Jalap, They are looking glass, meat and flowers, if seen in generally false dreams, and no good omens are dreams, are good omens, Climbing the derived therefrom,® Palas tree, Warul i, e, an ant heap, the bitter</p>
+<p>At Basani in the Ratnagiri District it is lime tree, to marry, to use red clothes or red believed that the ancestors who take interest flower garlands, to eat cooked meat, to see the in the welfare of their descendants appear in sun and the moon without lustre, and to see dreams and foretell future events, so that the shooting stars during dreams, are said to be dreaming person may take. the needful precau-~ bad omens, + tions for the prevention of future calamities,® At Mitbav in the Devgad taluka of the</p>
+<p>At Kalse in the Malwan taluka of the Ratnagiri District dreams are believed to</p>
+<p>Ratnagiri District it is believed that dreams in be caused by indigestion and restlessness, the last part of the night. 1, e,, just before To embrace adead body in adream, to see daybreak, and in which great men are seen, troubled waters, to dine heartily, are said to be generally prove effective. If anybody sees bad omens, Feasting friends and receiving himself married in a dream it is supposed that gifts from them are said to be good omens,”</p>
+<p>he will hear of the death of some relative,7 At Fonde in the Ratnagiri District dreams</p>
+<p>At Chauk in the Koldba District it is are said to indicate things that have happened, believed that, when calamities are threatened, the guardian deity of the family as well as or are about to happen in the near future.</p>
+<p>the dead ancestors appear in dreams and give All white substances other than cotton, salt, warnings of the coming calamities,&#36; and bones, arc considered auspicious, and all<sup id="fnref:p53-1"><a class="footnote-ref" href="#fn:p53-1">1</a></sup><sup id="fnref:p53-2"><a class="footnote-ref" href="#fn:p53-2">2</a></sup><sup id="fnref:p53-3"><a class="footnote-ref" href="#fn:p53-3">3</a></sup><sup id="fnref:p53-4"><a class="footnote-ref" href="#fn:p53-4">4</a></sup><sup id="fnref:p53-5"><a class="footnote-ref" href="#fn:p53-5">5</a></sup><sup id="fnref:p53-6"><a class="footnote-ref" href="#fn:p53-6">6</a></sup><sup id="fnref:p53-7"><a class="footnote-ref" href="#fn:p53-7">7</a></sup> The people of Poladpur. in the Kolaba the fourth within one month, and those caused District believe in dreams; and when some of at daybreak are realized immediately.® their deities appear in dreams and give them</p>
+<p>At Kolhdpur, dreams are believed to be advice or directions, they are careful to follow caused through some mental derangement or them, Sometimes even evil spirits appear in bodily disorder. It is customary to derive dreams, and advise the people to do certain omens from dreams, but their nature greatly things to avert calamities. People who have depends upon the different times at which faith in such spirits act according to their these dreanis occur, The dreams caused in wishes, and if they fail to do . so, trouble the latter part of the night, 7, e, just before is sure to follow.?</p>
+<p>daybreak, are believed to come true.” ' ‘The people of Khopoli in the ‘Kolaba</p>
+<p>At Ubhddénda in the Vengurla taluka it is District believe that if a person sees in a believed that the soul of a person leaves the dream, the dead body of. a near relative, it body ten:porarily dyring his sleep; hence it indicates that the person whose corpse Was is said that-no changes or marks of colour, etc. seen in the dream will live long.?</p>
+<p>should be made on the body of a person during At Birwadi in the Kolaba District it is sleep, because it is believed that, while believed that if a person sees a snake ina returning, the soul identifies the body, and if dream, a son will be born to him; if he sees a it is satisfied with the marks of the body it hell, he is sure to get wealth, If he sees gold, enters it; otherwise it might not return.§ it is a sure sign of losing wealth. Again, if a</p>
+<p>At Adivare it is believed that only Hindu person sees himself taking his neals in a dream, saints and ascetics, after deep and devout it indicates that his death is nigh at hand.® meditation, are capable of removing the soul At Malad in the Thana District, omens are from the body. It is believed that their souls derived from dreams, In case of bad dreams go to heaven during that period and return at - the god Vishnu is remembered, and the gods pleasure. At present there are no such sédhus Shankar and Méruti are also worshipped.* in the district.® At Beldpur, wood, cowdung cakes and</p>
+<p>Many Hindus in the Ratnagiri District turbid water, if seen in dreams, foretell believe that the soul goes to drink water at calamities. White clothes, beautiful flowers, night, and therefore keep a pot filled with and food containing sweetmeat are considered water at their sleeping place,!9 auspicious.®</p>
+<p>The people of Chaul in the Kolaba District At Murbad in the Thana District it is do not consider it possible ordinarily for the believed that all black things, and white things soul to leave the body, but they state that the such as ashes, are inauspicious when seen</p>
+<p>Swdmi of Alandi, who died in or about the year in dreams, but a black cow, white flowers,</p>
+<p>1886, used to remove his soul from the body and pearls are auspicious. Considering the by means of Yoga," four parts of the night, the dreams that occur</p>
+<p>At Kolhdpur, it is believed that the soul in the first part prove effective within one leaves the body temporarily at night when a year, that of the second part within six months, person is asleep.!* that of the third within three months, and of<sup id="fnref:p54-1"><a class="footnote-ref" href="#fn:p54-1">8</a></sup><sup id="fnref:p54-2"><a class="footnote-ref" href="#fn:p54-2">9</a></sup><sup id="fnref:p54-3"><a class="footnote-ref" href="#fn:p54-3">10</a></sup><sup id="fnref:p54-4"><a class="footnote-ref" href="#fn:p54-4">11</a></sup><sup id="fnref:p54-5"><a class="footnote-ref" href="#fn:p54-5">12</a></sup><sup id="fnref:p54-6"><a class="footnote-ref" href="#fn:p54-6">13</a></sup><sup id="fnref:p54-7"><a class="footnote-ref" href="#fn:p54-7">14</a></sup><sup id="fnref:p54-8"><a class="footnote-ref" href="#fn:p54-8">15</a></sup><sup id="fnref:p54-9"><a class="footnote-ref" href="#fn:p54-9">16</a></sup><sup id="fnref:p54-10"><a class="footnote-ref" href="#fn:p54-10">17</a></sup></p>
+<p>Pir becomes able to speak in the Hindi i langu- At Bankavali in the Ddpoli taluka, it is age although it may not be her mother tongue. believed that ghosts or evil spirits have the</p>
+<p>When a child or a person is suffering from the form of a human. being, but their feet are attacks of a spirit, incense is burnt, and it at turned backwards, They can assume any form they choose, Their character is ordinarily once begins to tell the whereabouts of. the spirit and the reason why the person has been to trouble the people, but when satisfied they attacked, He is then asked to. state what he are said to prove friendly, The following wants, and when the things which the spirit story is narrated of a person who went to:</p>
+<p>wants are offered, it goes away.* . Spirits arc reside in one of the villages of the Konkan, generally invisible, His wife was first attacked by a ghost called</p>
+<p>The spirits that belong to the class of malig-</p>
+<p>The Girha troubled him much’ by Girha, nant Bhuts are of a ferocious appearance; playing mischief in his house, vig: by taking;</p>
+<p>-but those that belong to the class of friendly away eatables or by mixing dirt in his food,</p>
+<p>Bhuts possess bodies like human beings.* At night he used to divest the couple of their</p>
+<p>At Naringre in the Devgad taluka, it ie clothes, and on one occasion an ornament was |.</p>
+<p>believed that spirits are cruel by nature and removed by the spirit from the person of the have no shadow, that they are capable of taking wife, Tired of these annoyances, the man left any form they like, and can perform miracles,” the village and went to reside at a distance, fi At Pendur it is believed that Bhuts eat when, to the astonishment of the public, it</p>
+<p>' chillies, and that they do not speak with human happened that the ornament which was lost at beings.</p>
+<p>Spirits are said to remove and conthe old village was restored to the man’s wife</p>
+<p>-éeal their victims for a certain period of while she was asleep in the new village, and</p>
+<p>At Vijayadurg, a Bhut is considered time.®</p>
+<p>All this nobody knew who brought it there.</p>
+<p>People perform</p>
+<p>' to be of mean character, was believed to be the work of the Girha.?</p>
+<p>_certain rites to bring it under subjection, At Ubhédénda in the Vengurla taluka</p>
+<p>. Their actions are always contrary to nature, people believe that a Bhut is fierce in aspect</p>
+<p>Wheu a person begins to ery, dance, to eat and very troublesome, but when its wishes are</p>
+<p>_forbidden things etc, he is said to be attacked complied with, it becomes harmless, The bet-</p>
+<p>When there is enmity by a Bhut, Bhuts yeside in jungles, burial or cremation.</p>
+<p>who dies first the one ween two persons, grounds, old trees, sacred groves and deserted becomes a sambandh and troubles his living houses, They assume all sorts of shapes and enemy,’ At Basani, a belief that there is forms, Sometimes they appear very tall, and there are two kinds of spirits, Some aim at they can instantly assume the shape of a dog, the welfare of the people, and others are acat, a tiger, or any other animal, Some</p>
+<p>As they have no -regular always iroublesome, ghosts are even seen fishing on the banks of</p>
+<p>. form they cannot easily be recognised, They rivers,”</p>
+<p>- ean change their forms at avy time.®, At.Mitbaév in the Devgad taluka it is</p>
+<p>&lt;The character of a Bhut is to trouble believed that the souls of those who die. with — people and to take revenge on an old enemy, their wishes unfulfilled take the form of a</p>
+<p>A person attacked by spirit’ speaks incoherently and acts like a mad man, In such Bhut, They enter the bodies of people.</p>
+<p>cases the leaves of the herb satép are used. " Any woman who is attacked by the Bhut of a<sup id="fnref:p55-1"><a class="footnote-ref" href="#fn:p55-1">18</a></sup><sup id="fnref:p55-2"><a class="footnote-ref" href="#fn:p55-2">19</a></sup><sup id="fnref:p55-3"><a class="footnote-ref" href="#fn:p55-3">20</a></sup><sup id="fnref:p55-4"><a class="footnote-ref" href="#fn:p55-4">21</a></sup><sup id="fnref:p55-5"><a class="footnote-ref" href="#fn:p55-5">22</a></sup><sup id="fnref:p55-6"><a class="footnote-ref" href="#fn:p55-6">23</a></sup> The leaves are pounded and put under the it is said that the cow which is given to.a Brahpatient’s nose, In a few minutes, the person man while performing the funeral rites of a who is possessed by the spirit begins to dead person helps him to reacli heaven, He gets speak?</p>
+<p>there by catching hold of her tail, “There are The people of Chauk in the Koldba District three paths to the other world. ‘They are believe that the main function of a Bhkut is to</p>
+<p>Bhaktimérga, Karmamérga, and Yogamérga, frighten people, to beat them, and to make them</p>
+<p>The Karmamérga is believed to be superior to perfurm unpleasant tasks and thereby to obtain all.8 At Malad, a belief-prevails that the path food from them? At Polddpur it is believed to the other world is through the Himiilayas, that if a person is able to bring a Bhut under</p>
+<p>While going through the mountains of the</p>
+<p>Himalayas, souls find happiness or sorrow his control he can make it do every kind of according to their actions in life-time,</p>
+<p>The work for himself.3 The people of Akshi believe people also believe that the soul returns every that kindling fire without any reason and month on the date of the man’s death to accept throwing stones at certain houses are the main functions of Bhuts.4 At Vavashi in the Pen</p>
+<p>Kadgvas i. e. covked food given to the manes, and reaches heaven at the end of one year. taluka, it is believed that Bhuts, while walking,</p>
+<p>At Dahigaum in the Murbéd taluka, it is never touch the earth but always move through customary among the Hindus to smear with the air, and that they have no yhadow.? The cow dung the place from which a dead. body has old men of Shirgaum in the Mahim taluka been renioved to the burning’ ground, ©The advise young children not to respond to the call place is then covered with rice flour, and “is of anybody at night unless the person calling hidden under a basket, an oil-lamp being kept, is an acquaintance, For such calls are someburning near by. The persons who accompany times those of an evil spirit.® the corpse return home to look at the lamp, and In the Kolhapur District, it is believed that it is believed that the soul of the deceased will the character of a Bhut is like that of a human pass tu any creature. or species of which being. When a person is attacked by a spirit, a great change is observed in his language and footprints are seen on the rice flour.2°</p>
+<p>At Kolhapur it is believed that the soul of a actions, He begins to speak in the language person after death attains that state to which of the Bhkut by which he is attacked. If the he aspires at the last moment before his death, ghost is of the female sex, the person speaks the</p>
+<p>Virtuous persons who die without any desire language of fgpales. Itis believed that the reach heaven and remain there in the form of souls of those who have been murdered or torthe stars, where they are believed to enjoy the tured assume the form of a spirit known as ' Sambandh, and trouble the murderer or the happiness of heaven, Some of them are sent to this world when they wish to return, Sinners torturer, by entering his body. It is said that in are said to reach hell in consequence of their some cases the spirit does not leave the body of - misdeeds, but some remain in this world in the such a person till he dies, thus exacting revenge form of Bhuts1. for his past misdeeds.7 In Khopoli in Ratndgiri<sup id="fnref:p56-1"><a class="footnote-ref" href="#fn:p56-1">24</a></sup><sup id="fnref:p56-2"><a class="footnote-ref" href="#fn:p56-2">25</a></sup><sup id="fnref:p56-3"><a class="footnote-ref" href="#fn:p56-3">26</a></sup><sup id="fnref:p56-4"><a class="footnote-ref" href="#fn:p56-4">27</a></sup><sup id="fnref:p56-5"><a class="footnote-ref" href="#fn:p56-5">28</a></sup><sup id="fnref:p56-6"><a class="footnote-ref" href="#fn:p56-6">29</a></sup><sup id="fnref:p56-7"><a class="footnote-ref" href="#fn:p56-7">30</a></sup><sup id="fnref:p56-8"><a class="footnote-ref" href="#fn:p56-8">31</a></sup><sup id="fnref:p56-9"><a class="footnote-ref" href="#fn:p56-9">32</a></sup></p>
+<p>The people of Achare in the Malwan taluka hearing, while the people of Ndringre hold believe that the souls of persons who die by that the hair is the best way for spirits to enter,2 The residents of Ibbrdémpur state accident return to the same caste, and have to that the mouth and the nose are the favourite remain there till the expiry of an appointed channels for spirits entering human bodies,2 period</p>
+<p>At Mitbdv it is believed that spirits attack The people of Chauk believe that persons people in the throat, and generally only those dying a sudden or violent death leave wishes persons who are uncleanly in their habits are unfulfilled, and are therefore compelled to liable to be attacked, There are no special remain in this world in the form of Bhuts,?.</p>
+<p>ways for entering human bodies.11 At Chaul a At Radi in the Sdlsette taluka it is believed belief prevails that spirits enter the body that the souls of those dying a sudden or violent when a person is suffering from any disease or death attain salvation according to their deeds when he is frightened,12 in lifetime, but it is a current belief that those</p>
+<p>In the Konkan, people attempt to find goud committing suicide take the form of a ghost, or bad omens in sneezing. It depends upon the and those who die on battlefields attain eternal time and the position or standing of the person ‘salvation.&#36;</p>
+<p>who sneezes. If a sick person sneezes it is At Kolhapur, it is believed that the souls of presumed that he will recover from his illness those who die violent deaths do not attain within a very short period, but if the sneezing salvation, but are turned into ghosts,4 is caused by the use of tobacco or snuff, no good The people of Ubhadanda in the Vengurla or bad omens are drawn.13 Sneezing at the taluka believe that Bhuts do not possess time of conversation or when contemplating any visible human forms, They can assume any particular task or business is held to be shapes they like, but there is a conimon belief</p>
+<p>Hence if anybody sneezes at inauspicious. that the hands and feetof Bhuts are always the beginning of a task, or at the time of turned backwards,®</p>
+<p>‘starting out on any such task, the time is The most favourable times four spirits to unfavourable, Yawning is said to be caused ‘enter human bodies are midday, midnight and by a relative or friend remembering the person. twilight. Women in delivery as well as who yawns.1! In ancient times happiness and those in their menses are most liable to be calamities were foretuld by a voice from the attacked by spirits,? It is generally believed sky, and in modern days they are expressed by that persons adorned with ornaments are sneezing. People have much faith in sneezing, attacked by spirits, especially in cases of and often inquire whether it is a good or bad ‘women and children, Again, a common belief omen to sneeze at the beginning of any work or prevails in the Konkan that persons, and undertaking 25 ) particularly ladies, decked with flowers and</p>
+<p>If a man sneezes with his face towards the ornaments are more liable to be attacked by west, it is considered auspicious, If a man spirits than others.2 The people of Fonda are of opinion that spirits generally enter and sneezes while contemplating any task or busi- Jeave human bodies through the organ of ness, the sneezing is considered inauspicious,<sup id="fnref:p57-1"><a class="footnote-ref" href="#fn:p57-1">33</a></sup><sup id="fnref:p57-2"><a class="footnote-ref" href="#fn:p57-2">34</a></sup><sup id="fnref:p57-3"><a class="footnote-ref" href="#fn:p57-3">35</a></sup><sup id="fnref:p57-4"><a class="footnote-ref" href="#fn:p57-4">36</a></sup><sup id="fnref:p57-5"><a class="footnote-ref" href="#fn:p57-5">37</a></sup><sup id="fnref:p57-6"><a class="footnote-ref" href="#fn:p57-6">38</a></sup><sup id="fnref:p57-7"><a class="footnote-ref" href="#fn:p57-7">39</a></sup><sup id="fnref:p57-8"><a class="footnote-ref" href="#fn:p57-8">40</a></sup><sup id="fnref:p57-9"><a class="footnote-ref" href="#fn:p57-9">41</a></sup><sup id="fnref:p57-10"><a class="footnote-ref" href="#fn:p57-10">42</a></sup><sup id="fnref:p57-11"><a class="footnote-ref" href="#fn:p57-11">43</a></sup><sup id="fnref:p57-12"><a class="footnote-ref" href="#fn:p57-12">44</a></sup><sup id="fnref:p57-13"><a class="footnote-ref" href="#fn:p57-13">45</a></sup><sup id="fnref:p57-14"><a class="footnote-ref" href="#fn:p57-14">46</a></sup><sup id="fnref:p57-15"><a class="footnote-ref" href="#fn:p57-15">47</a></sup> Sneezing at the time of taking food i, e, while appearance, it is believed to be a demon reborn, Such a child is swpposed_ to bring at meals, while sleeping, and while sitting on a bad luck to the family,“</p>
+<p>The Konkan people praying carpet is considered auspicious, Sneezbelieve that in former days Rikshasas, or ing with one’s face turned towards the north, malevolent demons, wsed to be tall, ugly, black,. the south, and the east is also unlucky, with long and loose hair, big teeth, and with In the case of Bhagats and exorcists yawntheir foreheads painted with red lead, ing is considered to indicate that the disease shendur,</p>
+<p>They could assume any form they will disappear,? ot liked, were powerful, and could fly in the air,. In the Konkan it is believed that sneezing and</p>
+<p>They were fond of human flesh The yawning indicate the call of death, and therefore people of Khopoli believe that Khavis ig the itis customary among the Hindus to snap the ghost of an African Sidhi, This spirit. is thumb and the middle finger at the time of very malevolent, and exorcists find it very yawning, and to repeat the words Shatanjiva difficult to bring it under control, A strong. i, e, Live for hundred years, at the time of belief prevails in the Konkan districts that sneezing? Snéeziug on a threshold is believthose attacked by the spirits of non-Hindus. ed to. forebode evil,* are beyond cure,? At Kolhipur, people believe that sneezing</p>
+<p>According to the belief of the people in the and yawning forebode evil, and the practice is</p>
+<p>Kolhapur District, Brahma Rdkshasa is one of tu repeat the following words at the time of the most powerful spirits. It takes up its sneezing and yawning, viz, Shatanjiva i, e, Live abode in the sacred Pipal. tree, and when it. a hundred years, and also to repeat the name of attacks a person, little hope is entertained of Ram, while snapping the thumb and finger his delivery from its grasp,19 (chutaki), In the case of a person suffering</p>
+<p>The following are the principal malifrom a serious illness, sneezing is supposed gnant spirits of the, Konkan,</p>
+<p>(1) Vetél, (2) Brahmagraha, (: ) Samto indicate a cure,</p>
+<p>If a woman sneezes while aman speaks, it is lucky, and if a man sneezes bandhas, (4) Devachdr, (5) Munja, (6). Khait is unlucky. The reverse is the case in vis, (7) Girha, (8) Chetak, (9) Zoting, respect of females,5</p>
+<p>(10) Vir, (11) Cheda, (12) Mbhasoba, (13) In the Konkan, Rikshasas, or malevolent</p>
+<p>Jakhin or Alwant, (14) Livsant, and (15) Haspirits, are believed to be very cruel, These dal. evil spirits are held in great fear, and people</p>
+<p>(1) Vetél is believed to be the King of try to avoid giving them offence, It is sup-</p>
+<p>Spirits.11 Vetél is considered to bea deity posed that to cause displeasure to these demons and not an evil spirit. It enters inte the may bring about death, With a view to probody of an exorcist and helps him to drive pitiate them, offerings of cocks and goats are away other evil spirits,12 amade to them every year regularly on fixed</p>
+<p>(2). Brahmagraha is the ghost of a Brahdays,° If a woman gives birth to a child which man well versed in the Vedas, but who is over is extraordinary or horrible in size and proud of his education,”<sup id="fnref:p58-1"><a class="footnote-ref" href="#fn:p58-1">48</a></sup><sup id="fnref:p58-2"><a class="footnote-ref" href="#fn:p58-2">49</a></sup><sup id="fnref:p58-3"><a class="footnote-ref" href="#fn:p58-3">50</a></sup><sup id="fnref:p58-4"><a class="footnote-ref" href="#fn:p58-4">51</a></sup><sup id="fnref:p58-5"><a class="footnote-ref" href="#fn:p58-5">52</a></sup><sup id="fnref:p58-6"><a class="footnote-ref" href="#fn:p58-6">53</a></sup><sup id="fnref:p58-7"><a class="footnote-ref" href="#fn:p58-7">54</a></sup><sup id="fnref:p58-8"><a class="footnote-ref" href="#fn:p58-8">55</a></sup><sup id="fnref:p58-9"><a class="footnote-ref" href="#fn:p58-9">56</a></sup><sup id="fnref:p58-10"><a class="footnote-ref" href="#fn:p58-10">57</a></sup><sup id="fnref:p58-11"><a class="footnote-ref" href="#fn:p58-11">58</a></sup> (3) Sambandha is the spirit of a person deceives persons at night by calling them by who dies withou: an heir,.and whose funeral their names and leading them into false paths, rites have not been performed by any member</p>
+<p>It often troubles people while crossing rivers or creeks at night, and leads them to places where of his family. It troubles the members of the family, bwt when invoked through a Bhathe water is very deep. © It is said that the gat it becomes harmless, and even favourspirit Girha becomes the regular slave of a able to the family.1 It isthe spirit of a person who takes possession of the hair of its covetous person or a sanygst who dies with head, and gives him anything that he requires, his desires unfulfilled.2? It does not allow</p>
+<p>_It requests the person to return its hair, but anybody to enjoy. his wealth, and takes this should not be given under any circumrevenge on an enemy till death ensues. It stances. For, if the Girha gets back its hair haunts trees, wells and unoccupied houses.”</p>
+<p>all sorts of misfortunes will befall the nan.14</p>
+<p>(8) Chetak isthe ghost of a person of (4) Devachér is the spirit of a Shudra who the Kunbi or Shudra caste.42. This spirit is dies after his marriage. These (Devachar)</p>
+<p>also known as Dav, spirits are said to reside on the four sides of a</p>
+<p>(9) Zoting is the ghost of a man belonging village. The spirits which reside in burial or cremation grounds, on river banks, and in tothe Kharvi or Koli caste?? It is also said to be the ghost of a Musalman,14 old trees are said to be subordinate to these.</p>
+<p>(10) Vir is the ghost of an unmarried Cocoanuts, plantains, sugar, cocks and goats must be given annually to gain their favour.5</p>
+<p>Person belonging to the Kshatriya com-.</p>
+<p>munity,45 It is also said to be the ghost of a (5) Munja is the spirit of a Brahman boy</p>
+<p>Rajput or a Purbhaya (Pardeshi.) who dies immediately after his thread ceremony, but before the final ceremony called Sod-munj</p>
+<p>(11) Cheda is the ghost of an unmarried is complete. It does not greatly affect its</p>
+<p>Mahar, It resides on mountains, in jungles, victim but simply frightens. When it attacks, and the outskirts of the village’® Cheda attacks domestic animals, It haunts fields and it is difficult to drive out. It is cast out only ‘when the patient makes a pilgrimage to a holy farms, and resides at public places where the shrine.® It resides ina Pipal tree or in a well,</p>
+<p>Holi fires are annually kindled. To avoid being troubled by it, people offer annual (6) Khavis is the spirit of a Musalman or a non-Hindu,’ It is also the spirit of a Mahar sacrifices of fowls and goats,17</p>
+<p>(12) Mbhasoba is the lord of the ghosts, or a Mang.8 and is equal in might to Vetal,16 (7) Girha is the ghost of a person who</p>
+<p>(13). Jékhin or Alwant, Jékhin is the dies by drowning, or of a murdered person.® ghost of a woman who has. a husband alive, Girhaisnot very power ful, and obeys the orders</p>
+<p>Alwant is believed to be the spirit of a woman of the exorcists. It only frightens and trorbles dying at childbirth or during her menses. people.1° It lives by the water side, and<sup id="fnref:p59-1"><a class="footnote-ref" href="#fn:p59-1">59</a></sup><sup id="fnref:p59-2"><a class="footnote-ref" href="#fn:p59-2">60</a></sup><sup id="fnref:p59-3"><a class="footnote-ref" href="#fn:p59-3">61</a></sup><sup id="fnref:p59-4"><a class="footnote-ref" href="#fn:p59-4">62</a></sup><sup id="fnref:p59-5"><a class="footnote-ref" href="#fn:p59-5">63</a></sup><sup id="fnref:p59-6"><a class="footnote-ref" href="#fn:p59-6">64</a></sup><sup id="fnref:p59-7"><a class="footnote-ref" href="#fn:p59-7">65</a></sup><sup id="fnref:p59-8"><a class="footnote-ref" href="#fn:p59-8">66</a></sup><sup id="fnref:p59-9"><a class="footnote-ref" href="#fn:p59-9">67</a></sup><sup id="fnref:p59-10"><a class="footnote-ref" href="#fn:p59-10">68</a></sup><sup id="fnref:p59-11"><a class="footnote-ref" href="#fn:p59-11">69</a></sup><sup id="fnref:p59-12"><a class="footnote-ref" href="#fn:p59-12">70</a></sup><sup id="fnref:p59-13"><a class="footnote-ref" href="#fn:p59-13">71</a></sup><sup id="fnref:p59-14"><a class="footnote-ref" href="#fn:p59-14">72</a></sup><sup id="fnref:p59-15"><a class="footnote-ref" href="#fn:p59-15">73</a></sup><sup id="fnref:p59-16"><a class="footnote-ref" href="#fn:p59-16">74</a></sup><sup id="fnref:p59-17"><a class="footnote-ref" href="#fn:p59-17">75</a></sup> It resides at burial or cremation grounds, they favour any person, he enjoys health and Persons attacked by this spirit are taken to happiness for a period of twelve years, But Narsvba's Wadi or Gdngdpur, which are after that period he is ruined.9 In addition to the varieties of malignant spirits already descelebrated as shrines for the removal of cribed, the following spirits are known at malignant spirits.1</p>
+<p>Shirgaon in the Mahim taluka of the Théna (14) Lavsatis the ghost of a widow. It</p>
+<p>District. They are—Hirwa, Waghoba, Asards, generally resides in burial and burning</p>
+<p>Gdngud, Saitéa and Chaitannadya, The spirit grounds, and attacks domestic animals and known as Hirwa requires the offerings of a their calves. Itis also said to tear clothes and bow and an arrow, bhdng, bdjri bread, and a eat corpses,?</p>
+<p>chatni of garlic. The Waghoba haunts jungles (15) Hadal or Hedali is the ghost of a and troubles demestic animals, Cocoanuts and woman who dies within ten days of childbirth lamps of ghi are offered to it. Asards are the or during her menses. It is supposed to be deities that dwell in water. They infest the wells and ponds, and attack women and children an evil spirit, but it can be kept in check by the use of acane, It attacks all sorts of persons, at noon time and in the evening. Red lead, but leaves them as soon as it is beaten.?</p>
+<p>cocoanuts, flowers, parched rice (léhya) and ndddpudi are given to them,20 This spirit is also known as Dédkan in the</p>
+<p>At Ibhrdmpur in the Ratn4giri District it Kolhapur district,4</p>
+<p>Sataviis the ghost of a is said that the evil spirit Zoting goes about woman, It troubles women in childbirth, and headless,11 kills their children on the 5th or 6th day after</p>
+<p>The people of Medhe inthe Rohe taluka their birth.5 Shékini is the ghost of an believe that the spirit known as Girha, which unmarried girl, Talkhdmba is the ghost of resides in water, goes about headless,12 an unmarried Shudra or a person from the</p>
+<p>At Shirgaon in the Méhim taluka it is belielow castes.° The people of Vijayadrug believe that une who hates and troubles the Brahmans ved that the spirit Hirma goes about headless,</p>
+<p>It trowbles human beings and animals, The sea and speaks ill of their religious duties becomes and the jungle are its places of abode. To a Brahma Sambandha after death.?- At Polddavoid being troubled by it, bhdng, cocoanuts, pur in the Kolaba District the ghost Bépa is fowls are given to it,18 represented by a stone painted with red lead</p>
+<p>The people of Dahigaon in the Murbéd and oil and placed at the boundary of a field, taluka believe that the Bhut known as Peesa It is the guardian of the field, and protects the goes about headless.24 owners’ interests, Offerings are made to it</p>
+<p>Some evil spirits haunt trees such as the annually, If the annual offerings are neglect-</p>
+<p>Pipal, Baébhul and Adulsa,- Some have their ed, it troubles the owner of the field. It also haunts on a public road where three streets troubles others when disturbed. § meet; or in a dirty place, some haunt old The spirits known as Kdlkdiche Bhut and houses, and the rest prefer to reside in Bahirobdche Bhut are not. troublesome, When burial and burning grounds,15<sup id="fnref:p60-1"><a class="footnote-ref" href="#fn:p60-1">76</a></sup><sup id="fnref:p60-2"><a class="footnote-ref" href="#fn:p60-2">77</a></sup><sup id="fnref:p60-3"><a class="footnote-ref" href="#fn:p60-3">78</a></sup><sup id="fnref:p60-4"><a class="footnote-ref" href="#fn:p60-4">79</a></sup><sup id="fnref:p60-5"><a class="footnote-ref" href="#fn:p60-5">80</a></sup><sup id="fnref:p60-6"><a class="footnote-ref" href="#fn:p60-6">81</a></sup><sup id="fnref:p60-7"><a class="footnote-ref" href="#fn:p60-7">82</a></sup><sup id="fnref:p60-8"><a class="footnote-ref" href="#fn:p60-8">83</a></sup><sup id="fnref:p60-9"><a class="footnote-ref" href="#fn:p60-9">84</a></sup><sup id="fnref:p60-10"><a class="footnote-ref" href="#fn:p60-10">85</a></sup><sup id="fnref:p60-11"><a class="footnote-ref" href="#fn:p60-11">86</a></sup><sup id="fnref:p60-12"><a class="footnote-ref" href="#fn:p60-12">87</a></sup></p>
+<p>during her childbirth is difficult to drive out. Many spirits dwell in burial or cremation</p>
+<p>The spirits are always afraid of cleanliness, grounds, Among them are Vetal, Jdkhin, and therefore, where there is cleanliness, there Khavis, Khaéprya, Zoting, Dav, Girha, Alavat and Lévsat2 is very little fear of their. attacks®, The spirits Munja.and Sambandh are. said</p>
+<p>The people of Shirgaon believe that the to reside near houses and old trees that profiend known as Iedli attacks a young mother duce sweet smelling flowers, The spirits Devand her child, The Bhutya, or the sorcerer, char and Chdlegat are said to reside at the</p>
+<p>_ takes use of his cane and of the dirty incense four corners or the boundary of a village.?</p>
+<p>known as Nurkya Uda, and compels her to It is believed that all kinds. of spirits speak and to ask for what she wants, Someassemble at night at the funeral ground when times she speaks and asks for the things a body is burnt or buried.?</p>
+<p>required, Boiled rice and curds, and oil with The evil spirits known as Khavis, Zoting and red lead are given to her, When she leaves Kafri are said to dwell on mountains and in the body, the person becomes insensible for jungles ; while the others named Sambandha, a short time,?? Jékhin, Hadal and Lévsat are said to reside</p>
+<p>The fiend known as Hadal, and other evil on trees,* spirits of the female sex, generally attack Munja resides in the Pipal tree, Sambandha a young mother and her child, They are dwells in the Banyan, Pipal and Umbar trees, generally attacked by these fiends on a public It is supposed to be a guardian of buried cross road where three roads meet, or under a treasure&gt;,</p>
+<p>Babhiul tree, and also at wells44 At Murbdd in the Thana. District, it is</p>
+<p>At Ubhadanda in the Vengurla taluka it is believed that an evil spirit known as Hadal believed that those who are killed by tigers infests the tamarind trees,® or other wild beasts are born as kings in the In the Kolhapur District it is believed that next generation.12 On the other hand the the ghosts of persons dying on battlefields peuple of Bankavli are of opinion that those infest mountains and jungles, and the evil who suffer death at the hands of tigers and spirit known as Sambandh infests trees,7 other wild beasts are turned into spirits, The Gencrally in the Konkan, and specially in spirit of a person killed by a tiger is called</p>
+<p>Véghvir23. the Ratnagiri District, young mothers and their children are supposed to be liable to the</p>
+<p>At Achare it is believed that persons killed attacks of the spirits Satdvi, Avagat, Alavant, by lions and tigers attain salvation, while Jékhin, Devehdér and Chilegat 8 those killed by inferior beasts go to hell.14 At Khopoli in the Koldba District it is</p>
+<p>The people of Ibhrampur believe that believed that a young mother and her child unmarried persons killed by tigers or other are generally attacked by the spirit of the wild beasts take the form of a ghost. “Males dead wife of her husband, or by a Hadal or become Girhas and females become Jékhins Ldvusat, The spirit that attacks a woman and Léusats15<sup id="fnref:p61-1"><a class="footnote-ref" href="#fn:p61-1">88</a></sup><sup id="fnref:p61-2"><a class="footnote-ref" href="#fn:p61-2">89</a></sup><sup id="fnref:p61-3"><a class="footnote-ref" href="#fn:p61-3">90</a></sup><sup id="fnref:p61-4"><a class="footnote-ref" href="#fn:p61-4">91</a></sup><sup id="fnref:p61-5"><a class="footnote-ref" href="#fn:p61-5">92</a></sup><sup id="fnref:p61-6"><a class="footnote-ref" href="#fn:p61-6">93</a></sup><sup id="fnref:p61-7"><a class="footnote-ref" href="#fn:p61-7">94</a></sup><sup id="fnref:p61-8"><a class="footnote-ref" href="#fn:p61-8">95</a></sup><sup id="fnref:p61-9"><a class="footnote-ref" href="#fn:p61-9">96</a></sup><sup id="fnref:p61-10"><a class="footnote-ref" href="#fn:p61-10">97</a></sup><sup id="fnref:p61-11"><a class="footnote-ref" href="#fn:p61-11">98</a></sup><sup id="fnref:p61-12"><a class="footnote-ref" href="#fn:p61-12">99</a></sup></p>
+<p>i ae</p>
+<p>A knife or some. other sharp weapon is kept \: At Pendur it is believed that persons killed under the bed of the woman in order that the by tigers and other wild beasts become Brahma Rékshasa, The same form is assummother and her child may not be attacked by ed by those who die by accident, A murdered a spirit.5 man becomes.a Devachédr,+</p>
+<p>The chief reason for ensuring the correct moment for the birth is that, if the birth’ takes In the District-of Kolh4pur a belief prevails that the spirits of those killed by tigers place at an unlucky hour, special rites are necessary for averting the evil effects. These or other wild beasts assume the form of rites consist in the recitation of certain holy</p>
+<p>It is also believed that persons who ghosts, die before they are married do not attain mantras and in giving presents of money, sessamum, jégri, clarified butter, etc,, to the salvation, and therefore it is considered inauspicious among the Hindus to remain</p>
+<p>Brahmans and alms to the poor.® unmarried, ‘This isthe real reason why the</p>
+<p>At Medhe in the Rohe taluka, it is customary majority of the Hindus marry their children for the father to throw a stone in a well, a pond, at an early age?</p>
+<p>or a river at the birth of his son, and then to The ghost of.a woman dying in childbirth look at the face of the child.7 ‘</p>
+<p>An owl is considered to be a bird of such or during her menses assumes the form of Alwant. For the purpose of preventing the evil repute that, in all parts of the Konkan, it dead woman turning into. a ghost the following is considered necessary to perform expiatory device is adopted,</p>
+<p>The corpse, instead of being rites when an owl perches on the roof, If burnt as usual;is buried underground, and four these rites are not performed, it is firmly iron nails are fixed at the four corners of the believed that some evil will befall the members spot on. which the body is buried, and plants of the family, Various omens are drawn from bearing red flewers are planted thereon.® the cries of the bird Pingla, and these cries are known as Kilbil, Chilbil and Khit Khit5 At Bankavli itis believed that the ghost of a woman dying in childbirth or during her</p>
+<p>If an owl sits on the roof of a house, it is menses assumes the form of Jékhin, while the a sure sign of coming death to a member of people of the Kolhapur District believe that it the family?</p>
+<p>At Devgad in the Ratnégiri District the assumes the form of Hadal 4 The special precautions that a father has sound of a bat or an owl is considered to take at the birth of a child are:--— inauspicious, and indicates the death of a sick To arrange for a suitable place or a room person in the house,?° provided with the materials required for the</p>
+<p>At Chauk an owl is said to have some occasion, and to ensure the correct moment for connection with spirits, Its sound at night the birth of the child,</p>
+<p>No person other than indicates the approaching death of a sick a midwife is allowed te enter the room for the person in the house, One variety of the owl</p>
+<p>A pot is kept filled with water called the pingla is supposed to foretell future first ten days, and a twig of the nim tree in the entrance events by its movements and cries, while the of the house, and all persons entering the bat is considered an inauspicious bird, and<sup id="fnref:p62-1"><a class="footnote-ref" href="#fn:p62-1">100</a></sup><sup id="fnref:p62-2"><a class="footnote-ref" href="#fn:p62-2">101</a></sup><sup id="fnref:p62-3"><a class="footnote-ref" href="#fn:p62-3">102</a></sup><sup id="fnref:p62-4"><a class="footnote-ref" href="#fn:p62-4">103</a></sup><sup id="fnref:p62-5"><a class="footnote-ref" href="#fn:p62-5">104</a></sup><sup id="fnref:p62-6"><a class="footnote-ref" href="#fn:p62-6">105</a></sup><sup id="fnref:p62-7"><a class="footnote-ref" href="#fn:p62-7">106</a></sup><sup id="fnref:p62-8"><a class="footnote-ref" href="#fn:p62-8">107</a></sup><sup id="fnref:p62-9"><a class="footnote-ref" href="#fn:p62-9">108</a></sup><sup id="fnref:p62-10"><a class="footnote-ref" href="#fn:p62-10">109</a></sup> At Umbergaon people do not throw stones</p>
+<p>At Vijayadurg it is believed that a person who builds a house in the days of his prospeat an owl, For it is considered that the owl rity and does not survive to enjoy it, becomes might sit and rub the stone, and that the a Sambandh, He remains in that house in the person throwing it will become weak and form of a ghost, and troubles every one who wasted as the stone wears away,?;</p>
+<p>comes to stay there, excepting the members of The people of Kolhapur do not believe: that his family, A man who buries his treasure there is any connection between the bat or owl underground becomes a ghost after death, and the spirits of the dead, but they believe comes back to watch his treasure, and troubles that, if an owl cries out in the evening or at those who try to remove it.6 night, it indicates the death of a sick person in the family. This applies also to the sound</p>
+<p>Unoccupied houses are generally haunted by evil spirits, At certain forts in the Konkan of a single pingla, but the sound of a pair of where battles were fought, the souls of those pinglas is considered auspicious?</p>
+<p>slain in the battles are said to have assumed It is generally believed that old unoccuthe forms of spirits, and to keep a watch over pied -houses. are haunted by evil spirits.</p>
+<p>the forts,? Persons who wish to. inhabit such houses first</p>
+<p>In the Kolhipur District there is a village perform the Vastu shdnti ceremony, and give</p>
+<p>Nigve beyond the viver Panch Ganga at a feast to Brahmans, In former times, in the a distance of three miles from Kolhapur, where districts that were ruled by the Portuguese, the soul of a person named Appdji Kulkarni religious persecution prevailed, To escape has assumed the form of a Sambandh and from these persecutions, people were compelled guards the buried treasures in his house, to leave their houses unprotected.</p>
+<p>Before</p>
+<p>When anybody tries to dig up the buried money, leaving their houses, they used to bury their treasure in the ground, and on that spot the ghost enters the body of his daughter-in-law a human being or am animal was sacrificed in and begins to dance and ery out loudly, and order that the. spirit of the dead should hover does not allow any one to touch his treasure, about the place, and prevent strangers from</p>
+<p>It is also said that he strikes the ground with coming 3 his stick at night, Another similar instance The evil spirits which haunt ruins and guard is cited in the case of the village of Latvade buried treasures and old forts are known as in the Shirol Peta, where Bapujipant Kulkar- Mahdpurush, Khavis, Brahma Rdkshasa and ni continues to guard his house after death. Sambandh,4</p>
+<p>He does not allow anybody to live in the house, If there bie any buried treasure in an old and if any one is bold enough to sleep there unoccupied louse, the owner of the treasure at night, the spirit of Bapuji appears and remains there in the form of a ghost.</p>
+<p>Tf the throws him out of the house,</p>
+<p>The house is treasure be near the temple of a deity, it is therefore uninhabited at present. His wife supposed to be under the guardianship of that has adopted a son, but he has to live in another deity,5 village Vadange.§<sup id="fnref:p63-1"><a class="footnote-ref" href="#fn:p63-1">110</a></sup><sup id="fnref:p63-2"><a class="footnote-ref" href="#fn:p63-2">111</a></sup><sup id="fnref:p63-3"><a class="footnote-ref" href="#fn:p63-3">112</a></sup><sup id="fnref:p63-4"><a class="footnote-ref" href="#fn:p63-4">113</a></sup><sup id="fnref:p63-5"><a class="footnote-ref" href="#fn:p63-5">114</a></sup></p>
+<p><em>Scan pages 53–63 of the <a href="https://www.indianculture.gov.in/rare-books/title=Folk_Lore_Notes_Vol._II:_Konkan/nid=242170">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p53-1">
+<p>School Master, Mitbdv, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p53-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-2">
+<p>School Master, Ubhdddnda, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p53-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-3">
+<p>School Master, Ibhrampur, Ratnd4giri.&#160;<a class="footnote-backref" href="#fnref:p53-3" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-4">
+<p>School Master, Fondeé, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p53-4" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-5">
+<p>School Master, Basani, Ratnégiri.&#160;<a class="footnote-backref" href="#fnref:p53-5" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-6">
+<p>School Master, Pendur, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p53-6" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p53-7">
+<p>School Master, Chauk, Koldba. [Skt.] School Master, Kdlse, Ratnigiri.&#160;<a class="footnote-backref" href="#fnref:p53-7" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-1">
+<p>School Master, Khopoli, Koléba.&#160;<a class="footnote-backref" href="#fnref:p54-1" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-2">
+<p>School Master, Polddpur, Koldba.&#160;<a class="footnote-backref" href="#fnref:p54-2" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-3">
+<p>School Master, Méldd, Thana.&#160;<a class="footnote-backref" href="#fnref:p54-3" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-4">
+<p>School Master, Birwadi, Koldba.&#160;<a class="footnote-backref" href="#fnref:p54-4" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-5">
+<p>School Master, Ghuwan, Murbdd, Thdna.&#160;<a class="footnote-backref" href="#fnref:p54-5" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-6">
+<p>School Master, Belépur, Thdna.&#160;<a class="footnote-backref" href="#fnref:p54-6" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-7">
+<p>School Master, Ubbdddnda, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p54-7" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-8">
+<p>Rao Saheb Shélke, Kolhgpur.&#160;<a class="footnote-backref" href="#fnref:p54-8" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-9">
+<p>School Master, Kalshe, Ratndgiri. School Master, Adivare, Ratnagiri.</p>
+<p>112 Rdo Sdéheb Shelke.&#160;<a class="footnote-backref" href="#fnref:p54-9" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p54-10">
+<p>School Master, Chaul, Koldba.&#160;<a class="footnote-backref" href="#fnref:p54-10" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-1">
+<p>School Master, Ubhidéanda, Ratnagiri&#160;<a class="footnote-backref" href="#fnref:p55-1" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-2">
+<p>School Master, Bankavali, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p55-2" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-3">
+<p>School Master Ibhbrampur, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p55-3" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-4">
+<p>School Master, Mitbiiv, Ratnégiri.&#160;<a class="footnote-backref" href="#fnref:p55-4" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-5">
+<p>School Master, Pendur, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p55-5" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p55-6">
+<p>School Master, Nuringre, Ratnagiri.</p>
+<p>&amp; Schcol Master, Basani, Ratnigiri, T School Master, Vijayadurg, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p55-6" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-1">
+<p>School Master, Chauk, Kolaba.&#160;<a class="footnote-backref" href="#fnref:p56-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-2">
+<p>School Master, Chawl, Koliba,&#160;<a class="footnote-backref" href="#fnref:p56-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-3">
+<p>School Master. Akshi, Koldba.&#160;<a class="footnote-backref" href="#fnref:p56-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-4">
+<p>School Master, Polddpur, Koliba.&#160;<a class="footnote-backref" href="#fnref:p56-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-5">
+<p>School Master, Vavashi, Kolaba.&#160;<a class="footnote-backref" href="#fnref:p56-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-6">
+<p>School Master, Shirgaum, Thana. ? Rado Sdbeb Shelke, Kothapur.&#160;<a class="footnote-backref" href="#fnref:p56-6" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-7">
+<p>School Master, Khopoli, Kolaba.&#160;<a class="footnote-backref" href="#fnref:p56-7" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-8">
+<p>School Master, Malad, Thana.&#160;<a class="footnote-backref" href="#fnref:p56-8" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p56-9">
+<p>School Master, Dabigaon, Thana.</p>
+<p>IL Rao Saheb Shelke,Kolhdpur.&#160;<a class="footnote-backref" href="#fnref:p56-9" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-1">
+<p>Schoo] Master, Chauk, Koldba.&#160;<a class="footnote-backref" href="#fnref:p57-1" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-2">
+<p>School Master, Achare, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p57-2" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-3">
+<p>Rdo Saheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p57-3" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-4">
+<p>School Master, Rai, Thana,.&#160;<a class="footnote-backref" href="#fnref:p57-4" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-5">
+<p>School Master, Ubhiddnda, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p57-5" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-6">
+<p>School Master, Anjarle, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p57-6" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-7">
+<p>7 School Master, Rai, Thana.&#160;<a class="footnote-backref" href="#fnref:p57-7" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-8">
+<p>School Master, Bandivade, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p57-8" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-9">
+<p>School Master,.Fonde, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p57-9" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-10">
+<p>School Master, Ibhrimpur, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p57-10" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-11">
+<p>School Master, Chawl, Koldba,&#160;<a class="footnote-backref" href="#fnref:p57-11" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-12">
+<p>School Master, Mitbdv, Ratndgiri..&#160;<a class="footnote-backref" href="#fnref:p57-12" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-13">
+<p>School Master, Pendur, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p57-13" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-14">
+<p>School Master, Ubhdddnda, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p57-14" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p57-15">
+<p>School Master, Bandivade, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p57-15" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-1">
+<p>“School Master, Khopoli, Kolaba,&#160;<a class="footnote-backref" href="#fnref:p58-1" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-2">
+<p>School Master, Chawl, Koldba,&#160;<a class="footnote-backref" href="#fnref:p58-2" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-3">
+<p>School Master, Vavanje, Koldba.&#160;<a class="footnote-backref" href="#fnref:p58-3" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-4">
+<p>School Master, Umbergaon, Théna,&#160;<a class="footnote-backref" href="#fnref:p58-4" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-5">
+<p>Rao Saheb Skelke, Kolbadpur.&#160;<a class="footnote-backref" href="#fnref:p58-5" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-6">
+<p>School Master, Ubbdddnda, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p58-6" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-7">
+<p>School Master, Fonde, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p58-7" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-8">
+<p>School Master, Adivan, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p58-8" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-9">
+<p>School Master, Khopoli, Koldéta.&#160;<a class="footnote-backref" href="#fnref:p58-9" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-10">
+<p>Rao Saheb Shelke, Kolbdpur. It School Master, Anjarle, Ratndgiri,</p>
+<p>#2 School Master, Shirgacny Thdna.&#160;<a class="footnote-backref" href="#fnref:p58-10" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p58-11">
+<p>-School Master, Ubbédanda, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p58-11" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-1">
+<p>School Master, Basani, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p59-1" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-2">
+<p>Rao Saheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p59-2" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-3">
+<p>School Master, Ubbddanda, Ratnggiri.&#160;<a class="footnote-backref" href="#fnref:p59-3" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-4">
+<p>School Master, Chauk, Koldba.&#160;<a class="footnote-backref" href="#fnref:p59-4" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-5">
+<p>School Master, Anjarle, Ratnggiri.&#160;<a class="footnote-backref" href="#fnref:p59-5" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-6">
+<p>School Master, Khopoli, Kolaba.&#160;<a class="footnote-backref" href="#fnref:p59-6" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-7">
+<p>School Master, Chowl, Koldiba,&#160;<a class="footnote-backref" href="#fnref:p59-7" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-8">
+<p>Rao Saheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p59-8" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-9">
+<p>School Master, Shirgacn, Tl.dna,&#160;<a class="footnote-backref" href="#fnref:p59-9" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-10">
+<p>School Master, Khopoli, Koldba.&#160;<a class="footnote-backref" href="#fnref:p59-10" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-11">
+<p>School Master, Bankavli, Ratnggiri,&#160;<a class="footnote-backref" href="#fnref:p59-11" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-12">
+<p>School Master, Anjarle, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p59-12" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-13">
+<p>School Master, Basani, Ratuggiri.&#160;<a class="footnote-backref" href="#fnref:p59-13" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-14">
+<p>Rdo Saheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p59-14" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-15">
+<p>School Master, Shirgaon, Thana,&#160;<a class="footnote-backref" href="#fnref:p59-15" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-16">
+<p>School Master, Basani, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p59-16" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p59-17">
+<p>School Master, Shirgaon, Thana. [Skt.] School Master, Anjarle, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p59-17" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-1">
+<p>School Master, Ubhddadnda, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p60-1" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-2">
+<p>School Master, Chauk, Koldba,&#160;<a class="footnote-backref" href="#fnref:p60-2" title="Jump back to footnote 77 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-3">
+<p>School Master, Khopol, Koldba,</p>
+<p>[Skt.] Rao Saheb Shelke, Kolhépur.&#160;<a class="footnote-backref" href="#fnref:p60-3" title="Jump back to footnote 78 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-4">
+<p>School Master, Chauk, Koldba,&#160;<a class="footnote-backref" href="#fnref:p60-4" title="Jump back to footnote 79 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-5">
+<p>School Master, Basani, Ratndgiri. School Master, Vijayadurg, Ratnégiri.&#160;<a class="footnote-backref" href="#fnref:p60-5" title="Jump back to footnote 80 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-6">
+<p>School Master, Polddpur, Koldba. [Skt.] School Master, Khopoli, Koldba,&#160;<a class="footnote-backref" href="#fnref:p60-6" title="Jump back to footnote 81 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-7">
+<p>School Master, Shirgaon, Thana&#160;<a class="footnote-backref" href="#fnref:p60-7" title="Jump back to footnote 82 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-8">
+<p>School Master, Ibhrampur, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p60-8" title="Jump back to footnote 83 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-9">
+<p>School Master, Medhe, Koldba.&#160;<a class="footnote-backref" href="#fnref:p60-9" title="Jump back to footnote 84 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-10">
+<p>School Master, Shirgaon, Thana.&#160;<a class="footnote-backref" href="#fnref:p60-10" title="Jump back to footnote 85 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-11">
+<p>School Master, ‘Dahigaon,: Thana.&#160;<a class="footnote-backref" href="#fnref:p60-11" title="Jump back to footnote 86 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p60-12">
+<p>Rdo Saheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p60-12" title="Jump back to footnote 87 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-1">
+<p>School Master, Mitbav, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p61-1" title="Jump back to footnote 88 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-2">
+<p>School Master, Fonde, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p61-2" title="Jump back to footnote 89 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-3">
+<p>School Master, Ibhrampur, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p61-3" title="Jump back to footnote 90 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-4">
+<p>School Master, Ibhrampur, Ratnagiri. 5. School Master, Chauk, Ko'dba,</p>
+<p>&amp; School Master, Murbaéd, Thana.&#160;<a class="footnote-backref" href="#fnref:p61-4" title="Jump back to footnote 91 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-5">
+<p>Réo Sdheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p61-5" title="Jump back to footnote 92 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-6">
+<p>School Master, Achare, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p61-6" title="Jump back to footnote 93 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-7">
+<p>School Master, Khopoli, Koldba,&#160;<a class="footnote-backref" href="#fnref:p61-7" title="Jump back to footnote 94 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-8">
+<p>School Master, Shirgaon, Thana. i Rado Stheb Shelke, Kolhdpur,&#160;<a class="footnote-backref" href="#fnref:p61-8" title="Jump back to footnote 95 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-9">
+<p>School Master, IJbhdddnda, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p61-9" title="Jump back to footnote 96 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-10">
+<p>School Master, Bankavli, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p61-10" title="Jump back to footnote 97 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-11">
+<p>School Master, Achare, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p61-11" title="Jump back to footnote 98 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p61-12">
+<p>School Master, Ibhrampur, Ratnigiri. its appearance forebodes coming evil, 1£ house have to wash their feet with this water,&#160;<a class="footnote-backref" href="#fnref:p61-12" title="Jump back to footnote 99 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-1">
+<p>School Master, Pendur, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p62-1" title="Jump back to footnote 100 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-2">
+<p>Réo Stheb Shelke, Kolhipur.&#160;<a class="footnote-backref" href="#fnref:p62-2" title="Jump back to footnote 101 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-3">
+<p>School Master; Ubbédanda, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p62-3" title="Jump back to footnote 102 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-4">
+<p>School Master, Bankavli, Ratnégiri.&#160;<a class="footnote-backref" href="#fnref:p62-4" title="Jump back to footnote 103 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-5">
+<p>Redo Sdéheb Shelke, Kolhdpur.</p>
+<p>€ Schoo} Master, Pendur, Ratnégiri,&#160;<a class="footnote-backref" href="#fnref:p62-5" title="Jump back to footnote 104 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-6">
+<p>School Master, Medhe, Kolkba.&#160;<a class="footnote-backref" href="#fnref:p62-6" title="Jump back to footnote 105 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-7">
+<p>School Master, Shirgaon, Thaua,&#160;<a class="footnote-backref" href="#fnref:p62-7" title="Jump back to footnote 106 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-8">
+<p>Schoal Master, Adivare, Ratnigiri.&#160;<a class="footnote-backref" href="#fnref:p62-8" title="Jump back to footnote 107 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-9">
+<p>School Master, Devzad, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p62-9" title="Jump back to footnote 108 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p62-10">
+<p>School Master, Chauk, Keléba.&#160;<a class="footnote-backref" href="#fnref:p62-10" title="Jump back to footnote 109 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-1">
+<p>School Master, Umbergaon, Thana,&#160;<a class="footnote-backref" href="#fnref:p63-1" title="Jump back to footnote 110 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-2">
+<p>Rdo Saheb Shelke, Kolhapur. [Skt.] School Master, Ubhdidanda, Ratnagiri. -&#160;<a class="footnote-backref" href="#fnref:p63-2" title="Jump back to footnote 111 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-3">
+<p>School Master, Adivare, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p63-3" title="Jump back to footnote 112 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-4">
+<p>School Master, Pendur, Ratnagiri,</p>
+<p>[Skt.] School Master, Vijayadrug, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p63-4" title="Jump back to footnote 113 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p63-5">
+<p>School Master, Polddpur, Koldba,</p>
+<p>[Skt.] Rdo Séheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p63-5" title="Jump back to footnote 114 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. CHAPTER IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. CHAPTER IV
+</div>
+</div>
+</a>
+<a href="chapter-vi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 6. CHAPTER VI">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+6. CHAPTER VI
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

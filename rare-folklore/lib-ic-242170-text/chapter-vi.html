@@ -1,0 +1,806 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-242170-text/chapter-vi.html">
+<link rel="prev" href="chapter-v.html">
+<link rel="next" href="chapter-vii.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>6. CHAPTER VI - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#61-chapter-vi" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Folk Lore Notes (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folklore-of-the-konkan-chapter-i-nature-powers.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FOLKLORE OF THE KONKAN: CHAPTER I, NATURE POWERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-heroic-godlings.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. THE HEROIC GODLINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-vi.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-chapter-vi" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 CHAPTER VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-totemism-and-fetishism.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. TOTEMISM AND FETISHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#61-chapter-vi" class="md-nav__link">
+<span class="md-ellipsis">
+6.1 CHAPTER VI
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-6-chapter-vi">Chapter 6: CHAPTER VI<a class="headerlink" href="#chapter-6-chapter-vi" title="Permanent link">&para;</a></h1>
+<h2 id="61-chapter-vi">6.1 CHAPTER VI<a class="headerlink" href="#61-chapter-vi" title="Permanent link">&para;</a></h2>
+<p>THE EVIL EYE AND THE SCARING OF GHOSTS, Hindus generally believe in the effects of alum powder, The mixture is the evil eye. If an accident befall any thing waved round the patient three of value, or it undergoes any sudden change, times and then thrown into fire. it is said to be due to the effects of.an evil</p>
+<p>Meanwhile the sorcerer repeats the eye, In order to escape from the influence names of all persons, things and of an evil eye, people begin the use of evil spirits suspected by him, After incantations and charms on a Sunday, this performance has been repeated Wednesday, or Thursday and finish them three times, the fire is deposited in on the third or the fifth day, Small children, a public place where three roads ‘domestic animals, and beautiful objects are meet,</p>
+<p>4th,—If the evil eye is believed to be that generally liable to be affected by an_ evil eye,, of a ghost, the sorcerer mutters words to ’ The following are some of the methods some himself, waves ashes round the affected child, and of evading the effects of an evil eye.</p>
+<p>blows them in the air, 1st,--Dry chillies are waved round the</p>
+<p>5th,—The evil eye of a tiger is removed body of the affected person and from .an affected animal in the thrown into the fire, and if they do following manner, An. oil lamp is not thereupon make a loud noise, burnt in the eye of a dead tiger it issaid that the effects of an and the lamp is waved round the evil eye are averted, animal bya Mahar. The Mahdr 2nd,-—Mustard seed and salt are waved is given a loaf prepared from eight round the face of a child and then kinds of grain, thrown into the fire,;</p>
+<p>- 6th.—Copper amulets and black catton 3rd,—Alum is waved round the child and strings charmed by a sorcerer are then thrown into fire. The piece also tied round the neck or arms of of alum thus thrown is sometimes the patient, 1 a believed to be changed into the form</p>
+<p>When a child is to be removed from one of aman or awoman, From this, village to another, rice is scattered at the conjectures are made as to the sex of boundary of the village, at the bridges, rivers, the person by whlose evil eye the creeks, etc, that are crossed during the patient is affected. The form or the journey. Cocoanuts are waved round the child figure is then broken by a toe of the and thrown away at the boundary of the village left foot of the patient, and dry and at places supposed to be haunted by chillies, garlic, hair, rubbish from ghosts. Before entering a house in a new the house and salt are mixed in the village, a small quantity of boiled rice, bread,<sup id="fnref:p64-1"><a class="footnote-ref" href="#fn:p64-1">1</a></sup> or grains of rice are waved round the child</p>
+<p>‘At. Ibbrdmpur in the Ratndgiri District, it and thrown away, It is believed that, when</p>
+<p>‘is believed that a. person whose eyes Have black ointment is applied to the eyes, cheeks, come under. the influence of - evil stars possesses the power of the evil eye. Ashes or forehead of a child, there is no fear of its _ being affected by an evil eye. This also are taken on a mango leaf, and charmed depends on. the position of the’ stars at the with the mantras or incantations for an evil eye, and then they are applied to the forehead birth of a child. If anybody sees a beautiful thing arid praises it, there is a chance of its of the affected person.* being affected by an evil eye. It is believed</p>
+<p>The people of Poladpur in the Kolaba District that children, animals, trees, and even wood believe the effects of an evil eyeto be as ‘and stones, are apt to be affected by an evil follows. A healthy child becomes sickly and cries, a man may suffer from indigestion or loss eye.</p>
+<p>In order to avoid injury from an evil of appetite, a cow or a she-buffalo yielding eye, cocoanut shells or a‘ shoe are tied ona plenty of milk suddenly ceases to give milk conspicuous part of a tree or a creeping plant, or gives blood in place of it, a good image is black beads known as Vajrabutiu are tied disfigured or broken, and,even stones are shat- ‘round the necks of children, and cowries and tered to pieces by the effects of an evil eye. lack beads are tied round the necks of animals.</p>
+<p>The following devices are used to ward Even growi up persons are affected by an evil off such evil effects, A black mark is eye, Whena man is very ill or frequently bemade on the forehead of children. Black comes unconscious, cocoanuts, fowls and boiled beads called Drustamani, and Vajrabuttu rice.are waved round him and thrown away.+ are tied round their necks, Marking nuts When the effects of an evil eye cannot be and cowries tied with a black thread are -removed by ordinary methods, the evil influence fastened round the necks of animals. A is said to have entered through the bones, little black spot ig marked on an image, ‘ Hédi drusta padali,’.. In order to remove it</p>
+<p>A worn out shoe or a sandal is tied to the people bring the bone of an animal in the fruit-yielding trees. Salt and mustard seed evening, and after besmearing it with oil and are waved thrice round the face of a child turmeric powder, wash it in hot water. It repeating “Ishta mishta konyd pépinichi is dressed in a yellow cloth, and black and drushta’’ and thrown into the fire.</p>
+<p>Some red ointments are applied to it. It is then people roll a cotton thread round a curry ~ ‘waved round the affected person, and thrown stone, wave it three times round the patient, away in some public place where three roads and then put it into the fire; if the thread meet, 2 burns, the evil eye is held to have been For evading the effects of an evil eye, removed. If theevil eye be on the food, three salt, mustard seed, hair, garlic, dry leaves morsels of food are first raised to the mouth, of onions, dry chillies, and seven small stones and then thrown into the fire. . Sacred ashes from the road are put on the fire. The fire are applied to trees and creeping plants is then waved round the body of the affected to remove the effects of an evil eye.5 person and thrown away.</p>
+<p>Charmed. black</p>
+<p>The people of Khopoli in the Koldba cotton strings are turned over the burning</p>
+<p>District believe that the evil eye can be incense. and tied round the arm or the neck, diverted from living creatures only, and not Charmed ashes from the temples of certain from inanimate things such as a stone or an deities are also applied to the forehead of earthen image, Sacred ashes are applied the affected person,® tq the forehead uf the suffering child by<sup id="fnref:p65-1"><a class="footnote-ref" href="#fn:p65-1">2</a></sup><sup id="fnref:p65-2"><a class="footnote-ref" href="#fn:p65-2">3</a></sup><sup id="fnref:p65-3"><a class="footnote-ref" href="#fn:p65-3">4</a></sup><sup id="fnref:p65-4"><a class="footnote-ref" href="#fn:p65-4">5</a></sup><sup id="fnref:p65-5"><a class="footnote-ref" href="#fn:p65-5">6</a></sup> repeating the Rdm raksha stotra,i, e, the them into water, Some people take water in protecting praises of Rdma, the seventh a copper plate and extinguish in it. burning incarnation of Vishnu. Among Brdhmans, sticks of the tamarind tree, after waving them rice grains are waved thrice round the face vound the body of the affected person,® of a child and put into water, The water is</p>
+<p>At Kharbav in the Bassein taluka of the then thrown away. Even flowers are waved</p>
+<p>Thana District, five pieces of broken tiles round the faces of small children in the are made red hot and put into water in which evening and thrown away?</p>
+<p>a little quantity of all the cooked food in the At Chauk in the Karjat taluka of the house has been mixed. Turmeric powder is Koléba District, some people wave the left also putinto it. A pen knife or some other shoe thrice round the body of the affected iron instrument is then turned five times person for the purpose of evading the effects in the water, A winnowing basket and a of an evil eye, A red hot iron bar is also broom are waved thrice round the face of cooled in water mixed with turmeric the affected person, and placed over the water powder.</p>
+<p>pot.® - At Shirgdon in the Méhim taluka of the</p>
+<p>At Dahdénu in the Thana District, two Thana District water is drawn in a brass or big stones, of which one has been waved 4 copper pot in the evening, and turmeric round the face of a person affected by an powder, rice, and any other edible articles on evil eye, are struck one against the other. which the evil eye has fallen are put into it.</p>
+<p>If the stone breaks, it is believed that the Twentyone date leaves, each of them with evil effect has been. removed. Cowdung is a knot, are then waved round the body of the mixed with water in a brass or a copper affected person and thrown into the water pot, plate, and dust from a public road, hair, and burning coals being dropped into the mixture.</p>
+<p>burning black cotton cloth are put into The pot is then waved thrice round the body another small vessel, This vessel is then of the affected person, and kept in a corner waved round the person, and placed’ upside of the bedroom for one night, with a basket, down over the mixture of cowdung, If a broom, and a sandal or an old shoe placed it sticks to the brass plate, this is supposed on the top, Itis then thrown away in the to be due to the evil eye.? morning in some public place where three</p>
+<p>The people of Kolhapur believe in the roads meet, Ifthe water becomes red, it is supposed evil that the effects of an evil eye. A child suffering eye has been from an evil eye turns pale and thin, and removed.</p>
+<p>suffers from headache. To avoid these The effects of an evil eye are sometimes effects, elderly women make a mark with lamp visible on the face of a child in the form of black on the face or brow of the child. small red pustules, The appearance of such</p>
+<p>“Boiled rice and curds, and bread and oil pustules is called Chék padane,4 are also passed round the face of a child, If a person is affected by an evil eye at the and thrown into a public road.§ time of taking his meals, he loses his appetite.</p>
+<p>Generally, in the Konkan districts, oppro- He also becomes weaker day by day. One of the modes of removing these evils is brious names are given to children when they are sickly, always crying, and weak, or when to wave fresh date leaves three times round the face of the affected person, and to throw they are short lived.</p>
+<p>These namés are<sup id="fnref:p66-1"><a class="footnote-ref" href="#fn:p66-1">7</a></sup><sup id="fnref:p66-2"><a class="footnote-ref" href="#fn:p66-2">8</a></sup><sup id="fnref:p66-3"><a class="footnote-ref" href="#fn:p66-3">9</a></sup><sup id="fnref:p66-4"><a class="footnote-ref" href="#fn:p66-4">10</a></sup><sup id="fnref:p66-5"><a class="footnote-ref" href="#fn:p66-5">11</a></sup><sup id="fnref:p66-6"><a class="footnote-ref" href="#fn:p66-6">12</a></sup><sup id="fnref:p66-7"><a class="footnote-ref" href="#fn:p66-7">13</a></sup><sup id="fnref:p66-8"><a class="footnote-ref" href="#fn:p66-8">14</a></sup> Marya, Rodya, Kerya, etc,</p>
+<p>It is believed</p>
+<p>In the Shivlilamruta, a book pertaining to that children improve in health when called the god Shiva, in the chapter of Simantini, by such opprobrious names.4 it has been described how a man was turned Opprobrious names such as Dhondu,Kondu, into 2 woman.* Keru,are given to children in families im which</p>
+<p>At Kolhapur, there are no instances known the first children are shortlived,. But their of a change of sex. The goddess Yallamma real names are different. The names of the has a high reputation in this district for wellknown arithmetician Keru Nina Chhatre making a change in the habits and deportments and his son Kondopant Chhatre are examples of men and women, especially among low of opprobrious names.”</p>
+<p>caste people. It is believed that the curse of Among high class Hindus, the first son this goddess has the power of destroying the. is not generally called by his real name, but virility of males, whereupon they behave like by one of the opprobrious names given females. Many instances of this type can be above.* seen at the fair of the goddess Yallamma,which Children are sometimes weighed with shoes is held in Mérgashirsha ( December ); men or sandals, and also with cowdung. In some dressed in women’s clothes and vice versa are cases, their nostrils are bored, especially the often seen at this fair.§ ‘ right one.*</p>
+<p>In Western India, iron nails. are generally Hindus generally call their children by used when any spirit is to be buried in the the names of their deities and ancestors, and ground. Other metals, such as - gold, silver, they attribute the premature death of their and copper, are sometimes offered to the ghosts. children to their own misbehaviour towards</p>
+<p>The blood of fowls and goats is also offered such ancestors, or te their having abused tothem. When incense is burnt before a them; they fear that such abuse or sorcerer, the spirit enters into his body. misbehaviour has offended the ancestors.</p>
+<p>Water is charmed and sprinkled over the To avoid their displeasure and the consequent body of a person attacked by an evil spirit. death of their children, the people give</p>
+<p>Rice and udid grains are required for opprobrious names. to their next born such exorcising spirits. Red powder Pinjar, turas Dagadya, Dhondya, Gundya, Dandya meric powder, black ointment kdjal, lemons, Kerya, Ukirdya, Kondya, Lobhya, etc. The</p>
+<p>Narakya Wuda a kind of incense, betel-leaves, custom of tattooing one side of the body of betelnuts, cocoanuts, mango leaves, Nirgudi females also prevails in the KolhdpurDistrict, leaves, and pieces of cloth are also used for especially in cases where the children in a the same purpose,® family are shortlived.5 In the Purdnas there are instances of males</p>
+<p>Cane sticks are used by people as a protecbeing transformed into females, and females tion against evil spirits. A stick cut from into males. For example, the female Amba was the tree known as Pdndhri is also used as transformed into a male called Shikhandi and</p>
+<p>Charmed black cotton strings are protection. the male Narad was transformed into a tied to the wrist, arm or neck.</p>
+<p>If a man is very much afraid of a ghost, he repeats the female. Arjuna, the third brother of the Pandavas is said to have changed his sex, and name of the monkey god Maruti or any other turned into Bruhannada.® deity that may be favourable to his family.<sup id="fnref:p67-1"><a class="footnote-ref" href="#fn:p67-1">15</a></sup><sup id="fnref:p67-2"><a class="footnote-ref" href="#fn:p67-2">16</a></sup><sup id="fnref:p67-3"><a class="footnote-ref" href="#fn:p67-3">17</a></sup><sup id="fnref:p67-4"><a class="footnote-ref" href="#fn:p67-4">18</a></sup><sup id="fnref:p67-5"><a class="footnote-ref" href="#fn:p67-5">19</a></sup><sup id="fnref:p67-6"><a class="footnote-ref" href="#fn:p67-6">20</a></sup><sup id="fnref:p67-7"><a class="footnote-ref" href="#fn:p67-7">21</a></sup><sup id="fnref:p67-8"><a class="footnote-ref" href="#fn:p67-8">22</a></sup><sup id="fnref:p67-9"><a class="footnote-ref" href="#fn:p67-9">23</a></sup></p>
+<p>At Rai, a custom -prevails. of puiting coral The blood of fowls. and goats is-used as a protection against ghosts and. Devachdrs, and necklaces on children as a protective against also against witchcraft.. Charmed water is evil spirits.§ * waved round. the person affected by an evil</p>
+<p>Tron nafls and‘ horseshoes are driven into spirit, and thrown away. Rings, amulets, and the threshold or on to the door of a house on anklets made of metals of five kinds are put the full moon day or the last day of the Hindu on the hands and legs of children to ward off calender month at evening time, to prevent the effectsof evil spirits,1 the entrance of evil spirits. Dirty localities It is customary among certain people to apply being considered to be haunts of evil spirits, spittle to the sandalpaste mark on the forehead people living in such localities burn -incense of a man, and to the red Kunku mark on the in their houses every day. While exorcising forehead of an unwidowed woman, It is conevil spirits the sorcerers throw charmed Udid sidered to be a protection against evil spirits,?</p>
+<p>grains and Rdle panic seeds on the body of The beak of am eagle, a stick cut from a the diseased, or place these things below his tree known as Péndhri, a cane having three bed. Rings made of metals of five kindsjoints, and the root of a shrub called Skrévad, brass, silver and gold-~are iron, copper, which has white leaves; are used as protection against evil spixits.8 charmed on an eclipse day, and worn by people.</p>
+<p>Red lead and cowries are tied to the necks At Pendur im the Midlwan taluka of- the or feet of animals as protection against evil Ratnagiri District it is believed that an iron spirits, The spirits that haunt buried treasures. stick held in the hand is a protection against evil spirits,4 are pacified by the blood of fowls and goats At Chauk in the Karjat taluka of the when digging up such treasures,® Kolaba District, pictures of certain deities are</p>
+<p>Certain mantras are written on a paper, and tattooed on the body for the purpose of the paper is tied to a black cotton string, or the protection against evil spirits, It is also belipaper is put into a copper amulet, and then tied eved that evil spirits run away when sali and to ablack cotton string, The black cotton garlic are thrown into fire as they cannot bear string with the amulet is then tied round the the smoke of burning garlic.5 arm or the neck of a person attacked by evil At Medhe in the Rohe taluka, when the dead spirits, or suffering from malarial fevers. body of a woman dying within ten days of</p>
+<p>These mantras are never disclosed to her delivery is taken out ‘of the house for anybody.4° burial, an iron horseshoe is driven into the</p>
+<p>Néddddora is a black cotton thread having threshold of the house, and grains of Néchani seven or nine knots with a charmed paper in - “are scattered in the street while the corpse is one of these knots,</p>
+<p>The thread is first held being carried to the burial ground.* over burning incense, and then tied round the “At Bhowan in the Murbéd taluka some neck or the arm of the diseased, Sunday people tie a square piece of leather to the necks of their children as protection against is generally chosen for attaching these evil spirits,7, threads.4+<sup id="fnref:p68-1"><a class="footnote-ref" href="#fn:p68-1">24</a></sup><sup id="fnref:p68-2"><a class="footnote-ref" href="#fn:p68-2">25</a></sup><sup id="fnref:p68-3"><a class="footnote-ref" href="#fn:p68-3">26</a></sup><sup id="fnref:p68-4"><a class="footnote-ref" href="#fn:p68-4">27</a></sup><sup id="fnref:p68-5"><a class="footnote-ref" href="#fn:p68-5">28</a></sup><sup id="fnref:p68-6"><a class="footnote-ref" href="#fn:p68-6">29</a></sup><sup id="fnref:p68-7"><a class="footnote-ref" href="#fn:p68-7">30</a></sup> At Poladpur in the Kolaba District, there</p>
+<p>Formerly sages and saints used to make lived a sorcerer who used to give such amulets</p>
+<p>‘such sacred circles round their residence, re-and charmed, threads, He placed. about ten peating certain mantras, for their ‘protection or twelve copper rings or amulets in @ copper from evil spirits. It is believed that the plate kept in the sun. While thus exposed to spirits cannot enter or leave these enchanted the sin, these amulets were continuously watchcircles. They used to bury bottles containing ' ed by the sorcerer for some two hours, repeating such spirits at the boundaries of these circles. certain mantras.</p>
+<p>There are many such places in the Kolhdpur At Malad in the Thana District, copper</p>
+<p>District, such as Burdnsdheb of Brahmaputi, amulets and charmed black cotton threads the Sddhubuwa of Panhdla, and Bébu Jémél in the name of Kal Bhairav, an incarnation at Kolhdpur,® of the god Shiva, are used as protective against evil spirits, They are tied to the arms</p>
+<p>It isa general belief among all classes of or the neck of the diseased on an eclipse day,</p>
+<p>Hindus in the Bombay Presidency that Saturon the last day of the Hindu calendar month, day is an unlucky day, and in some places or on a Tuesday, Wednesday and Saturday 2</p>
+<p>Friday and Tuesday are also considered At Kolhapur, the use of amulets is. generally inauspicious,; resorted to by people suffering from the</p>
+<p>Sunday is considered as an ordinary day. attacks of evil spirits or from malarial fevers,</p>
+<p>Monday, Wednesday and Thursday are The sorcerer who exorcises the evil spirits believed to be auspicious or lucky days, writes certain mantras on a paper, or draws</p>
+<p>It is said that a thing suggested or thought certain symbols and repeats the mantras over them, The paper is then wrapped in an of on Friday cannot be carried out successamulet made of copper or silver, and fastened fully,7; to a cotton thread. This amulet is tied round</p>
+<p>Sowing seed and watering trees is strictly the arm or the neck of the diseased. Before forbidden on Sunday. It is believed that tying it to the arm or the neck, it is once trees do not bear well if watered on Sundays,&#36; held over burning incense.*</p>
+<p>Tuesday and Friday are considered unlucky A sacred circle is frequently used as a prodays for beginning a new task. Wednesday tection from spirits. The sorcerer draws a circle and Saturday are said to be inauspicious for on the ground, with his stick, and the following articles are put inside it. . Cocoanuts, lemons,.</p>
+<p>visiting another village,® red lead, and a Kohala gourd. Fowls are also.</p>
+<p>The numbers 2, 6°11, and zero are believed sacrificed to this circle. The filling in of this to be lucky, 4, 5, 10 and 8 are unlucky, and circleis called manda bharane by the exorcists.4</p>
+<p>1, 3, 7 and 9 are considered as middling or Rice or Udid grain, and ashes charmed by moderate. mantras, are. scattered round a certain area</p>
+<p>The figure zero is by some considered of land, or are given to a person supposed to inauspicious,1°. be affected by evil spirits. The spirits cannot</p>
+<p>The numbers 5, 7,9 are said by some , to enter a place charmed in this manner. They be auspicious, and 1,3, 11 and 13 are also scattered round the place supposed inauspicious,12 to be haunted by evil spirits in the belief that neither evil spirits nor snakes can transgress</p>
+<p>Odd numbers are auspicious, and even numthe boundary thus marked by a sorcerer.® bers are said to be inauspicious,12<sup id="fnref:p69-1"><a class="footnote-ref" href="#fn:p69-1">31</a></sup><sup id="fnref:p69-2"><a class="footnote-ref" href="#fn:p69-2">32</a></sup><sup id="fnref:p69-3"><a class="footnote-ref" href="#fn:p69-3">33</a></sup><sup id="fnref:p69-4"><a class="footnote-ref" href="#fn:p69-4">34</a></sup><sup id="fnref:p69-5"><a class="footnote-ref" href="#fn:p69-5">35</a></sup><sup id="fnref:p69-6"><a class="footnote-ref" href="#fn:p69-6">36</a></sup><sup id="fnref:p69-7"><a class="footnote-ref" href="#fn:p69-7">37</a></sup><sup id="fnref:p69-8"><a class="footnote-ref" href="#fn:p69-8">38</a></sup></p>
+<p>The following are generally held to be sneezing, or the asking of a question at. the auspicious omens :— _ time of departure, waiting, meeting a person</p>
+<p>While going on any business, to come across with an empty vessel,® howling of dogs and an unwidowed woman, a cow, Bréhmans, a jackals, a pair of crows playing on the ground, five-petaled flower, or a pot filled with water 1 and a lighted lamp extinguished by its fall the throbbing of the right eyelid and of the on the ground,?</p>
+<p>While plans or proposals are being made, it right arm of a man, and of the left eyelid of a woman; a Braéhman coming inj front witha is considered inauspicious if any one sneezes or the sound of a lizard is heard.&#36; Meeting cup and ‘a spoon in his hand after taking his bath;* the appearance of a peacock, the a person of the depressed classes whose touch Bkdradw4j or the blue jay, and the mongoose, is pollution, or a Brdhman who accepts funeral gifts, is considered inauspicious,® Meeting a especially when they pass on the left side of woman who is in her menses, a mourner, a the person going on business,® buffalo, a snake and a diwad are considered The following are considered to be auspiinauspicious!” An iron vessel or an iron bar, cious when Seen within a hundred paces of a cow dung cakes, salt, grass, a broom, a vulture, person starting on business ;— and a washerman bringing with him dirty. Brdhmans, unwidowed women, boiled food, clothes are also considered to be inauspicious meat, fishes, milk, any kind of corn, the bird omens,11 Chaska or the blue jay, passing by the left</p>
+<p>Among the Hindus in Western India, for side, the appearance of the moon in front, a the purpose of helping the spirit to go to, person coming across one’s path with vessels heaven safely, and for securing its goodwill filed with water, and a married couple. a cow towards the survivors, after death ceremonies with its calf, images of god, cocoanuts and other called the Shréddhas are generally performed. fruits, the mother, white clothes, the sound</p>
+<p>Some perform. these ceremonies once a year of a musica] instrument, a horse, an elephant, in the month of Bhdédrapada, and others percurds, flowers, a lighted lamp, a jackal, a form them twice or thrice i.e, on the anniverspiritual preceptor, a public woman, a Mahér, sary day of the deceased as well as in the a washerman coming with a bundle of washed dark half of Bhddrapada, which is generally clothes, and a marriage procession,* - known as the manes’ fortnight (pitru The following objects and pergons are paksha) 12 generally believed to be inauspicious :-—</p>
+<p>The funeral solemnities performed from the Oil, buttermilk, a couple of snakes, a mon-</p>
+<p>Ist to the 14th day from the death of the key, pig, and an ass, firewood, ashes and cotton, deceased are as described below :— a person with a disfigured nose, a man dressing</p>
+<p>On the first day, at the time of burning the his hair in the shape of a crown, red garlands, dead body, a plot of ground’ is purified by wet clothes, a woman wearing red cloth, an empty earthen vessel, a Bréhman widow, a repeating certain mantras, and the corpse ig Brahmachéri and an unmarried Braéhman*, then placed on it. Before setting the funeral a widow, a bare-headed Bréhman, a cat going pile on fire, balls of boiled rice or wheat flour across the path, a dog flapping his ears, are put on the face, the forehead, arms and meeting a barber with his bag, a beggar, the chest of the corpse, Such balls are placed<sup id="fnref:p70-1"><a class="footnote-ref" href="#fn:p70-1">39</a></sup><sup id="fnref:p70-2"><a class="footnote-ref" href="#fn:p70-2">40</a></sup><sup id="fnref:p70-3"><a class="footnote-ref" href="#fn:p70-3">41</a></sup><sup id="fnref:p70-4"><a class="footnote-ref" href="#fn:p70-4">42</a></sup><sup id="fnref:p70-5"><a class="footnote-ref" href="#fn:p70-5">43</a></sup><sup id="fnref:p70-6"><a class="footnote-ref" href="#fn:p70-6">44</a></sup><sup id="fnref:p70-7"><a class="footnote-ref" href="#fn:p70-7">45</a></sup><sup id="fnref:p70-8"><a class="footnote-ref" href="#fn:p70-8">46</a></sup><sup id="fnref:p70-9"><a class="footnote-ref" href="#fn:p70-9">47</a></sup><sup id="fnref:p70-10"><a class="footnote-ref" href="#fn:p70-10">48</a></sup><sup id="fnref:p70-11"><a class="footnote-ref" href="#fn:p70-11">49</a></sup> on the body of the deceased only when death they will help the soul of the dead while crossing the river Vaitarna,! has taken place on an unlucky day, or when</p>
+<p>Water mixed with ¢i or sesamum seed, there is an unlucky conjunction of stars. The son, or some other near relative, of the deceased sandalpaste, and oblations of boiled rice are given daily to the manes to secure their goodgenerally performs these rites with the help of a Brahman priest. On the third day he will towards the survivors.” goes to the burning place, collects the ashes</p>
+<p>At Bankavli in the Dapoli taluka of the</p>
+<p>Ratnagiri District, in order to prevent the of the deceased, and throws them into the sea, On this occasion he is accompanied biy the.</p>
+<p>soul from assuming the form of a ghost, there is a custom of tying a piece of Gulvel, a relatives of the deceased, Rich persons who are species of moonseed, or the seed of a vegetaable to go to Benares keep the bones of their ble known as Méthbhdjz, round the neck of deceased parents and throw them into the the corpse before burning it. It is also Ganges at Pray4ga near Benares after perbelieved that, by doing this, the soul is preventforming certainShrdddhas there. The giving ed from troubling the survivors,* of oblations continues daily till the tenth day.</p>
+<p>_ At Poladpur in the Kolaba District, some The oblations of the tenth day are called Das villagers drive an irgn nail into the head of Pinda,: The rites of the eleventh day are the corpse before it is taken to the funeral called Ekotistha, On the eleventh day the ground. They believe that, in consequence, person performing the rites has to change his the soul of the deceased will not turn into an sacred thread, after sipping a little cow’s evil spirit. Some people scatter grain on the urine, Cooked food is prepared at the place road while the corpse is being cartied to the ~ where the rites of the eleventh day are percremation ground.* formed, and Bréhmans are fed there, or at</p>
+<p>Among the Hindus in the Konkan, as well least thirty-two mouthfuls of cooked food are as in the Deccan, dead bodies are generally offered lo the sacred fire. A big ball of burnt, but under the following circumstances boiled rice is put before the sacred fire or near they are buried, the Brahmans taking their meals, This ball</p>
+<p>Persons dying of small pox, women dying ig then thrown into the sea, A male calf is in childbirth or during their menses, children branded, worshipped and let loose. This calf dying within six months from their birth, and is called Vasu, and is considered sacred by the</p>
+<p>Sanydsis are buried. The bodies of persons villagers, On the 1ithday, special ceremonies suffering from leprosy are necessarily buried.® for propitiating the eight V'asus and the eleven</p>
+<p>Among Lingayats the bodies are always Rudras are performed, and gifts of a plot of buried. Certain mantras are repeated while ground, a cow, cooking vessels, various kinds burying or burning the dead body. While of corn, golden images, silver and copper burying, cocoanuts and certain kinds of grain coins, clothes, shoes, umbrellas, bedding, etc.</p>
+<p>are thrown into the grave, and alter covering are given to the Brdhmans collected there.</p>
+<p>the dead body with salt, the grave is filled up On the 13th day after death a feast is given with earth and stones.° While burning, the. to 13 or more Bréhmans and the other relatives.</p>
+<p>dead body is placed on the funeral pile Navakddén, i.e the gift of a ship and with its head to the north.and feet towards the south. Tulsi wood, sandal-wood, and Gopradgni.c,,.of acow anda calf, are also</p>
+<p>Bel wood are kept on the pile before placing<sup id="fnref:p71-1"><a class="footnote-ref" href="#fn:p71-1">50</a></sup><sup id="fnref:p71-2"><a class="footnote-ref" href="#fn:p71-2">51</a></sup><sup id="fnref:p71-3"><a class="footnote-ref" href="#fn:p71-3">52</a></sup><sup id="fnref:p71-4"><a class="footnote-ref" href="#fn:p71-4">53</a></sup><sup id="fnref:p71-5"><a class="footnote-ref" href="#fn:p71-5">54</a></sup> the dead ‘body over it. Cocoanuts and</p>
+<p>The Agnihotri, i.e., one who preserves perpetual fire in his house for worship, has to get camphor cakes are placed on the body, and himself shaved every fortnight.® it is set on fire, Among the Lingdyats and</p>
+<p>Among high class Hindus boiled rice is Gosavis the d .ad are buried. Before burying, the Lingéyats have to take a written order daily offered to the dead after a portion has been thrown into the fire, the remainder being from their priest, the or Jangam.</p>
+<p>Ayya given to the crows, The portion thrown in The paper is then tied to the neck of the the fire is called Vaishvadev, andthat which is in a bag deceased, and the body is placed given to the crows is called Kégwés, Among made of new cloth, the head being allowed. to other Hindus it is given on the last day of remain out of the bag. B hasma or ashes, salt</p>
+<p>Bhddrapada and on the date. of the father’s and camphor are also put into the bag along</p>
+<p>Oblations of boiled rice are death, annually.® with the corpse, which is then buried. The given to the dead every day, on the last day of Jangam repeats mantras when the body is in the the Hindu calendar on. the date of a month, grave, .No such written order is necessary for person’s death every month, on the same da te of</p>
+<p>-A cocoanut is broken the burial of .Gosdvis, the dark half of Bhédrapada every year. These on the head of the corpse at. the time oblations are put out of the house before taking burying it.) Among high class Hindus the</p>
+<p>It is believed that the ancestors the meals. corpse is carried to the funeral ground in a come down in the form of crows to partake bier made of bamboos. Among the Lingayats</p>
+<p>‘of these offerings.? Oblations.of cooked food a gaily’ dressed frame called Makhar is pre-are also offered to a cow, and considered thus pared on the bier, and the body is dressed with to be received by the dead. They are especially clothes and head dress and seated in the Makgiven to the crows annually in the dark half of har. Some of them carry the dead body in a</p>
+<p>Bhédrapada on the date of the deceased’s bag made of blanket.</p>
+<p>There is a custom of</p>
+<p>After the-corpse has been carried to keeping foot-prints on the spot where a Sandeath.8 yési is buried, and they are daily worshipped the funeral ground, an oil lamp containing one cotton wick is kept on the spot where the by the people.t Among the Kathawatis of deceased expired. The flame of.the lamp is Thana and Koldba districts the dead body is directed towards the south as it is believed that first buried, and after a few days the skeleton the soul goes to heaven by the south.</p>
+<p>A ball is taken out of the grave and then burnt as usual? Among the high class Hindus the of boiled rice and a little quantity of water er moustaches are shaved at the death of parents milk is kept daily for the first ten days near the lamp while repeating the mame of’ the’ paternal uncle and elder brother, Among the Shadras it is not necessary to shave,? Persons deceased and of the gotra to which it belonged.</p>
+<p>The lamp is taken out of the house on the who have lost their parents have to perform</p>
+<p>' 11th day.® certain funeral rites or Shrdddhas when they</p>
+<p>Hindus believe that impurity attaches to all. visit holy places such as Bendres, Praydg, the things in the house in consequence of the Ayodhya and Nasik, and they have to shave their moustaches at -all these places before death of a person in that house. All those things which can be purified by washing are</p>
+<p>Moustaches performing the funeral rites,*</p>
+<p>‘washed and taken back, while things like are also shaved as a penance for certain sins.</p>
+<p>a! Ro ‘Séheb Shelke, Kolhépur.<sup id="fnref:p72-1"><a class="footnote-ref" href="#fn:p72-1">55</a></sup><sup id="fnref:p72-2"><a class="footnote-ref" href="#fn:p72-2">56</a></sup><sup id="fnref:p72-3"><a class="footnote-ref" href="#fn:p72-3">57</a></sup><sup id="fnref:p72-4"><a class="footnote-ref" href="#fn:p72-4">58</a></sup><sup id="fnref:p72-5"><a class="footnote-ref" href="#fn:p72-5">59</a></sup><sup id="fnref:p72-6"><a class="footnote-ref" href="#fn:p72-6">60</a></sup><sup id="fnref:p72-7"><a class="footnote-ref" href="#fn:p72-7">61</a></sup> earthen pots, cooked food, etc. are. thrown twelve days, A person hearing of the death of a member of his family within the first away, special care being taken to break these pots, so that they may not be used again. Even ten days from the date of the death, becomes the walls of the house are white washed.1 The free from that mourning on the eleventh earthen pots that are required for the funeral day. If he happens to hear it within one rites of the dead are all broken. One which month of the death, he has’ to observe it is required for boiling water to bathe the for three days and after one month he has to corpse is broken when the body is carried to observe it for one day only.4 ‘The son, or the funeral ground, Of the rest, one is broken one who performs the faneral - rites of the - at the funeral pile after the son has passed deceased has to sleep on the ground, and has thrice round the pile with an earthen vessel to take his meals only once a day till the end filled with water. It is believed that birds and of the 13th day. He takes his bath in cold animals drinking water out of these vessels water, Sweet things are not prepared in the, would be infected by disease, and this is the house during the days of mourning, During the period of mourning, every morning, a reason why these pots are broken. The mourners who use earthen vessels during the mour-</p>
+<p>Brahman comes to the mourner's house and ning break them at the end of the mourning recites some passages from the Garud Purdna, period.2. Among the Agris of Chaul in the which relates to the state of the soul after Kolaba District, all earthen vessels in the house death. On the eleventh day the house is are broken on the eleventh day after a death in besmeared with cowdung, and cow’s urine is the family, the chief reason assigned for this sprinkled in the house. All the clothes are act being that the wishes and desires of the washed. Mourning is not observed in the deceased might lurk in the earthen vessels case of a death of a Sanydsi, and the Lingdyats and cause trouble to the inmates of the house?</p>
+<p>do not observe any kind of mourning*. All the members of the family of the dead</p>
+<p>The brother of the deceased, his son, grandhave to observe mourning for ten days, They son and all the members belonging to the _are purified on the eleventh day after taking family, have to observe the mourning for ten a bath and sipping Panchgavya, or the five prodays. The married daughter of the deceased ducts of the cow. The son of the dead person, or has to observe it for three days, From the one who performs the funeral rites of the dead fifth or sixth generation in the same family, it is purified on the twelfth day after completing is observed for three or one day only.® In the rites of Sapindi, A man in mourning case of the deathof a wife’s parents, the does not touch those who are not in mourning, husband has to observe mourning for three {[f anybody touches him, both of them have to days. During the mourning days people do take a bath. The son of the deceased or, in the not worship the gods or go to the temples. absence of a son, any male member belonging</p>
+<p>Milk is also prohibited during the mourning to the family is entitled to perform the period, The mourners are not to touch anyfuneral rites of the dead, These rites are body except the members of their family.’ performed during the first twelve days, beginn-</p>
+<p>On the thirteenth day the sons and other ing from the first day or from the 3rd, members of the family are taken out to visit the 5th, 7th or the 9th, One who performs these rites has to sleep on the ground during these temple of any deity by the people assembled<sup id="fnref:p73-1"><a class="footnote-ref" href="#fn:p73-1">62</a></sup><sup id="fnref:p73-2"><a class="footnote-ref" href="#fn:p73-2">63</a></sup><sup id="fnref:p73-3"><a class="footnote-ref" href="#fn:p73-3">64</a></sup><sup id="fnref:p73-4"><a class="footnote-ref" href="#fn:p73-4">65</a></sup><sup id="fnref:p73-5"><a class="footnote-ref" href="#fn:p73-5">66</a></sup><sup id="fnref:p73-6"><a class="footnote-ref" href="#fn:p73-6">67</a></sup> for the purpose, It is believed that after</p>
+<p>The spirits known as Mahdpurush haunts going to the temple on the 13th day, the sons the Pipal and Umbar trees, Avagat the ghost and the other members of the fafnily are at of a widow haunts the Avali (Phyllanthus liberty to go out of the house.1 emblica) tree, Alavant, the ghost of a woman dying at childbirth or during her menses, lives At Kolhapur it is believed that the deities in the Ndgchdmpa, Surang and the Kdjra Etaléi and Kalkdi of the Konkan districts</p>
+<p>Devachar, Sambandh, Munja, Zoting, trees. ‘keep with them evil spirits as their servants,</p>
+<p>Khavis and Khdapra reside in trees and plants.* These servant spirits obey the orders of these</p>
+<p>The people of ‘Kolhapur believe that the deities. Some people in this district go to spirits known as Bramhasambandh, Brahma the temples of these deities and request them to</p>
+<p>Rakshasa, and Khavis reside in trees. lend them the services of these spirit servants,</p>
+<p>The spirits known as Devchér and Chalegat It is considered very lucky to secure the are considered to be the special protectors of help of these spirits, The temple ministrant crops and cattle.7 then requests the deity to give a Kaul or omen,</p>
+<p>The people of Ubhaddanda in the Ratnégiri For this purpose, the temple ministrant calls</p>
+<p>District believe that the village deities and on the deity to enter his body, and when he the Devachirs are the special protectors of is possessed by the spirit of the deity, he crops and cattle. Offerings of fowls and allows the applicant to take with him one of cocoanuts are made to them annually,® the deity’s servants for a fixed period, The</p>
+<p>At Kochare in the Ratnagiri District, the Guray, or the ministrant, then explains to the spirit known as Viswiti is believed to be the person the period for which the spirit servant special protector of crops and cattle.9</p>
+<p>The people of the Koldba District consider is given, and the amount of the annual tribute that the spirits known as Mhashya, Khavis, required to be given to the deity for the use of and Bandav are the protectors of crops ind her servant, He also gives him a cocoanut cattle.10 and sacred ashes. The applicant then returns</p>
+<p>At Dahdnu.in the Thana District, the spirit home, believing that the spirit servant will</p>
+<p>Cheda is believed to be the guardian of crops: follow him, and from that time he prospers.</p>
+<p>and cattle11 This spirit servant is called Chetuk, and it</p>
+<p>The people of Kolhdpur believe that the can be seen only by the person in whose charge deities of the fields protect the crops and it is given by the Gurav.?</p>
+<p>cattle. Those who are in possession of the At Achare in the Ratnagiri District, the spirit</p>
+<p>Chetuk, or the servant spirit, are sure to find of a Bréhman well versed in the Vedas is called their crops and cattle protected by this servant Mahdpurusha and it is said to be benevolent.</p>
+<p>spirit,22 It haunts Pipal and Umbar trees..</p>
+<p>Evi] spirits are not usually invoked to At Murbdd in the Thana District, the spirit frighten children, but occasionally the names. known as Vetél, the king of evil spirits, is of goblins such as Bagulbiwa, Bowdaji, Gosavi considered to be benevolent,* etc. are mentioned to scare them,<sup id="fnref:p74-1"><a class="footnote-ref" href="#fn:p74-1">68</a></sup><sup id="fnref:p74-2"><a class="footnote-ref" href="#fn:p74-2">69</a></sup><sup id="fnref:p74-3"><a class="footnote-ref" href="#fn:p74-3">70</a></sup><sup id="fnref:p74-4"><a class="footnote-ref" href="#fn:p74-4">71</a></sup><sup id="fnref:p74-5"><a class="footnote-ref" href="#fn:p74-5">72</a></sup><sup id="fnref:p74-6"><a class="footnote-ref" href="#fn:p74-6">73</a></sup><sup id="fnref:p74-7"><a class="footnote-ref" href="#fn:p74-7">74</a></sup><sup id="fnref:p74-8"><a class="footnote-ref" href="#fn:p74-8">75</a></sup><sup id="fnref:p74-9"><a class="footnote-ref" href="#fn:p74-9">76</a></sup></p>
+<p><em>Scan pages 64–74 of the <a href="https://www.indianculture.gov.in/rare-books/title=Folk_Lore_Notes_Vol._II:_Konkan/nid=242170">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p64-1">
+<p>School Master, Ubhdddnda, Ratnégiri,&#160;<a class="footnote-backref" href="#fnref:p64-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-1">
+<p>School Master, Mitbav, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p65-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-2">
+<p>School Master, Anjarle, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p65-2" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-3">
+<p>School Master, Achare, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p65-3" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-4">
+<p>School Master, Ibhrampur, Ratndgiti.&#160;<a class="footnote-backref" href="#fnref:p65-4" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p65-5">
+<p>School Master, Poladpur, Koldba,&#160;<a class="footnote-backref" href="#fnref:p65-5" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-1">
+<p>School Mastes, Khopoli, Kolaba.&#160;<a class="footnote-backref" href="#fnref:p66-1" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-2">
+<p>School Master, Chauk, Koldba.&#160;<a class="footnote-backref" href="#fnref:p66-2" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-3">
+<p>School Master, Shirgaon, Thana.&#160;<a class="footnote-backref" href="#fnref:p66-3" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-4">
+<p>School Master, Padghe, Thana.&#160;<a class="footnote-backref" href="#fnref:p66-4" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-5">
+<p>School Master, Maldd, Thana.&#160;<a class="footnote-backref" href="#fnref:p66-5" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-6">
+<p>School Master, Kbarbav, Thana.&#160;<a class="footnote-backref" href="#fnref:p66-6" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-7">
+<p>School Master, Dahdnu, Thana.&#160;<a class="footnote-backref" href="#fnref:p66-7" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p66-8">
+<p>Rdo Saheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p66-8" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-1">
+<p>School Master, Mitbév, Ratnégiri.&#160;<a class="footnote-backref" href="#fnref:p67-1" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-2">
+<p>School Master, Anjarle, ‘Ratndgirl,&#160;<a class="footnote-backref" href="#fnref:p67-2" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-3">
+<p>4 School Master, Dahdnu, Thana.&#160;<a class="footnote-backref" href="#fnref:p67-3" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-4">
+<p>School Master, Bhaydndar, Thana.&#160;<a class="footnote-backref" href="#fnref:p67-4" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-5">
+<p>Rio Sdheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p67-5" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-6">
+<p>School Master, Ibrahmpur, Ratndgiri. T School Master, Murbdd, Thana.&#160;<a class="footnote-backref" href="#fnref:p67-6" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-7">
+<p>Rdéo Saheb Shelke, Kolhdpur.&#160;<a class="footnote-backref" href="#fnref:p67-7" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-8">
+<p>School Master, Basani, Ratnigiri.&#160;<a class="footnote-backref" href="#fnref:p67-8" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p67-9">
+<p>School Master, Mitbév, Ratnagiri. ? School Master, Ubhddanda, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p67-9" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-1">
+<p>School Master, Bandivade, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p68-1" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-2">
+<p>School Master, Fonde, Ratnégiri.&#160;<a class="footnote-backref" href="#fnref:p68-2" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-3">
+<p>School Master, Pendur, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p68-3" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-4">
+<p>School Master, Chank, Kolaba.</p>
+<p>[Skt.] School Master, Medhe, Koldba,&#160;<a class="footnote-backref" href="#fnref:p68-4" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-5">
+<p>School Master, Bhuwan, Thana.</p>
+<p>&amp; School Master, Réi, Thana.&#160;<a class="footnote-backref" href="#fnref:p68-5" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-6">
+<p>Rado Sdheb Shelke, Kolhdpur.</p>
+<p>#0 School Master, Bandivade, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p68-6" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p68-7">
+<p>School Master, Kdlse, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p68-7" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-1">
+<p>School Master, Poladpur, Kolaba.&#160;<a class="footnote-backref" href="#fnref:p69-1" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-2">
+<p>School Master, Méldd, Thana.&#160;<a class="footnote-backref" href="#fnref:p69-2" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-3">
+<p>Rdo Saheb, Shelke, Kolhdpur,&#160;<a class="footnote-backref" href="#fnref:p69-3" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-4">
+<p>School Master, Bandivade, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p69-4" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-5">
+<p>School Master, Ubhdddnda, Ratnagiri.</p>
+<p>[Skt.] Rao Séheb Shelke, Kolhdpur. ? School Master, Ubhdddnda, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p69-5" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-6">
+<p>School Master, Basani, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p69-6" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-7">
+<p>School Master, Khopoli, Koldba,&#160;<a class="footnote-backref" href="#fnref:p69-7" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p69-8">
+<p>School Master, Réi, Théna u School Master, Bandivade, Ratndgiri,</p>
+<p># Réo Séheb Shelke, Kolhépur.,&#160;<a class="footnote-backref" href="#fnref:p69-8" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-1">
+<p>School Master, Ubhddanda, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p70-1" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-2">
+<p>School Master, Khopoli, Koldba,&#160;<a class="footnote-backref" href="#fnref:p70-2" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-3">
+<p>School Master, Achare, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p70-3" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-4">
+<p>School Master, Mitbdv, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p70-4" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-5">
+<p>School Master, Achare, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p70-5" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-6">
+<p>School Master, Ubhédénda, Ratnagiri, T School Master, Khopoli, Kolaéba.&#160;<a class="footnote-backref" href="#fnref:p70-6" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-7">
+<p>School Master, Mitbév, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p70-7" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-8">
+<p>School Master, Anjarle, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p70-8" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-9">
+<p>Schoo] Master, Pendur, Ratndgiri;&#160;<a class="footnote-backref" href="#fnref:p70-9" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-10">
+<p>Ré&amp;o Sdheb Shelke, Kolhdpur.&#160;<a class="footnote-backref" href="#fnref:p70-10" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p70-11">
+<p>School Master, Devgad, Ratndgiri, given to the Br4dhmians on the understanding that&#160;<a class="footnote-backref" href="#fnref:p70-11" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-1">
+<p>School Master, Bandivade, Katnagiri.&#160;<a class="footnote-backref" href="#fnref:p71-1" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-2">
+<p>Rdo-Sdheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p71-2" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-3">
+<p>School Master, Poladpur, Koldba.&#160;<a class="footnote-backref" href="#fnref:p71-3" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-4">
+<p>School Master, Bankavli, Ratnagiri..</p>
+<p>€ School Master, Ibhrampur, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p71-4" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p71-5">
+<p>School Master, Ubhdddéada, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p71-5" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-1">
+<p>School Master, Mokhade, Thana.&#160;<a class="footnote-backref" href="#fnref:p72-1" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-2">
+<p>Rdéo Saheb Shelke, Kolhdpur.&#160;<a class="footnote-backref" href="#fnref:p72-2" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-3">
+<p>School Master, Mitbév, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p72-3" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-4">
+<p>School Master, Kelwd-Mdhim, Thana,&#160;<a class="footnote-backref" href="#fnref:p72-4" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-5">
+<p>School Master, Khed, Ratnagiri. 7? School Master, Ubbadinda, Ratnégiri.&#160;<a class="footnote-backref" href="#fnref:p72-5" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-6">
+<p>School Master, Devgad, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p72-6" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p72-7">
+<p>Réo o Saheb Shelke, Kolhépur.&#160;<a class="footnote-backref" href="#fnref:p72-7" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-1">
+<p>School Master, Ubhddanda, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p73-1" title="Jump back to footnote 62 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-2">
+<p>Kuo Saheb Shelke, Kolhdpur,&#160;<a class="footnote-backref" href="#fnref:p73-2" title="Jump back to footnote 63 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-3">
+<p>School Master, Chowl, Kolaba.&#160;<a class="footnote-backref" href="#fnref:p73-3" title="Jump back to footnote 64 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-4">
+<p>School Master, Ubhddanda, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p73-4" title="Jump back to footnote 65 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-5">
+<p>Rao Séheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p73-5" title="Jump back to footnote 66 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p73-6">
+<p>School Master, Mitbév, Ratndgiri.</p>
+<p>T School Master,</p>
+<p>Vavanje, Kolaba.&#160;<a class="footnote-backref" href="#fnref:p73-6" title="Jump back to footnote 67 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-1">
+<p>School Master, Malad, Thana.</p>
+<p>? Rao Séheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p74-1" title="Jump back to footnote 68 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-2">
+<p>School Master, Achare,,Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p74-2" title="Jump back to footnote 69 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-3">
+<p>School Master, Murbdd, Thana.&#160;<a class="footnote-backref" href="#fnref:p74-3" title="Jump back to footnote 70 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-4">
+<p>School Master, Achare, Ratndgiri&#160;<a class="footnote-backref" href="#fnref:p74-4" title="Jump back to footnote 71 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-5">
+<p>Rao Saheb Shelke, Kolhapur. ? School Master, Fonde, Ratnagiri.</p>
+<p>[Skt.] Sohool Master, Ubhdddnda, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p74-5" title="Jump back to footnote 72 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-6">
+<p>School Master, Kochare, Ratnégiri.&#160;<a class="footnote-backref" href="#fnref:p74-6" title="Jump back to footnote 73 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-7">
+<p>School Master Varsai, Koidba,&#160;<a class="footnote-backref" href="#fnref:p74-7" title="Jump back to footnote 74 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-8">
+<p>School Master, Dahdnu, Thana.&#160;<a class="footnote-backref" href="#fnref:p74-8" title="Jump back to footnote 75 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p74-9">
+<p>Rdo Saheb Shelke, Kolhdpur.</p>
+<p>B School Master, Achare, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p74-9" title="Jump back to footnote 76 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-v.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 5. CHAPTER V">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+5. CHAPTER V
+</div>
+</div>
+</a>
+<a href="chapter-vii.html" class="md-footer__link md-footer__link--next" aria-label="Next: 7. CHAPTER VII">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+7. CHAPTER VII
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

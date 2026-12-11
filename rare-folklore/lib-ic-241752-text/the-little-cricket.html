@@ -1,0 +1,547 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-241752-text/the-little-cricket.html">
+<link rel="prev" href="x.html">
+<link rel="next" href="xi.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>18. THE LITTLE CRICKET - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#181-the-little-cricket" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+18. THE LITTLE CRICKET
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Silent India (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-silent-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE SILENT INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-indian-village.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. AN INDIAN VILLAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. II.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="lalloos-reward.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. LALLOO’S REWARD
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. III.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-garden-of-india.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. THE GARDEN OF INDIA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. IV.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-eastern-voyage.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. AN EASTERN VOYAGE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="v.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. V.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="camp-life-and-sport.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CAMP LIFE AND SPORT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-village-tragedy.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. A VILLAGE TRAGEDY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. VI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-religious-fair.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. A RELIGIOUS FAIR
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="viii.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. VIII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-painful-memory.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. A PAINFUL MEMORY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. IX.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-oriental-stratagem.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. AN ORIENTAL STRATAGEM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="x.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. X.
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+18. THE LITTLE CRICKET
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="the-little-cricket.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+18. THE LITTLE CRICKET
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-the-little-cricket" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 THE LITTLE CRICKET
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. XI.:
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-misadventures-of-paiga.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. THE MISADVENTURES OF PAIGA
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xi-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. XI.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-holy-land-of-the-hindus.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. THE HOLY LAND OF THE HINDUS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="xiii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. XIII.
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="conclusion.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. CONCLUSION
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#181-the-little-cricket" class="md-nav__link">
+<span class="md-ellipsis">
+18.1 THE LITTLE CRICKET
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-18-the-little-cricket">Chapter 18: THE LITTLE CRICKET<a class="headerlink" href="#chapter-18-the-little-cricket" title="Permanent link">&para;</a></h1>
+<h2 id="181-the-little-cricket">18.1 THE LITTLE CRICKET<a class="headerlink" href="#181-the-little-cricket" title="Permanent link">&para;</a></h2>
+<p>chillies, turmeric, asafcetida, cocoanut, pepper, &amp;c., required for the preparation of curries and other condimentary stimulants to digestion. Salt, the cheap and powdered kind, and great blocks of opalescent rock-salt—white, and with a faint pink tinge—was also there. Curiously-shaped hairless skin bottles some two feet high, at the back of the shop, held the clarified butter known as ohi,’— without the use of which no Hindu considers a meal to be satisfactorily prepared.</p>
+<p>The house is one of a long line of mud wall structures, raised on a plinth about eighteen inches above the ground to avoid damp. ‘The shop proper, the front room, is really only a verandah, being open in front to the street, and about ten feet long, six or seven feet deep, and some six feet high. Here it is that the goods are shown and business transacted. A door at the back leads into a dark unventilated chamber where the stores are kept; while a rickety staircase out of this conducts to two or three rooms above, where the *bunneah” and his family sleep in the cold weather. A small courtyard behind the dwellings contains the cooking and washing places necessitated by the very primitive habits of the residents.</p>
+<p>With the exception of certain rough wooden stringed cots, furniture is absent; a few cheap cotton carpets more or less cover the floors: and the only decorations are a few gaudily-coloured and hideous unframed oleographs of gods and their consorts—if we except the great red-ochre figure of a demon on the front of the dwelling. This last is there more for a utilitarian than esthetic reason, for it serves to warn off evil spirits; and it is occasionally replaced by an extravagantly badly depicted representation of a British soldier—the latter being regarded, in the absence of an available indigenous deterrent, as a very efficient substitute for the purpose. In the centre of the shop, hemmed in with his various little sacks, bags, and utensils, squats Moolchund. He is about forty years of age, clean shaven, naked to the waist, and the sacred string hangs from one shoulder over a great fat chest and prominent paunch. He pays no attention to the solicitation of business ; devoting his time to taking pulls at his water-pipe which stands beside him, or to scanning and cogitating over the entries in a long narrow thick book with coarse brown leaves, hound in a kind of red canvas cover. When the occasional customer arrives, a sort of screech summons Balchund, his eldest son (an exact replica of his father, less developed), from the re-ceases of the dark unsavoury room behind, where he 18 engayed in mysterious processes involved in the sorting out and adulteration of the stored goods. No deal is ever transacted without a wrangle, in the course of which Balchund exhibits high qualities as an Oriental tradesman, carrying on an excited argument in a high-pitched voicewhile his father sits silent, as undisturbed and immovable as a graven image. Complicated as methods of barter apparently are in the East, they are in reality simple,—the seller demands exactly twice as much as he is willing to accept, while the buyer offers exactly half of what he is prepared to give. With a knowledge of the system on both sides, an arrangement is always eventually arrived at, with the trifling disadvantage of that loss of time which no Oriental sees any objection to.</p>
+<p>It would be a mistake to suppose that there is anything aimless about the obese trader's study of his curious books, or that he relies altogether for his subsistence on his actual takings in the shop. He is also a money - lender, and there is very little concerning the pecuniary affairs of his neighbours with which he is not acquainted. His usual rate of interest for small and temporary loans is one anna in the rupee per mensem, or about 75 per cent—sufficiently high, but for this he takes considerable risks, and he has many bad debts. His charges are not regarded as exorbitaut by his clients, for custom has sanctioned them, and it is possible, indeed, that in a country where crops and occupations are precarious, the extinction of his fraternity might not prove an altogether unmixed blessing to the community at large. However this may be, it is certain that Mool- - chund is a man of some considerable substance, and sees no reason to depart from the method of business and the views of life generally, which have commended themselves to his father and forefathers for many generations ; and which have been quite naturally absorbed and adopted not only by his eldest, but also by his second, son, who occupies a similar position in the house of his - father-in-law, in another part of the country. He is of course married, and his wife Lallee is very much alive. Although she is only thirty - five years of age, she has already lost most of her physical attractions; but she is shrewd, and takes no unimportant part in the ordering of affairs in the little circle. Quite illiterate and steeped in ignorance, and the contentment which, strangely enough, so often accompanies these deficiencies, she possesses, to a useful extent, the protective instincts of what was formerly regarded as the weaker sex. Moolchund, in whom the deductive faculty is imperfectly developed, always consults her in matters, not infrequent, in which he finds it difficult to make up his own mind; and has learnt by experience to attach considerable importance to advice and opinion, totally devoid of any logical basis, but which is nevertheless found in practice to be very generally applicable and correct,</p>
+<p>The family consists of the “ bunneah” and his wife, their two elder sons, three daughters married and settled in their homes, and—most important addition—Hari Dass, his last-born boy, of some five or six years of age. Moolchund and his wife would have described the ‘‘ mizaj” (temperament) of their elder children as “mammooli” (ordinary or normal),—that is to say, they lived and thought very much as their parents did; but Hari Dass was an exception. Somewhere hidden in the sluggish mental constitution of his father was a feeling of sincere pride and affection for his little son, and this was equally shared by his brighter and more active- minded wife, though accompanied in the latter case by haunting fear and anxiety. For Hari Dass was a pearl among children. Handsome, healthy, intelligent and affectionate, the little bright-eyed lad was the joy of the home. Always ready in his childish way with pleasant words and kindly acts, he was a general favourite, and yet seemed unspoilt by the petting he received. Just such a child indeed, as his mother knew, as malevolent gods would single out as their prey, or upon whom envious people might cast the spell of the Evil Eye. Lallee had done her best to avoid such troubles. She had dressed him in the plainest and most sombre of clothes; had never spoken but depreciatingly of him; had called him always, as a suitably contemptuous appellation, “the little cricket”; and had kept him carefully, as far as was possible, from the sight of strangers. His very name of Hari Dass was uot his own, and the real one, recorded in his horoscope, was known only to his father, the family priest, and herself —lest the knowledge should be utilised by a malicious person to work him harm, She had even contemplated letting his hair grow, dressing him in girl’s clothing, and giving him a female name. Many were the prayers and offerings made by her to the kindly boy -god Krishnathe beloved of Hindu mothers—for his safety ; and many, if truth be told, to malevolent deities also, to disarm their attacks. Under such circumstances did little Hari Dass gain his earlier experiences of life. Of moral education, as we understand the term, he received but little. The “bunneahs” conversation dealt entirely with sordid trading matters and the affairs of the microcosm in which his life was cast, and had certainly no elevating tendency. From the “guru,” or religious teacher, it is true, he derived instruction concerning reverence for the gods, obligations to parents, the observance of ritual, and certain caste conventions and requirements—many of them not devoid of useful social and sanitary detail. But Lallee, wise woman as she was according to her lights, could not convey to the child what had never been impressed on herself, and entirely failed to ineulcate those principles of discipline, self-control, integrity, and regard for truth, so essential as a foundation in building up a robust, self-reliant, and honourable character. She was just a fond ignorant mother, and remembering her ‘upbringing, who shall cast a stone against her? But there is no doubt that the lad suffered severely later as the result of the defects of his early training..</p>
+<p>Years passed, and the lad grew in stature and intellect. Wazirabad was not an important town, but it was sufficiently large to possess not only vernacular and advanced schools, but also an educational institution which bore the proud title of College. To the former Hari Dass was sent, and very speedily delighted his masters and almost paralysed his father, by the exhibition of wonderful powers of application and distinct indications of genius. Lallee was torn with conflicting thoughts in which pride struggled with misgiving; but about one thing she was resolved, and that was that under no circumstances should he leave his native town to be educated elsewhere, and in this she was strongly supported not only by the “guru,” but also by the “parohit” or family priest. But it was otherwise ordained, and about this time occurred an incident which had a great effect on the boy’s future.</p>
+<p>One of the details of their lives which Hindus, both male and female, particularly observe and enjoy, is the morning bath. It is an important part of their religious and caste observances— -eleanly and pleasurable. Wazirabad, lke most Indian towns of any consequence, stood on the banks of a deep, broad river, and along the shore Avere several well-constructed shallow stone flights of steps for the convenience of bathers—the largest, of which was appropriated for the use of females only. Lallee, on a certain morning, was one of a large crowd of women worshipping and performing their ablutions in the water. It was very earlyjust indeed when the sun had appeared above the horizon and had not yet acquired the pitiless fierceness which would characterise it later on. The scene was strangely picturesque and peaceful. The deep and rapid river, the sunlight glancing on the water, the blue, calm sky, the bright and varied colours of the clothing of the bathers, the song of birds in the big peepul-tree which sheltered the women and children gathered on the stone steps, or splashing in the river at their feet,—all produced a most pleasing and delightful effect. The still fresh morning air yang with cheerful laughter and song. No one noticed the great black knob which moved silently and slowly along the surface of the deep stream in the direction of the “ghat” or bathing-place. Suddenly there was a rush through the water of a huge, dark, loathsome monster—-a vision of two great raised. wicked jaws—an agonising shriek—and then, for n brief moment, silence. It was, however, almost instantly broken by a chorus of screams, the sound of frightened women fleeing to the shore, and the shouts and yells of men and boys hastening to the spot. But there was nothing now to be seen save a red streak upon the placid face of the river, which flowed on as if nothing unusual had occurred. When the terrified women clustered together under the peepul-tree, wailing and sobbing, it was found that one was absent. Poor Lallee, seized by a hideous “ muggur,” or snub-nosed crocodile, was never seen again.</p>
+<p>The tragedy, as said before, had an important influence on Hari Dass’s future. Moolchund received the intelligence of his wife’s death with an appearance of resigned stoicism which was altogether misleading. He felt, indeed, her loss greatly; but after sorrowing in a bovine manner for some months, he married again. His second wife was younger than Lallee, had no great fancy for having the young student about the house, and readily espoused his cause when he expressed a desire to go to college; and, moreover, pointed out that the time had now arrived when Hari Dass should formally wed the young girl to whom he had been betrothed as a child. But Moolchund, if anything, was a man of business, and knew that the amount of her dowry would be materially affected by the status of his son at the date of the marriage — for a graduate has a distinct and special value in the Indian matrimonial market. So the ceremony was postponed for a time (the horoscope fortunately indicating that this was desirable), and Hari Dass went to college. Here his second great misfortune befell. When he entered, the headmaster was an Englishmanclever, conscientious, though perhaps a little hottempered. A certain boy who had been giving a good deal of trouble, was at last caught in some particularly flagrant and disgraceful proceeding, and the headmaster, brought up in an English public school, promptly laid the delinquent across a desk and administered a castigation under circumstances and conditions unresented by the sons of the British aristocracy, but appalling to the sentiments of the Indian parent. Great was the outcry that followed. The college was under the control of a committee largely composed of the boy's friends, and although the fear of higher authorities prevented his actual dismissal, the headmaster was subjected to such a system of petty annoyance and covert insult that he very soon resigned; and a Calcutta B.A., one Baboo Chandra Lal, was appointed in his stead. This man would have provided an interesting study for the psychologist. In his domestic affairs he was a good husband and parent; in his scholastic work he was industrious and capable ; and he was free, at least, from the bolder vices. If an unusual faculty for absorbing formulas, and the possession of a certain nimbleness of intellect, be regarded as cleverness, he was clever—but he had no robustness either of mind or body, and was a thoroughly discontented man. Despising the great majority of his more or less uneducated fellow-countrymen, and having very few feelings in common with Europeans, he bitterly resented his position in a society in which, if (as he had been led to believe) intellectual attainments constituted the touchstone of merit, he was calculated not only to hold his own but even in some degree to shine. His parents had been of the lower middle class, and although his father had acquired some smattering of Western ideas, his mother had been steeped in the ignorance and superstition which is unfortunately to-day so common among women in India. He had been taught as a child to presume on the clemency of a benign god or an indulgent master, and to cringe to a malevolent deity or a stern superior; and his only real object of worship, howsoever and by whomsoever manifested, was power. With the recognition of this attribute in an individual came respect and something like devotion — without it, something like contempt, easily passing into rebellion. He was essentially, for good or evil, the result of his environment. With a healthy bringing-up and under firm sympathetic treatment he would probably have developed into a very fair citizen; as it was, he had been starved morally and gorged intellectually, with deplorable results,</p>
+<p>All this, however, might have come with time and happier conditions to right itself, but for the destruction of his ideals and the hopeless jumble into which he had got his beliefs. He had naturally found the acceptance of Western philosophical thought incompatible with the retention of most of the tenets of the Hindu religion, and the strugele, honestly attempted, to reconcile such divergent teachings, had led to a state of something like mental chaos. His mind was a curious compound of metaphysical speculation, genuine knowledge, and very human simplicity and weakness. In the revulsion of feeling which follows disillusionment, he felt little desire, or despaired of the attempt, to substitute anything for the faith he had lost, or to replace the idols which had fallen to-the ground, and he was, in fact, no longer capable of forming a conception of perfection, but looked on life and man with a sort of hopeless cynicism. All that he was convinced of was that everything was radically wrong, and, regarding the Government as responsible for this state of affairs, he was satisfied that it must be subverted and done away with before there could be any real hope of improvement. With the question of what was to replace it when this was accomplished he did not concern himself—that lay on the lap of some gods —of what gods he was not sure.</p>
+<p>Such was the man appointed to instruct the minds, and mould the thoughts, of a large body of inpressionable and receptive young Indian lads. It must not be supposed, however, that Baboo Chandra Lal openly displayed these sentiments. He was a poor man, entirely dependent on his salary as schoolmaster, and had a holy dread of the “magistrate sahib” who was president of the school committee; albeit the latter had little time for this portion of his duties</p>
+<p>» being often away on inspection duty, or engaged in one or other of the multifarious tasks nowadays demanded from the Indian civilian. But the Baboo had a real liking for the bright, appreciative lad—it was a relief to unburden his soul—and he often summoned Hari Dass to his quarters, and squatting there, after divesting himself of his European clothes in which he never felt really comfortable, he would discourse, lightly attired in a waist-cloth and a red flannel shawl over one shoulder, on men and many things. Very subtle and very intangible was the poison he disseminated, much of which, indeed, was unintelligible to the listening and admiring youth—but the seed thus sown was to bear fruit in later days. Presently there came a day when Hari Dass, a comparatively junior student, bore off the medal of the college. Moolchund, very proud, but with much searching of heart concerning the expense, gave a big dinner to his caste-fellows, and a great many squibs and other fireworks were let off. The entertainment was a complete success ; congratulations poured in upon the fortunate youth—but perhaps if Lallee had been alive she would have looked askance at the proceedings. One result was that the ‘ bunneah” was persuaded to send his promising son to a university in a great city. So Hari Dass started off with all the good wishes of Wazirabad; though the old “ guru,” in his isolated shanty, shook his venerable head and made a special offering for the lad’s welfare to the great gods, Letters came to Moolchund pretty regularly at first—descriptions of the wonders of the great city, details concerning his work, comments on the inadequacy of his allowance, and sometimes there were allusions to clubs and societies the student had begun to frequent. Occasionally also there were references to some unusual event, such as when once a “ Parliament member,” on tour in the country, had made a speech at one of these societies. Hari Dass had been much astonished at his eloquence and moved to much enthusiasm by what he had said; though with an instinct seldom absent from natives of India, he had naively added that the speaker did not seem to be a “ pucka [real] sahib.” Much of what was written was Greek to the rural tradesman, who proudly showed the letters to his old friend the “guru,” and, while moaning at the expense, derived considerable comfort from the enhanced respect which his gifted son’s position gave him in the community. Then Hari Dass came home for his vacation—pleasant as ever to his friends, but unmistakably changed. Poor Moolchund could make very little of his conversation, and follow very few of the diatribes against the Government which he sometimes indulged in. A good deal cf the lad’s time was passed in the perusal of vernacular newspapers reeking with sedition and misrepresentation, and sometimes he would sit for hours in brooding silence ; though at others he was as cheery as ever. The Hindu religion lays very little stress upon congregational worship, so that his neglect of religious duties was not much noticed by his friends; and his attitude to the “guru” and the family priest was correct and seemly. He went with his father to pay his respects to the “magistrate sahib,” and created a good impression by his intelligence and courtesy. Altogether he was a good deal of an enigma. The “bunneah’s” heart sometimes misgave him, but his son seemed to have two sides to his character, and, buoyed up by pride and affection for the boy, he hoped for the best. There is a mysterious underground form of communication in India, and a good deal of information circulates through other than the regular channels. One day the “guru” sent for Moolchund and showed him a letter which had never passed through the post. It was to the effect that there had been a good deal of insubordination in the university in the great city—that the authorship of certain highly incendiary pamphlets had been traced to the students there—that the ‘Sirkar” (Government) was very angry—and that (here the poor listener’s face assumed a greenish hue), Hari Dass was gravely suspected of being one of the ringleaders in the seditious movement. All one long hot night the two old men talked over the matter, and, when the day broke, a scheme had been decided upon. As a result, Moolchund called that morning on the “doctor sahib” (the Civil Surgeon), a kindly man to whom the “ bunneah” had taken a strong liking, and in whom he had reposed complete confidence ever since he had called him in in despair when suffering from a surfeit—after having conscientiously swallowed both the pills and the enclosing paper with the incantation upon it, which had been administered by the native physician without an beneficial result. To him, then, Moolchund imparted the information that Hari Dass was suffering from an obscure mental disease, and wished to have his authority to order the lad home; but Mardon, the Civil Surgeon, pointed out that he could not do this in the absence of any professional knowledge of the case. This difficulty had been foreseen, and the visitor proceeded to roll out a long string of plausible but mendacious reasons which had been agreed upon, as to why the lad should be quietly but immediately summoned. Mardon knew the people thoroughly, and, moreover, liked the bright little lad he remembered very well. He conjectured immediately that he had got into some serious trouble, of the nature of which he was not likely to hear the truth, and brusquely suggested that if this were the case the youth should simply disappear for a time until the matter should blow over, or could be arranged. This advice very well accorded with the views of both Moolchund and the “guru”; a poor relation left by train next day for the large city—and long before the authorities took their tardy action, Hari Dass had quitted the university for ever, and was in hiding in a distant part of the country. He need not, as a matter of fact, have exercised so much caution in concealing his whereabouts, for Government had no time to bother itself about the capture of a self-sufficient schoolboy who had never actually broken the peace; but then the callow agitator had by no means regarded himself as of so little importance.</p>
+<p>All fugitives from justice in India eventually. gravitate back to their homes—a characteristic which greatly assists the police in the discharge of their duties. When Hari Dass found there was no hue and cry, it was not long before he got into touch with his afflicted father, and, on his advice, settled under an assumed name in a town some fifty miles from his home, upon a meagre allowance which was conveyed to him. Here he went rapidly from bad to worse. There was unfortunately a small but violent faction in the place, and the lad (for he was little more), smarting under the sense of failure and conscious of having wrecked his career, vented his rage on a Government to which he, unreasonably enough, attributed his downfall—and threw in his lot uncompromisingly with the anarchist element.</p>
+<p>One of the curious methods adopted by extremists in India is to endeavour to secure more freedom for the people by robbing them for the purpose. There was a band of young men (they called themselves “ volunteers”) in the district in which Hari Dass now resided, which made armed descents upon little centres of population and fuelly pillaged the harmless inhabitants of their possessions ; ostensibly in order to provide funds for the advanced party. Whether any of the proceeds of this brigandage ever reached the party’s exchequer is extremely doubtful, but the prevalence of these crimes became a very serious menace to the law-abiding population, despite the best efforts of the police. The secret of the selected point of attack on any particular night was carefully kept, and there was practically never any resistance experienced from the unarmed and defenceless villagers. The whole district was seriously alarmed. Similar disturbances were at that time occurring in other parts of the country, and censure has in some places been bestowed on the authorities for not taking earlier and more strenuous action to put a stop to such proceedings. But the fact probably was that those in charge of the safety of the population, well acquainted with the real nature and character of these disturbers of the peace, were tempted at first not to take the matter too seriously. The situation was one not easily appreciated by other than experienced Anglo - Indian officials. These lads and young men who had joined these bands were not in any sense armed ruffians who had systematically defied the law, and they had indeed until quite lately been well-conducted respectable sons of respectable parents. They came of a stock which had never furnished « single soldier to any army in any cause, and were essentially mere students intoxicated with a sense of self-importance which was entirely novel to them, and the result of the perusal of a literature, which they imperfectly understood ; which had been written for a people altogether differently constituted to themselves; and which had assumed the existence of a stage of political development in the reader to which comparatively few Indians have as yet attained. Impressionable to an extent bordering upon the hysterical, they were really the catspaws of more astute and cautious conspirators behind the scenes. These “ volunteers,” it may be said, had embarked in a puerile manner upon a sort of crusade. The term, it is true, may, on account of its associations, be taken exception to, but its use is to some extent justified by the fact that many of them acted from more or less altruistic, if extravagant and mistaken, motives. Their attitude is difficult of comprehension by the calculating matter-offact Western, but when the comparatively recent emergence of the Indian youth from crass ignorance and superstition is remembered, the position becomes much better understood, and for instances of analogous semi-fanatical movements we must look, not to modern times, but to periods of the . world’s history when a people was only just commencing generally to pass out of darkness into light. Such instances are sufficiently instructive.</p>
+<p>But at last the pillagers made a fatal mistake in their arrangements. One night they swooped down on a little hamlet; setting fire to the huts, and rushing upon the residents to the accompaniment of shots fired from the few weapons they possessed. The wretched people, roused from sleep by the noise and conflagration, made little attempt to defend themselves; but there happened to be staying in the village rest-house, unknown to the band, a Pathan Indian officer and his two sons. Sufdar Khan, who at no time had any particular respect for the sanctity of human life, and who, moreover, regarded down-country natives as little better than vermin, promptly ran his sword through the nearest robber up to the hilt; while his two lusty sons laid about them with the heavy iron-bound clubs they carried for protection when travelling. Thus reinforced, the villagers rallied, charged their assailants, and the whole matter was over in less than twenty minutes; for the cowardly raiders, astonished at their reception, at once gave way and fled in all directions. When the affair was over, only one body lay upon the ground, with the blood welling up from a wound through the heart, and the glazed eyes staring at the sky. And this was all that was left of the happy, cheery lad and brilliant scholar who had once been Hari Dass.</p>
+<p>Noon next day brought the Magistrate, the Superintendent of Police, and the Civil Surgeon galloping post-haste to the scene of the attack; for the village watchman, emerging from the seclusion of a hut on the outskirts of the hamlet as soon as the disturbance was over, had run to the nearest police post, from whence a mounted constable had carried a considerably exaggerated account of the incident to headquarters. &lt;A detailed inquiry held by the authorities on the spot exonerated Safdar Khan, but left the identity of the victim undetermined, as he was totally unknown to the villagers—nor did the subsequent investigations by the police throw any further light on the matter. Only Mardon, after dressing the few wounds received by the residents, stood and looked for a few minutes very carefully at the features of the dead lad. Rightly or wrongly, whatever he recognised or suspected he kept to himself.</p>
+<p>This i is the story, with some modifications, as related by a weird figure covered with ashes, naked save for a waist-cloth, crouching over a few embers at a place of pilgrimage in Northern India— who was now a half-witted nameless “sadhu” or religious ascetic, but who had been known in other days as Baboo Chandra Lal. He was lamenting to his friends the premature decease of a lad who, he opined, would have proved a perfect “chéla” or disciple, ‘had the gods permitted him to attain knowledge.” But, as will be obvious, most of the narrative, including the portion relating to the Baboo himself, is from other and less eccentric sources. Whether Moolchund ever heard of the nature of his son’s end, I never ascertained, and nothing in his demeanour ever indicated any change in his ordinary very limited view of life and its vicissitudes. But when he died some years later, I have heard that at the bottom of an old chest copiously studded with big metal bosses and strongly bound with iron clamps, but with a cheap lock which any one could have opened with a nail, they found, embedded in old blankets and worn-out clothes, a small packet containing a tarnished medal wrapped in a piece of country paper labelled in the vernacular apparently recently, “The little cricket; died——.” The date corresponded with the one upon which Hari Dass had left Wazirabad for the great city, so, T have thought, perhaps the poor old man had known. For indeed the son he had proudly watched and loved so long had been lost to him about that time.</p>
+<p><em>Scan pages 267–288 of the <a href="https://www.indianculture.gov.in/rare-books/title=The_Silent_India:_Being_Tales_and_Sketches_of_t.../nid=241752">original scan</a>.</em></p>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="x.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 17. X.">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+17. X.
+</div>
+</div>
+</a>
+<a href="xi.html" class="md-footer__link md-footer__link--next" aria-label="Next: 19. XI.:">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+19. XI.:
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>

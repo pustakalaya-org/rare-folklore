@@ -1,0 +1,774 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-242170-text/chapter-iv.html">
+<link rel="prev" href="chapter-iii.html">
+<link rel="next" href="chapter-v.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>4. CHAPTER IV - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#41-chapter-iv" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Folk Lore Notes (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="table-of-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+TABLE OF CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="folklore-of-the-konkan-chapter-i-nature-powers.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. FOLKLORE OF THE KONKAN: CHAPTER I, NATURE POWERS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii-the-heroic-godlings.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. CHAPTER II. THE HEROIC GODLINGS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="chapter-iv.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-iv" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="chapter-v.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. CHAPTER V
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vi.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. CHAPTER VI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-vii.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CHAPTER VII
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-viii-totemism-and-fetishism.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. CHAPTER VIII. TOTEMISM AND FETISHISM
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ix.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. CHAPTER IX
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-x.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. CHAPTER X
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-xi.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. CHAPTER XI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="appendix.html" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#41-chapter-iv" class="md-nav__link">
+<span class="md-ellipsis">
+4.1 CHAPTER IV
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="chapter-4-chapter-iv">Chapter 4: CHAPTER IV<a class="headerlink" href="#chapter-4-chapter-iv" title="Permanent link">&para;</a></h1>
+<h2 id="41-chapter-iv">4.1 CHAPTER IV<a class="headerlink" href="#41-chapter-iv" title="Permanent link">&para;</a></h2>
+<p>WORSHIP OF ANCESTORS AND SAINTS.</p>
+<p>belief that one spirit dies and another takes In the Konkan, especially among the lower classes, a strong belief prevails regarding the its place, but it is believed that the ancestors mortality of the spirits of the dead and of are sometimes reborn in the same family,3 their re-appearance or. re-birth in their</p>
+<p>At Ubhddanda in the Vengurla taluka of ‘children, And for this reason, as well as for the Ratnagiri District ancestors are worshipped! protection against evil, the dead ancestors are every year on the same date of the month:</p>
+<p>(according to the Hindu calendar year) on worshipped, - The custom regarding the worship of anwhich the person died, by performing a Shrad- - _ cestors prevailing at Kalshe in the Ratnagiri dha rite, They are also worshipped on the District is as follows:—The worship of ansame date in the second half of BAddrapada: cestors is called Shrdddha (anniversary), It</p>
+<p>(September) every year, This is by a rite: is performed on the no moon day of every called Mahdlaya Shrdddha, On both thesemonth, on the date of the death of the person occasions Bréhmans are invited, and the worevery year, and also on the same date of the shipping ceremony ,is performed by repeating the mantras, After the ceremony, all the invit-' dark half of the month of Bhddrapada (September), Among the Bréhmans, Brdébman ed guests men and women partake of food. priests are invited, worshipped, and are given a</p>
+<p>Sddhus are worshipped after washing their feast, after worshipping balls of boiled rice feet with sandal paste, flowers, eecoanuts and. as representing the dead ancestors.</p>
+<p>The gifts of money, special materials used for worship are sesa-</p>
+<p>It is believed that evil spirits undergo a mum and barley grain. The same custom transformation after a lapse of twelve years, prevails among non-Brdhmans with the excep-</p>
+<p>The practice of giving the names of ancestors. tion that the balls are made of rice flour and to children is common, and it is due to the not of boiled rice, To partake of the food on belief that the spirits of the dead are reborn such occasions, the lower classes invite married in children in the same family,” persons of their own caste. The anniversary</p>
+<p>At Pendur in the Ratndgiri District the day of Sddhus and Makants, i.e, saints, is ancestors are worshipped on the last day of called Punya tithi i,e, the day of merit.</p>
+<p>every Hindu calendar month, This monthly worship is called Darska Shréddka, The It is commonly believed that spirits are annual anniversay of the manes is celebrated mortal. The life of the deceased remains in the spirit condition until the sins which he by the ceremony called the Sémvatsarik</p>
+<p>Shrdddha, If any ancestor has died after may have committed are washed away by the becoming a recluse or Sanydsi, his body is good deeds of his descendants, There is no<sup id="fnref:p44-1"><a class="footnote-ref" href="#fn:p44-1">1</a></sup><sup id="fnref:p44-2"><a class="footnote-ref" href="#fn:p44-2">2</a></sup> buried, and a tomb called a samddhi is erected of their desires remain unfulfilled at the time over it; and. his descendants, instead of perof their demise,4; forming the annual Shrdddha, worship the</p>
+<p>At Shiravde in the Ratnagiri District ancestomb o'f the recluse every day, It is believed tors are worshipped every year by performing that the spirits take a different form after the the rites called tarpan, which consist in offering</p>
+<p>The belief that lapse of seven generations.</p>
+<p>oblations of holy water, sesamum, barley grains the spirits of the dead are reborn in the same and repeating prayers. The tarpan is obserfamily prevails among the people of this disved on the very date of the month in which the trict. The following measures are edopted for person died, The procedure of worshipping the purpose of identification, When a person the Hindu saints is similar to that cf the other dies in a family, a basil or bel leaf is placed deities, Owing to the belief that the spirit on a certain part of the body, or some familiar of the dead are reborn in children in the same ‘sign is made in sandal paste ; and when a child family the name of the grandfather is given is bern in the family, its body is carefully to the grandson,®</p>
+<p>At Naringre in the Ratndgiri taluka ancesexamined to ascertain whether there are any ‘signs on the body of the child such as were tors are worshipped by inviting Brahman made on the dead body of the ancestor, If priests, and worshipping them with sandal the same sign appears to the satisfaction of paste and flowers, These Brahmans are the members of the family, it is believed that supposed to represent the father, grandfather the dead person has been reborn in the samie and great grandfather of the worshipper.®</p>
+<p>At Béandivade in the Ratnagiri District the family,+; At Navare in the Ratnigiri District Bréh leaves of the herb called pudina, (a good medimans are invited, worshipped and given a feast cine for wornis) sesamum, and darbha grass are in honour of ancestors, Sédhus and Mahants, or required for the worship of ancestors,</p>
+<p>The saints, aie worshipped by giving them the same man who worships the ancestors has to turn his ‘honour accorded to the family deities,?</p>
+<p>sacred thread from the right hand to the left.7 At Basani in the Ratnigiri District the</p>
+<p>At Anjarle in the Ratnagiri District Mahants ‘anniversary day of saints is observed by the and Sddhus are worshipped in their lifeperformance of a Bhajan, which consists in time like family deities, and their tombs are singing the good deeds of saints and in offering worshipped after their death.® prayers, It is believed that spirits are mortal,</p>
+<p>At Fonde in the Ratnagiri District ancestors but they do not die like ordinary human beings.</p>
+<p>are worshipped by making balls of boiled rice ‘They cease to existas spirits as soon as the on their anniversary day, The balls are supposperiod of their release is over, The spirits ed to take the place of the dead parents, and ‘obtain. absolution by visiting certain holy they are worshipped with sandal paste and _places.®, flowers, and by burning incense and lighting a At Dabhol in the Ratndgiri District the lamp of clarified butter, Betelnuts and leaves, people believe that the souls of ancestors are eocoanuts and Dakshina (presents of money) reborn in children in the same family if some are given to them, People also bow before them.<sup id="fnref:p45-1"><a class="footnote-ref" href="#fn:p45-1">3</a></sup><sup id="fnref:p45-2"><a class="footnote-ref" href="#fn:p45-2">4</a></sup><sup id="fnref:p45-3"><a class="footnote-ref" href="#fn:p45-3">5</a></sup><sup id="fnref:p45-4"><a class="footnote-ref" href="#fn:p45-4">6</a></sup><sup id="fnref:p45-5"><a class="footnote-ref" href="#fn:p45-5">7</a></sup><sup id="fnref:p45-6"><a class="footnote-ref" href="#fn:p45-6">8</a></sup></p>
+<p>wife on the 9th day of the dark half of the Mahants and Sddhus are worshipped by washmonth of Bhddrapada, This day is called ing their feet, sandal paste is applied to their</p>
+<p>Ahev Navami, These different sorts of Shrédbody, and they are garlanded with flowers.</p>
+<p>dhas are observed only by the high class Cocoanuts, a piece of cloth and a gift in coins</p>
+<p>Hindus. The lower classes worship their are given to them according to the means of ancestors on the last day of the month of</p>
+<p>It is said that spirits can remain as the giver,</p>
+<p>Bhddrapada by preparing a ball of boiled rice: spirits for about a thousand years.* or flour, and putting it out for the crows to eat. At Vijayadurg in the Ratnagiri District</p>
+<p>It is believed that spirits are mortal, The the method of worshipping ancestors is as ceremony called Narayan Nagabali is per~ follows:—In some cases elderly parents as well fornied when it is believed that the spirit of an. as a grandfather and great grandfather are also ancestor is giving trouble to the family, When worshipped, their feet are washed with water, this rite is performed, the spirit is saved and and the water is accepted as tirth or holywater,</p>
+<p>It is believed that the the ailment ceases, While worshipping the Mahants and Sddhus, spirits of the dead are sometimes reborn in or saints, water is poured on their right hand, children in the same family, and in such cases. and they are worshipped with sandal paste the names of the ancestors are given to their and flowers, and given a dakshana or gifts of children by the people.® money according to one’s means and will.</p>
+<p>At Khopoli in the: Karjat taluka of the The pddukas, or foot prints, of saints are</p>
+<p>Koldba District the form of worship of ancesworshipped after their death.”</p>
+<p>tors is similar to that of the ordinary Hindu. At Mitbdv inthe Ratnagiri District holy deities. In the case of the worship of the persons such as Sanyd4sis are worshipped after deities the person performing the worship has. their death by performing their anniversary to sit with his face towards the east, while at ceremony every year, It is believed that the worship of the ancestors he has to sit. with. spirits are morlal, Evil spirits swch as munjas, his face towards the south,® etc, undergo a kind of transformation, and itis believed that this occurs at places like</p>
+<p>At Chaul in the Koldba District, the tombs.</p>
+<p>of Sanydsis, ie, ascetics and Sddhus are wor- Narsoba’s Wadi.® shipped on their anniversary days, and a great At Devgad in the Ratnigiri District ancesfair is held in their honour, The other ances-- tors are worshipped on their anniversary days, tors are worshipped by the shrdddha rites, The the manes being represented by pieces of anniversary of the founders of the different Darbhe grass and balls of boiled rice.* sects is observed by their followers by a At Poladpur in the Kolaba District a person bhajan, i, e, singing songs in their own style: whose father is alive but who has lost his and exhibiting the different insignia and flag mother's father, has to perform the Shraéddha of the sect as advised by their founders,? of that grandfather on the 1st day of the bright</p>
+<p>The people of Chidhranin the Koldba half of Ashwin (October), This Shrdddha is</p>
+<p>District believe that the period for which the</p>
+<p>A person who has lost his called Duhitra, soul has to remain in the spirit state depends’ wife has to perform the Shrdddha for that<sup id="fnref:p46-1"><a class="footnote-ref" href="#fn:p46-1">9</a></sup><sup id="fnref:p46-2"><a class="footnote-ref" href="#fn:p46-2">10</a></sup><sup id="fnref:p46-3"><a class="footnote-ref" href="#fn:p46-3">11</a></sup><sup id="fnref:p46-4"><a class="footnote-ref" href="#fn:p46-4">12</a></sup><sup id="fnref:p46-5"><a class="footnote-ref" href="#fn:p46-5">13</a></sup> upon the sins of the person, or the wishes which completion of one year by inviting Brahmans remained unfulfilled during his life time, It and giving them a feast. This is done among is not that all the spirits of the dead are</p>
+<p>Brahmans only, The other communities worship: reborn in children. . The rebirth depends upon their ancestors by performing the rite called the good or bad deeds of the deceased,</p>
+<p>Chata Shrdéddha and by giving Shidha, i.e, rice However, if the nature of any child suggests pulse, vegetables‘ and ghi to Brahman priests. the nature of any dead person in the family, it</p>
+<p>A feast is then given to their castemen,® is assumed that the spirit of the deceased . has</p>
+<p>At Kolhapur, ancestors, Mahants and Sdreturned to the family, dhus are worshipped by the rites known as the</p>
+<p>Puranic ritual, that is, no Vedic mantras are At Nagothane in the Pen taluka of the Kolaba</p>
+<p>District some of the communities repeated while performinz these rites,</p>
+<p>It isa worship small images called tdnks on the common belief in this province that the soul anniversary of their ancestors’ death; awong of the person who has committed a murder, or the Shudras food is given to the crows on the has incurred debt. and enmity, is obliged to. last day of Bhddrapad,</p>
+<p>The custom of repay the debt by being born again as a giving a grandfather’s name to the grandson servant or in some other subordinate capacity prevails largely, and is due to the belief that of the debtor.® the spirits of the dead are sometimes reborn</p>
+<p>The tombs of the Hindw and Mahomedan in the same family.? It is also said that in saints are considered holy, but they are not. some of the. Hindu communities, if‘a child supposéd {o possess miracular powers,’ The: cries continuously, ashes are applied to its following is a list of saints who have been forehead in the nanie. of one of the ancestors deified and worshipped. by the people of the in the family ; and if the child sleeps quietly</p>
+<p>District, (1) Mukundraj, (2)</p>
+<p>Ratnagiri or stops crying, the name of that ancestor is</p>
+<p>Dnydndev, (3) Tukdérém, (4) Eknath</p>
+<p>(5) Namdev, (6) Ramdas, (7) Akkalkotche given to it®. At Shirgaon in the Thana District, the</p>
+<p>Swami, (8) Ranganath, (9) Dev M4mlatdér worship of ancestors is performed on the</p>
+<p>(10) Kabir, (11) Kamdél, (12) Nipat day of the father’s death, every year, On</p>
+<p>Niranjan, (13) Tulshidds, (14) Pundalik, any auspicious occasion the rite called Nandi</p>
+<p>(15) Vashistha, (16) Dattatraya, (17)</p>
+<p>Sohiroba, (18) Gorakshanath, (19) Purshrdddha is performed at the beginning of the nanath. ceremony, It is believed that evil spirits or</p>
+<p>At Shiroda in the Ratnagiri District a ghosts have to remain in the ghostly state for practice prevails of making vows to the tombs about one thousand years, or at least until one of women who burnt themselves as Satvis, of the descendants in the family goes to</p>
+<p>Vows are also made to the Musalman Pirs, a holy place like Kashi (Benares) and there and offerings are often made in fulfilment of performs the shrdddha rites of his ancestors,+ such vows.® At Maléd in the Thana District, the</p>
+<p>At the fort of Vishdlgad there is a tomb of worship of ancestors is performed on the day a Pir (saint). It is usual to make a vow to of the father’s death every month till the<sup id="fnref:p47-1"><a class="footnote-ref" href="#fn:p47-1">14</a></sup><sup id="fnref:p47-2"><a class="footnote-ref" href="#fn:p47-2">15</a></sup><sup id="fnref:p47-3"><a class="footnote-ref" href="#fn:p47-3">16</a></sup><sup id="fnref:p47-4"><a class="footnote-ref" href="#fn:p47-4">17</a></sup><sup id="fnref:p47-5"><a class="footnote-ref" href="#fn:p47-5">18</a></sup><sup id="fnref:p47-6"><a class="footnote-ref" href="#fn:p47-6">19</a></sup><sup id="fnref:p47-7"><a class="footnote-ref" href="#fn:p47-7">20</a></sup> worship this Pir with fetters on one’s legs, and morning and evening at the time of ‘the worship atthe tomb, Once during the fits he it is believed that, at the time of worship, the said that he would be free from the disease if chains break off +</p>
+<p>Rs. 200 were spent in giving a feast to the There is at Dahibdv in the Ratnagiri</p>
+<p>Brahmans at P4li. The relatives of the sufferer District a tomb of a Hindu saint named Shri agreed to arrange accordingly, and instantly the Anand Murti, to which the people of that man put his head on the Samddhi (tomb) and locality make vows when severe calamities threw himself on his back, He came to his befall them, and it is believed that the saint senses after ten minutes, and from that time he listens to their prayers,?</p>
+<p>was completely cured. A feast was then given When a Brdhman assumes the garb of a recluse or Sanydsi, he is considered by the to the Brdhmans at Péli,; and Rs, 200 were people as sacred as a Hindu god, and is spent over it as promised. Another instance of miracular power is cited, and that is of the worshipped with great reverence, provided he priest of the goddess Mahaluxmi of .Kolwan., abides by the rules contained in the shastras,3</p>
+<p>This priest. goes up and hoists the flag of the There is a tomb of a Pir at Bawa Malangad goddess on a steep hill which no other person in the Panwel taluka of the Koldba District, can climb, and it is believed that he can do where the people make vows to the Pir, and it is believed that the Pir fulfils their wishes.</p>
+<p>this only when the spirit of the goddess en‘ers Hindu saints such as Rémdds, Dnydneshwar, his body,? Namdev are held in great honour in this</p>
+<p>At Umbergaon in the Thana District there — District.4;</p>
+<p>is a miracle-werking tomb of a saint called the There is a temple of Négoba at Avas in</p>
+<p>Datar “ Pir,”</p>
+<p>Sakhérdmbéva of Angaon the Koldba District where persons suffering</p>
+<p>Kawad, a Hindu saint, is held in high honour in this village.8 At this place it is a'so believed from snake-bite, if carried to the temple while that some of the Pirs walk round the village at still alive, are said to be eured.® night, and their ‘ombs are said to. be seen in At Kawadin the Bhiwandi taluka of the motion, The Ddatdr Pir is worshipped even Thana there is</p>
+<p>District a tomb of a by the Hindus. of that locality.® Brahméchari named Sakhérém Béva who has</p>
+<p>At Shirosi in the Murbéd Taluka of the been deified by the people of that District.</p>
+<p>Thana District, Sakhdrdmbava of Kawad, Dev A great fair is held at the tomb every year.6</p>
+<p>Mamlatdar, Chandirambuva of Khed, Narayan- The following instance is given of a miracle buva of Nanuri, the Swami of Akkalkot, the “at the tomb Sakhdram Béva of Kawad. A</p>
+<p>Smdmi of Kumbhar Peth at Kolhapur, and man suffering from fits showed an inclination the Dandekerbuva of R4japur are the principal to go to Kawad to read Guru Charitra for saints held in honour by the people.?° seven stccessive days,</p>
+<p>He was taken to that</p>
+<p>“At Manikpur in the Thana District it is said place accordingly.</p>
+<p>After his arrival, he that a bright light or flames emanate from continued to suffer from these fits in the certain tombs of Musalman saints.11<sup id="fnref:p48-1"><a class="footnote-ref" href="#fn:p48-1">21</a></sup><sup id="fnref:p48-2"><a class="footnote-ref" href="#fn:p48-2">22</a></sup><sup id="fnref:p48-3"><a class="footnote-ref" href="#fn:p48-3">23</a></sup><sup id="fnref:p48-4"><a class="footnote-ref" href="#fn:p48-4">24</a></sup><sup id="fnref:p48-5"><a class="footnote-ref" href="#fn:p48-5">25</a></sup><sup id="fnref:p48-6"><a class="footnote-ref" href="#fn:p48-6">26</a></sup><sup id="fnref:p48-7"><a class="footnote-ref" href="#fn:p48-7">27</a></sup><sup id="fnref:p48-8"><a class="footnote-ref" href="#fn:p48-8">28</a></sup><sup id="fnref:p48-9"><a class="footnote-ref" href="#fn:p48-9">29</a></sup></p>
+<p>of social equality among the Deccan Brahmans, At Umela in the Thana District it is said granted an Inam of some villages for the: that flames and smoke are given out from the maintenance of this Samddhi, and the British tombs of certain Mahomedan saints situated in the locality, These flames appear . and</p>
+<p>Government have allowed the descendants of the swdémi to retain the Inam, The following: disappear very suddenly.</p>
+<p>are the principal Musalman saints who have In the Kolhapur District people believe that been deified in the Kolhapur District: the Samddhi of Swémi Anandmirti, who was</p>
+<p>(1) Baba Jamédl, (2) Ghod Pir, (3) Bara a disciple of Raghunath Swdmi of Bhramanal,</p>
+<p>Imdnt, (4) Avachit Pir, (5) Buran Sdheb shakes on the Shiwardtri day, that is the 18th and (5) Mira Sdheb of Miraj, All these of the dark half of Mégha, and on the Réna-</p>
+<p>Pirs have been supplied with annual grants of nawami day 2. ¢. the 9th of the bri_ht half of money by the Kolhapur State.? Chaitra, at the time of the worship called</p>
+<p>At Ubhéddnda in the Vengurla taluka of Bhajan. Among the tombs held most sacred the Ratnagiri District some Hindus have adoptby the Hindus of the Konkan may be iaentioned ed the worship of Mahomedan saints, Mahothe following viz: Bhujang Swami of Lokapur, medan Pirs are worshipped in the month of Rémdds Swanii, the Samddhi of Shri Shankar4-</p>
+<p>Moharram, On these occasions Hindus beg chérya. at Shirgaon, Chintaman Swami of in the town in the disguise of Fakirs, and the Murgud, and the Samddhi of Mangalmarti alms thus obtained are offered to the Pir. Morya at Chinchwad near Poona, All these</p>
+<p>They make offerings of water tothe Pirs, while Swémis were Brahimachdris or bachelors, and the fabuts are being carried to the sea for they spent their lives in the service of God and immersion, But this practice is being slowly preached virtue and morality to the masses, These Samadhis are of two kinds: (1) of saints discontinued,? © after death, and (2) of saints on the point of</p>
+<p>At Béandivade in the Ratndgiri District death, The third kind is called Jal Samadhi,</p>
+<p>Hindus offer cocoanuts and khichadi to the i.e. immersion in water, but no tomb of the</p>
+<p>Pirs at the time of the Moharram, and at some latter kind is to be found in this Province, It places a lamp is kept burning every Monday in is said that, if a lime is placed above the Samdhonour of a Pir,4 dhi of Bhujanga Swdmi, it begins to shake at</p>
+<p>At Kalbddevi in the Ratndgiri taluka there the time of the Arti ceremony, The present is a tomb of a Musalmén saint who is worshipdisciple of Bhujanga Swéumi sits in (Samddhi)</p>
+<p>ped by the Hindus. Similarly there is a Pir meditation continuously for four to eight days.</p>
+<p>at Gaonkhddi in the Réjépur taluka who is There prevails a belief at Kolhapur that the held in reverence even by high caste Hindus.® swémi whose body is buried in the tomb at</p>
+<p>At Ade in the Dapoli taluka of the Ratnagiri Chinchwad is still alive, Some years ago when</p>
+<p>District there is a tomb of a Musalman saint the present disciple of the Chinchwad Swami which is worshipped by the Hindus including was anxious to take Samddh, he hada dream in the Brahmans, The building and also the which the swdmi in the tomb told him that he mosque in that village have been repaired from was still living in that Samdédhi, and that therecontributions obtained from highclass Hindus,®</p>
+<p>Many Hindus of Devagadin the Ratnigiri fore there was no need for his disciple to take</p>
+<p>District worship Musalman saints, Occasional- Samddk, We was thus obliged to forego the ly they offer cocoanuts to tébuts, and throw project. The Peshwas of Poona, who were staunch devotees of the Chinchwad smdmi, and red powder over them, They also make vows to the Pirs,? by whose favour they were raised to a position<sup id="fnref:p49-1"><a class="footnote-ref" href="#fn:p49-1">30</a></sup><sup id="fnref:p49-2"><a class="footnote-ref" href="#fn:p49-2">31</a></sup><sup id="fnref:p49-3"><a class="footnote-ref" href="#fn:p49-3">32</a></sup><sup id="fnref:p49-4"><a class="footnote-ref" href="#fn:p49-4">33</a></sup><sup id="fnref:p49-5"><a class="footnote-ref" href="#fn:p49-5">34</a></sup> There are two Pirs at Vijayadurg who are of the locality. It is said that the cultivators worshipped by the Hindus. The same practice of the village once lost their cattle, and that a Fakir attributed the loss to the rage of the prevails at Rajdpur and Khérepdtan,</p>
+<p>Pir. Since that time they are careful to worship At Chauk in the Karjat taluka of the Kolaba the saint, and the result is that there has been District some Hindus worship Pirs, The no disease ameng their cattle. They offer members of the Ketkar family of Chauk are</p>
+<p>Malinda i. e, bread and jdgri, to the Pir every the Pujdris or ministrants of the Mlusalmdn</p>
+<p>Thursday.§ saint known as Bdva Mélangad, This shows</p>
+<p>The Hindu inhabitants of MidJéd in the that even Brdhmans worship Musalman</p>
+<p>Thana District sprinkle water over the roads saints,?</p>
+<p>by which the tdbuts are to pass, and allow The tomb of Bavé Mélangad situated in their children to pass beneath the tdbuts, the Koldba District is worshipped first by a</p>
+<p>Some throw sweetmeat on the tdbuts, and Brdéhman and then by Musalmans, The Brahdistribute the same to the poor.? man worshipper performs this task more for</p>
+<p>At Shirgaon.in the Mdhim taluka of the the pecuniary benefit which he derives from the</p>
+<p>Thana District some Hindus make vows to the worship than from faith in the divinity of local Pir and take part in the tdbut procession. the Pir,3</p>
+<p>They pour water over the feet of the tdbut At Poladpur inthe Mahdd talwka of the bearers, and throw abir (black scented powder) Kolaba District there are no instances of and flowers on the tdbuts, They also distribute Musalman saints being worshipped by Hindns, to the fakirs Malinda, or Khichadi,10 but persons wishing to have children make</p>
+<p>The Mujdwar (priest) of the saint Walli vows to Pirs, and children born by the favour</p>
+<p>Amir Shaha of Shahépur in the Théna of such Pirs are required to assume the robe of a Fakir during the Moharram festivities,4</p>
+<p>District is a Mardtha by caste,1 The practice of worshipping such saints</p>
+<p>In the Kolhdpur District Pirs are held in exists at Khopoli in the Koldba District, great reverence by Hindus. They make vows Persons in’ trouble, or desirous of getting to the Pirs in order to get a son, and when children, make vows to the saint Im4m Hussein, their object is fulfilled they offer a preparation and when their desires are fulfilled they dress of Til (sesamum) and sugar called Rewadi, themselves as Fakirs and beg at certain places and other sweets called Chonge, Malinda and during the Moharram festivities,&gt; A certain</p>
+<p>Pedhe at the time of Moharram, They also Lakshman Gangédhar Joshi of Rewdanda in give Fakiri to their sons in the tdbut season, the Koldba District is the Mujdwar (priest or</p>
+<p>Some of them even bring a tébut and Nél ministrant) of a Musalman saint Chénsewalli sdheb to their houses, and spend much money and he holds an Indém in connection with his office of Mujdawar of the saint’s Darga on them for illuminations, ete, They dance from one Nédlpir to the other saying that the At Akshi in the Koldba District there is a tomb of a Pir which is worshipped by lower</p>
+<p>Nalpir has entered their bodies, While going class Hindus such as Kolis, Mélis and through the streets they cry out very loudly Bhandéris,?</p>
+<p>the words ‘Yalli Dhulla’. The holiday of the The Hindus of Bhuwan in the Murbéd</p>
+<p>Moharram is obsereved for ten days, On the taluka of the Koléba District worship the Pir tenth day the tébuts and the Ndlpirs ave taken<sup id="fnref:p50-1"><a class="footnote-ref" href="#fn:p50-1">35</a></sup><sup id="fnref:p50-2"><a class="footnote-ref" href="#fn:p50-2">36</a></sup><sup id="fnref:p50-3"><a class="footnote-ref" href="#fn:p50-3">37</a></sup><sup id="fnref:p50-4"><a class="footnote-ref" href="#fn:p50-4">38</a></sup><sup id="fnref:p50-5"><a class="footnote-ref" href="#fn:p50-5">39</a></sup><sup id="fnref:p50-6"><a class="footnote-ref" href="#fn:p50-6">40</a></sup><sup id="fnref:p50-7"><a class="footnote-ref" href="#fn:p50-7">41</a></sup><sup id="fnref:p50-8"><a class="footnote-ref" href="#fn:p50-8">42</a></sup><sup id="fnref:p50-9"><a class="footnote-ref" href="#fn:p50-9">43</a></sup></p>
+<p>To walk round Pipal. and Umbar trees, to to the viver for the purpose of iumersion.</p>
+<p>cireumambulate thie temple of 4 particular While returning home from the river with the deity, and lo make vows to that deity, to recite bundle of the Patka of Ndipir on their heads or have recited the holy scripture Harivansha, they cty out loudly the following words: “Alabiddyo dla biddésha. ya Husan bani are methods in practice for cure of barrennes&#36;</p>
+<p>at Achre in the Malwan taluka of the alidoshdéke sultdn albida”, On the third day after the immersion of tébués into the river,</p>
+<p>Ratnigiri District.6</p>
+<p>At Vijayadurg in the Ratndgiri District, it the Pirs devotees kill a goat in the name of their patron Pir and make a preparation of is believed that beating a woman at the time the goat’s flesh called Konduri 1 of an eclipse is one of the surest methods of curing. barrenness,</p>
+<p>Some people give charity, The following rites are in vogue for the observe fasts, worship certain deities and cure of barrenness in the village of Dabhol in wake vows to them to obtain children,* the Ratnagiri District—(1) Walking round</p>
+<p>At Ubhddanda in the Ratnagiri District, the Pipa! tree daily; (2) Observing a fast for stealing the idol of Krishna when it is being sixteen successive Mondays; (3) Performing worshipped on the 8th day of the dark half the worship of Shiva after observing the of Shrdwan (August), the birth day of the aforesaid fast.?</p>
+<p>god. Krishna, and putting a cocoanut or a At Kalshe in the Mdélwan taluka of the betelnut in its place is believed to be the best Ratnigiri District a barren woman is required</p>
+<p>- method of curing barrenness.&#36; to walk round a Pipal tree every day in the</p>
+<p>At Chauk in the Kolaba District, the same ‘morning, and if the barrenness be attributed plan of stealing the idol of the god Krishna is to the disfavour of any deity or the attack of vbserved as a cure for barrenness. But here an evil spirit, the same deity or the evil spirit the idol is returned with great pomp, and re-is invoked and worshipped by the woman herplaced in its original place after the birth of a self, or through a medium who knows the child.</p>
+<p>The godlings Hanumdn and Bawan appropriate mode of worship.?</p>
+<p>Vir are also worshipped for the cure of To steal an earthen image of the God barrenness,® Ganpati, to wake a cross or a Swastika on the</p>
+<p>At Poladpur in the. Kol4ba District the bodies of children with marking nut, and the favourite method of curing barrenness is to worship of the god Méruti or some other obtain copper amulets and black or red cottun powerful deity at midnight in the no moon by strings from a Fakir,}0 a barren woman, after divesting herself of her</p>
+<p>The following are the methods in vogue for clothes, are rural methods for the cure of the cure of barrenness at Khopoli in the barrenmness observed at Anjarle and other</p>
+<p>Kolaba District. places in the Dapoli taluka of the Ratnagiri</p>
+<p>(1) To inquire from a sorcerer the cause District.4 of barrenness, and then to perform the rites the Ratnagiri District At Béndivade in mentioned by him. copper amulets and black cotton strings are</p>
+<p>(2) To use copper amulets and cotton used to cure barrenness. Some people make strings taken froma Méntrik i. e., one well - vows to a particular deity, and some perform<sup id="fnref:p51-1"><a class="footnote-ref" href="#fn:p51-1">44</a></sup><sup id="fnref:p51-2"><a class="footnote-ref" href="#fn:p51-2">45</a></sup><sup id="fnref:p51-3"><a class="footnote-ref" href="#fn:p51-3">46</a></sup><sup id="fnref:p51-4"><a class="footnote-ref" href="#fn:p51-4">47</a></sup><sup id="fnref:p51-5"><a class="footnote-ref" href="#fn:p51-5">48</a></sup><sup id="fnref:p51-6"><a class="footnote-ref" href="#fn:p51-6">49</a></sup><sup id="fnref:p51-7"><a class="footnote-ref" href="#fn:p51-7">50</a></sup><sup id="fnref:p51-8"><a class="footnote-ref" href="#fn:p51-8">51</a></sup><sup id="fnref:p51-9"><a class="footnote-ref" href="#fn:p51-9">52</a></sup><sup id="fnref:p51-10"><a class="footnote-ref" href="#fn:p51-10">53</a></sup></p>
+<p>At Wade in the Thana District,women make " (3) To walk round the Tulsi (basil)</p>
+<p>yows.even to minor deities such as Chedoba plant or the Pipal or Banyan tree daily in the to get rid of barrenness, They also use copper morning after worshipping it.</p>
+<p>amulets and cotton strings procured from a (4) . To feed another woman’s child, or tv sorcerer well versed in the use of mantras.* ‘give milk to a child.?</p>
+<p>At Dahigaon in the Thana District the At Nata in the -Kolaba District, a woman worship of the god Shri Satya Narayan is wishing to have a child is required io strike held to cure barrenness,-</p>
+<p>Some women also with a knife the Jack, the Tamarind, and the distribute to the poor jd@gri equal to the Champa trees during an eclipse. . Itisbelieved weight of a child.®. that by so doing the woman will bear a child,</p>
+<p>At Dehari in the. Murbdd taluka of the and the trees will also bear flowers and fruits.” At Medhe in the Roha taluka of the Koléba</p>
+<p>Thana District, the village deity Dehari Mata is invoked and worshipped by women for the District, the following methods are in vogue cure of barrenness.® In the Kolhapur District, for the cure of barrenness:— the help of the family deities and of the (1) Te worship the god Shiva and to household deities is invoked. Women take observe fasts on Mondays.</p>
+<p>turns round the Banyan, Pipal and Umbar, (2) To worship the god Ganpati and to trees, Some make vows to the geds, and . observe fasts on Sankasthi chaturthi i, e., the fourth day of the dark half of every month.</p>
+<p>perform certain propitiatory rites as well as the Ndérdyan Nagabali, It is believed that (3) To walk round the temple of Méruti the children do not live long if a member of the and Pipal and Umbar trees every day, in the family has killed a snake, or if the funeral morning,® rites of a person in the family have remained At Padaghe in the Bhiwandi taluka of the unperformed. The following ceremony is Thana District, images of Rama and Krishna known as Ndrdyan Négabali. A snake is made are put into the lap of a barren woman en from the flour of Rdla (panic seed), and their respective birthdays 7, e., the 9th day of another made of gold is put into it, It is then the bright half of Chaitra, and the &amp;th day burnt like a dead budy, All the ordinary of the dark half of Shréwan, Cocoanuts are funeral rites are performed. After performing the eleventh day rites, homa, i.e., sacred fire, also placed in her Jap with these images.* is kindled at night time, and after keeping At Manikpur in the Thana District the vigil for the whole night, milk and a dakshana goddess Shitala is worshipped by women to are given to Brdhmans, A feast is given to cure barrenness. They observe fasts, and go eleven Brahmans on that day. On the twelfth to the temple of the goddess bare-footed with day sixteen Bréhmans are fed, and on the their hair loose and throwing milk on their thirteenth, five Brahmans are given a feast, path, They offer to the goddess wooden cradles after performing the Shrdddha rites. On the and children’s toys in fulfilment of their fourteenth day, again, a feast is given to about</p>
+<p>100 to 500 Brdhmans according to the means vows,® At Shirgaon in the Mahim taluka of the</p>
+<p>It is believed that, after the per-</p>
+<p>‘of the host.</p>
+<p>formance of these rites, the soul of the deceased Thana District, it is said that the repetition reaches heaven, and there is an end to the of the mantra“ Santén Gopdl jay” is resorted troubles and misfortunes of the family,1° to as a cure for barrenness.®<sup id="fnref:p52-1"><a class="footnote-ref" href="#fn:p52-1">54</a></sup><sup id="fnref:p52-2"><a class="footnote-ref" href="#fn:p52-2">55</a></sup><sup id="fnref:p52-3"><a class="footnote-ref" href="#fn:p52-3">56</a></sup><sup id="fnref:p52-4"><a class="footnote-ref" href="#fn:p52-4">57</a></sup><sup id="fnref:p52-5"><a class="footnote-ref" href="#fn:p52-5">58</a></sup><sup id="fnref:p52-6"><a class="footnote-ref" href="#fn:p52-6">59</a></sup><sup id="fnref:p52-7"><a class="footnote-ref" href="#fn:p52-7">60</a></sup><sup id="fnref:p52-8"><a class="footnote-ref" href="#fn:p52-8">61</a></sup></p>
+<p><em>Scan pages 44–52 of the <a href="https://www.indianculture.gov.in/rare-books/title=Folk_Lore_Notes_Vol._II:_Konkan/nid=242170">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p44-1">
+<p>School Master, Ubhdddnda, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p44-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p44-2">
+<p>School Master, Kdlse, Ratndgiri, \: .. ! School Master, Pendur, Ratndgiri,&#160;<a class="footnote-backref" href="#fnref:p44-2" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-1">
+<p>School Master, Navare, Ratnigiri,&#160;<a class="footnote-backref" href="#fnref:p45-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-2">
+<p>School Master, Basani, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p45-2" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-3">
+<p>Schoal Master, Dabhol, Ratnagiri,</p>
+<p>&amp; School Master, Ndéringrc, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p45-3" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-4">
+<p>School Master, Shiravde, Ratadgiri.&#160;<a class="footnote-backref" href="#fnref:p45-4" title="Jump back to footnote 6 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-5">
+<p>Schoo! Master, Béndivade, Ratndgir’,&#160;<a class="footnote-backref" href="#fnref:p45-5" title="Jump back to footnote 7 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p45-6">
+<p>School Master, Anjarle, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p45-6" title="Jump back to footnote 8 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-1">
+<p>School Master, Vijayadurg, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p46-1" title="Jump back to footnote 9 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-2">
+<p>School Master, Fonde, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p46-2" title="Jump back to footnote 10 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-3">
+<p>School Master, Devgad, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p46-3" title="Jump back to footnote 11 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-4">
+<p>School Master, Mitbav, Ratnagiri.</p>
+<p>[Skt.] School Master, Khopoli, Koléba.&#160;<a class="footnote-backref" href="#fnref:p46-4" title="Jump back to footnote 12 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p46-5">
+<p>School Master, Poladpur, Koldba,</p>
+<p>T School Master, Chaul, Koldba.&#160;<a class="footnote-backref" href="#fnref:p46-5" title="Jump back to footnote 13 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-1">
+<p>School Master, Ndgothane, Koldba.&#160;<a class="footnote-backref" href="#fnref:p47-1" title="Jump back to footnote 14 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-2">
+<p>School Master, Chidbran, Koaldba,.&#160;<a class="footnote-backref" href="#fnref:p47-2" title="Jump back to footnote 15 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-3">
+<p>School Master, Shirgaon, Thana, 3-School Master, Vavanje, Koldba.&#160;<a class="footnote-backref" href="#fnref:p47-3" title="Jump back to footnote 16 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-4">
+<p>Rao Saheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p47-4" title="Jump back to footnote 17 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-5">
+<p>School Master, Maldd, Thana,&#160;<a class="footnote-backref" href="#fnref:p47-5" title="Jump back to footnote 18 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-6">
+<p>School Master, Shiroda, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p47-6" title="Jump back to footnote 19 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p47-7">
+<p>School-Master, Pendur, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p47-7" title="Jump back to footnote 20 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-1">
+<p>School Master, Sakharang, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p48-1" title="Jump back to footnote 21 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-2">
+<p>School Master, Néringre, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p48-2" title="Jump back to footnote 22 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-3">
+<p>School Master, Adivare, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p48-3" title="Jump back to footnote 23 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-4">
+<p>School Master, Chauk, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p48-4" title="Jump back to footnote 24 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-5">
+<p>School Master, Akshi, Koldba.&#160;<a class="footnote-backref" href="#fnref:p48-5" title="Jump back to footnote 25 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-6">
+<p>School Master, Vdda, Thana. [Skt.] School Master, Padghe, Thana.&#160;<a class="footnote-backref" href="#fnref:p48-6" title="Jump back to footnote 26 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-7">
+<p>School Master, Dabdnu, Thana.&#160;<a class="footnote-backref" href="#fnref:p48-7" title="Jump back to footnote 27 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-8">
+<p>School Master, Umbergaon, Thana.&#160;<a class="footnote-backref" href="#fnref:p48-8" title="Jump back to footnote 28 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p48-9">
+<p>School Master, Shirosi, Thana.</p>
+<p>TL School Master, Mdnikpur, Théna.&#160;<a class="footnote-backref" href="#fnref:p48-9" title="Jump back to footnote 29 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-1">
+<p>Rdo Sdéheb Shelke, Kolhapur.&#160;<a class="footnote-backref" href="#fnref:p49-1" title="Jump back to footnote 30 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-2">
+<p>School Master, Umela, Thana.&#160;<a class="footnote-backref" href="#fnref:p49-2" title="Jump back to footnote 31 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-3">
+<p>School Master, Bandivade, Ratnagiri,&#160;<a class="footnote-backref" href="#fnref:p49-3" title="Jump back to footnote 32 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-4">
+<p>School Master, Ubhd4dadnda, Ratnégiri.</p>
+<p>€ School Master, Murud, Ratnégiri,&#160;<a class="footnote-backref" href="#fnref:p49-4" title="Jump back to footnote 33 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p49-5">
+<p>School Master, Basani, Ratnégiri.</p>
+<p>? School Master, Devagad, Ratnégiri,&#160;<a class="footnote-backref" href="#fnref:p49-5" title="Jump back to footnote 34 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-1">
+<p>School Master, Vijaydurg, Ratnégiri,&#160;<a class="footnote-backref" href="#fnref:p50-1" title="Jump back to footnote 35 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-2">
+<p>School Master, Chauk, Koldba,&#160;<a class="footnote-backref" href="#fnref:p50-2" title="Jump back to footnote 36 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-3">
+<p>School Mastery Chidhran, Koldba.&#160;<a class="footnote-backref" href="#fnref:p50-3" title="Jump back to footnote 37 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-4">
+<p>Schoo! Master, Poladpur, Koléba,&#160;<a class="footnote-backref" href="#fnref:p50-4" title="Jump back to footnote 38 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-5">
+<p>School Master, Khopoli, Koldba.&#160;<a class="footnote-backref" href="#fnref:p50-5" title="Jump back to footnote 39 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-6">
+<p>School Master, Chow], Koldba. T School Master, Akshi, Koldba.&#160;<a class="footnote-backref" href="#fnref:p50-6" title="Jump back to footnote 40 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-7">
+<p>School Master, Bhuwany Thana. [Skt.] School Master, Maldd, Thana.&#160;<a class="footnote-backref" href="#fnref:p50-7" title="Jump back to footnote 41 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-8">
+<p>School Master, Shirgaon, Thana.&#160;<a class="footnote-backref" href="#fnref:p50-8" title="Jump back to footnote 42 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p50-9">
+<p>School Master, Shirosi, Théna. versed in the mantras, the rite of Ndgabali,5&#160;<a class="footnote-backref" href="#fnref:p50-9" title="Jump back to footnote 43 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-1">
+<p>School Master, Dabhol, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p51-1" title="Jump back to footnote 44 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-2">
+<p>Réo Saheb Shelke, Kolhapur,&#160;<a class="footnote-backref" href="#fnref:p51-2" title="Jump back to footnote 45 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-3">
+<p>School Master, Anjarle, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p51-3" title="Jump back to footnote 46 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-4">
+<p>School Master, Kalshe, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p51-4" title="Jump back to footnote 47 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-5">
+<p>School Master, Achre, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p51-5" title="Jump back to footnote 48 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-6">
+<p>School Master, Bdndivade, Ratnagiri.&#160;<a class="footnote-backref" href="#fnref:p51-6" title="Jump back to footnote 49 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-7">
+<p>School Master, Ubhdddnda, Ratnégiri;&#160;<a class="footnote-backref" href="#fnref:p51-7" title="Jump back to footnote 50 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-8">
+<p>School Master, Vijayadurg, Ratndgiri.&#160;<a class="footnote-backref" href="#fnref:p51-8" title="Jump back to footnote 51 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-9">
+<p>School Master, Poladpur, Koldbas&#160;<a class="footnote-backref" href="#fnref:p51-9" title="Jump back to footnote 52 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p51-10">
+<p>School Master, Chauk, Koldba.&#160;<a class="footnote-backref" href="#fnref:p51-10" title="Jump back to footnote 53 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-1">
+<p>School Master; Nata, Koldba.&#160;<a class="footnote-backref" href="#fnref:p52-1" title="Jump back to footnote 54 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-2">
+<p>School Master, Khopoli, Kolaéba.&#160;<a class="footnote-backref" href="#fnref:p52-2" title="Jump back to footnote 55 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-3">
+<p>School Master, Padaghe, Thana,&#160;<a class="footnote-backref" href="#fnref:p52-3" title="Jump back to footnote 56 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-4">
+<p>School Master, Medhe, Koldba,</p>
+<p>_ € School Master, Shirgaon, Thdéna,&#160;<a class="footnote-backref" href="#fnref:p52-4" title="Jump back to footnote 57 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-5">
+<p>School Master, Manikpur, Thana,</p>
+<p>&amp; School Master, Dahigaon, Thana.&#160;<a class="footnote-backref" href="#fnref:p52-5" title="Jump back to footnote 58 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-6">
+<p>School Master, Wade, Thana.&#160;<a class="footnote-backref" href="#fnref:p52-6" title="Jump back to footnote 59 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-7">
+<p>Réo Saheb Shelke, Kolhdépur.&#160;<a class="footnote-backref" href="#fnref:p52-7" title="Jump back to footnote 60 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p52-8">
+<p>School Master, Dehari, Thdna.&#160;<a class="footnote-backref" href="#fnref:p52-8" title="Jump back to footnote 61 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-iii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 3. CHAPTER III">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+3. CHAPTER III
+</div>
+</div>
+</a>
+<a href="chapter-v.html" class="md-footer__link md-footer__link--next" aria-label="Next: 5. CHAPTER V">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+5. CHAPTER V
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
