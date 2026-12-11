@@ -1,0 +1,870 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-beaconsecondrea00fassgoog-text/phonetic-tables.html">
+<link rel="prev" href="david-and-goliath-ii.html">
+<link rel="next" href="../lib-betelnutswhatthe00guituoft-text/index.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>PHONETIC TABLES - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#phonetic-tables_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+PHONETIC TABLES
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">The Beacon Second Reader (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="title-pages-and-contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+Title Pages and Contents
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-beacon-second-reader.html" class="md-nav__link">
+<span class="md-ellipsis">
+THE BEACON SECOND READER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="contents.html" class="md-nav__link">
+<span class="md-ellipsis">
+CONTENTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-shoemaker-and-the-elvesi.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. THE SHOEMAKER AND THE ELVES—I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-ship.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. THE SHIP
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wolf-and-the-seven-young-kidsi.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. THE WOLF AND THE SEVEN YOUNG KIDS—I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="they-did-nt-think.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. THEY DID N’T THINK
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="tom-thumbi.html" class="md-nav__link">
+<span class="md-ellipsis">
+5. TOM THUMB—I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="suppose.html" class="md-nav__link">
+<span class="md-ellipsis">
+6. SUPPOSE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="cinderella-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+7. CINDERELLA — I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="raindrops.html" class="md-nav__link">
+<span class="md-ellipsis">
+8. RAINDROPS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-four-friends-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+9. THE FOUR FRIENDS —I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mother-frosti.html" class="md-nav__link">
+<span class="md-ellipsis">
+10. MOTHER FROST—I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="mother-frost-ie.html" class="md-nav__link">
+<span class="md-ellipsis">
+11. MOTHER FROST — IE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="if-ever-i-see.html" class="md-nav__link">
+<span class="md-ellipsis">
+12. IF EVER I SEE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="why-the-bears-tail-is-short.html" class="md-nav__link">
+<span class="md-ellipsis">
+13. WHY THE BEAR’S TAIL IS SHORT
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rumpelstiltskin-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+14. RUMPELSTILTSKIN — I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="rumpelstiltskin-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+15. RUMPELSTILTSKIN — II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-golden-touch-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+16. THE GOLDEN TOUCH —I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="over-in-the-meadow.html" class="md-nav__link">
+<span class="md-ellipsis">
+17. OVER IN THE MEADOW ¥*
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-bell-of-atri.html" class="md-nav__link">
+<span class="md-ellipsis">
+18. THE BELL OF ATRI
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-baby.html" class="md-nav__link">
+<span class="md-ellipsis">
+19. THE BABY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="bruce-and-the-spider.html" class="md-nav__link">
+<span class="md-ellipsis">
+20. BRUCE AND THE SPIDER
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-wise-little-pig.html" class="md-nav__link">
+<span class="md-ellipsis">
+21. THE WISE LITTLE PIG
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-indian-storyi.html" class="md-nav__link">
+<span class="md-ellipsis">
+22. AN INDIAN STORY—I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-indian-story-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+23. AN INDIAN STORY —II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="an-indian-story-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+24. AN INDIAN STORY —III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-good-play.html" class="md-nav__link">
+<span class="md-ellipsis">
+25. A GOOD PLAY
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dick-whittington-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+26. DICK WHITTINGTON —I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="dick-whittington-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+27. DICK WHITTINGTON — II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="if-i-were-up-there.html" class="md-nav__link">
+<span class="md-ellipsis">
+28. If I were up there,
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="briar-rosei.html" class="md-nav__link">
+<span class="md-ellipsis">
+29. BRIAR ROSE—I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="all-things-beautiful.html" class="md-nav__link">
+<span class="md-ellipsis">
+30. ALL THINGS BEAUTIFUL
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="the-baker-boys-and-the-beesii.html" class="md-nav__link">
+<span class="md-ellipsis">
+31. THE BAKER BOYS AND THE BEES—II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="falling-snow.html" class="md-nav__link">
+<span class="md-ellipsis">
+32. FALLING SNOW
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="little-goody-two-shoes.html" class="md-nav__link">
+<span class="md-ellipsis">
+33. LITTLE GOODY TWO SHOES
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="little-goody-two-shoes-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+34. LITTLE GOODY TWO SHOES — II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="little-goody-two-shoes-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+35. LITTLE GOODY TWO SHOES — III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="good-night-and-good-morning.html" class="md-nav__link">
+<span class="md-ellipsis">
+36. GOOD NIGHT AND GOOD MORNING
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="david-and-goliath-i.html" class="md-nav__link">
+<span class="md-ellipsis">
+37. DAVID AND GOLIATH —I
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="david-and-goliath-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+38. DAVID AND GOLIATH — II
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+PHONETIC TABLES
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="phonetic-tables.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+PHONETIC TABLES
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#phonetic-tables_1" class="md-nav__link">
+<span class="md-ellipsis">
+PHONETIC TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#phonetic-tables_1" class="md-nav__link">
+<span class="md-ellipsis">
+PHONETIC TABLES
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="phonetic-tables">PHONETIC TABLES<a class="headerlink" href="#phonetic-tables" title="Permanent link">&para;</a></h1>
+<h2 id="phonetic-tables_1">PHONETIC TABLES<a class="headerlink" href="#phonetic-tables_1" title="Permanent link">&para;</a></h2>
+<p>The strictly new matter, which includes the last ten pages, should receive special emphasis and care in its development and drill.</p>
+<p>REVIEW OF THE VOWELS 4, e, i, 0, and u fix jut fob jig lag rid tug kin van yet fog cab bog pod vex wed box mix wax cud» Yes Jug Kid Sit Six Pug Jim Yell Red Fox Keg Dug Win Ned Will Puff Hug Bess Rub Vim</p>
+<p>167</p>
+<p>168 In the following words a blend of two consonants follows the vowel. felt tilt elm elk self kilt sick rich loft link silk lank test gilt dish lock limp tuft hilt nick gust bulk pelt lint dust land gush wilt belt sack pick hack lent sent mist sink bunt lash lend rush sash hush rust luck such king dusk ring fond hulk dent sunk lack kick sank desk bank hint welt wing back wink sulk bent went lamp must rock pack hand wind lump wick duck bunk punt mock husk band much bump mush bend jump mend hump pump bond musk damp</p>
+<p>169 In the following words a blend of two consonants pre-<sup id="fnref:p174-1"><a class="footnote-ref" href="#fn:p174-1">1</a></sup></p>
+<p>170 The correct pronunciation of wh is important. In reality</p>
+<p>171 In the following words the vowel is long because of final e. tide - rote rite fade core gore lute five trade glide tone pole live plate wore cope lobe tore crave - drive tube lane hive spore pride wipe bide save globe stove slate pore rave snipe snore mere flake cove stone spine store stole cave flame blade - mute wide stale grove crime stake hone mete grape shave skate mine wake smite grime spike more wave white stride brake score slope drone —_ spade spoke fume strife twine shape snake wade slime strive whale strike slave mode stripe blame stroke shine smile swore scrape smoke shade shore shame throne</p>
+<p>172 The following words illustrate the effect of final e in<sup id="fnref:p177-1"><a class="footnote-ref" href="#fn:p177-1">2</a></sup></p>
+<p>173 Before r the sounds of the vowels a, e, i, and wu are</p>
+<p>174 In the words of this table ea and ee have the long sound of e. fear tear lean heap fleet thee east ease keep beef near plea heed greet year freed dean team weed ream tease deed treat wean teach ’ sheet yeast meet spree plead sheaf mead steep sheer eaves greed creak creek shear spear breed agree sneer bleed speed beach sheen green preen cheap sweep sheep reach street freeze dream tweed fleece cream “ weave screen peach gleam wheat streak bream leaves cleans crease teapot beams _ please greedy Kaster spleen breeze _— gleans squeak beaver season grease sneeze wheeze sheath stream reason teacher sheaves scream beacon</p>
+<p>175 In the words of this table ai and ay have the long sound of a. rail lain hail bail flail slay fray ~~ nail bait frail vain mail gray clay paid dray bray main wail pray raise saint stray snail faint staid away paint faith train gayly spray chain plain maid stain strain waist braid drain grain praise strait twain claim sway sprain raisin afraid dainty In the words of this table oa and oe have the long sound of o. oats soar - floe roar coat coax float oak goal soap roam hoed load loan soak whoa loam boat goat moat cloak coarse foam roast toast groan throat — shoal croak coast loaves hoarse moan coach board</p>
+<p>176 In the words of this table ze and final y take the long<sup id="fnref:p181-1"><a class="footnote-ref" href="#fn:p181-1">3</a></sup></p>
+<p>177 In th2 words of this table au and aw take the sound of a in all.</p>
+<p>Paul flaw jaw claw haul faun bawl thaw slaw yawn</p>
+<p>“Maud fault hawk daub fraud fawn vault brawl gauze cause lawful crawl dawn drawl pawn awful brawn drawn straw pauper awning lawyer pause spawn caucus In the words of this table ow and ow are pronounced alike. gout rout pout</p>
+<p>SCOW scour down shout town trout scout cloud proud tower snout prow flour south scowl pouch mount bound aloud stout spout power crowd pound crouch count about towel sound couch blouse devout found growl wound frown grouse clown vowel shroud drown sprout flower round shower mound ground</p>
+<p>178 In the following list of words oo is pronounced like u in rude. boot cool tool pool roof poor root toot loop loon soon food hoot boor rood noon coop hoop hoof coon loom loose moor boon sloop proof stoop troop stool spool boost noose sooth room boom croon moon mood roost shoot broom doom goose scoop tooth bloom brood gloom groom swoop swoon spoon moose choose groove Review the sound of qu. quilt quid quill equip quit quell = quite quiz quire quail queer quote quest quick squire squirt queen quince quake squint squaw quack squirm square quaint squeak squeal quench squeeze squirrel</p>
+<p>179</p>
+<p>REVIEW loft due sly card ear stir why cliff tied cue curl hilt jaw coil turn boil cloy clay nail tube lute mail rose spar crag slay</p>
+<p>Paul flaw hoof haul firm quill sank gore pray boot herd stew heap wore fried twin tried stun stem bless — smile term</p>
+<p>SCOW mew glean trout froze glide mere slave sheaf store team more quite noise mode daub boom shore mend stoop score gauze sheet much chain stone grime hawk shark grunt</p>
+<p>. moon pawn peach quick block quack pump snake sound pouch march queen smash smoke switch stump cramp</p>
+<p>180 REVIEW (conTINUED) sky glare rely tress room skill doily gruff plied royal gayly tooth sloop scrap scare pried coast spurt snare ensue croak perch strife twain strait growl flower stripe noose gauze awful parch smart power annoy strive stride choice blame moose churn loaves afraid starch throat sinew beaver oyster rescue coarse praise poison lawful sprain teapot struck breezy hoarse anoint squeal choose squint sprout screen groove shower twitch blouse scrape grouse supply stretch dainty throne caucus shroud square pauper season reason sprawl auburn teacher subdue freezer awning mildew employ smirch pewter squirm comply squirrel preacher squeeze</p>
+<p>181 In the following list of words ¢ is soft before e or 1.<sup id="fnref:p186-1"><a class="footnote-ref" href="#fn:p186-1">4</a></sup></p>
+<p>182 K and ck are sounded exactly alike. Their use is not</p>
+<p>183 Teh generally has the same sound as ch. Ch usually</p>
+<p>184 In the following list of words te has the sound of long e. field niece priest piece shield grief yield siege thief relief brief chief fiend shriek believe In the following list of words o has a sound midway between its sound in for and in foz. cost moss song broth frost soft toss long cloth strong lost loss tong froth loft In the following list of words a has the sound of short 0. was wand swap what swamp wad wash swan want wander wan wasp swab watch washer Two vowels together are often sounded separately. fuel poem giant quiet duel poet idea gruel truant suet diet real trial pliant dial Tion and sion are pronounced shun. nation mention vision tension session ration pension _ notion mission station option fraction motion passion action</p>
+<p>185</p>
+<p>REVIEW defy fuel snail cede bare field skirt thief - stare gruel trial mete roost ledge away deny quiet fence mere grace paint quail dried share snore</p>
+<p>, whist niece judge braid spare value growl crawl. -- yeast poem scowl giant</p>
+<p>Maud goose argue moist drawl groan yawn swore mirth coach raisin squirt oyster — boiler strain choice annoy swoon - broom priest gaudy gleans squaw - whisk quake truant sneeze rescue poison prince crouch sprout renew dredge</p>
+<p>‘motion flower greedy crease chance charm bridge mound believe.</p>
+<p>supply nation notion squeak shower lawyer plunge employ comply square quench awning mildew sheaves stream</p>
+<p>186 The following list contains words with the most common suffixes. jacket market velvet trumpet locket basket ticket thicket secret blanket bracket bucket goblet musket rocket gimlet closet carpet racket hornet mantle camel model parcel ravel panel saddle travel slumber chapel canter pickle lumber cinder printer master whisper helper sister corner barber under lobster farmer scamper winter number tumbler blunder jester §_—ippitcher milker farther monster marble — cycle uncle thimble jumble grumble stumble tingle tickle speckle candle nimble tumble ankle twinkle single dangle dimple</p>
+<p>187 cackle buckle magic picnic handle bundle frolic mimic simple wrinkle merit arctic solid limit habit infant stupid visit spirit distant rapid profit pulpit merchant timid ashes classes servant kisses dishes dresses brushes losses stitches bunches wishes lunches glasses matches pinches fishes branches churches goblin cabin driven robin sweeten quicken satin harden pumpkin napkin beacon shorten seven beckon reckon</p>
+<p>‘dragon blacken lemon prison sermon wagon melon lesson season mason fifty ugly milky angry sixty sadly dainty rusty hungry silky pantry empty</p>
+<p>188 finely.</p>
+<p>safely lately pages merely widely purely prices wages nicely lonely closely spices places races ages faces.</p>
+<p>stages cases cages laces blazes closes roses rises axes gazes noses hateful.</p>
+<p>sizes prizes uses wasteful helpful rival naval needful spiteful final vital cheerful thankful oval opal graceful truthful local legal wakeful careful floral fatal The following list contains words with the most common prefixes. awake abed afloat adorn afraid aloud asleep alert afire amid adrift ago about alas away agree alone ablaze award across again became become apart begin because around alive — untwist belong along abuse unhitch awhile unjust between depend unhurt began befall declare beside _ delay behave devote unbend demand before untrue. excite display unlock unchain displace unfit explode exceed — disgust unclean expand discharge decay expect — encamp depart dispute excel enrage enjoy defend dismiss expose inquire endure disturb excuse inclose enlarge forbid express explain inform forgive engrave intent forget require except insist exchange forsake unwind behind © invite explore rebound inflame exclaim unfold recess</p>
+<p>190 recite remark.</p>
+<p>reply repeat<sup id="fnref:p195-1"><a class="footnote-ref" href="#fn:p195-1">5</a></sup></p>
+<p>191 offer hater poker cuter hated wider cutter paper holy hatter spider taper holly riding favor diver bony ridding fever gallon bonny biting clover racer bogy bitting cider over boggy caning halo label</p>
+<p>Mary canning solo yellow planer polo jolly marry planner flabby mate jelly ruder shabby maker matter robed rudder ruddy taker robbed loping tulip dummy pining lopping cedar common pinning baker tamer moment tuning shady liner silent stunning lady ruby pacer tidy planing giddy bonnet planning sudden pony penny</p>
+<p>192 The following words illustrate silent £, g, w, 6, 1, t, and gh. knee . kneel knelt knell knit knife knot knock knob knew knave knead know knack gnat gnaw gnu gnash gnarl gnome wry wren wrist wrote write wrap. -—s- wring wrung wrong wrest wreck wrath wretch wreak wrench writhe wreath high sigh wright thigh _light fight tight sight. knight right fright plight night blight slight bright _ flight might caught naught taught daughter aught tightly brightly lightly lightning naughty climb comb crumb dumb lamb limb numb thumb ~~ debt doubt combing calf half balm calm chalk stalk walk _— folks talk often. soften castle jostle rustle thistle whistle chestnut fasten listen</p>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0182.jpg" alt="Page 182 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 182.</strong> Page 182 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0184.jpg" alt="Page 184 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 184.</strong> Page 184 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0185.jpg" alt="Page 185 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 185.</strong> Page 185 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0190.jpg" alt="Page 190 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 190.</strong> Page 190 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0192.jpg" alt="Page 192 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 192.</strong> Page 192 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0193.jpg" alt="Page 193 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 193.</strong> Page 193 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0194.jpg" alt="Page 194 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 194.</strong> Page 194 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0196.jpg" alt="Page 196 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 196.</strong> Page 196 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0197.jpg" alt="Page 197 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 197.</strong> Page 197 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0198.jpg" alt="Page 198 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 198.</strong> Page 198 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0200.jpg" alt="Page 200 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 200.</strong> Page 200 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0201.jpg" alt="Page 201 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 201.</strong> Page 201 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0202.jpg" alt="Page 202 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 202.</strong> Page 202 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<figure class="fig fig-diagram">
+<img src="img/scan-p0203.jpg" alt="Page 203 of the scan: a picture, a plate or a page with little text." loading="lazy" width="656" height="995">
+<figcaption><strong>Scan page 203.</strong> Page 203 of the scan: a picture, a plate or a page with little text.</figcaption>
+</figure>
+<p><em>Scan pages 172–203 of the <a href="https://archive.org/details/beaconsecondrea00fassgoog">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p174-1">
+<p>cedes the vowel. The vowel must be sounded with the preceding consonants. fled flog flag clip cliff grit slip grin frog grip slat trot trill stiff slop spot blot prig sled still sniff drip slap slab scan scud _ twit step spin brag span crab stag glen drag ‘slum stab crag trim skill skim slim glad crop drop snuff skin skip scab snob skull snip bled stun twin dress grab drill skiff from swell drug twig grim snap scum bran stub snag stem plum sped spill prop slam drum gruff snug tress snub smell spell brim bless spun the A is sounded before the w, and in the oldest English it was so written. This table combines the features of the two previous tables. wit chip flock crank _theft whit shut trick shock _ sling whet shed shelf trunk trust whig shop — swift plank sting whip shad: frock swing fresh whiff chub strap smith twist when shun prick string track whist trash brick smack crash whim chest crust stump stock which script scrub splash scrap whisk spend shred struck block ship cramp grunt scamp —_— frank chill smash __ print shrink throb chat twitch — stack thump pluck sprang spring drink thrush shrub. sham switch check stretch brush chess snatch thank scratch spank&#160;<a class="footnote-backref" href="#fnref:p174-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p177-1">
+<p>lengthening the vowel otherwise short. Final se usually has the sound of ze. cot cote slat slate glaze rob robe trip tripe nose cut cute slid slide doze not note grip gripe fuse dot dote slop slope maze tub tube shin shine hose con cone slim slime froze cub cube glad glade these nod node snip snipe gaze met mete shot shote . ‘rise plat _—_ plate spin spine size flam flame plan plane wise shad shade strip stripe haze mop mope grim grime rose whit white twin twine daze sham shame prim prime those scrap scrape plum plume close greatly modified. These combinations occur so frequently that much drill is required. Final e affects ar as in care. mar stir serf jar fur slur tart cart bur furl first star turf curl gird jerk lard bird fern dart firm card char scar spar hurl lark hurt arch part blur turn pert purr spur hard darn barn herd carp dark burn hark yard term shirt bark start harp yarn clerk skirt sharp chirp park spark shark mark third spurt parch smart churn perch harm charm starch march mirth smirch dare tare scare pare rare fare hare glare snare ware bare stare share spare mare&#160;<a class="footnote-backref" href="#fnref:p177-1" title="Jump back to footnote 2 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p181-1">
+<p>sound of 7. fie hie sly ery shy vie sty pry why lied fried sky tied vied tried pried ally rely defy deny reply spry skies flies cried supply spied plied dried comply In the words of this table ew and we are pronounced very nearly like u long. hue due stew hew cue pew mew view ague jewel rescue sinew argue subdue value mildew pewter renew steward ensue In the words of this table ot and oy are pronounced alike. coy coil join loin toil soil foist boil coin cloy point broil joist hoist joint enjoy voice royal noise spoil moist avoid choice annoy doily employ oyster anoint poison boiler&#160;<a class="footnote-backref" href="#fnref:p181-1" title="Jump back to footnote 3 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p186-1">
+<p>cite</p>
+<p>ice</p>
+<p>cell</p>
+<p>cent</p>
+<p>ace vice</p>
+<p>rice</p>
+<p>lace</p>
+<p>city</p>
+<p>since nice</p>
+<p>trice</p>
+<p>dice</p>
+<p>farce</p>
+<p>fence slice</p>
+<p>mice</p>
+<p>voice</p>
+<p>lance</p>
+<p>pace price</p>
+<p>mince</p>
+<p>trace</p>
+<p>grace</p>
+<p>pence</p>
+<p>hence</p>
+<p>prince truce</p>
+<p>mace</p>
+<p>cease place</p>
+<p>brace</p>
+<p>fleece</p>
+<p>dance</p>
+<p>thence</p>
+<p>twice</p>
+<p>glance</p>
+<p>chance space</p>
+<p>peace splice</p>
+<p>choice</p>
+<p>quince</p>
+<p>whence</p>
+<p>spruce In the following list of words g and dg before e and i are pronounced like j. gin</p>
+<p>gist</p>
+<p>gill</p>
+<p>gibe</p>
+<p>gem</p>
+<p>tinge</p>
+<p>edge</p>
+<p>huge germ</p>
+<p>urge</p>
+<p>judge</p>
+<p>singe</p>
+<p>ledge</p>
+<p>large serge barge</p>
+<p>fudge</p>
+<p>lodge</p>
+<p>dodge</p>
+<p>ridge cringe</p>
+<p>lunge</p>
+<p>budge</p>
+<p>hedge</p>
+<p>badge sledge</p>
+<p>fringe</p>
+<p>nudge</p>
+<p>wedge</p>
+<p>range bridge</p>
+<p>grudge</p>
+<p>trudge</p>
+<p>merge</p>
+<p>mange smudge</p>
+<p>dredge</p>
+<p>change</p>
+<p>charge</p>
+<p>plunge so confusing from the point of view of sounding as from spelling. The use of the ck after a short vowel should be strongly emphasized by the teacher. nick dike flake fleck flick cake sock deck meek flock pack yoke slick shock poke track hack dock snake neck stuck clack sleek strike crack freak pluck truck stroke brake drake shake black struck sneak spoke tweak broke smack shuck bake sake like beak stoke back sack lick beck stock take slake pike Luke smoke tack slack pick luck smock rake stake peak duke croak rack stack peck duck crock lake dike speak coke cloak lack Dick speck cock clock follows vowels having the long sound, while tch usually follows vowels having the short sound. each teach peach reach speech bleach screech leech breach beech coach roach poach broach preach fetch stretch itch botch notch blotch catch sketch crutch pitch latch batch snatch ditch match hatch patch hutch twitch clutch switch witch stitch scratch flitch This table contains a further development of the two sounds of th. fifth - tenth strength thud thill thing thump thick thank thatch throb throne thrust thrash thrush this [Skt.] thus these those that them than then the thee thy bathe lathe seethe lithe blithe withe clothe scathe thine breathe soothe smooth thence sheathe&#160;<a class="footnote-backref" href="#fnref:p186-1" title="Jump back to footnote 4 in the text">&#8617;</a></p>
+</li>
+<li id="fn:p195-1">
+<p>refer</p>
+<p>repair</p>
+<p>replace</p>
+<p>recall</p>
+<p>release</p>
+<p>retain</p>
+<p>regret renew rejoice</p>
+<p>reduce</p>
+<p>return</p>
+<p>report regard</p>
+<p>refresh</p>
+<p>remain</p>
+<p>restore coachman</p>
+<p>huntsman</p>
+<p>postman</p>
+<p>seaman salesman</p>
+<p>workman</p>
+<p>footman</p>
+<p>hackman railroad</p>
+<p>birthday</p>
+<p>foreman</p>
+<p>boatman inkstand</p>
+<p>daylight</p>
+<p>fireplace</p>
+<p>teacup seaside</p>
+<p>seaweed</p>
+<p>sunbeam</p>
+<p>tiptoe stairway</p>
+<p>necktie</p>
+<p>rainbow</p>
+<p>railway seashore</p>
+<p>cobweb</p>
+<p>spyglass</p>
+<p>beehive Usually the vowel followed by one consonant is given the long sound, whereas, when the consonant is doubled, the vowel usually has the short sound, as illustrated in the following words. biter</p>
+<p>plater</p>
+<p>hoping</p>
+<p>toper</p>
+<p>platter ) bitter</p>
+<p>hopping</p>
+<p>stopper diner</p>
+<p>shiny</p>
+<p>tiny</p>
+<p>doted dinner</p>
+<p>shinny</p>
+<p>tinny</p>
+<p>dotted&#160;<a class="footnote-backref" href="#fnref:p195-1" title="Jump back to footnote 5 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="david-and-goliath-ii.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 38. DAVID AND GOLIATH — II">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+38. DAVID AND GOLIATH — II
+</div>
+</div>
+</a>
+<a href="../lib-betelnutswhatthe00guituoft-text/index.html" class="md-footer__link md-footer__link--next" aria-label="Next: Overview and preface">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+Overview and preface
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
