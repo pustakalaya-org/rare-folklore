@@ -1,0 +1,466 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#ffffff">
+<meta name="description" content="Pustakālaya, a library of books on the knowledge traditions of the Indian subcontinent, read page by page in the manner of an e-book reader, online or offline.">
+<meta name="author" content="Nikhil Kumar Rajput, Ramanujan College, University of Delhi">
+<link rel="canonical" href="https://pustakalaya-org.github.io/rare-folklore/rare-folklore/lib-ic-239815-text/appendix.html">
+<link rel="prev" href="chapter-iv.html">
+<link rel="next" href="index-2.html">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap"></noscript>
+<link rel="icon" href="../../assets/icons/favicon-32.png" sizes="32x32">
+<link rel="icon" href="../../assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="../../manifest.webmanifest">
+<link rel="apple-touch-icon" href="../../assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Pustakālaya">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="application-name" content="Pustakālaya"><script src="../../assets/library-data.js?v=a9e1ae63a3"></script><script>
+    (function () {
+      var X = window.XMLHttpRequest, open, gate = new Promise(function (r) { open = r; });
+      if (!X) return;
+      var open0 = X.prototype.open, send0 = X.prototype.send;
+      X.prototype.open = function (method, url) {
+        this.__pkIndex = /\/search\/search_index\.json(\?|#|$)/.test(String(url));
+        return open0.apply(this, arguments);
+      };
+      X.prototype.send = function () {
+        if (!this.__pkIndex) return send0.apply(this, arguments);
+        var xhr = this, args = arguments;
+        gate.then(function () { send0.apply(xhr, args); });
+      };
+      function wake() { open(); }
+      document.addEventListener("focusin", function (e) { if (e.target && e.target.closest && e.target.closest(".md-search")) wake(); });
+      document.addEventListener("click", function (e) { if (e.target && e.target.closest && e.target.closest('label[for="__search"], .md-search')) wake(); }, true);
+      document.addEventListener("keydown", function (e) {
+        var k = e.key;
+        if ((k === "/" || k === "s" || k === "f" || k === "S" || k === "F") && !(e.target && e.target.closest && e.target.closest("input, textarea, [contenteditable]"))) wake();
+      }, true);
+      if (/[?&]q=/.test(location.search)) wake();
+    })();
+  </script><script>
+    try {
+      if ((window.matchMedia && (matchMedia("(display-mode: standalone)").matches || matchMedia("(display-mode: fullscreen)").matches)) || navigator.standalone === true) {
+        document.documentElement.className += " bjp-standalone";
+      }
+    } catch (e) { /* not an installed app */ }
+    /* the books of a subject or of the whole library as covers or as a list (assets/app.js): the reader's choice */
+    try {
+      var bv = localStorage.getItem("bjp.view");
+      if (bv === "list" || (bv !== "grid" && /\/books\.html$/.test(location.pathname))) document.documentElement.className += " bjp-view-list";
+    } catch (e) { /* no storage: covers */ }
+  </script>
+<script>
+    /* a book opened from its cover on the shelf: the page stays blank, in the cover's colour, until the reader is up */
+    try {
+      var cv = sessionStorage.getItem("bjp.reader.cover");
+      if (cv && sessionStorage.getItem("bjp.reader.open") === "1") {
+        var c = JSON.parse(cv), de = document.documentElement;
+        de.className += " bjp-booting";
+        if (c && /^#[0-9a-f]{3,8}$/i.test(c.bg || "")) de.style.background = c.bg;
+        setTimeout(function () { de.classList.remove("bjp-booting"); de.style.background = ""; }, 3000);
+      }
+    } catch (e) { /* no session storage: the page simply opens as usual */ }
+  </script>
+<title>APPENDIX - Pustakālaya</title>
+<link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+<link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+<link rel="stylesheet" href="../../assets/extra.css?v=0a7d6e933a">
+<link rel="stylesheet" href="../../assets/reader.css?v=79d652d5a1">
+<link rel="stylesheet" href="../../assets/viz.css?v=742576ed2d">
+<link rel="stylesheet" href="../../assets/app.css?v=fd7628add8">
+<link rel="stylesheet" href="../../assets/theme.css?v=9be43278fb">
+<link rel="stylesheet" href="../../assets/slides.css?v=f4839c7344">
+<link rel="stylesheet" href="../../assets/remote.css?v=23e01d7108">
+<link rel="stylesheet" href="../../assets/scans.css?v=5d48dd94b1">
+<link rel="stylesheet" href="../../assets/speak.css?v=821c3b787a">
+<link rel="stylesheet" href="../../assets/quiz.css?v=a6581401cc">
+<script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+</head>
+<body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+<input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+<input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+<label class="md-overlay" for="__drawer"></label>
+<div data-md-component="skip">
+<a href="#appendix_1" class="md-skip">
+Skip to content
+</a>
+</div>
+<div data-md-component="announce">
+</div>
+<header class="md-header md-header--shadow" data-md-component="header">
+<nav class="md-header__inner md-grid" aria-label="Header">
+<a href="../../index.html" title="Pustakālaya" class="md-header__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+<label class="md-header__button md-icon" for="__drawer">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+</label>
+<div class="md-header__title" data-md-component="header-title">
+<div class="md-header__ellipsis">
+<div class="md-header__topic">
+<span class="md-ellipsis">
+Pustakālaya
+</span>
+</div>
+<div class="md-header__topic" data-md-component="header-topic">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</div>
+</div>
+</div><a href="../../index.html" class="bjp-libbtn" aria-label="Library: all books" title="Library: all books">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V5h4v15M8 20V9h4v11M14 20L12.6 6l3.8-.8 3 14.2M3 20h18"/></svg><span>Library</span>
+</a>
+<a href="../../subjects/index.html" class="pk-catbtn" aria-haspopup="true" aria-expanded="false" title="Browse the books by category">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.6"/><circle cx="17" cy="7" r="3.6"/><path d="M7 13.4l3.9 6.8H3.1z"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.6"/></svg><span>Categories</span>
+</a>
+<form class="md-header__option" data-md-component="palette">
+<input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+<label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m17.75 4.09-2.53 1.94.91 3.06-2.63-1.81-2.63 1.81.91-3.06-2.53-1.94L12.44 4l1.06-3 1.06 3zm3.5 6.91-1.64 1.25.59 1.98-1.7-1.17-1.7 1.17.59-1.98L15.75 11l2.06-.05L18.5 9l.69 1.95zm-2.28 4.95c.83-.08 1.72 1.1 1.19 1.85-.32.45-.66.87-1.08 1.27C15.17 23 8.84 23 4.94 19.07c-3.91-3.9-3.91-10.24 0-14.14.4-.4.82-.76 1.27-1.08.75-.53 1.93.36 1.85 1.19-.27 2.86.69 5.83 2.89 8.02a9.96 9.96 0 0 0 8.02 2.89m-1.64 2.02a12.08 12.08 0 0 1-7.8-3.47c-2.17-2.19-3.33-5-3.49-7.82-2.81 3.14-2.7 7.96.31 10.98 3.02 3.01 7.84 3.12 10.98.31"/></svg>
+</label>
+<input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+<label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3m0-7 2.39 3.42C13.65 5.15 12.84 5 12 5s-1.65.15-2.39.42zM3.34 7l4.16-.35A7.2 7.2 0 0 0 5.94 8.5c-.44.74-.69 1.5-.83 2.29zm.02 10 1.76-3.77a7.131 7.131 0 0 0 2.38 4.14zM20.65 7l-1.77 3.79a7.02 7.02 0 0 0-2.38-4.15zm-.01 10-4.14.36c.59-.51 1.12-1.14 1.54-1.86.42-.73.69-1.5.83-2.29zM12 22l-2.41-3.44c.74.27 1.55.44 2.41.44.82 0 1.63-.17 2.37-.44z"/></svg>
+</label>
+</form>
+<script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+<label class="md-header__button md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+</label>
+<div class="md-search" data-md-component="search" role="dialog">
+<label class="md-search__overlay" for="__search"></label>
+<div class="md-search__inner" role="search">
+<form class="md-search__form" name="search">
+<input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+<label class="md-search__icon md-icon" for="__search">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</label>
+<nav class="md-search__options" aria-label="Search">
+<button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+</button>
+</nav>
+<div class="md-search__suggest" data-md-component="search-suggest"></div>
+</form>
+<div class="md-search__output">
+<div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+<div class="md-search-result" data-md-component="search-result">
+<div class="md-search-result__meta">
+Initializing search
+</div>
+<ol class="md-search-result__list" role="presentation"></ol>
+</div>
+</div>
+</div>
+</div>
+</div>
+</nav>
+</header>
+<div class="md-container" data-md-component="container">
+<main class="md-main" data-md-component="main">
+<div class="md-main__inner md-grid">
+<div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--primary bjp-nav bjp-nav--book" aria-label="Navigation" data-md-level="0">
+<label class="md-nav__title" for="__drawer">
+<a href="../../index.html" title="Pustakālaya" class="md-nav__button md-logo" aria-label="Pustakālaya" data-md-component="logo">
+<img src="../../assets/icons/logo.svg" alt="logo">
+</a>
+Pustakālaya
+</label>
+<ul class="md-nav__list" data-md-scrollfix>
+<li class="md-nav__item bjp-nav-all">
+<a href="../../index.html" class="md-nav__link" aria-label="All books: back to the library">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>
+<span class="md-ellipsis">All books</span>
+</a>
+</li>
+<li class="md-nav__item bjp-nav-book" role="presentation"><span class="bjp-nav-head">Legends and Theories of the Buddhists Compared with History and Science (machine-read text)</span></li>
+<li class="md-nav__item">
+<a href="index.html" class="md-nav__link">
+<span class="md-ellipsis">
+Overview and preface
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="a-note-on-this-edition.html" class="md-nav__link">
+<span class="md-ellipsis">
+A Note on This Edition
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="legends-and-theories-of-the-buddhists.html" class="md-nav__link">
+<span class="md-ellipsis">
+LEGENDS AND THEORIES OF THE BUDDHISTS
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="preface.html" class="md-nav__link">
+<span class="md-ellipsis">
+PREFACE
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="introduction.html" class="md-nav__link">
+<span class="md-ellipsis">
+INTRODUCTION
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-ii.html" class="md-nav__link">
+<span class="md-ellipsis">
+1. CHAPTER II
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="part-second.html" class="md-nav__link">
+<span class="md-ellipsis">
+2. PART SECOND
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iii.html" class="md-nav__link">
+<span class="md-ellipsis">
+3. CHAPTER III
+</span>
+</a>
+</li>
+<li class="md-nav__item">
+<a href="chapter-iv.html" class="md-nav__link">
+<span class="md-ellipsis">
+4. CHAPTER IV
+</span>
+</a>
+</li>
+<li class="md-nav__item md-nav__item--active">
+<input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+<label class="md-nav__link md-nav__link--active" for="__toc">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+<span class="md-nav__icon md-icon"></span>
+</label>
+<a href="appendix.html" class="md-nav__link md-nav__link--active">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a href="index-2.html" class="md-nav__link">
+<span class="md-ellipsis">
+INDEX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+<div class="md-sidebar__scrollwrap">
+<div class="md-sidebar__inner">
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+<label class="md-nav__title" for="__toc">
+<span class="md-nav__icon md-icon"></span>
+Table of contents
+</label>
+<ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+<li class="md-nav__item">
+<a href="#appendix_1" class="md-nav__link">
+<span class="md-ellipsis">
+APPENDIX
+</span>
+</a>
+</li>
+</ul>
+</nav>
+</div>
+</div>
+</div>
+<div class="md-content" data-md-component="content">
+<article class="md-content__inner md-typeset">
+<h1 id="appendix">APPENDIX<a class="headerlink" href="#appendix" title="Permanent link">&para;</a></h1>
+<h2 id="appendix_1">APPENDIX<a class="headerlink" href="#appendix_1" title="Permanent link">&para;</a></h2>
+<p>Note A. Page 23. Pali the root of all languages.</p>
+<p>Sa Maégadhi mila bhasd,</p>
+<p>Nard ya yadikappika,</p>
+<p>Brahmano chassutélapa,</p>
+<p>Sambuddhachapi bhasaré. Note. B. Page 55. Buddha acknowledges the power of the Rishis.</p>
+<p>Idang watwana Matango,</p>
+<p>Isi sachchaparakkamo,</p>
+<p>Antalikkasmin’ pakk4mi,</p>
+<p>Bréhménénan’ udikkhatan.</p>
+<p>Jataka Wannand. Note C. Page 80. The Sakwalas are in Sections of three. Lékantarikati tinnan’ tinnan’ chakkawélénan’ antaré ékéké lokantariké hoti ; tinnan’ sakata chakkénan’ patténan’ w&amp; annyamannydnan’ éhachcha thapiténan’ majhhé 6kasowiya.</p>
+<p>Mahipadina Suttawannand., Note D. Page 80. The infinite Worlds known to Buddha, Wisayakkhettan’pana anantaéparimanésuhichakkawalésu yan’yan’ Tathégato ékan’khati tan’tan’ janati.</p>
+<p>Sara Sangaha. Wisuddhi Magya.</p>
+<p>Note E. Page 81. The size of Maha Méru. Sinéru bhikkhawé pabbatarajé chaturdsiti ydjanasahssini dy4ména chaturdsiti ydjanasahassdni witthdréna chaturasiti ydéjanasahasséni mahdsamuddé ajjhogdélho chaturasitiyéjanasahasséni mahdsamudda achchuggato.</p>
+<p>Satta Suryuggamana Suttanta.</p>
+<p>Note F, Page 81. The colour of Maha Méru. Tassapana Sinéruné péchinapassan’ rajatamayan’ tasmd tassé pabhaya ajjohttathan’ tassan/ dis4yan’ smuddodakan’ khiran’ wiya pannydyati dakkhinapassan’pana indanilamanimayan’ tasmé dakkhinadiséya samudddédakan’ yébhuyyéna nilawannan’hutwaé pannydayati tatha 4kasan’.</p>
+<p>Stra Sangaha. Wisuddhi Magga. Jindlankéra.</p>
+<p>Note G. Page 82. The size of the Sakwala. Hkan’ chakkawélan’ 4yémat6 witthdratécha yojandnan’ dwédasasatasahassdni chatuttin’sa saténi paunydsancha yojanani, Parikkhépato.</p>
+<p>Sabban’ sata sahassini,</p>
+<p>Chattin’sa parimandalan’,</p>
+<p>Dasachéwa sahassAni,</p>
+<p>Addhuddhani satanicha.</p>
+<p>Wisuddhi Magga.</p>
+<p>Note H. Page 82. The seven Circles of Rock.</p>
+<p>Kté satta maha sélé</p>
+<p>Sinérussa samantatd,</p>
+<p>Sidra Sanguha, Wisuddhi Mayga. Souilankdre.</p>
+<p>Note I. Page 84. The seven Seas. Sinéru Yugandharddinan’ antaré sidanta samudddnama honti.</p>
+<p>Sdra Sangaha, Wisuddhi Magga. Jindlankura. Note J. Page 84, The rays pass from Maha Méru to the Sakwala rock. Tatéhi pubbadakkhinapasséhi nikkibanta rajatamanirasmiyo ékatéhutwé samuddapitthéna gantwé chakkawalapabbatan’ ahachcha titthanti.</p>
+<p>Sdra-Sangaha Jindlankéra. Note K. Page 85. The thickness of the Worlds of Stone,</p>
+<p>Earth, Water, and Wind.</p>
+<p>Dwé satasahassani,</p>
+<p>Chattan nahutanicha,</p>
+<p>Ettakan’ bahalatténa,</p>
+<p>Sankhétayan” wasundhara.</p>
+<p>Chattarisatasahassani,</p>
+<p>Attéwanahutanicha,</p>
+<p>Ettakan’ bahalatténa,</p>
+<p>Jalan’ wate patitthitan.</p>
+<p>Nawasatasahassani,</p>
+<p>Maluto nabbamuggato,</p>
+<p>Satthinchéwasahasséni,</p>
+<p>Esa ldkassa santthiti.</p>
+<p>Wisuddhi Magga. Note L. Page 85. The distance from Maha Méru to</p>
+<p>Jambudipa. Sinérupabbatapassaté patthéyayaéwaJambudipa majjhan’ dwésatasahasséni ékunasitisahassdni atthasatani satthiydjauani,....., Jambudipamajjhato patthdya yawa chakkawélapabbatan tawa l6nasdgaro dwésatasahassdni ékundsitisahass4ni atthasaténi sutthiydjandni. Jindlankira.</p>
+<p>Note M. Page 86. The causes of Earthquakes. Ayan’ Ananda mahdpathawi udaké patitthita udakan’ waté patitthitan’ wato akdsattohoti yokhé Ananda samayo yan’ mahéwété wayanté udakan’ kampenti udakan’ kampitan’ pathawin kampéti.</p>
+<p>Maha Parinibbana Suttanta.</p>
+<p>Note N. Page 87. The Sun and Moon. Tattha chandamandalan’ ujukan’ 4yd4maté wittharaté ubbédhato ékimapannydsayéjanan’ parimandalatopana tihiyéjanéhi Gnan’ diyaddha satayéjanan’...Suriyamandalan’pana ujukan’ pannyasayojanan’ parimandalatopana diyaddha sataydjanan”...., Tésupana chandamandalan’ hetthé suriyamandalan’ upari antaran’ nésan’ yojanan’ hoti...... Chandawimanan’ anto manimayan’ bahi rajaténa parikkittan’ antocha bahicha sitalaméwa hoti...... Suriyawiménan‘ anto kanakamayan’ béhiran’ phalika parikkhittan’ héti antécha bahicha unha méwa.</p>
+<p>Sara Sangaha. Note O. Page 87. The Distance of the Moon from the Sun. Suriyé k4lapakkhupésaté atikkhanté patipadadiwasé yéjandnan’ satasahassan’ chandamandalan’ pahdya gachchati. : Jindlankara.</p>
+<p>Note P. Page 88. The three Paths. Imésan’ pana ajawithi ndgawithi géwithiti; tisso withiyé honti; tathd ajéanan’ udakan’ patikktlan’ héti; hatthinan mandépan’ gunnan’ situnhasamataya phasuhoti.</p>
+<p>Sdru Sanguha, Note Q. Page 89. The Sun shines upon three Continents at once. Ewan’ wicharantécha Ekappahdréna tisi dwipésu élékan karonti. Séra Sangaha. Note R. Page 89. The size of Rahu, and his seizure of the San and Moon. Ewan mahiddhiké éwan mahénubhdwé chandimasuriyé kin Réhu gilatiti; éma gilati; Réhussahi attabhéw6 maha uchchanténa atthaydjanasatadhikanichattariyojanasahasséni. Sara Sangaha. Note 8. Page 91. The waters of the Ocean and the size of the Waves. Ewan santthitassa tassa hettha chattdlisayéjanasahassamatté thané udakan’ machch¢hi chalati upari tawatakeyéwa thané udakan’ waéténa chalati majjhé chatuydéjanasahassamatté thané udakan’ nichchalan’ titthati; tasminkkhépanamahésamuddé mahindawichinéma satthiy 6janani uggachchati pdérénawichinéma. chattalisaydjanui uggachchati. Sdéra Sangaha. Note T. Page 91. The size of Ananda and other fishes. Anando timindo ajjhdréhé mahatimiti imé chattaro machcha ydjanasahassika,</p>
+<p>Sara Sangaha.</p>
+<p>Note U. Page 91. The size of Jambudipa. Jambudipépana chatusahassaydjanappamané padésé tadupabhégtyasatténan’ punnyakkhayé udekéna ajjéthatho samuddéti sankhangaté ; tisahassaydjanappamané manussa wasanti; tisahassaydjanappamané himawé patitthito.</p>
+<p>Stra Sanguha, Note V. Page 95. The swiftness of the lions in Himala-wana. Tatiyanpana sihanddan’ naditwd ténéwasaddhin’ tiyéjanatthéne panyydyati tiydjanan’ gantwdé niwattitwé thito attanowa nadassa anunddan’ sundti; éwan’ sighéna jawéna pakkamati.</p>
+<p>Anguitara Nikiya Wannand.</p>
+<p>ee ne</p>
+<p>Note W. Page 96. The size of the Jambu-tree. Himawatiyéwa patitthitassa yassa dnubhdwéna ayan’ Jambudipéti wucchati.tani mulato yawach aggé ydjana satappaménan. Sara Sangaha. Note X. Page 98. The extent to which Buddha’s voice could be heard. Akan’khamano Ananda Tathagato tisahassi mahdsahassi lékadhétun’ sar€na. wipnyapeyya ydwatdéydpana akan’ kheyyati. Anguttara Nikdya.</p>
+<p>Note Y. Page 99. The extent of the Universe. Gamanén éhan’ lokassa antan’ papuniss4miti. sdkhé ahan’ Bhanté annyatréwa asita pita khdyita sdyité annyata uchchd4rapassdwakamma atmyatra niddékilamatha patiwindéddandé wassa satdyuk6 wassa satajiwi wassa satan’ gantwa appatwana lokassa antan’ antara kalakato.</p>
+<p>Anguttara Nikaya.</p>
+<p>Note Z. Page 163. The non-existence of the Soul. In consequence of the importance of this subject, and the singularity of the teachings of Buddha respecting it, T insert an extract from the writings of the late Rev. D. J. Gogerly. The rare powers of mind possessed by my gifted predecessor and largented friend, were never seen to greater advantage than when seeking to unravel the intricate web of Buddhist metaphysics. His discoveries took the priest by surprise; but there are none of authority who now dispute his conclusions. I take this opportunity of stating, that I am indebted to the same source for the quotations I have made from the Pirit. It is much to be lamented, that so far as my search has extended, [ have not been able to find among the papers he has left, any that are so connected or perfectas to beavailable for publication. “From Buddha’s descriptionof the khandas, transmigration, in the ordinary sense of the word, isimpossible. This may also be inferred from a passage in the comment on the Sanyutto discourses. The commentator mentions five opinions as belonging to the uchédaditthi, or school of philosophy which teaches that death is the termination of existence. The opinions are, (1) that rupa, material organization, constitutes the soul; (2) that wédand, sensation, is the soul; (8) that sannyd, perception, is the soul; (4) that sankhéré, thought, is the soul; and (5) that winnydna, consciousness, is the soul. These five opinions could only have been attributed to the annihilation school on this principle, that Buddha taught that each and all of the five enumerated khandas cease and determine at death. “This further appears from his definition of death, which among other things he states to be antaradhanan’, a disappearance, and khanddnan’ bhédo, breaking up of the khandas, a dissolution of the system; and even if bhédo should be translated separation, and not dissolution, the result would be the same, for we have seen the khandas to be so mutually dependent that their separation into individual khandas would be identical with the cessation of their existence, oxcepting the body, which speedily is dissolved after the other khandas are removed from it. {t may be observed that although Buddha has given definitions of death im many discourses, he has never intimated its being the departure of a soul from the body to exist in another form. Yet the doctrine was known, and among the heterodox opinions one is stated to be, the representing the soul upon death as ‘flying happily away like a bird from its cage.’ How could he state it to be the departure of the soul from the body, when he expressly states, as I will show, that there is no soul? “In his definition of birth, among other things, he states it to be 4yatandnan patilabho, the attainment of the dyatanas, which comprise the 10 bodily and 2 mental organs, and khandénan’ patubhawo, the springing up into existence of the khandas; for the verb patubhawati signifies that beginning which had no previous existence, and therefore when a distinction is to be made between at present non-existences, the word used for that which never had a being, in opposition to that which once existed but has ceased to be, is apatubhitan’, being the negative adjective from the verb patubhawati. In another place also the khandas, 4yatanas, etc. are said uppattikhané-pAtubbawanti, to spring into being at the moment of conception (or of existence commencing in any way): and as 10 of the ayatanas are decidedly material, and evidently commence their being at that moment, how can the remaining two ayatanas be regarded as having a previous existence, and only at that moment united to the others, when all are governed by the same verb, and the dyatanas are spoken of jointly and not severally. “These subjects did not escape king Milinda’s penetration: he therefore enquires if a living soul is received upon transmigration (that being the subject under discussion) : and the priest replied, in the higher, or proper sense (parametthéna), there is not. The only question is, whether I have correctly translated wédagu, by the words living soul. But the king had used the same word before, in a discussion on sensations and perceptions, and there the priest asks, What is this wédagu? The king replied, ‘ that inward life, jiwo, which sees figure by the eye, hears sound by the ear, smells odour by the nose, tastes flavour by the tongue, touches objects with the body, and knows circumstances by the mano, consciousness thus explaining what we mean by the word soul, aliving conscious being, who acts through the medium of the organs of sense. In further explanation he adds, ‘even as I sit in this, palace and view external objects through any window I please to look out of, so the wédagu looks through the window of the eye, of the nose, etc.” The priest denies the existence of such a wédagu or soul, and among other reasons states, that if what the king said were true, the wédagu, or ward soul, might hear with its nose and smell with its eyes, Whatever potency may be in the priest’s reasoning, this is clear, by wédagu the king meant the soul, and that the priest denied that any such thing was received-upon transmigration. “The king enquires further, “Is there any thing (or being, satto) which goes from this body to another body ?” “No, great king.’ ‘If, then, my Lord Nagasena, there be no departure from this body to another body, certainly there will be a deliverance from the consequence of sin.’ This consequence the priest denies, explaining it by the Mango metaphor, and using the same words he had spoken before, viz. ‘by this namartipa actions are performed, good or bad, and by those actions another némaripa commences existence.” ‘But Buddha denies the existence of a soul, or any thing concerning whicha man may say, This is (1), myself; and (2) states that what by accommodation may be called the man is ever fluctuating, never at two given periods the same, although not properly different. Of this peculiar doctrine of identity I will endeavour to give a brief explanation, The following is a close translation of part of a discourse in the Sanyutto division. ‘The soul, priests, is variously considered by some recluses and Brahmans, but they all regard it as united with the five khandas or with one of the five. Whatare the five? The sensual and unlearned man considers (1) body to be the soul, or (2) that the soul possesses corporeity, or (3) that body emanates from the soul, or (4) that the soul resides in the body.* Or they regard (5) sensation to be-the, soul, or (6) that the soul possesses sensation, or (7) that sensation emanates from the soul, or (8) that the soul resides in the sensation. Or they regard (9) perception to be the soul, etc. Or they regard (13) thought to be the soul, etc. Or they regard (17) consciousness to be the soul, etc. (making 20 opinions). In consequence of these considerations they come to the conclusion, ‘I am’ (asmi). Now, priests, I am is the state of having the soul. The five organs (indriy4ni),' namely, the organ of the eye, of the ear, of the tongue, and of the body are conceived (in the womb or otherwise). There is consciousness (mano); there is dhammé (the three khandas of sensation, perception, and thought) ; there is the base of wisdom (wijj4 dhétu). The unlearned and sensual man being affected by the scnsations resulting from ignorance, thinks ‘I am’ ‘this is I,’——-But concerning these the learned<sup id="fnref:p293-1"><a class="footnote-ref" href="#fn:p293-1">1</a></sup> disciple of Buddha being separated from ignorance and obtaining wisdom, does not think ‘I am, or this is I.’</p>
+<p>“The following formula is used by him repeatedly in connection with each of the five khandas, and twelve ayatanas, which two classifications embrace everything that is an integral part of the man, or corporeal. I shall only quote it in connection with rupa, but it is used verbatim respecting the others ; rapan bhikkhawé anitchang, yadanitchang tangdukkhang, yangdukkhang tadanatté, yadanatté tang nétang mama, nésohamasm}, naméso atta. Body, priests, is impermanent; is anything impermanent, that is sorrow (substantially and naturally so); is anything sorrow that is not the soul (not atta, the self); is anything not the self, that (i.e. that ripa, or wédané, etc., etc.) is not mine, I am not it, itis not my soul, The same is declared not only of the 10 corporeal 4yatanas bni algo of mané, consciousness, sensations, perceptions, and reasonings, whether regarded as acts or powers. Of each and all of them he teaches, I am not this, this is not my soul, or (namé éso atid) this is not to me a soul. “Tn a discourse addressed to a person named Séna he is, if possible, more definite: he says, If there be any organized form, sensation, perception, thought orconsciousness, past, future, or present, internal or external, great or small, remote or proximate, of all it should be clearly and distinctly known, This is not mine, 1am not it, it is not to me a Soul. The learned disciple of Buddha understanding this, is weaned from attachment to body, sensation, perception, thought and consciousness.”——The Ceylon Friend, vol. ii. No. 5.</p>
+<p><em>Scan pages 284–294 of the <a href="https://www.indianculture.gov.in/rare-books/title=Legends_and_Theories_of_the_Buddhists_Compared_.../nid=239815">original scan</a>.</em></p>
+<div class="footnote">
+<hr />
+<ol>
+<li id="fn:p293-1">
+<p>Thus explained in the Comment: he considers body to be the soul; i.e. Is there any body? that is I, is there any I, that is body ; body and soul are not divers (adwayang, not two). The soul possesses corporeity ; 4 e. taking the soul to be immaterial, he regards it as being body-possessing, as a tree is shadow-possessing. Body emanates from the soul; i.e. regarding the soul to be immaterial he thinks that body emanates from it, as odour emanates from a flower. That the sowl resides in a body; i.e. taking the soul to be immaterial he regards it as residing in the body, as a jewel resides in a casket, I need not add, all these views are declured to be heterodox.&#160;<a class="footnote-backref" href="#fnref:p293-1" title="Jump back to footnote 1 in the text">&#8617;</a></p>
+</li>
+</ol>
+</div>
+</article>
+</div>
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+</div>
+<button type="button" class="md-top md-icon" data-md-component="top" hidden>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+Back to top
+</button>
+</main>
+<footer class="md-footer">
+<nav class="md-footer__inner md-grid" aria-label="Footer" >
+<a href="chapter-iv.html" class="md-footer__link md-footer__link--prev" aria-label="Previous: 4. CHAPTER IV">
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+</div>
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Previous
+</span>
+<div class="md-ellipsis">
+4. CHAPTER IV
+</div>
+</div>
+</a>
+<a href="index-2.html" class="md-footer__link md-footer__link--next" aria-label="Next: INDEX">
+<div class="md-footer__title">
+<span class="md-footer__direction">
+Next
+</span>
+<div class="md-ellipsis">
+INDEX
+</div>
+</div>
+<div class="md-footer__button md-icon">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+</div>
+</a>
+</nav>
+<div class="md-footer-meta md-typeset">
+<div class="md-footer-meta__inner md-grid">
+<div class="md-copyright">
+<div class="md-copyright__highlight">
+Pustakālaya &middot;
+<a href="../../about.html">About this library</a> &middot;
+<a href="../../publish.html">Publish your book</a> &middot;
+© The authors of the books
+</div>
+Made with
+<a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+Material for MkDocs
+</a>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<div class="md-dialog" data-md-component="dialog">
+<div class="md-dialog__inner md-typeset"></div>
+</div>
+<script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.indexes", "navigation.prune", "navigation.top", "navigation.footer", "search.suggest", "search.highlight", "toc.follow", "content.code.copy"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+<script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+<script src="../../assets/mathjax.js?v=773adb7420"></script>
+<script src="../../assets/viz.js?v=97faa5745a"></script>
+<script src="../../assets/remote.js?v=cf7f07b4ba"></script>
+<script src="../../assets/scans.js?v=2ced2b00fc"></script>
+<script src="../../assets/reader.js?v=96514a4aef"></script>
+<script src="../../assets/app.js?v=29ce824190"></script>
+<script src="../../assets/slides.js?v=dca590e2bf"></script>
+<script src="../../assets/speak.js?v=c93b47b712"></script>
+<script src="../../assets/quiz.js?v=6eeef75b6d"></script>
+<script>
+    /* offline reading: the service worker at the site root (its scope is the whole site) */
+    if ("serviceWorker" in navigator && window.isSecureContext) {
+      window.addEventListener("load", function () {
+        navigator.serviceWorker.register(new URL("../../sw.js", location.href).href).catch(function () {});
+      });
+    }
+  </script>
+</body>
+</html>
